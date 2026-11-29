@@ -1,6 +1,6 @@
 ---
 content_id: "cbt-0953b5433c00"
-title: "China Cultural Etiquette: Dos and Don'ts"
+title: "China Cultural Etiquette 2026: Dos and Don'ts"
 date: "2026-07-21T10:00:00+08:00"
 lastmod: "2026-07-21T10:00:00+08:00"
 author: "Joran"
@@ -22,7 +22,7 @@ weight: "1"
 cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/culture/cultural-etiquette-guide.jpg"
 categories: ["travel-tips", "cities"]
-last_updated: "2026-10-14"
+last_updated: "2026-11-29"
 
 ---
 
