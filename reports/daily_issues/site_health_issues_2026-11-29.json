@@ -15,7 +15,7 @@
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: ai_forbidden_word",
-      "updated_at": "2026-11-29T11:44:36.744412"
+      "updated_at": "2026-11-29T13:40:34.673772"
     },
     {
       "type": "ai_forbidden_word",
@@ -30,7 +30,7 @@
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: cheapest",
-      "updated_at": "2026-11-29T11:44:36.747479"
+      "updated_at": "2026-11-29T13:40:34.683132"
     },
     {
       "type": "title_too_long",
@@ -49,8 +49,8 @@
       "status": "resolved",
       "resolved_by": "seo_agent",
       "resolution_note": "title已合规(56字符)",
-      "updated_at": "2026-11-29T11:44:36.904169",
-      "resolved_at": "2026-11-29T11:44:36.904173"
+      "updated_at": "2026-11-29T13:40:34.866175",
+      "resolved_at": "2026-11-29T13:40:34.866180"
     },
     {
       "type": "meta_description_too_long",

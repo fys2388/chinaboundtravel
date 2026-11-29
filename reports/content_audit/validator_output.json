@@ -1562,20 +1562,18 @@
       "seo_issues": [
         "title_too_long"
       ],
-      "media_issues": [
-        "missing_cover"
-      ],
-      "cover_ok": false,
-      "cover_image": "",
+      "media_issues": [],
+      "cover_ok": true,
+      "cover_image": "https://www.chinaboundtravel.com/img/china-dest/general/best-travel-insurance-china.webp",
       "scores": {
         "brand": 100,
         "fact": 100,
         "language": 100,
         "mojibake": 100,
         "seo": 80,
-        "media": 75
+        "media": 100
       },
-      "trust_score": 92.0,
+      "trust_score": 97.0,
       "passed": true
     },
     {
