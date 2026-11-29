@@ -473,7 +473,7 @@ def main() -> int:
             print(f"⚠️ 事实守卫失败: {e}")
 
     # 写 FIX_REPORT
-    with open(FIX_REPORT, "w", newline="", encoding="utf-8-sig") as fh:
+    with open(FIX_REPORT, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["content_id", "file", "before", "after",
                                            "rule", "risk_level", "status"])
         w.writeheader()

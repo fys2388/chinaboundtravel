@@ -264,7 +264,7 @@ def main() -> int:
         per_article[f.stem] = {"rows": rows, "stats": stats}
 
     # ---- CSV ----
-    with open(CSV_OUT, "w", newline="", encoding="utf-8-sig") as fh:
+    with open(CSV_OUT, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=["content_id", "title", "risk_level",
                                            "issue_type", "location", "suggestion",
                                            "auto_fix_possible"])

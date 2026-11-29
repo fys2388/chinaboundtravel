@@ -278,7 +278,7 @@ def export_to_csv(keywords: list, output_file: str):
         "内容建议", "状态"
     ]
     
-    with open(output_file, 'w', newline='', encoding='utf-8-sig') as f:
+    with open(output_file, 'w', newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         
@@ -348,7 +348,7 @@ def update_priorities(input_file: str, output_file: str):
         kw["序号"] = idx
     
     # 导出
-    with open(output_file, 'w', newline='', encoding='utf-8-sig') as f:
+    with open(output_file, 'w', newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f, fieldnames=keywords[0].keys())
         writer.writeheader()
         writer.writerows(keywords)

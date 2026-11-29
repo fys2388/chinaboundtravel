@@ -1190,7 +1190,7 @@ def _cmd_plan_pilot(args) -> int:
     fields = ["social_content_id", "content_id", "platform", "content_type",
               "source_article", "source_title", "scheduled_at_utc",
               "scheduled_at_et", "utm", "status"]
-    with open(csv_path, "w", newline="", encoding="utf-8-sig") as fh:
+    with open(csv_path, "w", newline="", encoding="utf-8") as fh:
         w = _csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
         for day in sched:

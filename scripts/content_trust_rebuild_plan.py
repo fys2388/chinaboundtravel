@@ -105,7 +105,7 @@ def top_risky_articles(rows: list[dict], n: int = 20) -> list[tuple[str, str, in
 
 
 def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
-    with open(path, "w", newline="", encoding="utf-8-sig") as fh:
+    with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()
         w.writerows(rows)

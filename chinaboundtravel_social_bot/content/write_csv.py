@@ -33,7 +33,7 @@ rows = [
     ["CBT_2026_030", "FB", "https://chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring/", "The China packing list that 10 years of mistakes built", "I once arrived in Beijing in February with four pairs of shoes and no idea how cold it actually gets. Do not be me. The 5 things that actually matter: VPN, eSIM, power adapter, portable charger, and layers. Everything else -- pay for laundry and buy in China. Full list in the link! #ChinaPackingList #ChinaTravelPrep", "D:/ChinaTravel_Assets/images/china-packing-fb.jpg", "", "Pending"],
 ]
 
-with open('E:/AI/dulizhan/travel-blog/chinaboundtravel_social_bot/content/social_media_dataset_cbt_2026.csv', 'w', newline='', encoding='utf-8-sig') as f:
+with open('E:/AI/dulizhan/travel-blog/chinaboundtravel_social_bot/content/social_media_dataset_cbt_2026.csv', 'w', newline='', encoding='utf-8') as f:
     writer = csv.writer(f)
     writer.writerow(['Task_ID', 'Platform', 'Target_URL', 'Post_Title', 'Post_Content', 'Media_Path', 'Target_Sub', 'Status'])
     writer.writerows(rows)

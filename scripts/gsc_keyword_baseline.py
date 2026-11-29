@@ -362,7 +362,7 @@ def generate_report(df_agg):
     csv_df.columns = ["Keyword", "Position", "Impressions", "Clicks", "CTR", "URL"]
     csv_df["Position"] = csv_df["Position"].round(1)
     csv_df["CTR"] = (csv_df["CTR"] * 100).round(2).astype(str) + "%"
-    csv_df.to_csv(csv_path, index=False, encoding="utf-8-sig")
+    csv_df.to_csv(csv_path, index=False, encoding="utf-8")
     print(f"[INFO] CSV 已保存: {csv_path}")
 
     # === 生成 Markdown ===
