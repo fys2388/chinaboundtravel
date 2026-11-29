@@ -1021,6 +1021,13 @@
       "fixed_by": "auto_error_router:orchestrator",
       "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/128",
       "fixed_at": "2026-11-28T15:46:42.331569"
+    },
+    {
+      "workflow": "Content Quality Audit (2.0 内容质量综合巡检)",
+      "status": "alerted",
+      "fixed_by": "auto_error_router:content",
+      "fix_note": "已发送飞书告警(category=content_quality_p0)",
+      "fixed_at": "2026-11-29T09:46:01.382098"
     }
   ]
 }
