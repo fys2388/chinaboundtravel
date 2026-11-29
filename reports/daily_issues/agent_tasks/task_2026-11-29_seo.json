@@ -3,7 +3,7 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-11-29_seo",
   "created_at": "2026-11-29T01:01:18.606562+00:00",
-  "updated_at": "2026-11-29T07:01:08.727071",
+  "updated_at": "2026-11-29T07:31:08.820504",
   "target_date": "2026-11-29",
   "issue_count": 3,
   "severity_summary": {
@@ -34,7 +34,7 @@
       "detected_at": "2026-11-29T04:40:37.752313"
     },
     {
-      "id": "site_health-2f19d4f56fb6ba6f",
+      "id": "site_health-5db77271579c8908",
       "type": "title_too_long",
       "title": "title_too_long",
       "description": "title_too_long",
@@ -51,10 +51,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-11-29T07:01:08.435781+00:00"
+      "detected_at": "2026-11-29T07:31:08.599404+00:00"
     },
     {
-      "id": "site_health-28ffe0802dbcab1d",
+      "id": "site_health-cb99952e0e42dca",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
@@ -71,7 +71,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-11-29T07:01:08.435776+00:00"
+      "detected_at": "2026-11-29T07:31:08.599400+00:00"
     }
   ],
   "priority_issue": {
