@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "total_published": 7,
-  "total_impressions": 13,
+  "total_impressions": 16,
   "total_clicks": 0,
   "total_uv": 0,
   "by_platform": {
@@ -19,7 +19,7 @@
     },
     "x": {
       "published": 1,
-      "impressions": 13,
+      "impressions": 16,
       "clicks": 0,
       "uv": 0
     },
