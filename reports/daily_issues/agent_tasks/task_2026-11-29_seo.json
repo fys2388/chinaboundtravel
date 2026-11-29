@@ -3,7 +3,7 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-11-29_seo",
   "created_at": "2026-11-29T01:01:18.606562+00:00",
-  "updated_at": "2026-11-29T19:51:47.734936",
+  "updated_at": "2026-11-29T23:17:11.269391",
   "target_date": "2026-11-29",
   "issue_count": 2,
   "severity_summary": {
@@ -14,27 +14,7 @@
   },
   "issues": [
     {
-      "id": "site_health-1620fd17fc41e84b",
-      "type": "title_too_long",
-      "title": "title_too_long",
-      "description": "title_too_long",
-      "page": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-      "file": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-      "evidence": "Title过长(63字符，模板上限60): China Travel Insurance: Do You Really Ne...",
-      "recommended_action": "Review and remediate the reported issue.",
-      "severity": "medium",
-      "agent": "seo",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "seo",
-      "detected_at": "2026-11-29T19:51:47.332027+00:00"
-    },
-    {
-      "id": "site_health-4a43446a2771c972",
+      "id": "site_health-5b8556eae287fe99",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
@@ -51,17 +31,37 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-11-29T19:51:47.332023+00:00"
+      "detected_at": "2026-11-29T23:17:10.983455+00:00"
+    },
+    {
+      "id": "site_health-7e52b957e6e37899",
+      "type": "title_too_long",
+      "title": "title_too_long",
+      "description": "title_too_long",
+      "page": "content/posts/2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
+      "file": "content/posts/2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
+      "evidence": "Title过长(84字符，模板上限60): China High-Speed Rail vs Flying: Which I...",
+      "recommended_action": "Review and remediate the reported issue.",
+      "severity": "medium",
+      "agent": "seo",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "seo",
+      "detected_at": "2026-11-29T23:17:10.983460+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-1620fd17fc41e84b",
-    "type": "title_too_long",
-    "title": "title_too_long",
-    "description": "title_too_long",
-    "page": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-    "file": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-    "evidence": "Title过长(63字符，模板上限60): China Travel Insurance: Do You Really Ne...",
+    "id": "site_health-5b8556eae287fe99",
+    "type": "meta_description_too_long",
+    "title": "meta_description_too_long",
+    "description": "meta_description_too_long",
+    "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+    "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+    "evidence": "Meta description过长(182字符)",
     "recommended_action": "Review and remediate the reported issue.",
     "severity": "medium",
     "agent": "seo",
@@ -72,7 +72,7 @@
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2026-11-29T19:51:47.332027+00:00"
+    "detected_at": "2026-11-29T23:17:10.983455+00:00"
   },
   "expected_actions": [
     "manual_review"
