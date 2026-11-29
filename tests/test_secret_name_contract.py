@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """P0.7-D2B: Secret name contract tests.
 
 Validates that production code uses the single official secret-variable

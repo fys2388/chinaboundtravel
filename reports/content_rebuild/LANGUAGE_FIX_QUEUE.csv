@@ -1,4 +1,4 @@
-﻿content_id,title,file,line,risk_level,suggestion,auto_fix_possible
+content_id,title,file,line,risk_level,suggestion,auto_fix_possible
 cbt-b4ff4381a014,China 144-Hour Visa-Free Transit (2026 Guide) — 2026 China Visa & 144-Hour Visa-Free Transit Explained,144-hour-visa-free-transit-guide.md,L89,HIGH,正文含中文字符，国际读者无法理解；翻译为英文或移除,yes
 cbt-302467d853db,Shanghai 48-Hour Guide: Bund & French Concession,2026-05-25-shanghai-bund-french-concession-2-day-guide.md,L114,HIGH,正文含中文字符，国际读者无法理解；翻译为英文或移除,yes
 cbt-277de627eb2d,Hangzhou Travel Guide: West Lake & Tea Culture,2026-05-26-hangzhou-west-lake-tea-culture-g20-guide.md,L44,HIGH,正文含中文字符，国际读者无法理解；翻译为英文或移除,yes

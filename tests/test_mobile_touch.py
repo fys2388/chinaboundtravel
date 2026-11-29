@@ -1,4 +1,4 @@
-﻿"""V6-3: Mobile touch target regression tests.
+"""V6-3: Mobile touch target regression tests.
 
 Ensures interactive controls reach roughly 44x44 CSS px without enlarging
 the visible icon:

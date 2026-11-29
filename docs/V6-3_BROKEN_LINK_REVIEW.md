@@ -1,4 +1,4 @@
-﻿# V6-3 Broken Link Review
+# V6-3 Broken Link Review
 
 Scope: real internal 404s and malformed markdown links in **published** content
 (`content/**/*.md` + `layouts/` + `assets/`), normalized per the V6-3 batch.

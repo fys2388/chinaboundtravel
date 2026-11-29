@@ -1,4 +1,4 @@
-﻿"""V6-3: Internal link regression tests.
+"""V6-3: Internal link regression tests.
 
 Ensures:
   - the markdown audit reports 0 broken / 0 redirect-referenced / 0 malformed

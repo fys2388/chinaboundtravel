@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Social Analytics Pull Engine
 Pulls published post metrics from Buffer API and updates metrics files.

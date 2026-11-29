@@ -1,4 +1,4 @@
-﻿# P0-4: Top 10 Growth Pages Optimization Report
+# P0-4: Top 10 Growth Pages Optimization Report
 
 **Date:** 2026-09-08
 **Task:** Optimize Top 10 Growth Pages for CTR, rankings, and conversions

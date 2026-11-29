@@ -1,4 +1,4 @@
-﻿---
+---
 title: "China Accommodation Guide 2026: Where to Stay, Top-rated..."
 date: "2026-07-11T10:00:00+08:00"
 lastmod: "2026-07-11T10:00:00+08:00"

@@ -22,6 +22,8 @@ canonicalURL: "https://www.chinaboundtravel.com/posts/china-travel-insurance-do-
 ShowToc: "true"
 TocOpen: "false"
 weight: "1"
+cover:
+  image: "https://www.chinaboundtravel.com/img/china-dest/general/best-travel-insurance-china.webp"
 ---
 
 ## China Travel Insurance: Do You Really Need It and How to Choose

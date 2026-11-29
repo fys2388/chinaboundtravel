@@ -1,4 +1,4 @@
-﻿name: Test Buffer API Connection
+name: Test Buffer API Connection
 on:
   workflow_dispatch:
     inputs:

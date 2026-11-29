@@ -1,4 +1,4 @@
-﻿# MailerLite 自动化配置指南
+# MailerLite 自动化配置指南
 # chinaboundtravel.com 邮件营销与内容交付系统
 
 > **操作主体**：需由账户拥有人在 MailerLite Dashboard 中手动执行以下所有步骤。

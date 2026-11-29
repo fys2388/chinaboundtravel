@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 AI Agent 健康监控器
 检查 8 大 Agent + 7 学习闭环 + 跨Agent编排 的运行状态，输出健康摘要。

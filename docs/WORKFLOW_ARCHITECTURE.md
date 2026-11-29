@@ -1,4 +1,4 @@
-﻿# ChinaBound Travel - Workflow Architecture & Safety
+# ChinaBound Travel - Workflow Architecture & Safety
 
 > Maintained by the P0 governance work (2026-08-12). Update this file whenever a workflow is added, renamed, or its triggers change. The static test `tests/test_workflow_names.py` fails if monitored names drift from the real `name:` fields.
 

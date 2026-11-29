@@ -1,4 +1,4 @@
-﻿import os, re, sys, json, glob
+import os, re, sys, json, glob
 from collections import Counter
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

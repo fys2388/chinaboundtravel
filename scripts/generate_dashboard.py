@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ChinaBound Travel - 统一运营仪表盘生成器
 Unified Operations Dashboard Generator

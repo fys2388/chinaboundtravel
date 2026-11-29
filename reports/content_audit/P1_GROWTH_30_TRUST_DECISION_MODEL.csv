@@ -1,4 +1,4 @@
-﻿content_id,title,risk_level,issue_type,location,suggestion,auto_fix_possible,decision,decision_reason
+content_id,title,risk_level,issue_type,location,suggestion,auto_fix_possible,decision,decision_reason
 cbt-b4ff4381a014,China 144-Hour Visa-Free Transit (2026 Guide),HIGH,AI幻觉,144-hour-visa-free-transit-guide.md:L130,绝对化/无依据描述: 'best'；补充来源或弱化语气,yes,SAFE_NORMALIZE,明显夸大措辞且语义可保留，弱化为保守表达
 cbt-b4ff4381a014,China 144-Hour Visa-Free Transit (2026 Guide),HIGH,品牌风险,144-hour-visa-free-transit-guide.md:L32,第一人称/本地宣称: 'local'；改用编辑部口吻,yes,AUTO_FIX,已知 legacy 人称/本地宣称，机械改为编辑部口吻
 cbt-b4ff4381a014,China 144-Hour Visa-Free Transit (2026 Guide),HIGH,品牌风险,144-hour-visa-free-transit-guide.md:L127,第一人称/本地宣称: 'I'；改用编辑部口吻,yes,AUTO_FIX,已知 legacy 人称/本地宣称，机械改为编辑部口吻

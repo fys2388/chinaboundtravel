@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 ChinaBound Travel - SEO Growth Auto-Loop (Loop 2)
 

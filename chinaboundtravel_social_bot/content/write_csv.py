@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 
 rows = [
     ["CBT_2026_001", "Medium", "https://chinaboundtravel.com/posts/7-day-china-first-timer-itinerary-beijing-xian-shanghai/", "7-Day China First Timer Itinerary: Beijing, Xian and Shanghai 2026", "Just completed the ultimate 7-day China route: Beijing Forbidden City, Xian Terracotta Army, Shanghai Bund. 10 years of running this route distilled into one honest guide. HSR Beijing to Xian, flight Xian to Shanghai. Full breakdown with costs, logistics, and mistakes to avoid. Full guide at chinaboundtravel.com (link in bio) #ChinaTravel #FirstTimerChina #Beijing #Xian #Shanghai", "", "", "Pending"],

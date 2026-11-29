@@ -1,4 +1,4 @@
-﻿content_id,url,priority,recommended_action,reason,traffic_score,seo_score,engagement_score,commercial_score,affiliate_score,revenue_score,trust_score,risk_score,status
+content_id,url,priority,recommended_action,reason,traffic_score,seo_score,engagement_score,commercial_score,affiliate_score,revenue_score,trust_score,risk_score,status
 cbt-b4ff4381a014,https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/,P0,FROZEN,"impressions=107, pos=74.0, indexed=INDEXED, fact_issues=8, affiliate_ctas=5, social_published=3",93.4,60.0,100.0,91.5,86.0,0.0,71.0,50.0,FROZEN
 cbt-244822dc113b,https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/,P0,FACT_CHECK,"impressions=87, pos=41.9, indexed=INDEXED, fact_issues=8, affiliate_ctas=5, social_published=0",90.0,70.0,0.0,89.7,90.0,0.0,63.0,0.0,READY
 cbt-52a577c1b2b8,https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/,P1,FACT_CHECK,"impressions=107, pos=22.3, indexed=INDEXED, fact_issues=4, affiliate_ctas=5, social_published=0",93.4,64.0,0.0,70.4,90.0,0.0,77.0,10.0,READY
