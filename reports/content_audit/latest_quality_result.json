@@ -1,13 +1,9 @@
 {
-  "status": "failed",
-  "generated_at": "2026-11-29T09:45:27.234122",
-  "run_id": "46248920422",
-  "failed_steps": [
-    "内容质量验证(P0乱码)"
-  ],
-  "blocking_failures": [
-    "quality_validator"
-  ],
+  "status": "passed",
+  "generated_at": "2026-11-29T11:44:35.079933",
+  "run_id": "46258702200",
+  "failed_steps": [],
+  "blocking_failures": [],
   "checks": [
     {
       "id": "fact_guard",
@@ -45,14 +41,14 @@
       "id": "quality_validator",
       "name": "内容质量验证(P0乱码)",
       "script": "content_quality_validator.py",
-      "exit_code": 1,
+      "exit_code": 0,
       "blocking": true,
       "agent": "content"
     }
   ],
   "content": {
     "total": 75,
-    "passed_count": 74,
+    "passed_count": 75,
     "mojibake_files": [],
     "encoding_error_files": [],
     "validator_parse_error": null
