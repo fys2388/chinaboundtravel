@@ -2958,15 +2958,34 @@ class FeishuDailyReporter:
             # 该接口不受通用分页限制，确保周更 run 一定被找到。
             _wf_id_cache = {}
             def _get_wf_id(workflow_path):
-                if workflow_path not in _wf_id_cache:
+                # 2.2 修复：workflows 列表默认只返回第一页（30 条），本仓库有 50+ 个
+                # workflow——周更的 weekly-blog-update.yml 若不在前 30 个，wf_id 取不到，
+                # 回退查询就静默跳过（print 都没打），通用查询 1000 条截断后周更 run
+                # 彻底丢失 → 11-28 日报把 11-23 成功的周更误报成「⚪ 未运行」。
+                # 修法：翻页取全量 workflows（per_page=100，至多 3 页=300 个），
+                # 取不到 path 时打日志而非静默。
+                if not _wf_id_cache.get("__all_loaded__"):
                     wf_url = f"{base_url.replace('/runs', '')}/workflows"
-                    try:
-                        wf_resp = requests.get(wf_url, headers=headers, timeout=10)
-                        if wf_resp.status_code == 200:
-                            for wf in wf_resp.json().get("workflows", []):
-                                _wf_id_cache[wf["path"]] = wf["id"]
-                    except Exception:
-                        pass
+                    for wf_page in range(1, 4):
+                        try:
+                            wf_resp = requests.get(
+                                wf_url, headers=headers, timeout=10,
+                                params={"per_page": 100, "page": wf_page},
+                            )
+                        except Exception as e:
+                            print(f"   ⚠️ workflows 列表查询失败（page {wf_page}）: {str(e)[:100]}")
+                            break
+                        if wf_resp.status_code != 200:
+                            print(f"   ⚠️ workflows 列表 HTTP {wf_resp.status_code}（page {wf_page}）")
+                            break
+                        batch = wf_resp.json().get("workflows", [])
+                        for wf in batch:
+                            _wf_id_cache[wf["path"]] = wf["id"]
+                        if len(batch) < 100:
+                            break  # 已到最后一页
+                    _wf_id_cache["__all_loaded__"] = True
+                if workflow_path not in _wf_id_cache:
+                    print(f"   ⚠️ workflows 列表中找不到 {workflow_path}（共缓存 {len([k for k in _wf_id_cache if k != '__all_loaded__'])} 个），回退查询跳过")
                 return _wf_id_cache.get(workflow_path)
 
             def _fallback_query(workflow_path, since_day, today_day_str):
