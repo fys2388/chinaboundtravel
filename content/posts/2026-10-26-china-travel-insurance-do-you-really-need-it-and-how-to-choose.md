@@ -1,4 +1,4 @@
-﻿---
+---
 title: "China Travel Insurance: Do You Really Need It and How to Choose"
 last_updated: "2026-11-07"
 date: "2026-10-26T10:00:00+08:00"
