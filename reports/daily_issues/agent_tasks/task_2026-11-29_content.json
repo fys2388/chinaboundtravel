@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-11-29_content",
   "created_at": "2026-11-29T01:01:18.605940+00:00",
-  "updated_at": "2026-11-29T09:31:12.496480",
+  "updated_at": "2026-11-29T09:45:27.612621",
   "target_date": "2026-11-29",
   "issue_count": 18,
   "severity_summary": {
@@ -40,7 +40,7 @@
       "description": "内容质量验证(P0乱码)未通过",
       "page": "content/posts",
       "file": "content/posts",
-      "evidence": "content_quality_validator.py exit code=1; run_id=45572914827",
+      "evidence": "content_quality_validator.py exit code=1; run_id=46248920422",
       "recommended_action": "修复报告中的乱码、编码、front matter 或媒体合规问题后重跑内容质量巡检。",
       "severity": "critical",
       "agent": "content",
@@ -114,7 +114,7 @@
       "detected_at": "2026-11-29T01:01:18.605246+00:00"
     },
     {
-      "id": "site_health-7c200bbb86655eb1",
+      "id": "site_health-6fe770d0b714a5c4",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -131,10 +131,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-11-29T09:31:11.992929+00:00"
+      "detected_at": "2026-11-29T09:45:27.369179+00:00"
     },
     {
-      "id": "site_health-166726085b755986",
+      "id": "site_health-430e6e3fd3813ce5",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -151,7 +151,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-11-29T09:31:11.992934+00:00"
+      "detected_at": "2026-11-29T09:45:27.369183+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -334,7 +334,7 @@
       "detected_at": "2026-11-29T04:40:37.752307"
     },
     {
-      "id": "site_health-6aaff4a3250a6d87",
+      "id": "site_health-5ed15a6f9334535",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-11-29T09:31:11.993004+00:00"
+      "detected_at": "2026-11-29T09:45:27.369235+00:00"
     },
     {
       "id": "issue_fbfdce16c433",
