@@ -1,6 +1,6 @@
 {
   "audit_date": "2026-11-29",
-  "audited_at": "2026-11-29T04:40:38.414404",
+  "audited_at": "2026-11-29T19:51:47.891043",
   "score": {
     "total_score": 75,
     "max_score": 100,
@@ -22,20 +22,20 @@
       "details": {
         "site_health_total": 7,
         "site_health_file": "site_health_2026-11-29.json",
-        "daily_issues_count": 6
+        "daily_issues_count": 5
       }
     },
     {
       "stage": "assignment",
       "status": "fail",
       "issues": [
-        "5/6 个问题未分配"
+        "5/5 个问题未分配"
       ],
       "details": {
-        "total": 6,
-        "assigned": 1,
+        "total": 5,
+        "assigned": 0,
         "unassigned": 5,
-        "assignment_rate": "16.7%",
+        "assignment_rate": "0.0%",
         "agent_tasks": 5
       }
     },
@@ -50,7 +50,7 @@
         "failed": 0,
         "partial": 4,
         "total_issues": 27,
-        "resolved_issues": 3
+        "resolved_issues": 4
       }
     },
     {
@@ -58,10 +58,10 @@
       "status": "pass",
       "issues": [],
       "details": {
-        "need_manual": 30,
-        "resolved": 21,
+        "need_manual": 29,
+        "resolved": 22,
         "execution_log_exists": true,
-        "total_executions": 13168
+        "total_executions": 13304
       }
     },
     {
@@ -75,6 +75,6 @@
     }
   ],
   "all_issues": [
-    "[assignment] 5/6 个问题未分配"
+    "[assignment] 5/5 个问题未分配"
   ]
 }

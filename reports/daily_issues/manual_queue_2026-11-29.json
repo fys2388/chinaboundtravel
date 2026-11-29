@@ -1,7 +1,7 @@
 {
   "queue_type": "manual",
   "reason": "issue type 不在 agent_task_executor.AUTO_FIXABLE_TYPES 内，executor 会返回 need_manual。改为一次性落盘，不再每天重派 agent 任务。",
-  "generated_at": "2026-11-29T04:40:37.753899",
+  "generated_at": "2026-11-29T19:51:47.280830",
   "target_date": "2026-11-29",
   "issue_count": 5,
   "by_agent": {
@@ -26,14 +26,14 @@
   },
   "issues": [
     {
-      "id": "issue_0106e6fe7f87",
+      "id": "issue_5e69b897f5cd",
       "type": "social_no_traffic",
-      "description": "社媒曝光45但点击为0，需检查帖子链接和CTA",
+      "description": "社媒曝光13但点击为0，需检查帖子链接和CTA",
       "severity": "high",
       "agent": "social",
       "action": "audit_links_and_cta",
-      "source_file": "social_daily_2026-11-27.json",
-      "detected_at": "2026-11-29T04:40:37.749410",
+      "source_file": "social_daily_2026-11-28.json",
+      "detected_at": "2026-11-29T19:51:47.274757",
       "status": "new",
       "assigned": false,
       "auto_fixable": false
@@ -46,7 +46,7 @@
       "agent": "ops",
       "action": "diagnose_and_fix",
       "source_file": "subscription_health_20261019_210005.json",
-      "detected_at": "2026-11-29T04:40:37.752101",
+      "detected_at": "2026-11-29T19:51:47.278413",
       "status": "new",
       "assigned": false,
       "auto_fixable": false
@@ -59,7 +59,7 @@
       "agent": "seo",
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-11-29.json",
-      "detected_at": "2026-11-29T04:40:37.752316",
+      "detected_at": "2026-11-29T19:51:47.278729",
       "status": "new",
       "assigned": false,
       "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
@@ -73,7 +73,7 @@
       "agent": "seo",
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-11-29.json",
-      "detected_at": "2026-11-29T04:40:37.752318",
+      "detected_at": "2026-11-29T19:51:47.278732",
       "status": "new",
       "assigned": false,
       "file": "content/posts/7-day-china-itinerary.md",
@@ -87,7 +87,7 @@
       "agent": "seo",
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-11-29.json",
-      "detected_at": "2026-11-29T04:40:37.752319",
+      "detected_at": "2026-11-29T19:51:47.278734",
       "status": "new",
       "assigned": false,
       "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
