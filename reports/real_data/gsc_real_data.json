@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-11-28T14:41:48.682092",
-  "data_date": "2026-11-25",
+  "pull_time": "2026-11-29T07:47:46.190734",
+  "data_date": "2026-11-26",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 1409,
+    "impressions": 1486,
     "clicks": 1,
     "ctr": 0.07,
-    "average_position": 57.3,
+    "average_position": 55.8,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-10-29",
-      "impressions": 106,
-      "clicks": 1,
-      "ctr": 0.01,
-      "position": 26.3
-    },
     {
       "date": "2026-10-30",
       "impressions": 100,
@@ -208,15 +201,22 @@
       "clicks": 2,
       "ctr": 0.01,
       "position": 31.5
+    },
+    {
+      "date": "2026-11-26",
+      "impressions": 202,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 26.9
     }
   ],
   "top_queries": [
     {
       "query": "chinese visa itinerary template",
-      "impressions": 15,
+      "impressions": 16,
       "clicks": 1,
-      "ctr": 0.07,
-      "position": 6.9
+      "ctr": 0.06,
+      "position": 6.8
     },
     {
       "query": "12306 credit card charge",
@@ -275,11 +275,18 @@
       "position": 27
     },
     {
-      "query": "accommodation china",
-      "impressions": 18,
+      "query": "7 days yunnan itinerary",
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "position": 62.7
+      "position": 9
+    },
+    {
+      "query": "accommodation china",
+      "impressions": 19,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 62.3
     },
     {
       "query": "accommodation conditions and price range in chengdu",
@@ -329,20 +336,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 93.1
-    },
-    {
-      "query": "accommodation standards of chengdu youth travel service",
-      "impressions": 2,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 52.5
     }
   ],
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 265,
-      "clicks": 9,
+      "impressions": 263,
+      "clicks": 8,
       "ctr": 0.03,
       "position": 9.7
     },
@@ -355,45 +355,45 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/",
-      "impressions": 21,
+      "impressions": 19,
       "clicks": 3,
-      "ctr": 0.14,
-      "position": 8.8
+      "ctr": 0.16,
+      "position": 8.7
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 129,
+      "impressions": 147,
       "clicks": 3,
       "ctr": 0.02,
-      "position": 8.5
+      "position": 9.1
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 275,
+      "impressions": 279,
       "clicks": 2,
       "ctr": 0.01,
-      "position": 18.8
+      "position": 18.9
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/",
-      "impressions": 83,
+      "impressions": 89,
       "clicks": 1,
       "ctr": 0.01,
-      "position": 33.0
+      "position": 32.6
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
-      "impressions": 66,
+      "impressions": 67,
       "clicks": 1,
-      "ctr": 0.02,
-      "position": 41.6
+      "ctr": 0.01,
+      "position": 42
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
-      "impressions": 59,
+      "impressions": 62,
       "clicks": 1,
       "ctr": 0.02,
-      "position": 18.5
+      "position": 19.6
     },
     {
       "page": "https://www.chinaboundtravel.com/7-day-china-itinerary/",
@@ -487,7 +487,7 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-11-25"
+    "data_date": "2026-11-26"
   },
   "prompt_noise_filtered": 2
 }
