@@ -1,12 +1,12 @@
 # Duplicate Draft Merge Plan
 
-Generated 2026-11-29 09:32 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
+Generated 2026-11-30 10:42 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
 
 **Dry run — no files modified.** Re-run with `--apply` to merge.
 
-- Drafts scanned: **4**
+- Drafts scanned: **5**
 - `slug_conflict` (never merge): **0**
-- `topic_duplicate`: **4**
+- `topic_duplicate`: **5**
 - `publishable` (no conflict): **0**
 - Mergeable paragraphs total: **6**
 
@@ -54,3 +54,9 @@ Generated 2026-11-29 09:32 UTC by `scripts/content_dedup_merge.py` (deterministi
 - ⚠️ policy-gated topic(s): target article is immigration — never merged
 - paragraphs: 3 total, 0 mergeable
 - action: skip: target is a policy-gated article; not merged
+
+## `2026-11-30-china-travel-etiquette-for-first-timers-dining-gifts-and-social-customs-guide-attempt1.md`
+- kind: `topic_duplicate`  sim=0.468
+- target: `content/posts/2026-08-31-china-travel-etiquette-tipping-photos-and-unwritten-rules-guide.md`
+- paragraphs: 0 total, 0 mergeable
+- action: skip: nothing new to add
