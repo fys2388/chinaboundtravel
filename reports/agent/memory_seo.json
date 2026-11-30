@@ -93,5 +93,374 @@
     ],
     "success": true,
     "insight": "签证页面位置下滑是最大异常，需优先处理。交通页面展示量低但增长快，是第二优先级。美食CTR最高，可扩展内容。"
+  },
+  {
+    "timestamp": "2026-11-30T06:58:10.245359+00:00",
+    "goal": "分析本周运营数据，识别趋势和异常，给出优化建议",
+    "plan": [
+      {
+        "step": 1,
+        "tool": "check_governance",
+        "args": {
+          "action": "keyword_analysis"
+        },
+        "result": {
+          "success": true,
+          "result": {
+            "agent": "seo",
+            "action": "keyword_analysis",
+            "permitted": true,
+            "reason": "PERMISSION_GRANTED: action 'keyword_analysis' allowed for agent 'seo' (level L2)"
+          }
+        }
+      },
+      {
+        "step": 2,
+        "tool": "list_files",
+        "args": {
+          "directory": "reports"
+        },
+        "result": {
+          "success": true,
+          "result": {
+            "directory": "reports",
+            "count": 41,
+            "files": [
+              {
+                "name": "social_backfill_plan_20260930.json",
+                "size": 6832,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "seo-growth-log.json",
+                "size": 594444,
+                "modified": "2026-11-30T06:57:21.427556"
+              },
+              {
+                "name": "social_backfill_plan_20260919.json",
+                "size": 6832,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261021.json",
+                "size": 6654,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "learning-library.json",
+                "size": 60431,
+                "modified": "2026-11-30T06:57:21.284556"
+              },
+              {
+                "name": "social_backfill_plan_20260909.json",
+                "size": 6805,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "content_category_report.json",
+                "size": 19451,
+                "modified": "2026-11-30T06:57:21.255415"
+              },
+              {
+                "name": "social_backfill_plan_20260905.json",
+                "size": 6566,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20260926.json",
+                "size": 6832,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261119.json",
+                "size": 6425,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20261003.json",
+                "size": 6566,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261014.json",
+                "size": 6588,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261031.json",
+                "size": 6440,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20260818.json",
+                "size": 10595,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20260912.json",
+                "size": 6854,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "mailerlite-sequence-setup.json",
+                "size": 6434,
+                "modified": "2026-11-30T06:57:21.284885"
+              },
+              {
+                "name": "ci_gate_report.json",
+                "size": 1647,
+                "modified": "2026-11-30T06:57:21.249264"
+              },
+              {
+                "name": "social_backfill_plan_20261010.json",
+                "size": 6588,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20260923.json",
+                "size": 6832,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "geo_crawl_status.json",
+                "size": 1079,
+                "modified": "2026-11-30T06:57:21.283416"
+              },
+              {
+                "name": "social_backfill_plan_20261107.json",
+                "size": 6425,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20261112.json",
+                "size": 6425,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20261007.json",
+                "size": 6637,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261121.json",
+                "size": 6425,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20261126.json",
+                "size": 6241,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "content_deep_optimize_report.json",
+                "size": 4068,
+                "modified": "2026-11-30T06:57:21.256813"
+              },
+              {
+                "name": "validator_output.json",
+                "size": 51456,
+                "modified": "2026-11-30T06:57:21.443034"
+              },
+              {
+                "name": "gsc_index_report.json",
+                "size": 9212,
+                "modified": "2026-11-30T06:57:21.284329"
+              },
+              {
+                "name": "social_backfill_plan_20261128.json",
+                "size": 6241,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "affiliate_coverage_report.json",
+                "size": 1478,
+                "modified": "2026-11-30T06:57:21.246415"
+              },
+              {
+                "name": "affiliate-learning-library.json",
+                "size": 85,
+                "modified": "2026-11-30T06:57:21.246415"
+              },
+              {
+                "name": "social_backfill_plan_20261114.json",
+                "size": 6425,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "content-optimization-log.json",
+                "size": 75333,
+                "modified": "2026-11-30T06:57:21.250415"
+              },
+              {
+                "name": "social_backfill_plan_20261017.json",
+                "size": 6588,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "alert_scan_2026-09-24.json",
+                "size": 850,
+                "modified": "2026-11-30T06:57:21.249082"
+              },
+              {
+                "name": "social_backfill_plan_20260916.json",
+                "size": 6832,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261024.json",
+                "size": 6594,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20261104.json",
+                "size": 6440,
+                "modified": "2026-11-30T06:57:21.441417"
+              },
+              {
+                "name": "social_backfill_plan_20260902.json",
+                "size": 6566,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20260829.json",
+                "size": 7013,
+                "modified": "2026-11-30T06:57:21.440417"
+              },
+              {
+                "name": "social_backfill_plan_20261028.json",
+                "size": 6609,
+                "modified": "2026-11-30T06:57:21.441417"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "step": 3,
+        "tool": "get_date",
+        "args": {},
+        "result": {
+          "success": true,
+          "result": {
+            "date": "2026-11-30",
+            "time": "06:57:42",
+            "day_of_week": "Monday",
+            "timestamp": "2026-11-30T06:57:42.536681",
+            "timezone": "UTC"
+          }
+        }
+      },
+      {
+        "step": 4,
+        "tool": "list_files",
+        "args": {
+          "directory": "."
+        },
+        "result": {
+          "success": true,
+          "result": {
+            "directory": ".",
+            "count": 8,
+            "files": [
+              {
+                "name": "ebook_data.json",
+                "size": 39790,
+                "modified": "2026-11-30T06:57:21.234810"
+              },
+              {
+                "name": "lh-mobile-0830.json",
+                "size": 673650,
+                "modified": "2026-11-30T06:57:21.239415"
+              },
+              {
+                "name": "lh-desktop-0830.json",
+                "size": 713218,
+                "modified": "2026-11-30T06:57:21.238601"
+              },
+              {
+                "name": "vercel.json",
+                "size": 229,
+                "modified": "2026-11-30T06:57:21.943706"
+              },
+              {
+                "name": "manifest_rotator.json",
+                "size": 11906,
+                "modified": "2026-11-30T06:57:21.239415"
+              },
+              {
+                "name": "manifest.json",
+                "size": 8703,
+                "modified": "2026-11-30T06:57:21.239415"
+              },
+              {
+                "name": "package-lock.json",
+                "size": 195,
+                "modified": "2026-11-30T06:57:21.244415"
+              },
+              {
+                "name": "package.json",
+                "size": 95,
+                "modified": "2026-11-30T06:57:21.244415"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "step": 5,
+        "tool": "read_report",
+        "args": {
+          "report_path": "content_category_report.json"
+        },
+        "result": {
+          "success": true,
+          "result": {
+            "path": "content_category_report.json",
+            "size": 19451,
+            "content": "{\n  \"generated_at\": \"2026-08-20T14:35:51\",\n  \"mode\": \"apply\",\n  \"updated\": 60,\n  \"ok\": 0,\n  \"category_distribution\": {\n    \"visa\": 12,\n    \"cities\": 45,\n    \"internet\": 7,\n    \"transport\": 12,\n    \"payment\": 7,\n    \"travel-tips\": 10,\n    \"food\": 24\n  },\n  \"rows\": [\n    {\n      \"file\": \"144-hour-visa-free-transit-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Essentials\"\n      ],\n      \"new_categories\": [\n        \"visa\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 4,\n      \"new_tags_count\": 4,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-05-20-china-just-made-it-way-easier-to-visit-my-mother-i.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"guides\"\n      ],\n      \"new_categories\": [\n        \"visa\",\n        \"internet\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"Destinations & Itineraries\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"transport\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 4,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"guides\"\n      ],\n      \"new_categories\": [\n        \"cities\"\n      ],\n      \"old_tags_count\": 3,\n      \"new_tags_count\": 3,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-05-22-how-to-use-wechat-pay-as-a-foreigner.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"payment\",\n        \"visa\"\n      ],\n      \"old_tags_count\": 2,\n      \"new_tags_count\": 2,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-05-25-china-high-speed-rail-how-to-book-tickets.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"transport\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 4,\n      \"new_tags_count\": 4,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-05-25-shanghai-bund-french-concession-2-day-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"travel-tips\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 4,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-05-26-7-day-china-itinerary-beijing-xian-shanghai-first-timers.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Itinerary\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"visa\"\n      ],\n      \"old_tags_count\": 9,\n      \"new_tags_count\": 6,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-05-26-hangzhou-west-lake-tea-culture-g20-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"food\"\n      ],\n      \"old_tags_count\": 6,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-05-26-is-china-safe-for-tourists-2026-honest-assessment.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"travel-tips\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 3,\n      \"new_tags_count\": 3,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-05-27-how-to-survive-chinese-train-station.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"transport\",\n        \"food\"\n      ],\n      \"old_tags_count\": 4,\n      \"new_tags_count\": 4,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-05-28-chinese-food-delivery-meituan-eleme-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"food\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-05-29-paypal-alipay-wechat-pay-qr-code-support.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Essentials\"\n      ],\n      \"new_categories\": [\n        \"payment\",\n        \"internet\"\n      ],\n      \"old_tags_count\": 6,\n      \"new_tags_count\": 6,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-06-02-ultimate-guide-to-china-visa-for-tourists.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Travel Guide\"\n      ],\n      \"new_categories\": [\n        \"visa\",\n        \"internet\"\n      ],\n      \"old_tags_count\": 4,\n      \"new_tags_count\": 4,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-06-19-the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"food\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-06-22-chinese-tea-culture-history-types-and-tea-ceremony-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"food\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-06-22-shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"cities\",\n        \"visa\"\n      ],\n      \"old_tags_count\": 6,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-06-23-sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"food\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 7,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-06-30-xian-terracotta-army-history-discovery-and-insider-tips.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"food\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-06-30-zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"food\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 8,\n      \"new_tags_count\": 8,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-07-01-chinabound-travel-guide-2026-07-monthly-update.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China Essentials\"\n      ],\n      \"new_categories\": [\n        \"travel-tips\",\n        \"payment\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-07-01-chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"food\"\n      ],\n      \"old_tags_count\": 5,\n      \"new_tags_count\": 5,\n      \"changes\": 2\n    },\n    {\n      \"file\": \"2026-07-02-how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"food\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 4,\n      \"new_tags_count\": 4,\n      \"changes\": 1\n    },\n    {\n      \"file\": \"2026-07-02-wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide.md\",\n      \"status\": \"updated\",\n      \"old_categories\": [\n        \"China\"\n      ],\n      \"new_categories\": [\n        \"payment\",\n        \"cities\"\n      ],\n      \"old_tags_count\": 4,\n      \"new_tags_c",
+            "truncated": true
+          }
+        }
+      },
+      {
+        "step": 6,
+        "tool": "list_files",
+        "args": {
+          "directory": "scripts"
+        },
+        "result": {
+          "success": true,
+          "result": {
+            "directory": "scripts",
+            "count": 0,
+            "files": []
+          }
+        }
+      },
+      {
+        "step": 7,
+        "tool": "read_report",
+        "args": {
+          "report_path": "gsc_index_report.json"
+        },
+        "result": {
+          "success": true,
+          "result": {
+            "path": "gsc_index_report.json",
+            "size": 9212,
+            "content": "{\n  \"timestamp\": \"2026-11-24 12:18:33\",\n  \"site_url\": \"https://www.chinaboundtravel.com/\",\n  \"status\": \"success\",\n  \"indexed_count\": 8,\n  \"submitted_count\": 20,\n  \"total_sitemap_urls\": 50,\n  \"submitted_urls\": 20,\n  \"results\": [\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/\",\n        \"verdict\": \"PASS\",\n        \"indexingState\": \"INDEXING_ALLOWED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/\",\n        \"verdict\": \"PASS\",\n        \"indexingState\": \"INDEXING_ALLOWED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/how-to-choose-your-first-city-in-china-a-decision-guide/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/how-to-choose-your-first-city-in-china-a-decision-guide/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/best-china-itineraries-for-10-days-three-routes-compared-au/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/best-china-itineraries-for-10-days-three-routes-compared-au/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-solo-travel-guide-safety-hostels-and-making-friends/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-solo-travel-guide-safety-hostels-and-making-friends/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/best-china-itineraries-for-10-days-three-routes-compared/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/best-china-itineraries-for-10-days-three-routes-compared/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-nightlife-guide-bars-clubs-and-evening-culture/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-nightlife-guide-bars-clubs-and-evening-culture/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/subscribe/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/subscribe/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/\",\n        \"verdict\": \"PASS\",\n        \"indexingState\": \"INDEXING_ALLOWED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-visa-free-entry-2026-complete-guide-countries-rules-tips/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-visa-free-entry-2026-complete-guide-countries-rules-tips/\",\n        \"verdict\": \"PASS\",\n        \"indexingState\": \"INDEXING_ALLOWED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-09-monthly-update/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-09-monthly-update/\",\n        \"verdict\": \"NEUTRAL\",\n        \"indexingState\": \"INDEXING_STATE_UNSPECIFIED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-travel-etiquette-tipping-photos-and-unwritten-rules-guide/\",\n      \"status\": \"success\",\n      \"message\": \"indexing request submitted\",\n      \"inspect\": {\n        \"url\": \"https://www.chinaboundtravel.com/posts/china-travel-etiquette-tipping-photos-and-unwritten-rules-guide/\",\n        \"verdict\": \"PASS\",\n        \"indexingState\": \"INDEXING_ALLOWED\",\n        \"status\": \"success\"\n      }\n    },\n    {\n      \"url\": \"https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/\",\n      \"status\":",
+            "truncated": true
+          }
+        }
+      }
+    ],
+    "results": [
+      {
+        "step": 8,
+        "response": "\n\nFINAL_RESULT: {\"success\": true, \"summary\": \"本周（截至2026-11-30）运营数据分析完成。核心发现：(1) 数据新鲜度异常——上下文引用的 raw_pages_28d.csv / raw_countries_28d.csv / seo_performance_history.json 在 reports/ 目录中不存在，hot_keywords 数据 updated_at 停留在 2026-06-06（已滞后约6个月），因此本周关键词结论只能作为趋势参考，不能作为本周精确指标。(2) 关键词层面：CTR 最高的是美食类（chinese street food 21.4%、sichuan hotpot 21.1%），验证了 lesson_1 的判断；最大流量机会是 china visa requirements（1234 展示、234 点击、CTR 19.0%，但排名仅 7.8，处于第二页边缘）；china transportation 排名 8.2 且展示量最低（345），是位置与展示双低页面。(3) 索引层面（gsc_index_r"
+      }
+    ],
+    "success": true,
+    "insight": "lesson_3: 本周最优先问题不是内容优化而是索引覆盖率——sitemap 50 个 URL 仅 8 个被索引（16%），且存在 -au/-guide 后缀的成对重复 URL 造成关键词内耗；在索引率修复前，任何 title/meta 优化都无法转化为展示量。同时 lesson_4: 数据管道存在缺口，hot_keywords 已滞后约 6 个月且 28 天原始 CSV 报告缺失，建议先恢复 GSC 数据导出管道再依赖关键词排名做决策。"
   }
 ]
