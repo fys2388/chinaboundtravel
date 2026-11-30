@@ -167,6 +167,8 @@ Here are some related articles on chinaboundtravel.com that you might enjoy:
 
 - [Chinese Street Food: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
 
+- [Chinese Tea Culture: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
 ## FAQ
 
 ### What should I know about chengdu traditional tea ceremony experience?

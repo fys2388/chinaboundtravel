@@ -179,6 +179,8 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [Chinese Street Food: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
 
+- [China Remote Work Guide: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

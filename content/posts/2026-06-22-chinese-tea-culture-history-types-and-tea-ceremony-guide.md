@@ -1,7 +1,7 @@
 ---
 content_id: "cbt-698862ce2129"
 
-title: "Chinese Tea Culture: History & Types"
+title: "Tea Ceremony China: History & Types"
 cover:
   image: "/img/china-dest/chengdu/chinese-tea-culture-ceremony.webp"
 date: "2026-06-22T10:00:00+08:00"
@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-06-22"
+last_updated: "2026-11-30"
 
 ---
 ## How a Single Cup of Tea Changed Everything

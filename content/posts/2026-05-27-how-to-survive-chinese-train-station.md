@@ -242,3 +242,5 @@ Remember: **find your platform, know your carriage number, keep your passport ha
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
+
+- [Chinese Tea Culture: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)

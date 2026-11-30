@@ -252,6 +252,8 @@ Local regulations in China can have a significant impact on
 
 - [China High-Speed Rail: Complete Ticket Booking Guide for](/posts/china-high-speed-rail-how-to-book-tickets/)
 
+- [China Travel Guide August 2026: Latest Visa Rules & Updates](/posts/chinabound-travel-guide-2026-08-monthly-update/)
+
 ## FAQ
 
 ### What should I know about travel insurance for china?
