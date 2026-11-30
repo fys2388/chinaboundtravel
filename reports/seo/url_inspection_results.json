@@ -23,6 +23,9 @@
   "https://www.chinaboundtravel.com/categories/": {
     "coverage_state": "Submitted and indexed"
   },
+  "https://www.chinaboundtravel.com/categories/china-essentials/": {
+    "coverage_state": "Submitted and indexed"
+  },
   "https://www.chinaboundtravel.com/categories/cities/": {
     "coverage_state": "Submitted and indexed"
   },
@@ -32,7 +35,16 @@
   "https://www.chinaboundtravel.com/categories/cities/page/4/": {
     "coverage_state": "Submitted and indexed"
   },
+  "https://www.chinaboundtravel.com/categories/history/": {
+    "coverage_state": "Submitted and indexed"
+  },
   "https://www.chinaboundtravel.com/categories/safety/": {
+    "coverage_state": "Submitted and indexed"
+  },
+  "https://www.chinaboundtravel.com/categories/transport/page/2/": {
+    "coverage_state": "Submitted and indexed"
+  },
+  "https://www.chinaboundtravel.com/categories/travel/page/2/": {
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/cities/": {
@@ -87,6 +99,9 @@
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/": {
+    "coverage_state": "Submitted and indexed"
+  },
+  "https://www.chinaboundtravel.com/posts/2026-09-01-chinabound-travel-guide-2026-09-monthly-update/": {
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/": {
@@ -237,6 +252,9 @@
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/resources/": {
+    "coverage_state": "Submitted and indexed"
+  },
+  "https://www.chinaboundtravel.com/tags/airporttransfer/": {
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/tags/chinacamping/": {

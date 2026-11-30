@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-11-29T14:42:19.166569",
-  "data_date": "2026-11-26",
+  "pull_time": "2026-11-30T08:49:34.223519",
+  "data_date": "2026-11-27",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 1486,
+    "impressions": 1568,
     "clicks": 1,
-    "ctr": 0.07,
-    "average_position": 55.8,
+    "ctr": 0.06,
+    "average_position": 54.4,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-10-30",
-      "impressions": 100,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 28.4
-    },
     {
       "date": "2026-10-31",
       "impressions": 106,
@@ -208,6 +201,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 26.9
+    },
+    {
+      "date": "2026-11-27",
+      "impressions": 239,
+      "clicks": 1,
+      "ctr": 0.0,
+      "position": 25.8
     }
   ],
   "top_queries": [
@@ -217,6 +217,13 @@
       "clicks": 1,
       "ctr": 0.06,
       "position": 6.8
+    },
+    {
+      "query": "12306 china railway",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 32
     },
     {
       "query": "12306 credit card charge",
@@ -245,6 +252,13 @@
       "clicks": 0,
       "ctr": 0,
       "position": 78.7
+    },
+    {
+      "query": "240-hour visa-free transit",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
     },
     {
       "query": "30 day free visa china",
@@ -283,10 +297,10 @@
     },
     {
       "query": "accommodation china",
-      "impressions": 19,
+      "impressions": 20,
       "clicks": 0,
       "ctr": 0,
-      "position": 62.3
+      "position": 61.9
     },
     {
       "query": "accommodation conditions and price range in chengdu",
@@ -322,75 +336,68 @@
       "clicks": 0,
       "ctr": 0,
       "position": 65
-    },
-    {
-      "query": "accommodation standards of chengdu international travel service",
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 71.3
-    },
-    {
-      "query": "accommodation standards of chengdu tourism companies",
-      "impressions": 18,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 93.1
     }
   ],
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 263,
+      "impressions": 283,
       "clicks": 8,
       "ctr": 0.03,
-      "position": 9.7
+      "position": 9.6
     },
     {
       "page": "https://www.chinaboundtravel.com/free-itinerary/",
-      "impressions": 118,
+      "impressions": 120,
       "clicks": 4,
       "ctr": 0.03,
       "position": 8.2
     },
     {
       "page": "https://www.chinaboundtravel.com/",
-      "impressions": 19,
+      "impressions": 20,
       "clicks": 3,
-      "ctr": 0.16,
-      "position": 8.7
+      "ctr": 0.15,
+      "position": 11.6
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 147,
+      "impressions": 152,
       "clicks": 3,
       "ctr": 0.02,
-      "position": 9.1
+      "position": 9.2
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 279,
+      "impressions": 293,
       "clicks": 2,
       "ctr": 0.01,
-      "position": 18.9
+      "position": 19.7
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/ai-trip-planner/",
+      "impressions": 9,
+      "clicks": 1,
+      "ctr": 0.11,
+      "position": 29.9
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/",
-      "impressions": 89,
+      "impressions": 91,
       "clicks": 1,
       "ctr": 0.01,
-      "position": 32.6
+      "position": 33.2
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
       "impressions": 67,
       "clicks": 1,
       "ctr": 0.01,
-      "position": 42
+      "position": 43.0
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
-      "impressions": 62,
+      "impressions": 61,
       "clicks": 1,
       "ctr": 0.02,
       "position": 19.6
@@ -424,13 +431,6 @@
       "position": 2.2
     },
     {
-      "page": "https://www.chinaboundtravel.com/ai-trip-planner/",
-      "impressions": 8,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 30.5
-    },
-    {
       "page": "https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/?utm_source=ig&utm_mediu",
       "impressions": 1,
       "clicks": 0,
@@ -439,10 +439,17 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/categories/",
-      "impressions": 2,
+      "impressions": 3,
       "clicks": 0,
       "ctr": 0,
-      "position": 6
+      "position": 6.3
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/categories/china-essentials/",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3
     },
     {
       "page": "https://www.chinaboundtravel.com/categories/cities/",
@@ -466,18 +473,11 @@
       "position": 20.6
     },
     {
-      "page": "https://www.chinaboundtravel.com/categories/safety/",
-      "impressions": 4,
+      "page": "https://www.chinaboundtravel.com/categories/history/",
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "position": 54
-    },
-    {
-      "page": "https://www.chinaboundtravel.com/cities/",
-      "impressions": 6,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 4.8
+      "position": 17
     }
   ],
   "raw_source": "Google Search Console REST API v3",
@@ -487,7 +487,7 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-11-26"
+    "data_date": "2026-11-27"
   },
   "prompt_noise_filtered": 2
 }
