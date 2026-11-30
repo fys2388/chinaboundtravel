@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-11-29T14:42:17.486526",
-  "data_date": "2026-11-28",
+  "pull_time": "2026-11-30T17:41:23.392139",
+  "data_date": "2026-11-29",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 382,
-    "sessions": 400,
-    "screenPageViews": 411,
-    "engagedSessions": 101,
-    "bounceRate": 0.7475,
-    "averageSessionDuration": 9.3618080875,
-    "engagementRate": 0.2525,
-    "newUsers": 381
+    "activeUsers": 393,
+    "sessions": 410,
+    "screenPageViews": 425,
+    "engagedSessions": 103,
+    "bounceRate": 0.748780487804878,
+    "averageSessionDuration": 9.237261841463415,
+    "engagementRate": 0.25121951219512195,
+    "newUsers": 392
   },
   "daily": [
-    {
-      "date": "2026-11-02",
-      "sessions": 8,
-      "activeUsers": 7,
-      "pageviews": 8
-    },
     {
       "date": "2026-11-03",
       "sessions": 12,
@@ -179,17 +173,23 @@
     },
     {
       "date": "2026-11-29",
-      "sessions": 8,
-      "activeUsers": 8,
-      "pageviews": 11
+      "sessions": 11,
+      "activeUsers": 11,
+      "pageviews": 14
+    },
+    {
+      "date": "2026-11-30",
+      "sessions": 14,
+      "activeUsers": 14,
+      "pageviews": 14
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 53,
-      "sessions": 53
+      "pageviews": 56,
+      "sessions": 56
     },
     {
       "path": "/posts/accommodation-tips-guide/",
@@ -230,14 +230,20 @@
     {
       "path": "/posts/144-hour-visa-free-transit-guide/",
       "title": "China 144 Hour Transit Visa: Complete Guide",
-      "pageviews": 9,
-      "sessions": 9
+      "pageviews": 10,
+      "sessions": 10
     },
     {
       "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
       "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
       "pageviews": 9,
       "sessions": 9
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact ChinaBound Travel | ChinaBound Travel",
+      "pageviews": 8,
+      "sessions": 8
     },
     {
       "path": "/posts/alipay-for-foreigners-guide/",
@@ -250,12 +256,6 @@
       "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
       "pageviews": 8,
       "sessions": 8
-    },
-    {
-      "path": "/contact/",
-      "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 7,
-      "sessions": 7
     },
     {
       "path": "/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/",
@@ -279,21 +279,21 @@
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 254,
-      "activeUsers": 251,
-      "engagementRate": 0.0157
+      "sessions": 261,
+      "activeUsers": 259,
+      "engagementRate": 0.0153
     },
     {
       "channel": "Organic Social",
-      "sessions": 103,
-      "activeUsers": 96,
-      "engagementRate": 0.8835
+      "sessions": 104,
+      "activeUsers": 97,
+      "engagementRate": 0.8846
     },
     {
       "channel": "Organic Search",
-      "sessions": 35,
-      "activeUsers": 33,
-      "engagementRate": 0.1714
+      "sessions": 37,
+      "activeUsers": 35,
+      "engagementRate": 0.1892
     },
     {
       "channel": "Unassigned",
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-11-28"
+    "data_date": "2026-11-29"
   }
 }

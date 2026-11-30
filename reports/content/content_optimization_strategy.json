@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261129_144222",
-  "last_updated": "2026-11-29T14:42:22.100519",
+  "version": "2.0-20261130_174133",
+  "last_updated": "2026-11-30T17:41:33.603680",
   "content_rules": {
     "min_word_count": 1500,
     "target_word_count": 2000,
