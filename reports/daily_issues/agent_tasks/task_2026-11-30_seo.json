@@ -1,0 +1,87 @@
+{
+  "agent": "seo",
+  "agent_name": "SEO Intelligent Agent (SEO智能优化)",
+  "task_id": "task_2026-11-30_seo",
+  "created_at": "2026-11-30T01:00:15.290686+00:00",
+  "updated_at": "2026-11-30T01:00:15.654497",
+  "target_date": "2026-11-30",
+  "issue_count": 2,
+  "severity_summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 2,
+    "low": 0
+  },
+  "issues": [
+    {
+      "id": "site_health-682fd7df0c5ebcf9",
+      "type": "meta_description_too_long",
+      "title": "meta_description_too_long",
+      "description": "meta_description_too_long",
+      "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "evidence": "Meta description过长(182字符)",
+      "recommended_action": "Review and remediate the reported issue.",
+      "severity": "medium",
+      "agent": "seo",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "seo",
+      "detected_at": "2026-11-30T01:00:15.290066+00:00"
+    },
+    {
+      "id": "site_health-362ab5436ef0ba3b",
+      "type": "title_too_long",
+      "title": "title_too_long",
+      "description": "title_too_long",
+      "page": "content/posts/2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
+      "file": "content/posts/2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
+      "evidence": "Title过长(84字符，模板上限60): China High-Speed Rail vs Flying: Which I...",
+      "recommended_action": "Review and remediate the reported issue.",
+      "severity": "medium",
+      "agent": "seo",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "seo",
+      "detected_at": "2026-11-30T01:00:15.290069+00:00"
+    }
+  ],
+  "priority_issue": {
+    "id": "site_health-682fd7df0c5ebcf9",
+    "type": "meta_description_too_long",
+    "title": "meta_description_too_long",
+    "description": "meta_description_too_long",
+    "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+    "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+    "evidence": "Meta description过长(182字符)",
+    "recommended_action": "Review and remediate the reported issue.",
+    "severity": "medium",
+    "agent": "seo",
+    "action": "manual_review",
+    "source": "site_health",
+    "source_file": "",
+    "task_source": "quality_gate",
+    "status": "new",
+    "assigned": true,
+    "assigned_to": "seo",
+    "detected_at": "2026-11-30T01:00:15.290066+00:00"
+  },
+  "expected_actions": [
+    "manual_review"
+  ],
+  "status": "partial",
+  "execution": {
+    "resolved_count": 1,
+    "failed_count": 0,
+    "completed_at": null,
+    "note": "resolved=1, need_manual=0, failed=0"
+  }
+}
