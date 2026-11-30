@@ -1,6 +1,6 @@
 # ChinaBound Travel 内容智能优化报告
 
-**生成时间**: 2026-11-23 06:14:39
+**生成时间**: 2026-11-30 06:45:12
 **引擎版本**: v1.0
 **成熟度目标**: L3 → L4
 
@@ -10,11 +10,11 @@
 
 | 指标 | 数值 |
 |------|------|
-| 文章总数 | 74 |
-| 平均质量分 | 69.2/100 |
-| 平均字数 | 2106 |
-| 高优先级优化 | 27篇 |
-| 中优先级优化 | 22篇 |
+| 文章总数 | 75 |
+| 平均质量分 | 69.4/100 |
+| 平均字数 | 2151 |
+| 高优先级优化 | 28篇 |
+| 中优先级优化 | 25篇 |
 | 选题推荐 | 10个 |
 | 多模态内容建议 | 27个 |
 
@@ -26,22 +26,22 @@
 
 | 质量等级 | 文章数 | 占比 |
 |----------|--------|------|
-| excellent | 6 | 8.1% |
-| good | 49 | 66.2% |
-| average | 19 | 25.7% |
+| excellent | 3 | 4.0% |
+| good | 54 | 72.0% |
+| average | 18 | 24.0% |
 | poor | 0 | 0.0% |
 
 ### 各维度平均分
 
 | 维度 | 平均分 | 说明 |
 |------|--------|------|
-| 内容深度 | 74.9/100 | |
-| 互动性 | 77.0/100 | |
-| 内容新鲜度 | 72.0/100 | |
-| 多媒体丰富度 | 47.4/100 | |
+| 内容深度 | 75.3/100 | |
+| 互动性 | 77.1/100 | |
+| 内容新鲜度 | 70.4/100 | |
+| 多媒体丰富度 | 47.2/100 | |
 | 可读性 | 84.1/100 | |
-| SEO优化 | 53.7/100 | |
-| 结构完整性 | 75.5/100 | |
+| SEO优化 | 55.5/100 | |
+| 结构完整性 | 75.8/100 | |
 
 ---
 
@@ -49,16 +49,16 @@
 
 | 排名 | 文章 | 质量分 | 展示量 | 点击量 | 排名 | 主要问题 |
 |------|------|--------|--------|--------|------|----------|
-| 1 | China Cultural Etiquette: Dos and Don'ts | 75 | 71 | 0 | 34 | 长文章缺少目录导航; 搜索排名靠后（第34位） |
+| 1 | China Cultural Etiquette 2026: Dos and D | 77 | 179 | 0 | 20 | 长文章缺少目录导航; 搜索排名靠后（第20位） |
 | 2 | ChinaBound Travel Guide 2026.09 Update | 54 | 0 | 0 | 0 | 内容过短（<1000词），深度不足; 缺少FAQ区块 |
 | 3 | Top-rated China Itineraries for 10 Days: | 59 | 0 | 0 | 0 | 缺少FAQ区块; 长文章缺少目录导航 |
-| 4 | China Photography Guide: Best Spots, Gea | 79 | 55 | 1 | 41 | 长文章缺少目录导航; 搜索排名靠后（第41位） |
-| 5 | Free 7-Day China Itinerary Template (202 | 69 | 238 | 5 | 13 | 内容过短（<1000词），深度不足; 高展示低CTR（238次展示，CTR 0.0%） |
-| 6 | China 144 Hour Transit Visa: Complete Gu | 73 | 54 | 0 | 39 | 长文章缺少目录导航; 搜索排名靠后（第39位） |
-| 7 | How Chinese Food Evolved: 2 Million Year | 59 | 0 | 0 | 0 | 内容深度一般（<1500词）; 缺少FAQ区块 |
-| 8 | China Travel Guide: July 2026 Updates | 59 | 80 | 0 | 7 | 内容过短（<1000词），深度不足; 缺少FAQ区块 |
-| 9 | Is China Safe in 2026? Honest Guide (Còn | 64 | 0 | 0 | 0 | 缺少FAQ区块; 长文章缺少目录导航 |
-| 10 | Western Sichuan Overland Camping: 7-Day  | 71 | 67 | 0 | 19 | 长文章缺少目录导航; 高展示低CTR（67次展示，CTR 0.0%） |
+| 4 | China Travel Insurance: Do You Really Ne | 74 | 647 | 0 | 61 | 长文章缺少目录导航; 内链不足（仅1条） |
+| 5 | China Photography Guide: Best Spots, Gea | 76 | 67 | 1 | 42 | 长文章缺少目录导航; 搜索排名靠后（第42位） |
+| 6 | Free 7-Day China Itinerary Template (202 | 70 | 263 | 8 | 10 | 内容过短（<1000词），深度不足; 高展示低CTR（263次展示，CTR 0.0%） |
+| 7 | China High-Speed Rail: Complete Ticket B | 76 | 279 | 2 | 19 | 长文章缺少目录导航; 高展示低CTR（279次展示，CTR 0.0%） |
+| 8 | China 144 Hour Transit Visa: Complete Gu | 73 | 89 | 1 | 33 | 长文章缺少目录导航; 搜索排名靠后（第33位） |
+| 9 | How Chinese Food Evolved: 2 Million Year | 59 | 0 | 0 | 0 | 内容深度一般（<1500词）; 缺少FAQ区块 |
+| 10 | China Travel Guide: July 2026 Updates | 59 | 85 | 0 | 7 | 内容过短（<1000词），深度不足; 缺少FAQ区块 |
 
 ---
 
@@ -98,27 +98,26 @@
 
 | 媒体类型 | 数量 | 说明 |
 |----------|------|------|
-| 信息图 | 22 | |
+| 信息图 | 24 | |
 | 视频脚本 | 2 | |
-| 步骤示意图 | 2 | |
-| 轮播图 | 1 | |
+| 步骤示意图 | 1 | |
 
 ### 高优先级多模态任务（Top 5）
 
 | 优先级 | 文章 | 媒体类型 | 建议 | 目的 |
 |--------|------|----------|------|------|
-| 🔴 high | Free 7-Day China Itinerary Tem | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
-| 🔴 high | Free 7-Day China Itinerary Tem | video_script | 创建短视频脚本（60秒），展示行程亮点，用于YouTube Shorts/Tik | engagement + traffic |
+| 🔴 high | China Travel Insurance: Do You | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
+| 🔴 high | China Travel Insurance: Do You | infographic | 创建信息图（Infographic）总结核心要点，便于分享和Pinterest引 | seo + engagement |
 | 🔴 high | China High-Speed Rail: Complet | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
 | 🔴 high | China High-Speed Rail: Complet | infographic | 创建信息图（Infographic）总结核心要点，便于分享和Pinterest引 | seo + engagement |
-| 🔴 high | Traveling To China For Busines | infographic | 创建信息图（Infographic）总结核心要点，便于分享和Pinterest引 | seo + engagement |
+| 🔴 high | Free 7-Day China Itinerary Tem | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
 
 ---
 
 ## 🚀 下一步行动计划
 
 ### 立即执行（1-3天）
-1. 优化27篇高优先级文章的Title和Meta描述
+1. 优化28篇高优先级文章的Title和Meta描述
 2. 为无图片的文章添加2-3张高质量图片
 3. 提交未索引页面到GSC
 
@@ -140,5 +139,5 @@
 
 ---
 
-*报告由内容智能优化Agent自动生成 | 2026-11-23 06:14:39*
+*报告由内容智能优化Agent自动生成 | 2026-11-30 06:45:12*
 *引擎版本: v1.0 | 成熟度目标: L3 → L4*
