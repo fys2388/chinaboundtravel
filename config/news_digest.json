@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-30T04:22:30.208329+00:00",
+  "last_updated": "2026-11-30T20:26:07.900000+00:00",
   "last_updated_date": "2026-11-30",
-  "total_items": 37,
+  "total_items": 39,
   "digest": {
     "visa_policy": [
       {
@@ -21,21 +21,10 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tMFozWUhKdFM1SHJ4OGpQVkxFQTVGbjZsNk5vY0oyVDIyQ0hPWnBnWGhvaDB4RDM3bFJHN295Q1JKT0JCSFRSLU9SZkxFdEV0VDFnVGJOZ21meVd5LXAwc0tpZUU3NlEydTU5NEkxNWV4ZVl6OWc?oc=5",
         "date": "2026-11-23",
         "source": "Google News RSS",
-        "source_query": "China+visa+policy+2026",
+        "source_query": "China+visa+free+transit+240+hour",
         "category": "visa_policy",
         "type": "news",
         "_hash": "15a9882d3119"
-      },
-      {
-        "title": "The Department of Foreign Affairs said it extended for another year a policy allowing Chinese tourists and business visitors to enter the Philippines visa-free and stay for up to 14 days. Link to the full story in the comments section. | via ANC 24/7 - Facebook",
-        "summary": "The Department of Foreign Affairs said it extended for another year a policy allowing Chinese tourists and business visitors to enter the Philippines visa-free and stay for up to 14 days. Link to the full story in the comments section. | via ANC 24/7 Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZVY4NmI1d2ZvTUtoYnNqSFVNVUZlWjBRUzNBQTN6Und4UENhRTZZWnBpbzgwZXIxa2ZGQW44QjlQRW5pUTZQUmJkV1RfVWZOeXNhcGtFTFpERWtxZGgtckNtYVlkRXFBSVdrYlloNVJGZXpubmhfeW1pLWZ6cHJBQi1BWkxoaktaV3YtNTY0VDBBalBKeEY0R0dwaUFTNnBRTjFSR1ZyY0k1SHZ2VUQyc3JwMTdUdGdxNUJnQjcxeXhpUHBrcTZiWWdsWDYtV2VPdU5CZHNUbw?oc=5",
-        "date": "2026-11-23",
-        "source": "Google News RSS",
-        "source_query": "China+entry+policy+foreign+travelers",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "c68d5690aed2"
       },
       {
         "title": "Could China extend its 30-day visa-free policy through 2027? - VisasNews",
@@ -60,15 +49,37 @@
         "_hash": "7fcd3edbe304"
       },
       {
-        "title": "China tightens travel restrictions for citizens - BBC",
-        "summary": "China tightens travel restrictions for citizens BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HN2R0OGJtZHhZNXdSNnZQNGtKcGgyTGpJY1JxWEZWckNfQ0NIX1J5Y0lFNkZnV3lncXEzZFhEY1Q2aGJpMEcyVVIwdENwTWwtcl9JRTIzQ2lGek0?oc=5",
-        "date": "2026-09-15",
+        "title": "China attracts 15.6% surge in foreign visitors as visa-free policies pay dividends - South China Morning Post",
+        "summary": "China attracts 15.6% surge in foreign visitors as visa-free policies pay dividends South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzZNSnQ0azFwbEtkS2VYcml6b2FNb0JKX0xJb3dadEJjcjJJaDllTS0tRi1Ib0k0eTY4TjJZQVhiWElwZWJxQm1QLVktOHVEX2dQWFUtTjZ2VXJrdXd4NEI2WmxObkJzb2d3UDMzMVR3M09iYW4xdklSY3p6eTBza1c4Zk1sQTM5X2ZPMnA1ZExyLW9kTHRZZXRyaGdGVUplZUdaSGx2OUh2Y3Z6czM4LUh1WDBMamJaYU5Z0gG7AUFVX3lxTFBlLTVjR0FpQXNBcU5obW0wZzI3dFFyRXNPd25JYS1kRU1PTFY2X0xFakt6dXZZRlZJSGhkVXVNbXo5RURYTzIyQWcyUmRaSHBqblI3MXYtOGVXazVTTkdHaDkwYVBWX290Y3JXNmNRd04wb2hwS0RrQnNVS0RybWdaR0p0aW5mRTAyUjlVa0JLV0xReUFkMjBnMTZTNDI2Y0Y5akdvMEhBeWYtckpROFBSM0t2NHhfOVhnUUU?oc=5",
+        "date": "2026-10-21",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "454c6d010498"
+      },
+      {
+        "title": "China's new travel curbs to prevent key talent from leaving unsettles tech firms and workers - DW.com",
+        "summary": "China's new travel curbs to prevent key talent from leaving unsettles tech firms and workers DW.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUnl6Y3hCQkMyeTE5VURnbmJYT0lxZHJTZ3NGUE1PSHN6ajlxZTZlTFJLclhMSW91QTJINXA2RFc3WFZnMWc2R3dHempRTjJKX09ZeUFLVHNhYTg2bEhUS2hMbUZFZWxEbzl2blVMcXBmOVBSMUNhV0tqOTk3S285TTA0VlR2V1JJU0JobGl1WW0yUUpIZUdRaW05UHp2dnc5SW5PcHRzUdIBpwFBVV95cUxPWEJvUWM2WmxOLXhRcWpfYkwyZDBrbnBMOGNub2RkREJCdlB1LUdPZlNqR01PNC00QWEtZDB3Wi1lY2lVUTdTNkdmbldoeXpxc0FmQ19mcVVxckx0X3FzdVhVV080WWstMGJBM3Z1NldUQXdadGdnLVlCZDlOZEhLRU5peUs0bFRvanNadnpVQVZ3SVhraTNrVktzSzRzVEdRamdfRVlBaw?oc=5",
+        "date": "2026-09-23",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "6e08d89a0e7d"
+      },
+      {
+        "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
+        "summary": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why IMI Daily",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNVNnpuRFZ1NmtKMGRyeUw3cENEUWdweTFGVmVTRUJUc1U0VWgtUjFGV3pIbVpicFJUODNxV0J4UlZ5T0p3WEZsZ3lveDBkTHhSQ0NySU5aZmYtYUMxODBRUk16Y2MtbnNfb2hOTVFLdGRxTW9LS0JwdlAzSHNXSGtaYWRzNHBKY2lnSlNoLVpYdERNQWVHQm1Ub1VncEVnZ0VGOHEta1BpRTVmUkJueVdLcjA4VjhJNHdOeUN6ZkY3QXc?oc=5",
+        "date": "2026-09-16",
         "source": "Google News RSS",
         "source_query": "China+passport+policy+update",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "a670e57dd7ee"
+        "_hash": "b3108c5c4f88"
       },
       {
         "title": "China's 240-hour visa-free transit policy - English.gov.cn",
@@ -76,10 +87,21 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
         "date": "2026-08-21",
         "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
+        "source_query": "China+visa+policy+2026",
         "category": "visa_policy",
         "type": "news",
         "_hash": "007efa1b5d47"
+      },
+      {
+        "title": "China Tightens Entry And Exit Rules From Sept 15 - Migrant Times",
+        "summary": "China Tightens Entry And Exit Rules From Sept 15 Migrant Times",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObS1uWjBXeVJwRzV5Ui13N3BLbHhQM202X2lWRS00blc3b24zQk9NVVRmMXBFaFVPU2pBY3NVUlRibUQ4RFhIR3ZoNzNYX3dKVHhENmJ2UENxdl9wWkRIaWM4bmhVWHhyN09lSExTT21MdkdjeWpQZXQ3bFNZYm1WWXJKc2hXMkJoc0o1bGNnQ244Y092WlBJR2RBX1QxcFY1a2c?oc=5",
+        "date": "2026-08-15",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "47da71bd3f02"
       },
       {
         "title": "China Issues New Regulations on Exit and Entry Administration - Newland Chase",
@@ -87,56 +109,45 @@
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJYbmlYX19xLVBDcVpmRElGQ2V5a3RSZmk4dGRUT3B2TTVRaWd0Um9zYmdlZnpIckctcm1sbzBDclNLM096MF9IUlEwWjNKSks2QnQ4M0NLZ1hqLWhMZlR3OFRJUUV3VmhSNnJ2eUhsLUdzRENfY3FBd0RyS2dpV0Y5TzdDbks0emNxMm5nWEc?oc=5",
         "date": "2026-08-06",
         "source": "Google News RSS",
-        "source_query": "China+entry+policy+foreign+travelers",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "f6400329b9d7"
-      },
-      {
-        "title": "Mainland China: More Nationals Eligible for Visa Exemption; Expanded Rights Under Exemption - Fragomen",
-        "summary": "Mainland China: More Nationals Eligible for Visa Exemption; Expanded Rights Under Exemption Fragomen",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2Q4T1FCS0g2UjVQYXZVR0hFempLSHZudHc2T09XaXJqazk4eVhzdGVWRWhKdHExZFlqdUZFc3pNdmpRM1NMYl9lUUQ1a2duRXJVQldTOWVCT2tuNmZzb3pNT1hfeXB1bkRqRmJHc3ZlN05kQXZUSkhyckFkd1pRNHNlNEg1VmI4c2lJSzNvWUMtVXBNellCRHVSVmZIQXpER0ktTGRGeTV6b29iQ2NWcHBCYm5LdjlaaURXRzhKSGRyUU4tdWpr?oc=5",
-        "date": "2026-05-27",
-        "source": "Google News RSS",
         "source_query": "China+visa+policy+2026",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "56e01ed17e41"
+        "_hash": "f6400329b9d7"
       }
     ],
     "travel_industry": [
       {
-        "title": "Winter tourism blooms in snow-covered forests of northeast China - 巴士的報",
-        "summary": "Winter tourism blooms in snow-covered forests of northeast China 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSU90ZmZ0ZUVWekhJNDhhd0VPaXJvdHZFTkVJTFp3aE1nd2ZibGlWRmU2SEJnaWNuMndYaWxPRTJrSkdKV3lIZ3JzRjA4Y1Y4aEdRQXNtaEhvTFJfUE5yamQ5dDNEM2hmM0JCV1BYMFdhMFJ0OXRXUy00MC1OWWg5ZW4zOUx2b095b2w1eTBCbGdHREU2YS1iRk9ZRmM4b0pfQ1ZTZ1ViMzVtSFY3MVg4alItZjRBb2c?oc=5",
-        "date": "2026-11-29",
+        "title": "Ethiopia opens a world of discovery to Chinese travelers - China Daily",
+        "summary": "Ethiopia opens a world of discovery to Chinese travelers China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DRGFmZ3RYVklXV0U0QXIzblRVcEZrM1dkUktDdDlDbE9mMl9Gazkzakd6bU9uMUFrUGJOTk1yTF9jWWR4cUd4TTRQZzhmWGtoQUtqWUVjLW02dWFoYkhIQ1RlcC1VVlAzcHlUYVRiaGZyVEh3OXhfZV9hdDZ2Zw?oc=5",
+        "date": "2026-11-30",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "b37b095e5e7d"
+        "_hash": "f52aa275e36d"
       },
       {
-        "title": "Can this Chinese region turn longer weekends into faster economic growth? - South China Morning Post",
-        "summary": "Can this Chinese region turn longer weekends into faster economic growth? South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNHowckFyaGtBZ3lsZzJ3QUdjeEtCeFlQTE5icmxva1F3aGdldG90S051cUN1RW5JZmNyNHJWTWl6RDFNaUQyekE1eVZpRzRTRmREYUJGSC15R3BHT0k5VGFCaHhaZDNMZDAyTmkyMnJhV2h6U3ZqQmpiaU1GclBZamtJTVVPWUd4anl2cmdwWTFmYjI5aEhsS2VzSVQ4bEw4WUhmTHREUzJjdW11VlBZZU5lc2JXTXRwSTlMeFo5M0RRYlRzM3pXLTNuN1c3S1BaLXU4VnpnN2ljd9IB2gFBVV95cUxQejg3a1BmRGxDQVJPbDV5VlNoRjVheXQtUm1BWkFxNWJsb3Ewbjd0dFdFdVIyM3d1ckdISS1JREZrMjVJdUI3N3ZBeHlSYzJ2LVJfb1ZWbkZxd2JERnRJQ3lHQlB1ZC00WEVDU1VwM1dNU0V6aFNJTlNQeUVqMHpzRXBfTXZ6QnNrc29qZi1OZ3laSVlqMkJSbGVyRVlJR1I2YVNaUEc5T0FHZ1NWNkdNck5yYlpESDVJWWVsYnk0d1BXb0JPWjNvXzg3S1VTeDhDd0t0MFZrZFVCQQ?oc=5",
-        "date": "2026-11-28",
+        "title": "Medical Tourism in China: A Russian family's medical journey to China - CGTN",
+        "summary": "Medical Tourism in China: A Russian family's medical journey to China CGTN",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVUVBMdDJiM2hTR1ZFRzJIZzlKLTJpZzU2OE5BWGhScWFTNXpURFBBdGxpYnpQU2RieC00a2NLTmVuNWtBRUJXOXcyVUJjWV9FNFFqV01Zajh4MWJMZXk5ekdLNkZpTkFTR0dUem53elU4X1dndVZJRw?oc=5",
+        "date": "2026-11-30",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "31adacada9a5"
+        "_hash": "307c1c9a7bd8"
       },
       {
-        "title": "Benxi Unlocks New Ways to Enjoy Ice and Snow in Winter, Building a Distinctive Winter Tourism Brand for Northeast China - Japan Wire by Kyodo News",
-        "summary": "Benxi Unlocks New Ways to Enjoy Ice and Snow in Winter, Building a Distinctive Winter Tourism Brand for Northeast China Japan Wire by Kyodo News",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6clZlTHEyYjY0VWFNMDN3a0dLM2hBR3huZHpLSHJzTi1RMXk4V1Fxblo1cHdrOEJzRWtMektMVURrekpLeGpVcXp3TzZOV3k2cXUxSEJ6RDVSQQ?oc=5",
-        "date": "2026-11-27",
+        "title": "Winter tourism heats up in China's Sichuan as ski resorts draw crowds #CoolChina - Modern Ghana",
+        "summary": "Winter tourism heats up in China's Sichuan as ski resorts draw crowds #CoolChina Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MM1lCRjhkX2dmdldDN3EwbEw2RjlJOXVCTWxIY1ROeEFJdFdfUXlzV0RhT3o0X1pwaEUyelU0RE12bERmdmN1dk9UMjFWWURkYVNvQUhTbHJwWVJCVU9SVtIBXEFVX3lxTFA0Vlhad0xETFpRMjFqa2NPSEpDYVVpbzExaXN0N1hkblVhUGp0U2Vpc2xrVUQ3X2R2YWhJc1Z4YkdtQW9haUJGcWhDLU0tVHpMX05hZEFsRzgyYVRq?oc=5",
+        "date": "2026-11-30",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "5ff990dee455"
+        "_hash": "447fe9127316"
       },
       {
         "title": "Why Australia is a goldmine for China's inbound tourism - China Travel News",
@@ -172,6 +183,28 @@
         "_hash": "61b92f242338"
       },
       {
+        "title": "Read the full ITB China Travel Trends Report 2026/27 - Tourism Economics",
+        "summary": "Read the full ITB China Travel Trends Report 2026/27 Tourism Economics",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
+        "date": "2026-10-02",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "f6a4886ae325"
+      },
+      {
+        "title": "China's Golden Week travel surge masks cautious consumer spending - Reuters",
+        "summary": "China's Golden Week travel surge masks cautious consumer spending Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdm9HZjg0WXpHcEN4R21wd3ZZOFVJNmRMTVRNWUhRQl96TEVVWG1HQnB5UTZvU3JyaWswRUtaRlh5Q2dQMzJqY1U2UFdCRjJRcEY2eDVXenZsU1RWX3R3T1ZLSmlSeXREemhST0FCMEdsbnE3ZDE5MjlwRW9QWTl1VVFmWG5tQ0YyREZ4d2RuZ25PYmNVV2NLRW1YODA5R3FNMHFDa29udTEzTHhTQndvZ2lDeFBvdEdYWEVJ?oc=5",
+        "date": "2026-09-29",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "094bc273bc7a"
+      },
+      {
         "title": "China tightens travel restrictions for citizens - BBC",
         "summary": "China tightens travel restrictions for citizens BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HN2R0OGJtZHhZNXdSNnZQNGtKcGgyTGpJY1JxWEZWckNfQ0NIX1J5Y0lFNkZnV3lncXEzZFhEY1Q2aGJpMEcyVVIwdENwTWwtcl9JRTIzQ2lGek0?oc=5",
@@ -183,72 +216,50 @@
         "_hash": "a670e57dd7ee"
       },
       {
-        "title": "China tightens travel rules over tech security - Reuters",
-        "summary": "China tightens travel rules over tech security Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUU9BOGpkbUk0UVhJRjlsRVNXdUZtNUw4ZGR4RGxqWW94OEF1T184SWh4bmhCX2hMTmJCa2dNZGpsSWlSOEhwaUtrUlVpUm5Nd3g1blU1UkxOZkU3MDhYQ2MyRUVMR1EyMXdPbzVFLW5SQ2pKcktpMmpLcl9PcDIyXzdhMERQcjd5X3gzUjFPcEdvandGSlg2aXFLZnZEcTBOV3ZWNVNZMA?oc=5",
-        "date": "2026-09-15",
+        "title": "China Tightens Entry And Exit Rules From Sept 15 - Migrant Times",
+        "summary": "China Tightens Entry And Exit Rules From Sept 15 Migrant Times",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObS1uWjBXeVJwRzV5Ui13N3BLbHhQM202X2lWRS00blc3b24zQk9NVVRmMXBFaFVPU2pBY3NVUlRibUQ4RFhIR3ZoNzNYX3dKVHhENmJ2UENxdl9wWkRIaWM4bmhVWHhyN09lSExTT21MdkdjeWpQZXQ3bFNZYm1WWXJKc2hXMkJoc0o1bGNnQ244Y092WlBJR2RBX1QxcFY1a2c?oc=5",
+        "date": "2026-08-15",
         "source": "Google News RSS",
         "source_query": "China+travel+restrictions+update",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "347407ab4f96"
-      },
-      {
-        "title": "US State Department updates China travel advisory, warning electronic communications surveillance - Digital Watch Observatory",
-        "summary": "US State Department updates China travel advisory, warning electronic communications surveillance Digital Watch Observatory",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoeENnT1R0aXlzUnJKdDFlVTVTNkQ3aVR2aHgzZWNKNnZlamk0UU53NnZTLUZyNEVIUGJDbW9tODlZaExkNGM1RldqN1M4dm5uZl9SaHZaMTdKT2hJTng4Q2RJa29GR0FBUW1lc3dZRQ?oc=5",
-        "date": "2026-09-09",
-        "source": "Google News RSS",
-        "source_query": "China+travel+restrictions+update",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "ef20aca264f6"
+        "_hash": "47da71bd3f02"
       }
     ],
     "destination_news": [
       {
-        "title": "Cultural ties helping to boost social cohesion - China Daily",
-        "summary": "Cultural ties helping to boost social cohesion China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qTW9LeWZlU25HZUp5Um1teTBHX3VUalNmaVZUU3pIb3k4d3FFMUVRaU15M1p2bHVrekplLWd5LS1EZkVUUDRaX1BlLWswZXl2N1FMVFJwNUtYR0VCeHpYeEFwZEZuTGI4N3NaY0JsMVNXWVpvTUlrVTlyQWVSQQ?oc=5",
+        "title": "Xi Focus: Preserving, revitalizing China's intangible cultural heritage - Xinhua",
+        "summary": "Xi Focus: Preserving, revitalizing China's intangible cultural heritage Xinhua",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81OUJkOGpHd09aYVFBOWdnbWFlUkZmWW9lTk4yRzhTLU83bzZJUExlTUFPX19oNWY0eU1QSFpBYlRBcmtBZmZQMmVvZGtXOHhlNGFMUm1TZFZBOGdLVlg5d1JmSm9NOVN0LUZJbVlRZEduUDMyNHU5RF82T1U?oc=5",
         "date": "2026-11-30",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "224a7b6bf2d8"
+        "_hash": "d97d2824c789"
       },
       {
-        "title": "CMG documentary on Xi's cultural heritage commitment launched in Turkiye - 巴士的報",
-        "summary": "CMG documentary on Xi's cultural heritage commitment launched in Turkiye 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSzRCcU1nSFkyV0NFNnZKc1JUZEJDQVByWGc0eWpIZTNoWHpqMjdQb01BM2t4US1Sc0dBWTh3azBwWUJWaXRZQnZnSGt2RVF6dEhUSV9XZHBNUTJLSTVaRmExZ2RkMkZBRXpLZ2NVTmdDdUVlWlVlU1h6Znh5cHdNcmxKMUI5bWl6QVJ1WEJsbjg5di15cXVSZ2NHTmxPRnJwUWVqUGxiblpGX2NjX29tTGNMbTJfcHRIOC1lTmgzdmQ?oc=5",
+        "title": "Make good use of intangible cultural heritage for harmonious coexistence of civilizations: China Daily editorial - China Daily",
+        "summary": "Make good use of intangible cultural heritage for harmonious coexistence of civilizations: China Daily editorial China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xWUZxN184VzRUbUpQV090OE5rNU5oSUdJOGR3WXg3MnEybFozSTQwUUFwQmpBNnZjSlhUWERkSnJjNjJFOUhOWkxHb2gzdU1US1V5bWJBQVVRRDJVcVNmaDVWbUVJNEtyREdMQXlUd0tYZzVjQ205V2tvc0FsUQ?oc=5",
         "date": "2026-11-30",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "22052545284c"
+        "_hash": "58c830b3ccee"
       },
       {
-        "title": "CMG documentary on Xi's cultural heritage commitment launched in Sri Lanka - CGTN",
-        "summary": "CMG documentary on Xi's cultural heritage commitment launched in Sri Lanka CGTN",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbi1qMGhPQkc2bkNwa08tR0ZrNWZDZ3Znazk5ZTVhMjRTdmY0NGtEQS05YTdYTWRHMFNhMmFNd2Jfb29fcENJUmRlTlZCVXQ5XzZIZDlycnl2QTJCTEEtbmtDcXh0WU9ib2p2QWxDSlJVR2dyTm56VlZKVnB6TlRzNUstai04VmhIXzNBeUhLeVVYdkJiSUtUUDk0U0dramxZLTd5WWhzNThHbHo0RjBzdWVfU3ZkcjFWcXJfdlZUQjZoVGs4RDU2aVJ3eks0MHF2?oc=5",
-        "date": "2026-11-28",
+        "title": "Chinese cuisine seeks UNESCO intangible heritage status - Global Times",
+        "summary": "Chinese cuisine seeks UNESCO intangible heritage status Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtLUEwRVZ2SFZuZ1cwWWVzdHVPUWVCQlJZNDR1eVRCRVd2clNDRU1IWjNpcS1WbzhIeE9VTkZMX1BxM1kzZXlPNGduU2xIR0lweE9reDE2QVNFWG1yWDZKeXd3?oc=5",
+        "date": "2026-11-30",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "c78bd13574e6"
-      },
-      {
-        "title": "15 of the best China tours - The Times",
-        "summary": "15 of the best China tours The Times",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFNaai1RNHl1VGo3TGQ1SWhEOUFuU2xUbjFLTDBjVENHa3dUSC13dW93RDF4SE9rRmxkRTZqRS1HOGJlWHBVVGdFbEx3ell5TmN4enJOX2FrNDA3VTJkdktVREZGR1ZGaHdoSGJoekVVNmhQWmZxcG5razlyMkJ3czBpd0dudHV6TjZVOGFHMDN6RE0?oc=5",
-        "date": "2026-10-26",
-        "source": "Google News RSS",
-        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "295912ca76ac"
+        "_hash": "d9294427d476"
       },
       {
         "title": "Americans could be detained for years in popular travel destination, officials warn - Fox News",
@@ -273,6 +284,17 @@
         "_hash": "8ce17fb31626"
       },
       {
+        "title": "Global Village announces reopening date, teases new attractions for season 31 in Dubai - Gulf News",
+        "summary": "Global Village announces reopening date, teases new attractions for season 31 in Dubai Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYlM4ZjE5RV8zVGZwaTRlenVkeUFvTVNTZXkybFpXZ0hlempoeXVGNU1xMktRSkRDTmFMaEx6c1ZseGp3RGlJQ0pvVEVCVVplWU5kSUlrMzdNaUI1amJvcEdPS1djQ0xpampGM1BIejRLcWxrbU5PWGNwdHM1MUZUZ3J0NGF5U1VBejVKcjluOUJCdGpLLVZaYm9yR2VvSGtwNUx4VXhhT295bkYxWjBOQUV0T3JwWnptWGVDR0NjTdIBzwFBVV95cUxPOVkyQTUwb0RtSmxjbjFQYnhFOVNlel8zN2hfWlZwNXdMaUdsSWw2aVRkSGxMM1RZMi1qTDRuUkx3YjAzcUV2TUphalZTNlVJS2YtV2RWZTJVOE8tNW5HYjdFQXUyM0lrOUtkOFhrd0tYMVVRREdMYVBBUTJDUnB4ZzAxTDZScFlPSFRQbTRrNEdDd0d6T014X3N2MUE4MHhTeWNmUHZfdUpNT1VCWEtRYjU5YndfSHJNS3UwcW1RUlZvdEtkRFZHbEM2LV9TX28?oc=5",
+        "date": "2026-09-14",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "163edf017df1"
+      },
+      {
         "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - RESIDENT™ | A Luxury Lifestyle Magazine",
         "summary": "China Travel News Highlights Emerging Destinations Attracting More Visitors RESIDENT™ | A Luxury Lifestyle Magazine",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2lXUElvTzlTQlR5Mmk4T1huV25XejlPZjFqWGUtRU1oVFU3SUd3WXY4Tm4zX2dpMXZ4SkVpbHFMQ2FGWE1FNU5aSmpjeVRoRV94Y0NuZHZvVWdFWHExQlZENnpWeXZPaFZ5VWJvLUdOYUE1RGZXRDNZeGh4eVBLODNjbXNUNUp2aTVqWjB1bHhPbWdLQm1kM254UGMtbC1kaFB3TUpMX0hwdkF5cXNfcGFsMnFvUzRIVlpMaTJjLWNwdw?oc=5",
@@ -295,17 +317,6 @@
         "_hash": "50db6fcb2739"
       },
       {
-        "title": "Top 20 theme parks in Asia - www.amusementsandattractions.com",
-        "summary": "Top 20 theme parks in Asia www.amusementsandattractions.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NOeTJRRnhjZWs3ZFZCV1o1VlZxYkQ5OGhzdjdkT0lqZFlGZzBTSXMxdnIxVmswUTZjblhzeGVuQ3FpM3laN1I3dFNrTVVKVHdGSnM4RG1jd1dXbzREME9tdkIzLU10MXptaXpuZW4xS3h1VUJ3U1FQUnBaQ1RkUzRiZ1UwQ3owVjZ3MElSV2ZrQQ?oc=5",
-        "date": "2026-07-08",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "fa74ef47c59f"
-      },
-      {
         "title": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive - South China Morning Post",
         "summary": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive South China Morning Post",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmhuUUJvYmNtMEhiR21pR2tRMzJYUk54bHdHUUZxTlNreTVkVWlzQlVFUS1VLTMzdXlQZDdYTUV6QkljTllPWTU0NzNvOUppNWI3V3FoR0VaLTFvQV9KN2daRmI4Qlg2eFppOURaT21nZDlxZkRvd3V2UV81Tk5zdHBObWJ6ckEwQXhOLXRJS19UREdPUTZQdElXbWVwRDFqQVJXYUgwVHpiSHpXVWtLLW15Smw5d0pEeGJYbdIBvAFBVV95cUxQX2ZOVFd1YjF6am12T0kycVBjbVB1dFBRMnRib0xkSk1BbFJRWU5sVlIwMXk5dDZNY1VKNFVKeTBtaDhjektjeEN2WWw1ZHFFdS1pNkhlb0RoRlZVam9FNHhXckNPaFZFeU9MUnJMQTRsU3BPRU1JLUYxOElzc0MtdEh0R2owT2FMOGxNSV9ZNlBwdGhzcV9QR0R5Q0c5T2dwc205a2Jidk1vOGFRcG9ra1BJN2NRY3AtZy1ncQ?oc=5",
@@ -315,6 +326,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "94aac9bc0109"
+      },
+      {
+        "title": "12 of the best places to visit in China - The Times",
+        "summary": "12 of the best places to visit in China The Times",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXFwajlOQ2d6RW4wWXpKZXVJUXA4Y1VwbkgyV0RrcFNIYzNzaERjQkVhcG5nSG9OTWNGQ1pVQWQ0R3pHd1hvMFVITXJOaHVpVmhrLTgxdTFHY25xaDFwQ1BfTTlxUE5DTlJWMnNrNkF6TV9TaTdnV1c5NC0yWkhNcGlwczlPMm1pSm1DTjYyaVdtX3hmRW8xeTNObFF4VXFTX3JKY0JKbmtvbkdTeG9R?oc=5",
+        "date": "2026-01-29",
+        "source": "Google News RSS",
+        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "ba5c43a043da"
       }
     ],
     "safety_alerts": [
@@ -341,6 +363,17 @@
         "_hash": "8f537a18c6a9"
       },
       {
+        "title": "Chinese ambassador says travel warning is not aimed at Thailand - Nation Thailand",
+        "summary": "Chinese ambassador says travel warning is not aimed at Thailand Nation Thailand",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rNFFpRWhGdnBkU1JJc1VpR2FSbEVhejVtS1owVC1ZNWZvYk5UT2F0NXh0YTJiU1ZLeTRqT0FGLWFYUGZ5T3FEMUhTMjNmX0lIa25oLXJkRHJZUmR1V1pHM3ZR?oc=5",
+        "date": "2026-10-30",
+        "source": "Google News RSS",
+        "source_query": "China+travel+safety+alert",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "e69aacbdfa0b"
+      },
+      {
         "title": "Mercedes readies 2030 strategy update with China at its core - Reuters",
         "summary": "Mercedes readies 2030 strategy update with China at its core Reuters",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3RXanRCZVNUand6bVBsaVdRS29UeGlGQ240NnhocVYyQ0pBdUdCZkhWM2F3RDhiZlIwdXNRb0tJbVpmQ1oxTy1Gel9EMFhzWU8xWXc1dnBXSzdkTjdDcjZ3YVFVSnR4TWROYXpUVlpjWEVUVWVHay1wcUhwNHgzOFNXcV8wUFZxczZXT0cwZTl2TUJ5SmlhUWQ2ZzNnMldGaVNaX2ZOUTFlajdoRkxoMkM4WWpPRmh3Wk51Y0hIZV8?oc=5",
@@ -352,48 +385,26 @@
         "_hash": "e848ebb2cc94"
       },
       {
-        "title": "Is it safe to go to China right now? What the U.S. State Department travel advisory warns about wrongful detentions - Clarin.com",
-        "summary": "Is it safe to go to China right now? What the U.S. State Department travel advisory warns about wrongful detentions Clarin.com",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWlUyVHNPMHFWYkQxcVYxcHE3TDg2YmVCb2gybGxnaUtoVUwzVl9lUi1pUmsxVjg4YXI1QU5ndzFUR1NJZjhFZkpYMEhiZjE1bHJxdHd3SUJvaVk1OWstcHJMT3ZnZEIyRDZmUFNTVUZ2cXdFN29fSm9PbVo0Q0cyN29meVFlVDFvczZpUzJsNVlmTzJQN0VleG5yUDYtQk1NY0k4OEtYVjJteFMtSmV1RVUtVzdWUzRneUJwZDZEOEV1Q3IzWUhLbkd5eUhnUFN6SjNrdFczTkRHU3E3Qlg4SEphN0xBYlZWSWM4bzRuTGxnUmfSAfgBQVVfeXFMTUlYQ1V1QW9SSEg5LVdiWExkTmcxZW1EazYzZlBHbEc4U2o2UUEtZ2pid2o4NF9pMDJFdnJYaF8yOUZVWVZFZGIyNmFna1c1cGdWS21kcEtwT3hLT2o3c3FLY3d6X2ZudC1fOVd5Qm4wbHdGQXVDakFDVjZWanBXWDFWNG9EWnlxUEdmeTRsbFR5YlJiU3JvSDJrUjdqRzhtUDVZQWVRYmswbVRkam9uajE2Q2R4Y2t1Wmt3TUxvcWVRcXV1cjRGRmpFVjRuVTltUXNtekxsMEh1bkNNWFA1VUhuNm1wRkxZZzFZZHROQ2RrTEh5SXlPb3o?oc=5",
-        "date": "2026-10-22",
+        "title": "Chinese actress cancels Bangkok fan meeting amid embassy travel safety alert - Global Times",
+        "summary": "Chinese actress cancels Bangkok fan meeting amid embassy travel safety alert Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FYWNiOXFpd21MamZDcEFsT2xQZGJkSXhBaG52cVZhc0NfbG04UThTN19GVjByTnpTekRBaHNIeFRfT0RpRTdVR1RrRlFfdzVWOVRHMnJTZkZrNmhRRXNIQm9B?oc=5",
+        "date": "2026-10-19",
         "source": "Google News RSS",
         "source_query": "China+travel+safety+alert",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "ee35e9a70e9e"
+        "_hash": "1c175a412b67"
       },
       {
-        "title": "US adds ‘wrongful detention’ warning for Americans travelling to China - South China Morning Post",
-        "summary": "US adds ‘wrongful detention’ warning for Americans travelling to China South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVETjJPRS1DMEZHUmNsRU5uRFN3TlRnaFdNczR4S1NPejVscWFqQ1lHNzJwQzhLRWtqQ3Z2cEhENDk0MTBIaVdUTTBxWjRGakxCTnBmU1JWNG83M2dFQjFEYXVMRnZidWx6azZGYy0zSldLcDNkSE5TNnpuQmZjMGUwY1NWdWJGdC12aGotR1cwYXRjYzdoQ0NjN2g1YVhEd3FWNFNaQmRDb1d1Qjh5NGRVR0JMeEVXdVdN0gG7AUFVX3lxTE4zaEFHU19wX0VlWWdTZDNOekZXSmJIVjdnVWo5aUxuZ0VGZU9KMXpSVEtCLU5ra2RjeGNPbmxra0tESml6TDllUmVjYTZxSlBaSlhPNlQ2aGxUSTJUUXFUMlZuRU51WkNOX3N6blBNVnhxaU00WmZyVE1ZMHk5TFM4MVNkTXFJV2JNSjlXYUpyNUh6QzhDY3VTTW1qVGlXR3Faa1VKNnpKVElqRVB6OTM0QU1TOC1FanFpWTg?oc=5",
-        "date": "2026-10-20",
+        "title": "US State Department updates China travel advisory, warning electronic communications surveillance - Digital Watch Observatory",
+        "summary": "US State Department updates China travel advisory, warning electronic communications surveillance Digital Watch Observatory",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoeENnT1R0aXlzUnJKdDFlVTVTNkQ3aVR2aHgzZWNKNnZlamk0UU53NnZTLUZyNEVIUGJDbW9tODlZaExkNGM1RldqN1M4dm5uZl9SaHZaMTdKT2hJTng4Q2RJa29GR0FBUW1lc3dZRQ?oc=5",
+        "date": "2026-09-09",
         "source": "Google News RSS",
         "source_query": "China+travel+safety+alert",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "38c86176c05c"
-      },
-      {
-        "title": "Weather Alert: Typhoon Saudel - U.S. Embassy & Consulates in China",
-        "summary": "Weather Alert: Typhoon Saudel U.S. Embassy & Consulates in China",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TalVib2lpSGdER1J1amRaaDBRdUt4TEdrTXJKLTVSbEhISXN4WElmdWJuWThTQ3JkRFp0SFIzNmtwWFhBdVdnWFVmOWNyTlNFMmJjSFV0Z2hfUlpHdUtjYlZsYm5pd1Y0Vkd4T1ZDUlBXc3pj?oc=5",
-        "date": "2026-08-27",
-        "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "a1f1f9e17564"
-      },
-      {
-        "title": "Storm weakens, but disrupts travel in China - Taipei Times",
-        "summary": "Storm weakens, but disrupts travel in China Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qaGEyc0FLaWhlWlBsejJ1ajdRTEZBcEZaTVRESFNqTUhGeTZzcE9PbW12N3ZLd1FyRGhsY1RRbXFVR3lsczU1RXE0ejV5N21WcGJGbHY4Y3VhYmtfZ0N0ZXNhMkppaGZJRG5tMVRYSExTUGZXdUFBMw?oc=5",
-        "date": "2026-08-11",
-        "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "cb324ec34cae"
+        "_hash": "ef20aca264f6"
       },
       {
         "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
@@ -407,27 +418,38 @@
         "_hash": "dc0c52f4626a"
       },
       {
-        "title": "China issues U.S. safety alert for citizens, citing 'malicious questioning' by border officers - NBC News",
-        "summary": "China issues U.S. safety alert for citizens, citing 'malicious questioning' by border officers NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1lZSF9SbGJoUzVFUl82ZDBaUjFYaUhTRmE2bjFyN09JRkRJY3FYNXJnRDNST2ZsYmt5anc0blFKaURUMkRlYWlsb3JSVHJUck5kbEdjUVBKQ0JKc21XZzZJRWZfaWZKVnhhaW9weWRjdGRWYmFuU1VaeXFoaDNWeGNncV91N3RGT2IzZ3lVYW5vZmo3VEotX1ZIMDdkbjRhLWdkQUNYX0xkQ0wtb3ktS1haM2UzcUpY?oc=5",
-        "date": "2026-04-16",
+        "title": "China again issues alerts for rainstorms and severe weather - China Daily",
+        "summary": "China again issues alerts for rainstorms and severe weather China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTSGx4bk5tdEp6REtKbV9lLVBEUGlYSTlMYkVuMTRHSHFmLVN3eGV5YWV2WEEzZ3BmWjJ1dkpYT3NjTXRCbVVRV0JvNDI5aEFQbHBmbVcxaGlydlZpS01vYzd6aGxyUTlfT0pnVnNweExySGdhb2s5bjMwQnVCQQ?oc=5",
+        "date": "2026-07-22",
         "source": "Google News RSS",
-        "source_query": "China+travel+safety+alert",
+        "source_query": "China+weather+warning+travel",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "8e8733f3f074"
+        "_hash": "b9c1e6494a41"
+      },
+      {
+        "title": "Weather Alert: Potential Severe Weather in Central China, July 11-13 - U.S. Embassy & Consulates in China",
+        "summary": "Weather Alert: Potential Severe Weather in Central China, July 11-13 U.S. Embassy & Consulates in China",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXV3R3BUUTNMSmpUQVV4MldFRndNM0ptNWRFWFZZd1BaUF9TY0V5a0czRHBmbVB1UE1jMkxmODZGSnB2c19CZXFZYUFPZWdrb0ZldWRqc3NZMjFZdFpSZng5M0hkY3FzQllXQXVRcWtaUEVNV09ieXh6YkNOZUJYTWsyZ1JuTW5RRU11bmxzQjJDem5rUmFXNlFObkRDdWRvbDU1WjNqSQ?oc=5",
+        "date": "2026-07-10",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "fff1ec053e6c"
       }
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-11-30] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-11-23] China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits - Diplomacy and Law\n  China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits Diplomacy and Law\n- [2026-11-23] The Department of Foreign Affairs said it extended for another year a policy allowing Chinese tourists and business visitors to enter the Philippines visa-free and stay for up to 14 days. Link to the full story in the comments section. | via ANC 24/7 - Facebook\n  The Department of Foreign Affairs said it extended for another year a policy allowing Chinese tourists and business visitors to enter the Philippines ",
-    "travel_industry": "- [2026-11-29] Winter tourism blooms in snow-covered forests of northeast China - 巴士的報\n  Winter tourism blooms in snow-covered forests of northeast China 巴士的報\n- [2026-11-28] Can this Chinese region turn longer weekends into faster economic growth? - South China Morning Post\n  Can this Chinese region turn longer weekends into faster economic growth? South China Morning Post\n- [2026-11-27] Benxi Unlocks New Ways to Enjoy Ice and Snow in Winter, Building a Distinctive Winter Tourism Brand for Northeast China - Japan Wire by Kyodo News\n  Benxi Unlocks New Ways to Enjoy Ice and Snow in Winter, Building a Distinctive Winter Tourism Brand for Northeast China Japan Wire by Kyodo News",
-    "destination_news": "- [2026-11-30] Cultural ties helping to boost social cohesion - China Daily\n  Cultural ties helping to boost social cohesion China Daily\n- [2026-11-30] CMG documentary on Xi's cultural heritage commitment launched in Turkiye - 巴士的報\n  CMG documentary on Xi's cultural heritage commitment launched in Turkiye 巴士的報\n- [2026-11-28] CMG documentary on Xi's cultural heritage commitment launched in Sri Lanka - CGTN\n  CMG documentary on Xi's cultural heritage commitment launched in Sri Lanka CGTN",
-    "safety_alerts": "- [2026-11-26] Shipping from China to Australia [Updated November 2026 ] - Freightos\n  Shipping from China to Australia [Updated November 2026 ] Freightos\n- [2026-11-09] China’s Forland Expands Its Presence in Libya with Local Manufacturing and Transport Services Plan - Libya Update News - Libya Update News\n  China’s Forland Expands Its Presence in Libya with Local Manufacturing and Transport Services Plan Libya Update News - Libya Update News\n- [2026-10-28] Mercedes readies 2030 strategy update with China at its core - Reuters\n  Mercedes readies 2030 strategy update with China at its core Reuters"
+    "visa_policy": "- [2026-11-30] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-11-23] China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits - Diplomacy and Law\n  China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits Diplomacy and Law\n- [2026-11-12] Could China extend its 30-day visa-free policy through 2027? - VisasNews\n  Could China extend its 30-day visa-free policy through 2027? VisasNews",
+    "travel_industry": "- [2026-11-30] Ethiopia opens a world of discovery to Chinese travelers - China Daily\n  Ethiopia opens a world of discovery to Chinese travelers China Daily\n- [2026-11-30] Medical Tourism in China: A Russian family's medical journey to China - CGTN\n  Medical Tourism in China: A Russian family's medical journey to China CGTN\n- [2026-11-30] Winter tourism heats up in China's Sichuan as ski resorts draw crowds #CoolChina - Modern Ghana\n  Winter tourism heats up in China's Sichuan as ski resorts draw crowds #CoolChina Modern Ghana",
+    "destination_news": "- [2026-11-30] Xi Focus: Preserving, revitalizing China's intangible cultural heritage - Xinhua\n  Xi Focus: Preserving, revitalizing China's intangible cultural heritage Xinhua\n- [2026-11-30] Make good use of intangible cultural heritage for harmonious coexistence of civilizations: China Daily editorial - China Daily\n  Make good use of intangible cultural heritage for harmonious coexistence of civilizations: China Daily editorial China Daily\n- [2026-11-30] Chinese cuisine seeks UNESCO intangible heritage status - Global Times\n  Chinese cuisine seeks UNESCO intangible heritage status Global Times",
+    "safety_alerts": "- [2026-11-26] Shipping from China to Australia [Updated November 2026 ] - Freightos\n  Shipping from China to Australia [Updated November 2026 ] Freightos\n- [2026-11-09] China’s Forland Expands Its Presence in Libya with Local Manufacturing and Transport Services Plan - Libya Update News - Libya Update News\n  China’s Forland Expands Its Presence in Libya with Local Manufacturing and Transport Services Plan Libya Update News - Libya Update News\n- [2026-10-30] Chinese ambassador says travel warning is not aimed at Thailand - Nation Thailand\n  Chinese ambassador says travel warning is not aimed at Thailand Nation Thailand"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 36
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -441,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-11-30T04:22:30.208516+00:00"
+  "official_state_checked_at": "2026-11-30T20:26:07.900178+00:00"
 }
