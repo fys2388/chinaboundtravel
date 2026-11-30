@@ -3,18 +3,18 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-11-30_seo",
   "created_at": "2026-11-30T01:00:15.290686+00:00",
-  "updated_at": "2026-11-30T05:12:34.752789",
+  "updated_at": "2026-11-30T05:30:20.931469",
   "target_date": "2026-11-30",
-  "issue_count": 2,
+  "issue_count": 1,
   "severity_summary": {
     "critical": 0,
     "high": 0,
-    "medium": 2,
+    "medium": 1,
     "low": 0
   },
   "issues": [
     {
-      "id": "site_health-2d9a6aa7c69b3d40",
+      "id": "site_health-41995db3b2598db4",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
@@ -31,31 +31,11 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-11-30T05:12:34.195407+00:00"
-    },
-    {
-      "id": "site_health-778023afdfc471e4",
-      "type": "title_too_long",
-      "title": "title_too_long",
-      "description": "title_too_long",
-      "page": "content/posts/2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
-      "file": "content/posts/2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
-      "evidence": "Title过长(84字符，模板上限60): China High-Speed Rail vs Flying: Which I...",
-      "recommended_action": "Review and remediate the reported issue.",
-      "severity": "medium",
-      "agent": "seo",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "seo",
-      "detected_at": "2026-11-30T05:12:34.195410+00:00"
+      "detected_at": "2026-11-30T05:30:20.529358+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-2d9a6aa7c69b3d40",
+    "id": "site_health-41995db3b2598db4",
     "type": "meta_description_too_long",
     "title": "meta_description_too_long",
     "description": "meta_description_too_long",
@@ -72,16 +52,16 @@
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2026-11-30T05:12:34.195407+00:00"
+    "detected_at": "2026-11-30T05:30:20.529358+00:00"
   },
   "expected_actions": [
     "manual_review"
   ],
-  "status": "partial",
+  "status": "completed",
   "execution": {
-    "resolved_count": 1,
+    "resolved_count": 0,
     "failed_count": 0,
-    "completed_at": null,
-    "note": "resolved=1, need_manual=0, failed=0"
+    "completed_at": "2026-11-30T05:30:20.931481",
+    "note": "resolved=0, need_manual=0, failed=0"
   }
 }
