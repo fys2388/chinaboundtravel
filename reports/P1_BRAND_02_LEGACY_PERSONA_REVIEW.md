@@ -1,6 +1,6 @@
 # P1-BRAND-02 — Legacy Persona Content Review
 
-- Generated: 2026-11-23
+- Generated: 2026-11-30
 
 统计：content/posts 共 75 篇，命中 legacy persona 短语 0 篇。
 
