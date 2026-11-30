@@ -3,13 +3,13 @@
   "agent_name": "Ops Agent (部署/配置/权限)",
   "task_id": "task_2026-11-30_ops",
   "created_at": "2026-11-30T05:12:34.153649+00:00",
-  "updated_at": "2026-11-30T05:12:34.358512",
+  "updated_at": "2026-11-30T09:31:47.253914",
   "target_date": "2026-11-30",
-  "issue_count": 2,
+  "issue_count": 3,
   "severity_summary": {
     "critical": 0,
     "high": 2,
-    "medium": 0,
+    "medium": 1,
     "low": 0
   },
   "issues": [
@@ -52,6 +52,26 @@
       "assigned": true,
       "assigned_to": "ops",
       "detected_at": "2026-11-30T05:12:34.149908"
+    },
+    {
+      "id": "workflow-46391171350-unknown",
+      "type": "unknown",
+      "title": "Ops Dashboard Refresh 失败：未分类错误",
+      "description": "refresh-dashboard / Push and trigger deploy",
+      "page": "Ops Dashboard Refresh",
+      "file": "Ops Dashboard Refresh",
+      "evidence": "gh workflow run \"Post-deploy Tasks\" || echo \"Deploy trigger failed (non-fatal)\"\n##[error]Process completed with exit code 1.",
+      "recommended_action": "请查看日志详情，人工分析根因。",
+      "severity": "medium",
+      "agent": "ops",
+      "action": "manual_review",
+      "source": "workflow_failure",
+      "source_file": "",
+      "task_source": "workflow_failure",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "ops",
+      "detected_at": "2026-11-30T09:31:44.291914+00:00"
     }
   ],
   "priority_issue": {
@@ -75,13 +95,14 @@
     "detected_at": "2026-11-30T05:12:34.151531"
   },
   "expected_actions": [
-    "diagnose_and_fix"
+    "diagnose_and_fix",
+    "manual_review"
   ],
   "status": "partial",
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
     "completed_at": null,
-    "note": "resolved=0, need_manual=2, failed=0"
+    "note": "resolved=0, need_manual=3, failed=0"
   }
 }
