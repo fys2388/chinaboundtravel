@@ -182,6 +182,8 @@ Another thing to keep in mind when visiting the Chengdu Panda Base is the crowds
 
 - [Yunnan Travel Guide 2026: 7-Day Itinerary, Rice Terraces & Ancient Towns](/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/)
 
+- [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
+
 ## FAQ
 
 ### What should I know about dos and donts in china?

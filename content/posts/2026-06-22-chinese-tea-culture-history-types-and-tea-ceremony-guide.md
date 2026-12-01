@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-11-30"
+last_updated: "2026-12-01"
 
 ---
 ## How a Single Cup of Tea Changed Everything
@@ -155,3 +155,5 @@ For more China travel insights, check out our [Hangzhou West Lake Tea Culture Gu
 - [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
 
 - [Chinese Street Food: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
+
+- [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
