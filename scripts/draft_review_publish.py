@@ -28,7 +28,15 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 BLOG_ROOT = SCRIPT_DIR.parent
-DRAFTS_DIR = BLOG_ROOT / "content" / "content" / "drafts"
+# 草稿门实际扫描目录。历史 bug：原只扫 content/content/drafts（嵌套双 content 的旧目录），
+# 而 11 月新草稿落在 content/drafts + content/_draft（日报口径统计的那两个），形成盲区——
+# 低质量草稿在门扫不到的目录里堆积（2026-11-30 发现 8 篇全不合格却无人拦截）。
+# 现三处目录都扫，确保任何位置的草稿都过同一道质量闸。
+DRAFTS_DIRS = [
+    BLOG_ROOT / "content" / "content" / "drafts",  # 旧嵌套目录
+    BLOG_ROOT / "content" / "drafts",              # 日报统计目录之一
+    BLOG_ROOT / "content" / "_draft",              # 日报统计目录之二
+]
 POSTS_DIR = BLOG_ROOT / "content" / "posts"
 
 # 过时事实标记（未同步 240 的草稿）
@@ -38,6 +46,12 @@ STALE_FACT_MARKERS = (
 )
 # 质量问题标记
 QUALITY_ISSUE_MARKERS = ("{{", "TODO", "XXX", "lorem ipsum", "**Title:")
+# 未渲染图片占位符（生成器把 [Image:...] / *[Image:*]* 原样写进正文，发布即残缺）
+IMAGE_PLACEHOLDER_RE = re.compile(r"\*?\[?Image[:：]", re.IGNORECASE)
+# 未译中文片段（英文正文里混入 CJK 字符 = 翻译/生成缺陷，如 "旁边"/"杀青"/"云海"）
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+# 未填的时间占位符（如 "[current date]" 留在正文里）
+DATE_PLACEHOLDER_RE = re.compile(r"\[\s*current\s+date\s*\]", re.IGNORECASE)
 
 # 停用词（重复性关键词提取用）
 _STOPWORDS = {
@@ -105,6 +119,19 @@ def review_draft(path: Path) -> dict:
             issues.append(f"占位/异常标记:{m}")
     if re.search(r"\]\(\s*\)", body):
         issues.append("空链接")
+    # 带空格的内部 URL：生成器把 slug 拆成 "xian-terracotta - army - ..."，发布即 404
+    if re.search(r"/posts/[\w-]*\s", body):
+        issues.append("URL含空格(会404)")
+    # 未渲染图片占位符
+    if IMAGE_PLACEHOLDER_RE.search(body):
+        issues.append("图片占位符未渲染")
+    # 未译中文片段（英文正文混入 CJK）
+    if CJK_RE.search(body):
+        cjk_hits = CJK_RE.findall(body)
+        issues.append(f"未译中文片段({len(cjk_hits)}处)")
+    # 未填时间占位符
+    if DATE_PLACEHOLDER_RE.search(body):
+        issues.append("[current date]未填")
     word_count = len(re.findall(r"\w+", body))
     if word_count < 600:
         issues.append(f"字数过少({word_count})")
@@ -150,11 +177,14 @@ def main() -> int:
     ap.add_argument("--apply", action="store_true", help="发布达标草稿")
     args = ap.parse_args()
 
-    if not DRAFTS_DIR.is_dir():
-        print(f"无草稿目录: {DRAFTS_DIR}")
+    if not any(d.is_dir() for d in DRAFTS_DIRS):
+        print(f"无草稿目录: {DRAFTS_DIRS}")
         return 0
 
-    drafts = sorted(DRAFTS_DIR.glob("*.md"))
+    drafts = []
+    for d in DRAFTS_DIRS:
+        if d.is_dir():
+            drafts.extend(sorted(d.glob("*.md")))
     if not drafts:
         print("无草稿待审")
         return 0
