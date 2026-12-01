@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T00:52:45.374211+00:00",
+  "timestamp": "2026-12-01T13:07:37.318258+00:00",
   "source": "site_health_agent",
   "issues": [
     {
@@ -11,11 +11,11 @@
       "agent": "content",
       "assigned": false,
       "assigned_to": "content",
-      "assigned_at": "2026-12-01T00:52:48.307845",
+      "assigned_at": "2026-12-01T13:07:39.656257",
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: ai_forbidden_word",
-      "updated_at": "2026-12-01T00:52:49.237844"
+      "updated_at": "2026-12-01T13:07:40.029061"
     },
     {
       "type": "ai_forbidden_word",
@@ -26,11 +26,19 @@
       "agent": "content",
       "assigned": false,
       "assigned_to": "content",
-      "assigned_at": "2026-12-01T00:52:48.307849",
+      "assigned_at": "2026-12-01T13:07:39.656260",
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: cheapest",
-      "updated_at": "2026-12-01T00:52:49.238962"
+      "updated_at": "2026-12-01T13:07:40.029960"
+    },
+    {
+      "type": "meta_description_too_long",
+      "severity": "low",
+      "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+      "message": "Meta description过长(186字符)",
+      "auto_fixable": false,
+      "agent": "seo"
     },
     {
       "type": "meta_description_too_long",
@@ -45,14 +53,6 @@
       "severity": "low",
       "file": "content/posts/7-day-china-itinerary.md",
       "message": "Meta description过长(184字符)",
-      "auto_fixable": false,
-      "agent": "seo"
-    },
-    {
-      "type": "meta_description_too_long",
-      "severity": "low",
-      "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
-      "message": "Meta description过长(186字符)",
       "auto_fixable": false,
       "agent": "seo"
     }
