@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-01_content",
   "created_at": "2026-12-01T00:52:48.307447+00:00",
-  "updated_at": "2026-12-01T13:07:40.030673",
+  "updated_at": "2026-12-01T13:30:24.796651",
   "target_date": "2026-12-01",
   "issue_count": 17,
   "severity_summary": {
@@ -74,27 +74,7 @@
       "detected_at": "2026-12-01T00:52:48.370917+00:00"
     },
     {
-      "id": "site_health-36cfab1f2c0d3cf5",
-      "type": "draft_leak",
-      "title": "draft_leak",
-      "description": "draft_leak",
-      "page": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
-      "file": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
-      "evidence": "draft:true的文章可能已发布到线上",
-      "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
-      "severity": "high",
-      "agent": "content",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "content",
-      "detected_at": "2026-12-01T13:07:39.700956+00:00"
-    },
-    {
-      "id": "site_health-288ca807ff0964ab",
+      "id": "site_health-6cd6fb07ec46f443",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +91,27 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-01T13:07:39.700960+00:00"
+      "detected_at": "2026-12-01T13:30:24.247215+00:00"
+    },
+    {
+      "id": "site_health-38b0772f1f97e90e",
+      "type": "draft_leak",
+      "title": "draft_leak",
+      "description": "draft_leak",
+      "page": "content/_archived/2026-07-22-cultural-etiquette-guide.md",
+      "file": "content/_archived/2026-07-22-cultural-etiquette-guide.md",
+      "evidence": "draft:true的文章可能已发布到线上",
+      "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
+      "severity": "high",
+      "agent": "content",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-01T13:30:24.247209+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -314,7 +314,7 @@
       "detected_at": "2026-12-01T00:52:48.305881"
     },
     {
-      "id": "site_health-274ef237cd03fb6c",
+      "id": "site_health-165620562c634e58",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -331,7 +331,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-01T13:07:39.701038+00:00"
+      "detected_at": "2026-12-01T13:30:24.247291+00:00"
     },
     {
       "id": "issue_d759d95bc973",
