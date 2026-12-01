@@ -17,7 +17,7 @@
       "failed": 0,
       "manual_review": 0,
       "in_progress": 0,
-      "last_run": "2026-12-01T02:30:22.295862"
+      "last_run": "2026-12-01T03:00:21.548708"
     },
     "frontend": {
       "total": 1,
@@ -33,7 +33,7 @@
       "failed": 0,
       "manual_review": 1,
       "in_progress": 0,
-      "last_run": "2026-12-01T02:30:22.491233"
+      "last_run": "2026-12-01T03:00:21.711457"
     },
     "ops": {
       "total": 1,
@@ -108003,8 +108003,40 @@
       "failed": 0,
       "note": "resolved=0, need_manual=6, failed=0",
       "executed_at": "2026-12-01T02:30:22.491233"
+    },
+    {
+      "task_id": "task_2026-12-01_seo",
+      "status": "in_progress",
+      "resolved": 0,
+      "failed": 0,
+      "note": null,
+      "executed_at": "2026-12-01T03:00:21.465931"
+    },
+    {
+      "task_id": "task_2026-12-01_seo",
+      "status": "completed",
+      "resolved": 0,
+      "failed": 0,
+      "note": "resolved=0, need_manual=0, failed=0",
+      "executed_at": "2026-12-01T03:00:21.548708"
+    },
+    {
+      "task_id": "task_2026-12-01_content",
+      "status": "in_progress",
+      "resolved": 0,
+      "failed": 0,
+      "note": null,
+      "executed_at": "2026-12-01T03:00:21.626920"
+    },
+    {
+      "task_id": "task_2026-12-01_content",
+      "status": "partial",
+      "resolved": 0,
+      "failed": 0,
+      "note": "resolved=0, need_manual=6, failed=0",
+      "executed_at": "2026-12-01T03:00:21.711457"
     }
   ],
-  "last_run": "2026-12-01T02:30:22.491237",
-  "total_executions": 13494
+  "last_run": "2026-12-01T03:00:21.711467",
+  "total_executions": 13498
 }
