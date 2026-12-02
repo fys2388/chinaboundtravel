@@ -3,13 +3,13 @@
   "agent_name": "Ops Agent (部署/配置/权限)",
   "task_id": "task_2026-12-02_ops",
   "created_at": "2026-12-02T00:34:13.749702+00:00",
-  "updated_at": "2026-12-02T10:00:03.870181",
+  "updated_at": "2026-12-02T10:01:15.140044",
   "target_date": "2026-12-02",
-  "issue_count": 4,
+  "issue_count": 5,
   "severity_summary": {
     "critical": 0,
     "high": 2,
-    "medium": 2,
+    "medium": 3,
     "low": 0
   },
   "issues": [
@@ -74,6 +74,26 @@
       "detected_at": "2026-12-02T00:34:13.749586+00:00"
     },
     {
+      "id": "workflow-46856661596-unknown",
+      "type": "unknown",
+      "title": "Ops Dashboard Refresh 失败：未分类错误",
+      "description": "refresh-dashboard / Push and trigger deploy",
+      "page": "Ops Dashboard Refresh",
+      "file": "Ops Dashboard Refresh",
+      "evidence": "gh workflow run \"Post-deploy Tasks\" || echo \"Deploy trigger failed (non-fatal)\"\n##[error]Process completed with exit code 1.",
+      "recommended_action": "请查看日志详情，人工分析根因。",
+      "severity": "medium",
+      "agent": "ops",
+      "action": "manual_review",
+      "source": "workflow_failure",
+      "source_file": "",
+      "task_source": "workflow_failure",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "ops",
+      "detected_at": "2026-12-02T10:01:10.082802+00:00"
+    },
+    {
       "id": "workflow-46801568694-unknown",
       "type": "unknown",
       "title": "Test Regression Gate (回归闸门) 失败：未分类错误",
@@ -123,6 +143,6 @@
     "resolved_count": 0,
     "failed_count": 0,
     "completed_at": null,
-    "note": "resolved=0, need_manual=4, failed=0"
+    "note": "resolved=0, need_manual=5, failed=0"
   }
 }

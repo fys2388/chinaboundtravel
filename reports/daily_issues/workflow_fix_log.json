@@ -1070,6 +1070,13 @@
       "fixed_by": "auto_error_router:orchestrator",
       "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/128",
       "fixed_at": "2026-12-02T03:20:06.059238"
+    },
+    {
+      "workflow": "Ops Dashboard Refresh",
+      "status": "needs_manual",
+      "fixed_by": "auto_error_router:orchestrator",
+      "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/129",
+      "fixed_at": "2026-12-02T10:01:14.816644"
     }
   ]
 }
