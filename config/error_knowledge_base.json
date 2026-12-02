@@ -2848,6 +2848,17 @@
       "error_message": "##[error]Process completed with exit code 1.",
       "status": "pending",
       "attempts": 0
+    },
+    {
+      "id": "err_20261202_003413",
+      "timestamp": "2026-12-02T00:34:13.747942",
+      "workflow_name": "Monthly Ebook Guide Update",
+      "run_id": "46779886671",
+      "category": "unknown",
+      "category_name": "未知错误",
+      "error_message": "##[error]Process completed with exit code 1.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
