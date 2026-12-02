@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-12-01T16:24:45.962839",
-  "data_date": "2026-11-28",
+  "pull_time": "2026-12-02T00:38:55.127041",
+  "data_date": "2026-11-29",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 1674,
+    "impressions": 1761,
     "clicks": 1,
     "ctr": 0.06,
-    "average_position": 53.2,
+    "average_position": 52.2,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-11-01",
-      "impressions": 88,
-      "clicks": 1,
-      "ctr": 0.01,
-      "position": 26.4
-    },
     {
       "date": "2026-11-02",
       "impressions": 108,
@@ -208,15 +201,22 @@
       "clicks": 1,
       "ctr": 0.0,
       "position": 26.1
+    },
+    {
+      "date": "2026-11-29",
+      "impressions": 250,
+      "clicks": 1,
+      "ctr": 0.0,
+      "position": 28.2
     }
   ],
   "top_queries": [
     {
       "query": "chinese visa itinerary template",
-      "impressions": 18,
+      "impressions": 19,
       "clicks": 1,
-      "ctr": 0.06,
-      "position": 6.5
+      "ctr": 0.05,
+      "position": 6.4
     },
     {
       "query": "12306 china railway",
@@ -254,6 +254,13 @@
       "position": 78.7
     },
     {
+      "query": "144 visa requirements",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 91
+    },
+    {
       "query": "240-hour visa-free transit",
       "impressions": 1,
       "clicks": 0,
@@ -269,24 +276,17 @@
     },
     {
       "query": "7 day china tour",
-      "impressions": 4,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 27.5
-    },
-    {
-      "query": "7 day china tours",
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 30
-    },
-    {
-      "query": "7 day tour of china",
       "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 26
+      "position": 27
+    },
+    {
+      "query": "7 day tour of china",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 28
     },
     {
       "query": "7 days yunnan itinerary",
@@ -300,7 +300,7 @@
       "impressions": 21,
       "clicks": 0,
       "ctr": 0,
-      "position": 61.4
+      "position": 60.7
     },
     {
       "query": "accommodation conditions and price range in chengdu",
@@ -348,38 +348,38 @@
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 296,
+      "impressions": 303,
       "clicks": 8,
-      "ctr": 0.03,
-      "position": 9.2
-    },
-    {
-      "page": "https://www.chinaboundtravel.com/free-itinerary/",
-      "impressions": 116,
-      "clicks": 4,
       "ctr": 0.03,
       "position": 8.8
     },
     {
-      "page": "https://www.chinaboundtravel.com/",
-      "impressions": 22,
-      "clicks": 3,
-      "ctr": 0.14,
-      "position": 11.0
+      "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "impressions": 184,
+      "clicks": 4,
+      "ctr": 0.02,
+      "position": 9.2
     },
     {
-      "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 172,
+      "page": "https://www.chinaboundtravel.com/",
+      "impressions": 26,
       "clicks": 3,
-      "ctr": 0.02,
-      "position": 8.9
+      "ctr": 0.12,
+      "position": 12.0
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/free-itinerary/",
+      "impressions": 113,
+      "clicks": 3,
+      "ctr": 0.03,
+      "position": 8.8
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 313,
+      "impressions": 331,
       "clicks": 2,
       "ctr": 0.01,
-      "position": 19.3
+      "position": 18.9
     },
     {
       "page": "https://www.chinaboundtravel.com/ai-trip-planner/",
@@ -390,31 +390,31 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/",
-      "impressions": 95,
+      "impressions": 104,
       "clicks": 1,
       "ctr": 0.01,
-      "position": 33.9
+      "position": 36.4
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
-      "impressions": 65,
+      "impressions": 70,
       "clicks": 1,
-      "ctr": 0.02,
-      "position": 44.1
+      "ctr": 0.01,
+      "position": 42.3
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
-      "impressions": 50,
+      "impressions": 52,
       "clicks": 1,
       "ctr": 0.02,
-      "position": 11.2
+      "position": 11.1
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
-      "impressions": 60,
+      "impressions": 57,
       "clicks": 1,
       "ctr": 0.02,
-      "position": 19.9
+      "position": 20.4
     },
     {
       "page": "https://www.chinaboundtravel.com/7-day-china-itinerary/",
@@ -494,7 +494,7 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-11-28"
+    "data_date": "2026-11-29"
   },
   "prompt_noise_filtered": 1
 }

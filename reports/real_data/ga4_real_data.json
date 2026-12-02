@@ -1,32 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-11-30T17:41:23.392139",
-  "data_date": "2026-11-29",
+  "pull_time": "2026-12-02T00:38:52.731829",
+  "data_date": "2026-12-01",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 393,
-    "sessions": 410,
-    "screenPageViews": 425,
-    "engagedSessions": 103,
-    "bounceRate": 0.748780487804878,
-    "averageSessionDuration": 9.237261841463415,
-    "engagementRate": 0.25121951219512195,
-    "newUsers": 392
+    "activeUsers": 398,
+    "sessions": 413,
+    "screenPageViews": 429,
+    "engagedSessions": 94,
+    "bounceRate": 0.7723970944309927,
+    "averageSessionDuration": 8.658431079903147,
+    "engagementRate": 0.22760290556900725,
+    "newUsers": 397
   },
   "daily": [
-    {
-      "date": "2026-11-03",
-      "sessions": 12,
-      "activeUsers": 11,
-      "pageviews": 11
-    },
-    {
-      "date": "2026-11-04",
-      "sessions": 3,
-      "activeUsers": 3,
-      "pageviews": 9
-    },
     {
       "date": "2026-11-05",
       "sessions": 4,
@@ -179,23 +167,29 @@
     },
     {
       "date": "2026-11-30",
-      "sessions": 14,
-      "activeUsers": 14,
-      "pageviews": 14
+      "sessions": 17,
+      "activeUsers": 17,
+      "pageviews": 17
+    },
+    {
+      "date": "2026-12-01",
+      "sessions": 6,
+      "activeUsers": 6,
+      "pageviews": 6
+    },
+    {
+      "date": "2026-12-02",
+      "sessions": 1,
+      "activeUsers": 1,
+      "pageviews": 1
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 56,
-      "sessions": 56
-    },
-    {
-      "path": "/posts/accommodation-tips-guide/",
-      "title": "Accommodation In China: Complete 2026 Guide",
-      "pageviews": 19,
-      "sessions": 19
+      "pageviews": 59,
+      "sessions": 59
     },
     {
       "path": "/posts/food-recommendations-guide/",
@@ -204,16 +198,16 @@
       "sessions": 17
     },
     {
+      "path": "/posts/accommodation-tips-guide/",
+      "title": "Accommodation In China: Complete 2026 Guide",
+      "pageviews": 15,
+      "sessions": 15
+    },
+    {
       "path": "/pricing/",
       "title": "Choose Your China Travel Pass | ChinaBound Travel",
       "pageviews": 14,
       "sessions": 13
-    },
-    {
-      "path": "/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/",
-      "title": "404 Page not found | ChinaBound Travel",
-      "pageviews": 13,
-      "sessions": 14
     },
     {
       "path": "/posts/7-day-china-itinerary/",
@@ -234,16 +228,22 @@
       "sessions": 10
     },
     {
-      "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
-      "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
-      "pageviews": 9,
-      "sessions": 9
+      "path": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
+      "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
+      "pageviews": 10,
+      "sessions": 10
     },
     {
       "path": "/contact/",
       "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 8,
-      "sessions": 8
+      "pageviews": 9,
+      "sessions": 9
+    },
+    {
+      "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
+      "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
+      "pageviews": 9,
+      "sessions": 9
     },
     {
       "path": "/posts/alipay-for-foreigners-guide/",
@@ -252,52 +252,52 @@
       "sessions": 8
     },
     {
-      "path": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
-      "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
-      "pageviews": 8,
-      "sessions": 8
-    },
-    {
       "path": "/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/",
       "title": "Alipay vs WeChat Pay: Which Payment App | ChinaBound Travel",
-      "pageviews": 7,
-      "sessions": 6
+      "pageviews": 8,
+      "sessions": 7
     },
     {
       "path": "/posts/alipay-wechat-pay-foreigners-guide/",
       "title": "How to Use Alipay & WeChat Pay in China 2026",
-      "pageviews": 7,
-      "sessions": 7
+      "pageviews": 8,
+      "sessions": 8
     },
     {
       "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
       "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
-      "pageviews": 7,
-      "sessions": 7
+      "pageviews": 8,
+      "sessions": 8
+    },
+    {
+      "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
+      "pageviews": 8,
+      "sessions": 8
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 261,
-      "activeUsers": 259,
-      "engagementRate": 0.0153
+      "sessions": 272,
+      "activeUsers": 271,
+      "engagementRate": 0.0147
     },
     {
       "channel": "Organic Social",
-      "sessions": 104,
-      "activeUsers": 97,
-      "engagementRate": 0.8846
+      "sessions": 96,
+      "activeUsers": 89,
+      "engagementRate": 0.8646
     },
     {
       "channel": "Organic Search",
-      "sessions": 37,
-      "activeUsers": 35,
-      "engagementRate": 0.1892
+      "sessions": 38,
+      "activeUsers": 36,
+      "engagementRate": 0.1842
     },
     {
       "channel": "Unassigned",
-      "sessions": 5,
+      "sessions": 4,
       "activeUsers": 1,
       "engagementRate": 0.0
     },
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-11-29"
+    "data_date": "2026-12-01"
   }
 }
