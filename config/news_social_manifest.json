@@ -48,14 +48,6 @@
       ],
       "success": false
     },
-    "de71d167bc1c": {
-      "title": "China has revised its visa application process for Indian tr",
-      "posted_at": "2026-11-02T07:29:35.418923+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "e848ebb2cc94": {
       "title": "Mercedes readies 2030 strategy update with China at its core",
       "posted_at": "2026-12-01T17:10:07.711302+00:00",
@@ -76,14 +68,6 @@
       ],
       "success": true
     },
-    "d84e536fff57": {
-      "title": "German president explores China's cultural heritage in Anhui",
-      "posted_at": "2026-11-02T07:29:50.942994+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "18966a9cd38e": {
       "title": "US adds wrongful detention warning to China travel advisory ",
       "posted_at": "2026-11-14T07:28:25.755770+00:00",
@@ -91,46 +75,6 @@
         "x"
       ],
       "success": false
-    },
-    "ca2ef44512e6": {
-      "title": "‘Enchanting’: why foreign tourists are clamouring to visit C",
-      "posted_at": "2026-11-02T07:29:45.568293+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "917067772e44": {
-      "title": "Foreigners merge mass participation sports events with China",
-      "posted_at": "2026-11-02T07:29:41.947802+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "ff219e8f4e15": {
-      "title": "Is China’s ‘dark tourism’ turning disaster education into en",
-      "posted_at": "2026-11-02T07:29:43.621386+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "111f7f34f97b": {
-      "title": "National cultural heritage 5-year plan outlines future of Ch",
-      "posted_at": "2026-11-02T07:29:47.455000+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "cec74b7a62ad": {
-      "title": "Australia returns ancient relics to China - Asia News Networ",
-      "posted_at": "2026-11-02T07:29:49.257888+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "1f793d36a669": {
       "title": "Montenegro Now Requires Visas From Russians, Belarusians, Ch",
@@ -286,7 +230,7 @@
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
-      "posted_at": "2026-11-30T09:36:45.201489+00:00",
+      "posted_at": "2026-12-02T22:32:20.577181+00:00",
       "platforms": [
         "x"
       ],
@@ -1291,9 +1235,73 @@
         "instagram"
       ],
       "success": true
+    },
+    "1b91a3fc221c": {
+      "title": "More Nationals Eligible for Visa Exemption; Expanded Rights ",
+      "posted_at": "2026-12-02T22:32:16.855469+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "e3952d2646dd": {
+      "title": "[Policy Spotlight] China Extends Visa-Free Entry for 49 Coun",
+      "posted_at": "2026-12-02T22:32:20.005266+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "7b88f48906d0": {
+      "title": "Brazil extends visa-free travel for Chinese citizens through",
+      "posted_at": "2026-12-02T22:32:24.014658+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "555ab9017935": {
+      "title": "China extends visa-free travel for UK travellers until end o",
+      "posted_at": "2026-12-02T22:32:26.649573+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "805d7b884872": {
+      "title": "Shanghai welcomes 10 millionth inbound tourist - China Daily",
+      "posted_at": "2026-12-02T22:32:29.226274+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "a06b5251f62b": {
+      "title": "Chinese cuisine joins Unesco’s top table on intangible cultu",
+      "posted_at": "2026-12-02T22:32:31.957432+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "15af4aec81c1": {
+      "title": "Chinese food granted cultural heritage status by Unesco - Th",
+      "posted_at": "2026-12-02T22:32:34.896944+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "6a5d360a32ed": {
+      "title": "Chinese cuisine added to UNESCO's Intangible Cultural Herita",
+      "posted_at": "2026-12-02T22:32:38.410872+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-01T17:10:34.154119+00:00",
-  "total_posts": 163,
-  "total_failures": 126
+  "last_run": "2026-12-02T22:32:38.410890+00:00",
+  "total_posts": 160,
+  "total_failures": 127
 }
