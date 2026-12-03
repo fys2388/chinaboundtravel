@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-03_content",
   "created_at": "2026-12-03T01:00:22.132417+00:00",
-  "updated_at": "2026-12-03T18:00:24.954041",
+  "updated_at": "2026-12-03T22:53:30.648529",
   "target_date": "2026-12-03",
   "issue_count": 17,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-03T01:00:22.131882+00:00"
     },
     {
-      "id": "site_health-41d70384454035f9",
+      "id": "site_health-225ac9054166db7e",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T18:00:24.722282+00:00"
+      "detected_at": "2026-12-03T22:53:30.408056+00:00"
     },
     {
-      "id": "site_health-4e835a10dfc27a32",
+      "id": "site_health-6b3340a76b3717df",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T18:00:24.722287+00:00"
+      "detected_at": "2026-12-03T22:53:30.408063+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -311,10 +311,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T14:21:59.769069"
+      "detected_at": "2026-12-03T14:21:59.769078"
     },
     {
-      "id": "site_health-470ca240e7a4001f",
+      "id": "site_health-23f99c06e646ff23",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -331,7 +331,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T18:00:24.722347+00:00"
+      "detected_at": "2026-12-03T22:53:30.408124+00:00"
     },
     {
       "id": "issue_8b67934ff107",
