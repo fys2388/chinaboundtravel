@@ -22,7 +22,7 @@ weight: "1"
 cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/general/china-family-travel-tips-a-californians-guide.webp"
 categories: ["travel-tips", "visa"]
-last_updated: "2026-08-05"
+last_updated: "2026-12-03"
 
 ---
 ## China Family Travel Tips: A Californian's Guide
@@ -169,3 +169,15 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 - [Chinese Street Food: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
 
 - [China Extends 240-Hour Visa-Free Transit to 57 Countries (2026)](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
+
+- [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
+
+## FAQ
+
+### What should I know about chengdu parent-child travel foreign tourists favorite?
+
+This guide covers the essentials you need before your trip. Policies and practical details are updated for 2026, but always double-check official sources.
+
+### Is chengdu parent-child travel foreign tourists favorite safe for tourists?
+
+Yes. China is generally very safe for tourists. Exercise normal precautions and keep your belongings secure, especially in crowded areas.
