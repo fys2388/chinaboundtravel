@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-02T00:38:52.731829",
-  "data_date": "2026-12-01",
+  "pull_time": "2026-12-03T05:50:23.653990",
+  "data_date": "2026-12-02",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 398,
-    "sessions": 413,
-    "screenPageViews": 429,
-    "engagedSessions": 94,
-    "bounceRate": 0.7723970944309927,
-    "averageSessionDuration": 8.658431079903147,
-    "engagementRate": 0.22760290556900725,
-    "newUsers": 397
+    "activeUsers": 405,
+    "sessions": 420,
+    "screenPageViews": 431,
+    "engagedSessions": 95,
+    "bounceRate": 0.7738095238095238,
+    "averageSessionDuration": 8.435620833333333,
+    "engagementRate": 0.2261904761904762,
+    "newUsers": 404
   },
   "daily": [
-    {
-      "date": "2026-11-05",
-      "sessions": 4,
-      "activeUsers": 4,
-      "pageviews": 4
-    },
     {
       "date": "2026-11-06",
       "sessions": 12,
@@ -179,17 +173,23 @@
     },
     {
       "date": "2026-12-02",
-      "sessions": 1,
-      "activeUsers": 1,
-      "pageviews": 1
+      "sessions": 10,
+      "activeUsers": 10,
+      "pageviews": 11
+    },
+    {
+      "date": "2026-12-03",
+      "sessions": 4,
+      "activeUsers": 4,
+      "pageviews": 5
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 59,
-      "sessions": 59
+      "pageviews": 63,
+      "sessions": 63
     },
     {
       "path": "/posts/food-recommendations-guide/",
@@ -206,8 +206,8 @@
     {
       "path": "/pricing/",
       "title": "Choose Your China Travel Pass | ChinaBound Travel",
-      "pageviews": 14,
-      "sessions": 13
+      "pageviews": 12,
+      "sessions": 12
     },
     {
       "path": "/posts/7-day-china-itinerary/",
@@ -228,6 +228,12 @@
       "sessions": 10
     },
     {
+      "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
+      "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
+      "pageviews": 10,
+      "sessions": 10
+    },
+    {
       "path": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
       "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
       "pageviews": 10,
@@ -236,12 +242,6 @@
     {
       "path": "/contact/",
       "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 9,
-      "sessions": 9
-    },
-    {
-      "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
-      "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
       "pageviews": 9,
       "sessions": 9
     },
@@ -270,30 +270,30 @@
       "sessions": 8
     },
     {
-      "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
-      "pageviews": 8,
-      "sessions": 8
+      "path": "/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/",
+      "title": "404 Page not found | ChinaBound Travel",
+      "pageviews": 7,
+      "sessions": 7
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 272,
-      "activeUsers": 271,
-      "engagementRate": 0.0147
+      "sessions": 276,
+      "activeUsers": 275,
+      "engagementRate": 0.0109
     },
     {
       "channel": "Organic Social",
-      "sessions": 96,
-      "activeUsers": 89,
-      "engagementRate": 0.8646
+      "sessions": 97,
+      "activeUsers": 90,
+      "engagementRate": 0.866
     },
     {
       "channel": "Organic Search",
-      "sessions": 38,
-      "activeUsers": 36,
-      "engagementRate": 0.1842
+      "sessions": 40,
+      "activeUsers": 38,
+      "engagementRate": 0.2
     },
     {
       "channel": "Unassigned",
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-01"
+    "data_date": "2026-12-02"
   }
 }
