@@ -248,6 +248,62 @@ class FeishuMonthlyReporter:
             "compare_label": compare_month_start.strftime("%Y年%m月"),
         }
 
+    def _index_rate_note(self) -> str:
+        """读 gsc_index_report.json 实测索引率，双口径展示。
+
+        Agent 洞察里的"16%"引用了更早的 8/50 快照，与实测（11 索引/20 提交/50 sitemap）
+        不符。此方法读最新实测值，给出"按提交率 + 按 sitemap 全量率"双口径，避免误导。
+        文件缺失/解析失败返回"（无实测数据）"。
+        """
+        try:
+            p = REPORTS_DIR / "gsc_index_report.json"
+            if not p.exists():
+                return "（无实测索引报告）"
+            rep = json.loads(p.read_text(encoding="utf-8"))
+            indexed = int(rep.get("indexed_count", 0))
+            submitted = int(rep.get("submitted_count", 0) or 0)
+            sitemap_urls = int(rep.get("total_sitemap_urls", 0) or 0)
+            r_sub = round(indexed / submitted * 100, 0) if submitted else 0
+            r_sitem = round(indexed / sitemap_urls * 100, 0) if sitemap_urls else 0
+            return f"{int(r_sub)}%（按 {submitted} 提交）/ {int(r_sitem)}%（按 {sitemap_urls} sitemap 全量），已索引 {indexed} 页"
+        except Exception:
+            return "（索引率解析失败）"
+
+    def _fetch_prev_month_ga4(self) -> dict:
+        """补查上月整月的 GA4 真实值（仅 SNAPSHOT 口径用）。
+
+        SNAPSHOT 命中时 data 只有近 28 天窗口的 month_*，没有 prev_*，导致月报
+        "10 月"列全 0、环比失效。此方法直连 GA4 API 查 compare 范围（上月整月），
+        返回 prev_users/prev_sessions/prev_pageviews/prev_bounce + prev_month_label。
+        失败返回 {}（不阻断月报）。
+        """
+        headers = self._get_ga4_headers()
+        if not headers:
+            return {}
+        period = self._get_report_period()
+        prev_start = period["compare_start"]
+        prev_end = period["compare_end"]
+        prev_label = period["compare_label"]
+        # fetch_range 是 _fetch_monthly_ga4 内的闭包；这里独立重查上月范围
+        metrics = [{"name": m} for m in (
+            "activeUsers", "sessions", "screenPageViews",
+            "engagementRate", "averageSessionDuration", "bounceRate")]
+        payload = {"dateRanges": [{"startDate": prev_start, "endDate": prev_end}], "metrics": metrics}
+        result = self._ga4_run_report(headers, payload)
+        if not result or "rows" not in result or not result["rows"]:
+            return {}
+        row = result["rows"][0]
+        mv = row.get("metricValues", [{}])
+        def _v(i): return mv[i].get("value", "0") if i < len(mv) else "0"
+        return {
+            "prev_users": int(_v(0)),
+            "prev_sessions": int(_v(1)),
+            "prev_pageviews": int(_v(2)),
+            "prev_bounce": round(float(_v(5)) * 100, 1),
+            "prev_month_label": prev_label,
+            "prev_data_source": "GA4_API_prev_month",
+        }
+
     def _fetch_monthly_ga4(self) -> dict:
         """获取上一个完整月的GA4数据并与前月对比"""
         headers = self._get_ga4_headers()
@@ -772,6 +828,18 @@ class FeishuMonthlyReporter:
             data.update(_snap_ga4)
             _snap_gsc = reporting_snapshot_reader.snapshot_gsc()
             data["gsc_data"] = _snap_gsc if _snap_gsc is not None else self._fetch_gsc_data()
+
+            # 【环比修复】SNAPSHOT 只有近 28 天窗口，**不含上月基准**——render 端
+            # data.get("prev_users",0) 取不到 → 10 月列全 0、环比废。此处直连 GA4 API
+            # 查上月整月（fetch_range 支持任意历史范围），补 prev_* 字段，复活环比。
+            # 只对缺 prev_* 的 SNAPSHOT 口径做（直连分支 _fetch_monthly_ga4 已自带 prev）。
+            if "prev_users" not in data:
+                _prev = self._fetch_prev_month_ga4()
+                if _prev:
+                    data.update(_prev)
+                    print(f"   🔧 上月 GA4 基准已补（{data.get('prev_month_label','?')} 访客 {data.get('prev_users',0)}），环比可用")
+                else:
+                    print("   ⚠️ 上月 GA4 基准补查失败，环比仍缺上月值")
         else:
             print("1️⃣ 获取 GA4 月度数据...")
             ga4_data = self._fetch_monthly_ga4()
@@ -1005,6 +1073,9 @@ class FeishuMonthlyReporter:
 
         core_table = f"""{conclusion_text}
 
+> ⚠️ **数据口径**：{_caliber}。若为 SNAPSHOT，下方"访客数/会话数"是**近 28 天窗口**值而非整月汇总，
+> "月达标率"分母按此口径，勿当作全月 30 天值。上月（{prev_month_label}）列由 GA4 API 补查真实整月值。
+
 ## 🎯 {month_label} 核心指标看板
 
 ### 1. 流量核心指标
@@ -1020,7 +1091,7 @@ class FeishuMonthlyReporter:
 ### 2. 设备分布
 | 设备 | 用户数 | 占比 |
 | :--- | :--- | :--- |
-""" + "\n".join(device_rows) + ("\n| - | - | - |" if not device_rows else "")
+""" + "\n".join(device_rows) + ("\n（本月无设备维度数据——SNAPSHOT 28 天窗口不含 deviceCategory，需直连 GA4 API 才有）" if not device_rows else "")
 
         channel_table = f"""---
 ## 🌐 流量渠道分析
@@ -1028,18 +1099,19 @@ class FeishuMonthlyReporter:
 ### 1. 渠道质量对比
 | 流量渠道 | 访客数 | 占比 | 跳出率 | 平均停留 | 质量评级 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-""" + "\n".join(channel_rows) + ("\n| - | - | - | - | - | - |" if not channel_rows else "")
+""" + "\n".join(channel_rows) + ("\n（本月无渠道维度数据——需直连 GA4 API 才有）" if not channel_rows else "")
 
         pages_table = f"""### 2. 热门页面 Top10
 | 排名 | 页面标题 | 浏览量 | 平均停留 | 跳出率 | 异常标记 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-""" + "\n".join(page_rows) + ("\n| - | - | - | - | - | - |" if not page_rows else "")
+""" + "\n".join(page_rows) + ("\n（本月无页面维度数据——SNAPSHOT 28 天窗口不含 pagePath，需直连 GA4 API 才有）" if not page_rows else "")
 
         seo_section = f"""---
 ## 🔍 SEO 与基建
 
 - **GSC 状态**：{gsc_status}｜预估可收录 {len(list(POSTS_DIR.glob("*.md"))) if POSTS_DIR.exists() else 0} 页
 - **GSC 曝光页面**：{indexed_display} 页
+- **实测索引率**：{self._index_rate_note()}（双口径：已索引/{submitted} 提交 = 按提交、已索引/50 sitemap = 按全量；Agent 洞察里的"16%"为陈旧快照，以本行实测为准）
 - **联盟链接覆盖率**：{coverage_display} {coverage_status}
 - **人设冲突**：{posts_with_conflict} 篇 {conflict_status}
 - **结构化数据**：{schema_status}
