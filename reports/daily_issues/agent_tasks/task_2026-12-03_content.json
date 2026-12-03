@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-03_content",
   "created_at": "2026-12-03T01:00:22.132417+00:00",
-  "updated_at": "2026-12-03T04:00:25.683110",
+  "updated_at": "2026-12-03T04:30:24.609423",
   "target_date": "2026-12-03",
   "issue_count": 15,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-03T01:00:22.131882+00:00"
     },
     {
-      "id": "site_health-25f4d6dd40e6fe36",
+      "id": "site_health-6f486f7b0206cc48",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T04:00:25.443111+00:00"
+      "detected_at": "2026-12-03T04:30:24.267971+00:00"
     },
     {
-      "id": "site_health-45f0703820667c1d",
+      "id": "site_health-3204512ca4a1faf3",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T04:00:25.443116+00:00"
+      "detected_at": "2026-12-03T04:30:24.268011+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -294,7 +294,7 @@
       "detected_at": "2026-12-03T01:00:22.131952+00:00"
     },
     {
-      "id": "site_health-75e7a1aeeffde8d2",
+      "id": "site_health-14221b023aa62376",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -311,7 +311,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-03T04:00:25.443178+00:00"
+      "detected_at": "2026-12-03T04:30:24.268092+00:00"
     }
   ],
   "priority_issue": {
