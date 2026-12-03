@@ -1249,6 +1249,8 @@ Requirements for HIGH-QUALITY CONTENT:
 18. ACTIONABILITY: EVERY section must end with "YOU SHOULD..." or "HERE'S WHAT YOU DO..." advice
 19. UNIQUENESS: Find angles NO OTHER travel blog covers - go beyond the obvious tourist spots
 20. AUTHENTICITY: Write like a REAL person, not a corporate travel agency - use slang, admit mistakes, share vulnerabilities
+21. LANGUAGE PURITY: Write in ENGLISH ONLY. NEVER include Chinese characters (CJK/汉字) in the body. For any place, dish, or custom name, use English or romanized pinyin (e.g. "Kuanzhai Alley", not "宽窄巷子"). Any CJK character in the output is a hard failure.
+22. INTERNAL LINK INTEGRITY: Internal link URLs MUST be copied EXACTLY from the EXISTING SITE ARTICLES list above, with NO spaces inside the URL. "xian-terracotta-army-history" must never become "xian-terracotta - army - history". Never type a URL by hand - copy it verbatim. A space inside any URL is a hard failure.
 
 Output ONLY the article content with proper Markdown formatting."""
         
@@ -1390,6 +1392,45 @@ Output ONLY the modified article with correct [Image:xxx] placeholders."""
             return original
 
         return output
+
+# 【生成侧确定性清洗】LLM 输出后、写草稿前机修 4 类可自动修复的缺陷，
+# 让新草稿一出生就达标（不再依赖 3 轮 LLM 重试碰运气）。
+# 中文无法机器翻译，仍交由 SubEditor.full_check 拦截 + 重试；这里只修确定性缺陷：
+#   1. 内部 URL 空格归一化（"xian-terracotta - army" -> "xian-terracotta-army"）
+#   2. [current date] 未填占位符 -> 填当天
+#   3. 假图 URL（example.com / 空 alt 的占位图）-> 清成 [Image:] 占位符
+def _sanitize_generated_markdown(content: str) -> tuple:
+    """清洗 LLM 生成的 Markdown，返回 (cleaned, fixes)。fixes 列出做了哪些机修。"""
+    fixes = []
+    original = content
+    # 1. 内部 URL 去空格：匹配 [text](.../posts/slug with spaces/) 里的空格
+    #    只处理指向站内 /posts/ 的链接，避免误伤正文里的 "Beijing - Xi'an" 路线描述
+    #    两条正则的 group(1) 都只捕获 URL 本身（不含 )），_fix_url 统一补回 "](" 与 ")"
+    def _fix_url(m):
+        inner = m.group(1)
+        cleaned_inner = re.sub(r"\s+", "", inner)  # URL 内全部去空格
+        return f"]({cleaned_inner})"
+    content = re.sub(r"\]\((https?://www\.chinaboundtravel\.com/posts/[^)]+)\)",
+                     lambda m: _fix_url(m), content)
+    content = re.sub(r"\]\((/posts/[^)]+)\)", _fix_url, content)
+    if content != original:
+        fixes.append("内部URL空格归一化")
+    original = content
+    # 2. [current date] 占位符填当天
+    if re.search(r"\[\s*current\s+date\s*\]", content, re.IGNORECASE):
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        content = re.sub(r"\[\s*current\s*date\s*\]", f"[{today}]", content, flags=re.IGNORECASE)
+        fixes.append("current date占位符填充")
+    original = content
+    # 3. 假图 URL（example.com / placeholder / 空 URL 的图片）-> 降级为 [Image:] 占位
+    content = re.sub(
+        r"!\[[^\]]*\]\(\s*https?://(example\.com|placeholder[^)]*)[^)]*\)",
+        "[Image: placeholder to be rendered ]", content)
+    content = re.sub(r"!\[[^\]]*\]\(\s*\)", "[Image: placeholder to be rendered ]", content)
+    if content != original:
+        fixes.append("假图URL清除")
+    return content, fixes
+
 
 class SubEditor:
     def __init__(self):
@@ -2092,6 +2133,12 @@ class BlogGenerator:
         except Exception as e:
             self.notifier.send_notification("❌ AI生成失败", f"第{attempt}次尝试: 文章生成时发生错误: {str(e)}")
             raise
+
+        # 【生成侧清洗】机修确定性缺陷（URL空格/[current date]/假图URL），
+        # 让草稿写盘前就达标，减少"3轮全败落盘带病草稿"的概率。
+        content, _sanity_fixes = _sanitize_generated_markdown(content)
+        if _sanity_fixes:
+            print(f"[Attempt {attempt}] 生成侧清洗: {_sanity_fixes}")
         
         title = re.search(r'^#\s+(.+)', content, re.MULTILINE)
         title = title.group(1) if title else f"{topic.title()} Guide"

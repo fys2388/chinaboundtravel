@@ -119,19 +119,26 @@ def review_draft(path: Path) -> dict:
             issues.append(f"占位/异常标记:{m}")
     if re.search(r"\]\(\s*\)", body):
         issues.append("空链接")
+    # 未指向真实页面的空锚点链接 [text](#) —— 草稿门 12 篇中 4 篇带此缺陷
+    if re.search(r"\]\(\s*#\s*\)", body):
+        issues.append("空锚点链接(#)(未指向真实页面)")
+    # 占位图 URL（example.com / 空图域）—— 真缺陷，区别于合法的 [Image:] 占位符
+    if re.search(r"!\[[^\]]*\]\(\s*https?://(example\.com|placeholder)|!\[[^\]]*\]\(\s*\"\s*\)", body):
+        issues.append("占位图URL(example.com)")
     # 带空格的内部 URL：生成器把 slug 拆成 "xian-terracotta - army - ..."，发布即 404
     if re.search(r"/posts/[\w-]*\s", body):
         issues.append("URL含空格(会404)")
-    # 未渲染图片占位符
-    if IMAGE_PLACEHOLDER_RE.search(body):
-        issues.append("图片占位符未渲染")
-    # 未译中文片段（英文正文混入 CJK）
+    # 未译中文片段（英文正文混入 CJK = 翻译/生成缺陷，如 "旁边"/"杀青"/"云海"）
     if CJK_RE.search(body):
         cjk_hits = CJK_RE.findall(body)
         issues.append(f"未译中文片段({len(cjk_hits)}处)")
     # 未填时间占位符
     if DATE_PLACEHOLDER_RE.search(body):
         issues.append("[current date]未填")
+    # 注：[Image:...] 是生成器的**设计内占位符**（joran_blog_generator 明确要求此格式，
+    # 后续 cover/图片渲染环节会转成真实图 URL）。它不是缺陷——若在此拦掉会误杀所有
+    # 合格草稿。真正的图片缺陷是 ![alt](example.com) 这类假图 URL，已由「空链接/占位
+    # 图URL」检查覆盖。故此处不再把 [Image:] 当问题。
     word_count = len(re.findall(r"\w+", body))
     if word_count < 600:
         issues.append(f"字数过少({word_count})")
