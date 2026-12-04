@@ -210,6 +210,8 @@ For more China travel tips and stories, explore our other guides: [Chengdu Panda
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
+- [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

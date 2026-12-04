@@ -178,6 +178,8 @@ Finding the well-suited accommodation in China can be a challenge, but with a li
 
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
 
+- [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

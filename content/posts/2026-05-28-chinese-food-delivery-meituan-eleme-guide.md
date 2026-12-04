@@ -295,6 +295,8 @@ Set up Alipay or WeChat Pay first, get a Chinese number or eSIM, and you're read
 
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
 
+- [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

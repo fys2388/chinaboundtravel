@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 
 ---
 ## How a Single Cup of Tea Changed Everything
@@ -159,6 +159,8 @@ For more China travel insights, check out our [Hangzhou West Lake Tea Culture Gu
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 
 - [China Remote Work Guide: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
+
+- [Traveling To China For Business: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)
 
 ## FAQ
 

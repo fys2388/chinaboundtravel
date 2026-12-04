@@ -184,6 +184,8 @@ Another thing to keep in mind when visiting the Chengdu Panda Base is the crowds
 
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
 
+- [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
+
 ## FAQ
 
 ### What should I know about dos and donts in china?
