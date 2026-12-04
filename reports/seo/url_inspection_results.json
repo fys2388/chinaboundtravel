@@ -92,9 +92,6 @@
   "https://www.chinaboundtravel.com/free-itinerary/": {
     "coverage_state": "Submitted and indexed"
   },
-  "https://www.chinaboundtravel.com/guides/": {
-    "coverage_state": "Submitted and indexed"
-  },
   "https://www.chinaboundtravel.com/posts/": {
     "coverage_state": "Submitted and indexed"
   },
@@ -218,6 +215,9 @@
   "https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/": {
     "coverage_state": "Submitted and indexed"
   },
+  "https://www.chinaboundtravel.com/posts/internet-connection-china-esim-vpn-guide/": {
+    "coverage_state": "Submitted and indexed"
+  },
   "https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/": {
     "coverage_state": "Submitted and indexed"
   },
@@ -261,9 +261,6 @@
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/tags/overlandadventure/": {
-    "coverage_state": "Submitted and indexed"
-  },
-  "https://www.chinaboundtravel.com/visa/": {
     "coverage_state": "Submitted and indexed"
   }
 }
