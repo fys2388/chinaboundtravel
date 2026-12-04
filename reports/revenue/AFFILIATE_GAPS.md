@@ -1,6 +1,6 @@
 # AFFILIATE GAPS
 
-- Generated: 2026-11-26
+- Generated: 2026-12-04
 
 Detection rules:
 - A: high commercial intent + no affiliate
