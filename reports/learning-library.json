@@ -1919,6 +1919,30 @@
         "position": 55.3
       },
       "metrics_after": {}
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
+      "action": "first_paragraph_intent_flagged",
+      "date": "2026-12-04T02:36:32.362647",
+      "result": "pending",
+      "metrics_before": {
+        "impressions": 436,
+        "clicks": 0,
+        "position": 6.9
+      },
+      "metrics_after": {}
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/accommodation-tips-guide/",
+      "action": "first_paragraph_intent_flagged",
+      "date": "2026-12-04T02:36:34.496492",
+      "result": "pending",
+      "metrics_before": {
+        "impressions": 202,
+        "clicks": 0,
+        "position": 60.2
+      },
+      "metrics_after": {}
     }
   ]
 }
