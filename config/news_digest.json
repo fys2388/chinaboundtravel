@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-05T04:34:40.579530+00:00",
+  "last_updated": "2026-12-05T16:29:11.601608+00:00",
   "last_updated_date": "2026-12-05",
   "total_items": 39,
   "digest": {
@@ -14,6 +14,17 @@
         "category": "visa_policy",
         "type": "policy_page",
         "_hash": "d35a146c4b77"
+      },
+      {
+        "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com",
+        "summary": "China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYVc1RVhUU1lQWlV5cHk1c3k1dDVpWFVsalIxQnBkSXZNQkdsMFNFdm1MRHdHYzdlaHRib1QtdnlDbXBWZ0ZMWjhQcFJWTWhJT29KYVRNNlhqQ25aUmpxcG5QeXdUdHQwUHZqOTZBdUd0V3d6?oc=5",
+        "date": "2026-12-04",
+        "source": "Google News RSS",
+        "source_query": "China+visa+free+transit+240+hour",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "768492ef87fd"
       },
       {
         "title": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase",
@@ -102,17 +113,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "7fcd3edbe304"
-      },
-      {
-        "title": "China's 240-hour visa-free transit policy - English.gov.cn",
-        "summary": "China's 240-hour visa-free transit policy English.gov.cn",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
-        "date": "2026-08-21",
-        "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "007efa1b5d47"
       }
     ],
     "travel_industry": [
@@ -126,6 +126,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "edb61107476d"
+      },
+      {
+        "title": "China Hainan Rainforest Tourism - Bluefield Daily Telegraph",
+        "summary": "China Hainan Rainforest Tourism Bluefield Daily Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeUJ2MHhNNTdSeS16T3dCNVdiM0tqRkZDQ3FwNUlPbXBDaXQ1MEhMRHV5ZHctdnExUi0yaVc2MENLVjBlcTBxb09DQ2xGb1lZNGFRZncteFF5WFRwckpYaWFMa2Vic0FvazJVNEFKZXhwSDV3OGg5aVNVQ0Znd2xnLWpPbThHQ2dfVzV2VFphcVgzaFNqYnU0WkRRZmVqZ0FfOUFVLXJNUllmNHpDaTJINzJKLVNoc1NHczlfUGRHeDBsRDl2Zmc?oc=5",
+        "date": "2026-12-05",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "1161d7ca1b1e"
       },
       {
         "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
@@ -148,17 +159,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "8e5726f9f472"
-      },
-      {
-        "title": "Airlines add more flights between China and Southeast Asia in tourism push - FTN news",
-        "summary": "Airlines add more flights between China and Southeast Asia in tourism push FTN news",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOHpBU0JVRWtWX2Nwdk82MEtBV21TUkJtdDBiWmloX2ZFbW5IRVpkNGUxVWpHc3FwMzhXOGhDUjNWYWlncldYR1dXZFJ5WmZ0Q19qemthendjbXVFQTVfb0xXN0Q0eDFkekRMeTBkVWRReXhiYlBQdHNiNU5BZ1AyVnlzTXozZTRHd2d6djVLa0dCMHdHNjlOdmEyd2EtZ1dhdTFhd0d4TkFxY2hnWjRsXzY1Y2VWWEU?oc=5",
-        "date": "2026-12-03",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "e1e0a7e3b19b"
       },
       {
         "title": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize - Skift",
@@ -229,15 +229,15 @@
     ],
     "destination_news": [
       {
-        "title": "Expert on China-Italy innovation in cultural heritage conservation - CGTN",
-        "summary": "Expert on China-Italy innovation in cultural heritage conservation CGTN",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWk5cGlYYmctZUJZdWJRdUtkZHJFTVpBaDhteHBNZnlnS0Z4eGdnQm5LNm5nZE5WOXpIdHZ0SjBNcVZ3VmlJTV9Nb0d1a3V0MmxaNXdwNkprXzY4V3p6aUdCYUFIN1NkS2YwRkNZdFdSU0NqbkV5aVl2aTNtSlo3REFURG1BWTFqWElBS2hZR25vSlVvREpQREc1dWxFZmhxS0lFWkJNOXREVnVVemdsSGlmSjVPdjZCcHNFdG80U00?oc=5",
+        "title": "Italian expert on China preserving and promoting its cultural heritage - CGTN",
+        "summary": "Italian expert on China preserving and promoting its cultural heritage CGTN",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNzRDRnd0ZUR1dWZoS1ZVZ0lhMGN6b1d4ZnRVM2plaWViaU1DNDdaZ3ExLWhHY2xDSDVOak42ZW5KVWNyeExyZnRVcGw2S2w1dzNhVDNuNHk0VFN4UjdfYUc1YmtRZUQwN2pWeXJEVWpOZzFxRUU0ejNJb2NUWnBkUG5aZUpFWXZzY2lsdXdxYVZmNEozSzRNQVlLMmpGZ0VVUkRWVHZnMktQaTBFUUFHMlhrT2tzRVNwMHlMaXdzQlB4RktraVE?oc=5",
         "date": "2026-12-05",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "4ef76296ed31"
+        "_hash": "05bb73745f6b"
       },
       {
         "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
@@ -251,15 +251,15 @@
         "_hash": "215ac4bf6d29"
       },
       {
-        "title": "Chinese Cuisine Officially Granted UNESCO Cultural Heritage Status - Resonate Voices",
-        "summary": "Chinese Cuisine Officially Granted UNESCO Cultural Heritage Status Resonate Voices",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOFFUajRfUWF1WFJHM0dmM3Iwem5CcWxvMlBNaGF5QUFBV0pWbmdhU2U2OXBJTGVfRkNnTXVReWFhQldia0syMEZ0aUFueG1kMDJBUEZMM1pGLVVuZHVMdkNjaEp6bk5vSF9jNDJ4eVNib0gtVVYyUFJGNlVJZFZPOW5ESE9taWZBeDhrcU40VkFrWk1qWG4wWFpR?oc=5",
+        "title": "The official English video for Chinese cuisine's UNESCO intangible cultural heritage inscription - China Daily",
+        "summary": "The official English video for Chinese cuisine's UNESCO intangible cultural heritage inscription China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVHlQMnhTNXYwUS1jNDM3WW5ITm5PV2xxa1k4LS1XbWFQU2Q1TjZtaDN3NnpVY3ZJMUY3cDh2ZHQ1OEtTNUpkNm55Y3I1ZGFEdFNHVTVVYXJSY0JmTS1yeTdyUE1XTWVTSzVMNHo1RjYtZk0zSFV5dmVmbkFGdw?oc=5",
         "date": "2026-12-04",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "35f450b6871f"
+        "_hash": "de2abc54f20c"
       },
       {
         "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
@@ -374,17 +374,6 @@
         "_hash": "e8aa5e5c44a3"
       },
       {
-        "title": "Chinese tourists avoid Thailand amid fears of floods, kidnapping and scams - South China Morning Post",
-        "summary": "Chinese tourists avoid Thailand amid fears of floods, kidnapping and scams South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaEl3SmtfaHFNMURPVUJlczBnQVowYnRhTkRMSHRodmd2R3hSRDgyZUgwVGZSMEZtcUk4anNHOHFQYVVBVGt4OUVLRHctZ05oNVdwcTJyOVBTbmhGZTRSUUZiMDlOY2w1U3pGX3o0dUlueW9rY1E2THFZOWZMektlRzhXdXcxVHlrNlI3SktNVUxiYm4zdEhpODJvM3ZxaW53NGY3bHZLVUNFYS1SUWZpN2IydDdObHJoRGN5MnpXVTZRYTlDcW5ITzlXVTJBN2JpdC1Vb9IB1AFBVV95cUxOUWx6b2sxX0xuSXJGSVlIa1o2T2VfcE9PYktseHRISHYtQS1paE5ycjdHbTBTbTduei1pTm51UkZ5ckRXY0RBTmtOZHd4MUxXRWd6RjFMbEZEWFdMSkdPdlk4OXZzNzdNb25RNEh3eHRzMG9DckxkV3c5R2xHbW9EQm1YOWdmVTVhZTBReWdsREExdUUxV0VQSWFTb1dXQW1VdkM3TVlIYk12ZnozVTZFdDNRTTVHUG5weG1zS2FFempLQURxcTBZS1NFdHRZSC03WE5ERA?oc=5",
-        "date": "2026-11-07",
-        "source": "Google News RSS",
-        "source_query": "China+travel+safety+alert",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "7c3d42157519"
-      },
-      {
         "title": "Is it safe to go to China right now? What the U.S. State Department travel advisory warns about wrongful detentions - Clarin.com",
         "summary": "Is it safe to go to China right now? What the U.S. State Department travel advisory warns about wrongful detentions Clarin.com",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWlUyVHNPMHFWYkQxcVYxcHE3TDg2YmVCb2gybGxnaUtoVUwzVl9lUi1pUmsxVjg4YXI1QU5ndzFUR1NJZjhFZkpYMEhiZjE1bHJxdHd3SUJvaVk1OWstcHJMT3ZnZEIyRDZmUFNTVUZ2cXdFN29fSm9PbVo0Q0cyN29meVFlVDFvczZpUzJsNVlmTzJQN0VleG5yUDYtQk1NY0k4OEtYVjJteFMtSmV1RVUtVzdWUzRneUJwZDZEOEV1Q3IzWUhLbkd5eUhnUFN6SjNrdFczTkRHU3E3Qlg4SEphN0xBYlZWSWM4bzRuTGxnUmfSAfgBQVVfeXFMTUlYQ1V1QW9SSEg5LVdiWExkTmcxZW1EazYzZlBHbEc4U2o2UUEtZ2pid2o4NF9pMDJFdnJYaF8yOUZVWVZFZGIyNmFna1c1cGdWS21kcEtwT3hLT2o3c3FLY3d6X2ZudC1fOVd5Qm4wbHdGQXVDakFDVjZWanBXWDFWNG9EWnlxUEdmeTRsbFR5YlJiU3JvSDJrUjdqRzhtUDVZQWVRYmswbVRkam9uajE2Q2R4Y2t1Wmt3TUxvcWVRcXV1cjRGRmpFVjRuVTltUXNtekxsMEh1bkNNWFA1VUhuNm1wRkxZZzFZZHROQ2RrTEh5SXlPb3o?oc=5",
@@ -396,15 +385,15 @@
         "_hash": "ee35e9a70e9e"
       },
       {
-        "title": "U.S. Issues New Travel Warnings for Multiple Countries - Fodors Travel Guide",
-        "summary": "U.S. Issues New Travel Warnings for Multiple Countries Fodors Travel Guide",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczZ5UnlzYzBsYnFXT2dfUDk1VWJINWlsNDh2bUZNOVV0ckpBeTNDZm1GRkZjVWx3NmtsRXdEWS1ZMUdHT01MZmd1X2NyRVRLako4TjR6anNrTWdVLUR3QWhaN1JJMXM2VVM5ZGJFQzRLdnFUWXYxeFFESXVzUWoyTjlZUkFaYmNLNWEteUNFWWpmZw?oc=5",
+        "title": "US adds ‘wrongful detention’ warning for Americans travelling to China - South China Morning Post",
+        "summary": "US adds ‘wrongful detention’ warning for Americans travelling to China South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVETjJPRS1DMEZHUmNsRU5uRFN3TlRnaFdNczR4S1NPejVscWFqQ1lHNzJwQzhLRWtqQ3Z2cEhENDk0MTBIaVdUTTBxWjRGakxCTnBmU1JWNG83M2dFQjFEYXVMRnZidWx6azZGYy0zSldLcDNkSE5TNnpuQmZjMGUwY1NWdWJGdC12aGotR1cwYXRjYzdoQ0NjN2g1YVhEd3FWNFNaQmRDb1d1Qjh5NGRVR0JMeEVXdVdN0gG7AUFVX3lxTE4zaEFHU19wX0VlWWdTZDNOekZXSmJIVjdnVWo5aUxuZ0VGZU9KMXpSVEtCLU5ra2RjeGNPbmxra0tESml6TDllUmVjYTZxSlBaSlhPNlQ2aGxUSTJUUXFUMlZuRU51WkNOX3N6blBNVnhxaU00WmZyVE1ZMHk5TFM4MVNkTXFJV2JNSjlXYUpyNUh6QzhDY3VTTW1qVGlXR3Faa1VKNnpKVElqRVB6OTM0QU1TOC1FanFpWTg?oc=5",
         "date": "2026-10-20",
         "source": "Google News RSS",
         "source_query": "China+travel+safety+alert",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "b81f67611792"
+        "_hash": "38c86176c05c"
       },
       {
         "title": "Storm weakens, but disrupts travel in China - Taipei Times",
@@ -438,13 +427,24 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "dc0c52f4626a"
+      },
+      {
+        "title": "China issues U.S. safety alert for citizens, citing 'malicious questioning' by border officers - NBC News",
+        "summary": "China issues U.S. safety alert for citizens, citing 'malicious questioning' by border officers NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1lZSF9SbGJoUzVFUl82ZDBaUjFYaUhTRmE2bjFyN09JRkRJY3FYNXJnRDNST2ZsYmt5anc0blFKaURUMkRlYWlsb3JSVHJUck5kbEdjUVBKQ0JKc21XZzZJRWZfaWZKVnhhaW9weWRjdGRWYmFuU1VaeXFoaDNWeGNncV91N3RGT2IzZ3lVYW5vZmo3VEotX1ZIMDdkbjRhLWdkQUNYX0xkQ0wtb3ktS1haM2UzcUpY?oc=5",
+        "date": "2026-04-16",
+        "source": "Google News RSS",
+        "source_query": "China+travel+safety+alert",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "8e8733f3f074"
       }
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-05] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-03] China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase\n  China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase\n- [2026-12-02] China extends 30-day visa-free entry for 49 countries through 2028 - Yahoo Finance\n  China extends 30-day visa-free entry for 49 countries through 2028 Yahoo Finance",
-    "travel_industry": "- [2026-12-05] Chinese cuisine-themed tourism promotion event held in U.S. - People's Daily Online\n  Chinese cuisine-themed tourism promotion event held in U.S. People's Daily Online\n- [2026-12-04] EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters\n  EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say Reuters\n- [2026-12-04] Sustained \"China Travel\" fever lifts Shanghai past 10 million annual inbound arrivals - Macau Business\n  Sustained \"China Travel\" fever lifts Shanghai past 10 million annual inbound arrivals Macau Business",
-    "destination_news": "- [2026-12-05] Expert on China-Italy innovation in cultural heritage conservation - CGTN\n  Expert on China-Italy innovation in cultural heritage conservation CGTN\n- [2026-12-04] Unlock an Unexpected Upgrade lauches in China - Hospitality Net\n  Unlock an Unexpected Upgrade lauches in China Hospitality Net\n- [2026-12-04] Chinese Cuisine Officially Granted UNESCO Cultural Heritage Status - Resonate Voices\n  Chinese Cuisine Officially Granted UNESCO Cultural Heritage Status Resonate Voices",
+    "visa_policy": "- [2026-12-05] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-04] China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com\n  China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com\n- [2026-12-03] China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase\n  China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase",
+    "travel_industry": "- [2026-12-05] Chinese cuisine-themed tourism promotion event held in U.S. - People's Daily Online\n  Chinese cuisine-themed tourism promotion event held in U.S. People's Daily Online\n- [2026-12-05] China Hainan Rainforest Tourism - Bluefield Daily Telegraph\n  China Hainan Rainforest Tourism Bluefield Daily Telegraph\n- [2026-12-04] EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters\n  EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say Reuters",
+    "destination_news": "- [2026-12-05] Italian expert on China preserving and promoting its cultural heritage - CGTN\n  Italian expert on China preserving and promoting its cultural heritage CGTN\n- [2026-12-04] Unlock an Unexpected Upgrade lauches in China - Hospitality Net\n  Unlock an Unexpected Upgrade lauches in China Hospitality Net\n- [2026-12-04] The official English video for Chinese cuisine's UNESCO intangible cultural heritage inscription - China Daily\n  The official English video for Chinese cuisine's UNESCO intangible cultural heritage inscription China Daily",
     "safety_alerts": "- [2026-12-01] China Resources & Transportation Updates Debt Restructuring and Financing Discussions - The Globe and Mail\n  China Resources & Transportation Updates Debt Restructuring and Financing Discussions The Globe and Mail\n- [2026-12-01] China Visa-Free Travel - A Complete Guide - China Briefing\n  China Visa-Free Travel - A Complete Guide China Briefing\n- [2026-12-01] Shipping from China to Australia [Updated December 2026 ] - Freightos\n  Shipping from China to Australia [Updated December 2026 ] Freightos"
   },
   "sources": {
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-05T04:34:40.579716+00:00"
+  "official_state_checked_at": "2026-12-05T16:29:11.601784+00:00"
 }
