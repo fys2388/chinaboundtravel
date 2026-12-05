@@ -2,48 +2,6 @@
   "version": 1,
   "snapshots": [
     {
-      "timestamp": "2026-11-26T13:31:44.268261+00:00",
-      "summary": {
-        "total": 19,
-        "P0": 2,
-        "P1": 6,
-        "P2": 11,
-        "by_source": {
-          "content": 13,
-          "site_health": 5,
-          "visual": 1
-        },
-        "by_owner": {
-          "content": 16,
-          "engineering": 1,
-          "seo": 2
-        }
-      },
-      "issue_ids": [
-        "content-check-quality_validator-failed",
-        "content-frontmatter-2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-        "content-media-2026-10-19-best-china-itineraries-for-10-days-three-routes-compared-au.md",
-        "content-media-2026-10-26-how-to-choose-your-first-city-in-china-a-decision-guide.md",
-        "content-media-2026-10-31-china-winter-travel-guide-where-to-go-and-how-to-pack.md",
-        "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
-        "content-seo-2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md",
-        "content-seo-2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md",
-        "content-seo-2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-        "content-seo-2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
-        "content-seo-7-day-china-itinerary.md",
-        "content-seo-apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
-        "content-seo-china-extends-144-hour-visa-free-transit-policy-to-more-countries.md",
-        "eda93581fbec80e3",
-        "site_health-17a86a0f9ba425e9",
-        "site_health-1bb5ffd3f0b7ac0b",
-        "site_health-2c1561a80cd448d",
-        "site_health-4fbb861edebac896",
-        "site_health-7bf0a97726235b27"
-      ],
-      "opened": 5,
-      "resolved": 5
-    },
-    {
       "timestamp": "2026-11-26T14:01:41.206264+00:00",
       "summary": {
         "total": 19,
@@ -14865,7 +14823,47 @@
       ],
       "opened": 4,
       "resolved": 4
+    },
+    {
+      "timestamp": "2026-12-05T19:47:52.537695+00:00",
+      "summary": {
+        "total": 17,
+        "P0": 0,
+        "P1": 6,
+        "P2": 11,
+        "by_source": {
+          "content": 12,
+          "site_health": 4,
+          "visual": 1
+        },
+        "by_owner": {
+          "content": 15,
+          "engineering": 1,
+          "seo": 1
+        }
+      },
+      "issue_ids": [
+        "content-media-2026-10-19-best-china-itineraries-for-10-days-three-routes-compared-au.md",
+        "content-media-2026-10-26-how-to-choose-your-first-city-in-china-a-decision-guide.md",
+        "content-media-2026-10-31-china-winter-travel-guide-where-to-go-and-how-to-pack.md",
+        "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
+        "content-seo-2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md",
+        "content-seo-2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md",
+        "content-seo-2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
+        "content-seo-2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+        "content-seo-2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
+        "content-seo-7-day-china-itinerary.md",
+        "content-seo-apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+        "content-seo-china-extends-144-hour-visa-free-transit-policy-to-more-countries.md",
+        "eda93581fbec80e3",
+        "site_health-2fd3b1c6fac17cda",
+        "site_health-482fe68e0d607db8",
+        "site_health-4c0f6142f01a46bd",
+        "site_health-7e7860d74b1d2a82"
+      ],
+      "opened": 4,
+      "resolved": 4
     }
   ],
-  "updated_at": "2026-12-05T18:40:08.104481+00:00"
+  "updated_at": "2026-12-05T19:47:52.537695+00:00"
 }

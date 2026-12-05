@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-05_content",
   "created_at": "2026-12-05T01:00:19.983573+00:00",
-  "updated_at": "2026-12-05T18:39:24.301408",
+  "updated_at": "2026-12-05T19:47:55.130106",
   "target_date": "2026-12-05",
   "issue_count": 17,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-05T01:00:19.982886+00:00"
     },
     {
-      "id": "site_health-a1bfb54086dc931",
+      "id": "site_health-7e7860d74b1d2a82",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-05T18:39:23.746357+00:00"
+      "detected_at": "2026-12-05T19:47:54.834636+00:00"
     },
     {
-      "id": "site_health-3946a89d26268587",
+      "id": "site_health-2fd3b1c6fac17cda",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-05T18:39:23.746351+00:00"
+      "detected_at": "2026-12-05T19:47:54.834630+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -311,10 +311,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-05T05:17:05.063038"
+      "detected_at": "2026-12-05T05:17:05.063042"
     },
     {
-      "id": "site_health-5a012324152e40ff",
+      "id": "site_health-482fe68e0d607db8",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -331,7 +331,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-05T18:39:23.746436+00:00"
+      "detected_at": "2026-12-05T19:47:54.834708+00:00"
     },
     {
       "id": "issue_7c2e9c031089",
