@@ -3,13 +3,13 @@
   "agent_name": "Ops Agent (部署/配置/权限)",
   "task_id": "task_2026-12-05_ops",
   "created_at": "2026-12-05T05:17:05.064088+00:00",
-  "updated_at": "2026-12-05T05:17:05.718988",
+  "updated_at": "2026-12-05T08:55:38.077513",
   "target_date": "2026-12-05",
-  "issue_count": 2,
+  "issue_count": 3,
   "severity_summary": {
     "critical": 0,
     "high": 2,
-    "medium": 0,
+    "medium": 1,
     "low": 0
   },
   "issues": [
@@ -52,6 +52,26 @@
       "assigned": true,
       "assigned_to": "ops",
       "detected_at": "2026-12-05T05:17:05.059740"
+    },
+    {
+      "id": "workflow-47501465550-unknown",
+      "type": "unknown",
+      "title": "Social Engine Daily (闭环) 失败：未分类错误",
+      "description": "run / Fail if publish had failures",
+      "page": "Social Engine Daily (闭环)",
+      "file": "Social Engine Daily (闭环)",
+      "evidence": "##[group]Run echo \"::error::社媒发布存在失败项（退出码 1），详见上方发布日志\"\n##[error]Process completed with exit code 1.",
+      "recommended_action": "请查看日志详情，人工分析根因。",
+      "severity": "medium",
+      "agent": "ops",
+      "action": "manual_review",
+      "source": "workflow_failure",
+      "source_file": "",
+      "task_source": "workflow_failure",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "ops",
+      "detected_at": "2026-12-05T08:55:35.797940+00:00"
     }
   ],
   "priority_issue": {
@@ -75,13 +95,14 @@
     "detected_at": "2026-12-05T05:17:05.061581"
   },
   "expected_actions": [
-    "diagnose_and_fix"
+    "diagnose_and_fix",
+    "manual_review"
   ],
   "status": "partial",
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
     "completed_at": null,
-    "note": "resolved=0, need_manual=2, failed=0"
+    "note": "resolved=0, need_manual=3, failed=0"
   }
 }

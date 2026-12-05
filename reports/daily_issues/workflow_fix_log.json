@@ -1091,6 +1091,13 @@
       "fixed_by": "auto_error_router:orchestrator",
       "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/128",
       "fixed_at": "2026-12-04T15:14:11.228113"
+    },
+    {
+      "workflow": "Social Engine Daily (闭环)",
+      "status": "needs_manual",
+      "fixed_by": "auto_error_router:orchestrator",
+      "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/110",
+      "fixed_at": "2026-12-05T08:55:37.771647"
     }
   ]
 }
