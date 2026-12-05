@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-12-04"
+last_updated: "2026-12-05"
 
 ---
 ## How a Single Cup of Tea Changed Everything
@@ -161,6 +161,8 @@ For more China travel insights, check out our [Hangzhou West Lake Tea Culture Gu
 - [China Remote Work Guide: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
 - [Traveling To China For Business: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)
+
+- [China Extends 240-Hour Visa-Free Transit to 57 Countries (2026)](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
 ## FAQ
 
