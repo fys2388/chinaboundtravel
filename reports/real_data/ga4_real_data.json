@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-05T14:51:44.260354",
-  "data_date": "2026-12-04",
+  "pull_time": "2026-12-06T14:50:00.604966",
+  "data_date": "2026-12-05",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 441,
-    "sessions": 459,
-    "screenPageViews": 471,
-    "engagedSessions": 97,
-    "bounceRate": 0.7886710239651417,
-    "averageSessionDuration": 7.723426002178649,
-    "engagementRate": 0.2113289760348584,
-    "newUsers": 440
+    "activeUsers": 476,
+    "sessions": 494,
+    "screenPageViews": 506,
+    "engagedSessions": 95,
+    "bounceRate": 0.8076923076923077,
+    "averageSessionDuration": 7.043953311740891,
+    "engagementRate": 0.19230769230769232,
+    "newUsers": 474
   },
   "daily": [
-    {
-      "date": "2026-11-08",
-      "sessions": 11,
-      "activeUsers": 10,
-      "pageviews": 10
-    },
     {
       "date": "2026-11-09",
       "sessions": 7,
@@ -179,17 +173,23 @@
     },
     {
       "date": "2026-12-05",
-      "sessions": 35,
-      "activeUsers": 35,
-      "pageviews": 35
+      "sessions": 41,
+      "activeUsers": 41,
+      "pageviews": 41
+    },
+    {
+      "date": "2026-12-06",
+      "sessions": 36,
+      "activeUsers": 36,
+      "pageviews": 36
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 63,
-      "sessions": 63
+      "pageviews": 67,
+      "sessions": 67
     },
     {
       "path": "/posts/food-recommendations-guide/",
@@ -200,8 +200,8 @@
     {
       "path": "/posts/accommodation-tips-guide/",
       "title": "Accommodation In China: Complete 2026 Guide",
-      "pageviews": 15,
-      "sessions": 15
+      "pageviews": 14,
+      "sessions": 14
     },
     {
       "path": "/contact/",
@@ -234,14 +234,14 @@
       "sessions": 9
     },
     {
-      "path": "/best-china-itineraries-for-10-days-three-routes-compared/",
-      "title": "404 Page not found | ChinaBound Travel",
-      "pageviews": 10,
+      "path": "/posts/7-day-china-itinerary/",
+      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
+      "pageviews": 11,
       "sessions": 10
     },
     {
-      "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
-      "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
+      "path": "/best-china-itineraries-for-10-days-three-routes-compared/",
+      "title": "404 Page not found | ChinaBound Travel",
       "pageviews": 10,
       "sessions": 10
     },
@@ -250,12 +250,6 @@
       "title": "How to Order Food Delivery in China: Meituan & Ele.me",
       "pageviews": 10,
       "sessions": 10
-    },
-    {
-      "path": "/posts/7-day-china-itinerary/",
-      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
-      "pageviews": 9,
-      "sessions": 8
     },
     {
       "path": "/posts/alipay-wechat-pay-foreigners-guide/",
@@ -270,35 +264,41 @@
       "sessions": 7
     },
     {
-      "path": "/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/",
-      "title": "404 Page not found | ChinaBound Travel",
-      "pageviews": 7,
-      "sessions": 7
+      "path": "/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers/",
+      "title": "APEC 2026 in Shenzhen: What the Summit's Outcomes Mean for T",
+      "pageviews": 8,
+      "sessions": 8
+    },
+    {
+      "path": "/posts/paypal-alipay-wechat-pay-qr-code-support/",
+      "title": "PayPal Supports Alipay & WeChat Pay QR | ChinaBound Travel",
+      "pageviews": 8,
+      "sessions": 8
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 311,
-      "activeUsers": 307,
-      "engagementRate": 0.0032
+      "sessions": 346,
+      "activeUsers": 342,
+      "engagementRate": 0.0029
     },
     {
       "channel": "Organic Social",
-      "sessions": 99,
-      "activeUsers": 92,
-      "engagementRate": 0.8788
+      "sessions": 96,
+      "activeUsers": 89,
+      "engagementRate": 0.875
     },
     {
       "channel": "Organic Search",
-      "sessions": 42,
-      "activeUsers": 40,
-      "engagementRate": 0.2143
+      "sessions": 44,
+      "activeUsers": 42,
+      "engagementRate": 0.2273
     },
     {
       "channel": "Unassigned",
-      "sessions": 4,
-      "activeUsers": 1,
+      "sessions": 5,
+      "activeUsers": 2,
       "engagementRate": 0.0
     },
     {
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-04"
+    "data_date": "2026-12-05"
   }
 }
