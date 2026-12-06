@@ -181,6 +181,8 @@ So what are you waiting for? Start planning your China remote work adventure tod
 
 - [China Extends 240-Hour Visa-Free Transit to 57 Countries (2026)](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
+- [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
+
 ## FAQ
 
 ### What should I know about remote consultation before a chengdu visit?

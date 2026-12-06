@@ -82,6 +82,8 @@ If you're combining Shenzhen with Hong Kong or a wider Guangdong loop, start wit
 
 - [China Extends 240-Hour Visa-Free Transit to 57 Countries (2026)](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
+- [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
+
 ## Related Reading
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)

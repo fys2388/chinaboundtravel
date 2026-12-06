@@ -1,6 +1,6 @@
 ---
 content_id: "cbt-c59607760fee"
-title: "Chinese Street Food: Night Markets Guide"
+title: "Chinese Street Market: Night Markets Guide"
 date: "2026-07-01T10:00:00+08:00"
 lastmod: "2026-07-01T10:00:00+08:00"
 author: "Joran"
@@ -18,7 +18,7 @@ cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-07-01-chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls.webp"
 categories: ["food"]
 tags: ["ChinaTravel", "TravelGuide", "China", "EuropeToChina", "Chengdu"]
-last_updated: "2026-07-01"
+last_updated: "2026-12-06"
 
 ---
 ## Your First Night at a Chinese Night Market
@@ -173,3 +173,5 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 - [China Extends 240-Hour Visa-Free Transit to 57 Countries (2026)](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
+
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
