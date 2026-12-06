@@ -1,6 +1,6 @@
 ---
 content_id: "cbt-92448be1e0ca"
-title: "China Remote Work Guide: Digital Nomad Tips"
+title: "China Remote Work Guide 2026: Digital Nomad Tips"
 date: "2026-07-31T10:00:00+08:00"
 lastmod: "2026-07-31T10:00:00+08:00"
 author: "Joran"
@@ -21,7 +21,7 @@ weight: "1"
 cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/chengdu/china-remote-work-guide-a-californians-5-year-chengdu-experience.jpg"
 categories: ["visa", "transport"]
-last_updated: "2026-11-21"
+last_updated: "2026-12-06"
 
 ---
 # China Remote Work Guide: Digital Nomad Essentials
