@@ -2947,6 +2947,17 @@
       "error_message": "Traceback (most recent call last):\nKeyError: 'maturity'\n##[error]Process completed with exit code 1.",
       "status": "pending",
       "attempts": 0
+    },
+    {
+      "id": "err_20261207_070244",
+      "timestamp": "2026-12-07T07:02:44.378410",
+      "workflow_name": "Weekly Feishu Report",
+      "run_id": "47767819481",
+      "category": "git_push_failed",
+      "category_name": "Git推送失败",
+      "error_message": "error: failed to push some refs to 'https://github.com/fys2388/chinaboundtravel'\n##[error]Process completed with exit code 1.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
