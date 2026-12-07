@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-07T04:23:42.687166+00:00",
+  "last_updated": "2026-12-07T20:55:39.275158+00:00",
   "last_updated_date": "2026-12-07",
-  "total_items": 38,
+  "total_items": 39,
   "digest": {
     "visa_policy": [
       {
@@ -36,6 +36,17 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "b3c42ebf72b8"
+      },
+      {
+        "title": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize - Skift",
+        "summary": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize Skift",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGNjdXdOZ3NIWEFwNVVzMU1mNmtwSTVmTURxLUFDVlZoazJwRXBJTE9GbXhpZTZKZ1RjNjhvRlpINTRBS1VDM2Zic05qVkY5RlpnTF9Nc0RvS1VQRFNzVXJua0pFaV80YUY5ZExndGZ6VlZiUTBReFg1dDl0ajRUUUJJN1NfMkp6N1RQcmhJdTFDRnd0M1VfeHV5YkRKUklaazllQ05YZVprQQ?oc=5",
+        "date": "2026-12-03",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "d1ddae698d33"
       },
       {
         "title": "China extends 30-day visa-free entry for 49 countries through 2028 - Yahoo Finance",
@@ -82,17 +93,6 @@
         "_hash": "98bb2ff433bf"
       },
       {
-        "title": "Could China extend its 30-day visa-free policy through 2027? - VisasNews",
-        "summary": "Could China extend its 30-day visa-free policy through 2027? VisasNews",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0Yyc01BRmh3Y3FWVG82NHIyRUh5X2VGb3hkM2RzRk5zVktWUkdXTmlLS1pLZTlmOHZuaDhRM2ZOMm1Ld1hpd0VJSzVpUk5GbklFN2pYSV9TdV96ay1KQXd6M3lkeFJTXzZlU1kwcWc5MWlWZ3A1aUc3MzNBMW90eU90RmJ5QzRhRkxCQnhR?oc=5",
-        "date": "2026-11-12",
-        "source": "Google News RSS",
-        "source_query": "China+passport+policy+update",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "965c1cefd5f0"
-      },
-      {
         "title": "China's 240-hour visa-free transit policy - English.gov.cn",
         "summary": "China's 240-hour visa-free transit policy English.gov.cn",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
@@ -102,30 +102,63 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "007efa1b5d47"
+      },
+      {
+        "title": "China Tightens Entry And Exit Rules From Sept 15 - Migrant Times",
+        "summary": "China Tightens Entry And Exit Rules From Sept 15 Migrant Times",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObS1uWjBXeVJwRzV5Ui13N3BLbHhQM202X2lWRS00blc3b24zQk9NVVRmMXBFaFVPU2pBY3NVUlRibUQ4RFhIR3ZoNzNYX3dKVHhENmJ2UENxdl9wWkRIaWM4bmhVWHhyN09lSExTT21MdkdjeWpQZXQ3bFNZYm1WWXJKc2hXMkJoc0o1bGNnQ244Y092WlBJR2RBX1QxcFY1a2c?oc=5",
+        "date": "2026-08-15",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "47da71bd3f02"
       }
     ],
     "travel_industry": [
       {
-        "title": "Xinhua Silk Road: Cultural tourism gains momentum in seaside district in Fuzhou, SE China - PR Newswire",
-        "summary": "Xinhua Silk Road: Cultural tourism gains momentum in seaside district in Fuzhou, SE China PR Newswire",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYWhtRU1DV0JDTDNsTEhMT29XdENhMHlObjdQMWlEM25IY1VxeXdKb0EwbjNDVHVEc1RCSmRGUmhEWWI3MUNVYXhJMmJtaEw0VGZuTnVWWDZERFFzNHMzZjFQTGt0S2RYbmFNLURCY1hETXNQLXZZYTNLV2pubjRwM0EtT3ZTRTBFWXM0bW80dkFFTFlGXzVPTzZKWW1PQWNqUEIza1FmSWwwMFdaTnFIN0p4MC1jQ1QxdzVHTGhONnRSMFZmZlMwWTB5eE82NGp6cVlyYW1yRUcwdkk?oc=5",
+        "title": "European Travel Commission pitches responsible travel choices to Chinese market - Travel Tomorrow",
+        "summary": "European Travel Commission pitches responsible travel choices to Chinese market Travel Tomorrow",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLUNaVER0TWRFbmlRbjJIN2Ntd3hfV1lLX1lDOEdqcS1XNm91QktweXdkQWJDNnoyXy05YWpUbTh0RDFoSXhsZ280VnIwTENBREwzZnNhOHl2SHpydXhyZHBYV0xzX0NRcHdfUlhvdU1ERGZ2bEJGQ2xfbEwzUkdNZ3F4WnI0VmZoV1V4TWxhOGI5b1lvQW11QUJxa3c4U1JtNktZZ3ZUX0lISU0?oc=5",
+        "date": "2026-12-07",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "aa6e90d8d9a8"
+      },
+      {
+        "title": "Daegu courts Chinese tourists with K-drama locations, photo spots - The Korea Times",
+        "summary": "Daegu courts Chinese tourists with K-drama locations, photo spots The Korea Times",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQTIxMkh1UVNjNU05TndzVzZSM09YM0N0V3NwblRVaGZCZ09UZV9LQUdFekNfNlFJcE03WmFmaHJ6ZDZtRGxKUENURDZIUUN2SXdUbGNTbGZHMmk2YU9lOVRBb3JNbFVFNV93VzdIY2RiX2ExbHZxQmNrVlhiX1VqMnQxYjB4dXZObHhVZ1EyR2tqbDVSaWVvajhFMW1BRWhYXzBGZGhYN3VveXBiM3BIaVloX1A2RVpOa1BNTUw5bjFwWjcyS2hJ0gHHAUFVX3lxTE1BMjEySHVRU2M1TTlOd3NXNlIzT1gzQ3RXc3BuVFVoZkJnT1RlX0tBR0V6Q182UUlwTTdaYWZocnpkNm1EbEpQQ1RENkhRQ3ZJd1RsY1NsZkcyaTZhT2U5VEFvck1sVUU1X3dXN0hjZGJfYTFsdnFCY2tWWGJfVWoydDFiMHh1dk5seFVnUTJHa2psNVJpZW9qOEUxbUFFaFhfMEZkaFg3dW95cGIzcEhpWWhfUDZFWk5rUE1NTDluMXBaNzJLaEk?oc=5",
+        "date": "2026-12-07",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "13dfcadbd386"
+      },
+      {
+        "title": "BEYOND SIGHTSEEING: A NEW ERA OF INBOUND TOURISM IN CHINA - Tourism Review Media",
+        "summary": "BEYOND SIGHTSEEING: A NEW ERA OF INBOUND TOURISM IN CHINA Tourism Review Media",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWldXVV9SSjZ3cUVqWWZROWNGd3AzOG5ZTE5fakdzOWxkWEp0Q2RRSE00YUd2M0NfaTh3MzZRLU9sWjV6bnhIRWt6ZzZIY2ZGMW1ESExTeHJwZ1d4N3kwcG1VeEtzaDdCNXNGc050Q2VlcDExN0FMdXhTVDdGSVJsWlpLQzZKTjFpTDZCREhpTnowVmVqdXfSAZYBQVVfeXFMT1pXV1VfUko2d3FFallmUTljRndwMzhuWUxOX2pHczlsZFhKdENkUUhNNGFHdjNDX2k4dzM2US1PbFo1em54SEVremc2SGNmRjFtREhMU3hycGdXeDd5MHBtVXhLc2g3QjVzRnNOdENlZXAxMTdBTHV4U1Q3RklSbFpaS0M2Sk4xaUw2QkRIaU56MFZlanV3?oc=5",
         "date": "2026-12-07",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "040676e71e2a"
+        "_hash": "6622676c0cb2"
       },
       {
-        "title": "China extends visa-free travel for UK travellers until end of 2028 - The Independent",
-        "summary": "China extends visa-free travel for UK travellers until end of 2028 The Independent",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWU40bmQ2eU44MGU1eldONDZjaXhzWGUtNnQ0NFhfSGkxTlJtbWgyTG93QnlpWlVDS1ZQaDRlQTk1X01zWFJuUjF5N2xYLXNxWGZERXh2RlgxNW5NaGhqQWI3XzZFQ3U1MkU2Y29ydEV3YXBPYVhuaDk4NlBKVmxXUkZoTUlJS1drQkZXUWgyZzBFOGVkT3M4ck9xbTN2aHczb0pidWdxVTB6WlIx?oc=5",
-        "date": "2026-12-06",
+        "title": "Iceland Visitor Numbers Dip as Canada and China Grow - Iceland Review",
+        "summary": "Iceland Visitor Numbers Dip as Canada and China Grow Iceland Review",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdFlXcG5YYmZaYXlkR3MwTDZkT3k4NlFjQ3pxUU9KdXFqWWpqUXllczI5LUFldXY3UGlQOXB5a01mcXJPbFpKWUlTT2FJZW1vS0dZZThYT2Y2d3VmNUYyNDVVdkhXdEx0T1VvVkpfdWpDQVMxcmdCNHdnMTJQc3JtZ293?oc=5",
+        "date": "2026-12-07",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "555ab9017935"
+        "_hash": "94d4e6b94d7a"
       },
       {
         "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
@@ -139,17 +172,6 @@
         "_hash": "7a616f3a65c3"
       },
       {
-        "title": "Sustained \"China Travel\" fever lifts Shanghai past 10 million annual inbound arrivals - Macau Business",
-        "summary": "Sustained \"China Travel\" fever lifts Shanghai past 10 million annual inbound arrivals Macau Business",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTdsNWZrV21JSkFkUmZGOGxsTzJlUE1kOXNJNFZJRkxfeF9ZTXR4bmlUQzZWSW1WSTYyVUpaRmxhbHhaOFBvaURqVFhVZ0V6dUFTVnJvckcxZUxDS0NQcnVVTWNmYzF3eXFtTVdPM01TaEVtdFVKQzhKcFp6TW9xZ2VZNkNWZlByUURGaDY0RWlSWkxCYmRPek1FUGxDOFhoaUxPSDRjLUpWNS1uem9B?oc=5",
-        "date": "2026-12-04",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "8e5726f9f472"
-      },
-      {
         "title": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize - Skift",
         "summary": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize Skift",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGNjdXdOZ3NIWEFwNVVzMU1mNmtwSTVmTURxLUFDVlZoazJwRXBJTE9GbXhpZTZKZ1RjNjhvRlpINTRBS1VDM2Zic05qVkY5RlpnTF9Nc0RvS1VQRFNzVXJua0pFaV80YUY5ZExndGZ6VlZiUTBReFg1dDl0ajRUUUJJN1NfMkp6N1RQcmhJdTFDRnd0M1VfeHV5YkRKUklaazllQ05YZVprQQ?oc=5",
@@ -159,17 +181,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "d1ddae698d33"
-      },
-      {
-        "title": "Brazil extends visa-free travel for Chinese citizens through December 31, 2028 - VisasNews",
-        "summary": "Brazil extends visa-free travel for Chinese citizens through December 31, 2028 VisasNews",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0ZEZU9wVGQ5TUI3akhLV2h2cEQ5WHNIbnVfMDlIRmctUUJWZ05wQ002dXN6eUk2bWNUR3g5dEV5VlQxOUZDRkhlYkdWVG9oTFNUYTJoWFVFb3dzRXJ1Z2NITnIxb0lIamFkRlc1OURnWnBnbzE4YS1SUE9iZTZlNE5uM1FIOHI2eGZpUUg1RHpOdFV2Qk5wa19pWGQxMm1vQ2ZaWDl3?oc=5",
-        "date": "2026-12-02",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "7b88f48906d0"
       },
       {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
@@ -194,17 +205,6 @@
         "_hash": "d5bb78f10bff"
       },
       {
-        "title": "China's Golden Week travel surge masks cautious consumer spending - Reuters",
-        "summary": "China's Golden Week travel surge masks cautious consumer spending Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdm9HZjg0WXpHcEN4R21wd3ZZOFVJNmRMTVRNWUhRQl96TEVVWG1HQnB5UTZvU3JyaWswRUtaRlh5Q2dQMzJqY1U2UFdCRjJRcEY2eDVXenZsU1RWX3R3T1ZLSmlSeXREemhST0FCMEdsbnE3ZDE5MjlwRW9QWTl1VVFmWG5tQ0YyREZ4d2RuZ25PYmNVV2NLRW1YODA5R3FNMHFDa29udTEzTHhTQndvZ2lDeFBvdEdYWEVJ?oc=5",
-        "date": "2026-09-29",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "094bc273bc7a"
-      },
-      {
         "title": "China tightens travel restrictions for citizens - BBC",
         "summary": "China tightens travel restrictions for citizens BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HN2R0OGJtZHhZNXdSNnZQNGtKcGgyTGpJY1JxWEZWckNfQ0NIX1J5Y0lFNkZnV3lncXEzZFhEY1Q2aGJpMEcyVVIwdENwTWwtcl9JRTIzQ2lGek0?oc=5",
@@ -214,30 +214,52 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "a670e57dd7ee"
+      },
+      {
+        "title": "China Issues New Regulations on Exit and Entry Administration - Newland Chase",
+        "summary": "China Issues New Regulations on Exit and Entry Administration Newland Chase",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJYbmlYX19xLVBDcVpmRElGQ2V5a3RSZmk4dGRUT3B2TTVRaWd0Um9zYmdlZnpIckctcm1sbzBDclNLM096MF9IUlEwWjNKSks2QnQ4M0NLZ1hqLWhMZlR3OFRJUUV3VmhSNnJ2eUhsLUdzRENfY3FBd0RyS2dpV0Y5TzdDbks0emNxMm5nWEc?oc=5",
+        "date": "2026-08-06",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "f6400329b9d7"
       }
     ],
     "destination_news": [
       {
-        "title": "Breathing new life into intangible cultural heritage - China Daily",
-        "summary": "Breathing new life into intangible cultural heritage China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMXF4bC0tZEZNM0o2QlpHdTZqTnkxMDl2UFI3TlRkQ1h6MDZCXzJJa1FYU0FuNDZOSFM4RzA1TFVCOS1rU3duRkJMOGozeGdNNmhZcHdCcHR0Q1dtTGdQQmtSd19ScmtxaHlzMVBacElsMF84WkNBR3RyUkhHQQ?oc=5",
+        "title": "Broad vision and years of work behind Chinese cuisine’s UNESCO intangible heritage listing: expert - Global Times",
+        "summary": "Broad vision and years of work behind Chinese cuisine’s UNESCO intangible heritage listing: expert Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VRzczRTVGQWlobnlXbm9CVExBN2FTQlZ3ZnpPSUNsMTNuN0pEMEhDeEJLdkNPQlVHRjN5R3pNbU1OMnMxMkJHU0Y0LVFkbUREMmozM0JzMDgxTnJ3RzlfVGtR?oc=5",
         "date": "2026-12-07",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "eb394c06b03f"
+        "_hash": "06ac6e432107"
       },
       {
-        "title": "China, Myanmar students build cultural bridges - Mehr News Agency",
-        "summary": "China, Myanmar students build cultural bridges Mehr News Agency",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3k2amNUOHVrazVMTHFvX0JrOUlvMHRiOS1wVldLck5yNl9PWDR1NEtnaTJWMDJhUjBhTU5MQmRuOWFVa2FtWUE2T1BXVEJwNWVaUzFaVkIzWDk4RTZLcTJvQ1BWWVZCdFFCaDV2NnRGLWVtekdNX2p4My02MUZ3QlFITmZMaGFz?oc=5",
+        "title": "Cultural salon in Malta celebrates Chinese cuisine’s UNESCO inscription - China Daily",
+        "summary": "Cultural salon in Malta celebrates Chinese cuisine’s UNESCO inscription China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uQVM5ajUyREdZZWphS1R6NllCLXFwaTBsdEZ5Y2lIVHI2T0d6WHlxOUtuWHdzTGtPbEI2NjhCaXUzTmhkc2Q4NzJpajlOdnRZSVpPSkhDUlZWR1FXTlBDYzVoME12cEFwS1NiX1J0b2ZheGZVVFdnd1dNbGhtQQ?oc=5",
+        "date": "2026-12-07",
+        "source": "Google News RSS",
+        "source_query": "China+cultural+heritage+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "a3d05e54ceef"
+      },
+      {
+        "title": "UNESCO meeting in China adds 60 elements to intangible cultural heritage lists - CCTV.com English",
+        "summary": "UNESCO meeting in China adds 60 elements to intangible cultural heritage lists CCTV.com English",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lUmM3dEgyeXB6X3ppMmtOd0lINndsaENtOXFSZmVOdFFSanRvdXlyb2c5YWRmQkpHQUxLbnp2VlFHYTJWT0tiTVA0R1FTR3dnc3lqQ3ZXalFfa0R3cUR1WXhFOWJWWjVEb2RaRUQ5bGNEdGRfWVFMRTNaNWE?oc=5",
         "date": "2026-12-06",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "7c39376d0259"
+        "_hash": "d78f12001b1d"
       },
       {
         "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
@@ -249,17 +271,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "215ac4bf6d29"
-      },
-      {
-        "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
-        "summary": "Chinese cuisine gains Unesco cultural heritage status BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RlBvRXRkc1FBWUNXdWtvQVY5N29Sb3RaSHlPMGVkT3NPekF5OHJTVGhlRkRwWTFHNUQ3Y25UWE9wU2V5enJBR1NNNnROdTNVT2ZtaFNsSk9mdWc?oc=5",
-        "date": "2026-12-02",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "2470bfb5fb1a"
       },
       {
         "title": "[Graphic News] Koreans increasingly favor Asian travel destinations - The Korea Herald",
@@ -306,17 +317,6 @@
         "_hash": "5889336961d7"
       },
       {
-        "title": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil - Variety",
-        "summary": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil Variety",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHZVdTQ3U2hYUjNhZlRiMHVUU3VIY0xiOXVfNkpQZG92V1poRzk1N3U0VmZVMk50akdJQnhWUFpsNjdTa09fbDBtMVRWVkE0Zk1XcWZ6TnpDUDJ4bVpoYm1vV05NMWNwbWZQb051R0JjT0NGcXkyWFp6ZzBKM0NWZi13X1d5bEpxS2p4UWJoQ3JNc2lBZzdjY09qYw?oc=5",
-        "date": "2026-10-06",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "ddef6c0eb336"
-      },
-      {
         "title": "The Best Private China Tours in 2026/2027 - Luxury Travel Magazine",
         "summary": "The Best Private China Tours in 2026/2027 Luxury Travel Magazine",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjg5bVhDUTRPbWFlZXBMQXZaR2ltM0NfYzE0d2cxdVdXcmI1ZVdhb0ZBWWxFZGNmZ0RPeWhnM2xkd0dGa21yTVFyWUlVdUtudEZiLWl1dHUtTVRHY2dIX1hLUnJMNVBlNGpXWW1fbVJYb1ZSNzg3WEx6OGpRNmlXVTZBT0E1YUo4c3hz?oc=5",
@@ -326,6 +326,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "a1f287a01061"
+      },
+      {
+        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
+        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
+        "date": "2026-07-23",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "50db6fcb2739"
       }
     ],
     "safety_alerts": [
@@ -374,17 +385,6 @@
         "_hash": "ee35e9a70e9e"
       },
       {
-        "title": "US adds ‘wrongful detention’ warning for Americans travelling to China - South China Morning Post",
-        "summary": "US adds ‘wrongful detention’ warning for Americans travelling to China South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVETjJPRS1DMEZHUmNsRU5uRFN3TlRnaFdNczR4S1NPejVscWFqQ1lHNzJwQzhLRWtqQ3Z2cEhENDk0MTBIaVdUTTBxWjRGakxCTnBmU1JWNG83M2dFQjFEYXVMRnZidWx6azZGYy0zSldLcDNkSE5TNnpuQmZjMGUwY1NWdWJGdC12aGotR1cwYXRjYzdoQ0NjN2g1YVhEd3FWNFNaQmRDb1d1Qjh5NGRVR0JMeEVXdVdN0gG7AUFVX3lxTE4zaEFHU19wX0VlWWdTZDNOekZXSmJIVjdnVWo5aUxuZ0VGZU9KMXpSVEtCLU5ra2RjeGNPbmxra0tESml6TDllUmVjYTZxSlBaSlhPNlQ2aGxUSTJUUXFUMlZuRU51WkNOX3N6blBNVnhxaU00WmZyVE1ZMHk5TFM4MVNkTXFJV2JNSjlXYUpyNUh6QzhDY3VTTW1qVGlXR3Faa1VKNnpKVElqRVB6OTM0QU1TOC1FanFpWTg?oc=5",
-        "date": "2026-10-20",
-        "source": "Google News RSS",
-        "source_query": "China+travel+safety+alert",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "38c86176c05c"
-      },
-      {
         "title": "U.S. Issues New Travel Warnings for Multiple Countries - Fodors Travel Guide",
         "summary": "U.S. Issues New Travel Warnings for Multiple Countries Fodors Travel Guide",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczZ5UnlzYzBsYnFXT2dfUDk1VWJINWlsNDh2bUZNOVV0ckpBeTNDZm1GRkZjVWx3NmtsRXdEWS1ZMUdHT01MZmd1X2NyRVRLako4TjR6anNrTWdVLUR3QWhaN1JJMXM2VVM5ZGJFQzRLdnFUWXYxeFFESXVzUWoyTjlZUkFaYmNLNWEteUNFWWpmZw?oc=5",
@@ -427,18 +427,29 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "dc0c52f4626a"
+      },
+      {
+        "title": "China issues U.S. safety alert for citizens, citing 'malicious questioning' by border officers - NBC News",
+        "summary": "China issues U.S. safety alert for citizens, citing 'malicious questioning' by border officers NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1lZSF9SbGJoUzVFUl82ZDBaUjFYaUhTRmE2bjFyN09JRkRJY3FYNXJnRDNST2ZsYmt5anc0blFKaURUMkRlYWlsb3JSVHJUck5kbEdjUVBKQ0JKc21XZzZJRWZfaWZKVnhhaW9weWRjdGRWYmFuU1VaeXFoaDNWeGNncV91N3RGT2IzZ3lVYW5vZmo3VEotX1ZIMDdkbjRhLWdkQUNYX0xkQ0wtb3ktS1haM2UzcUpY?oc=5",
+        "date": "2026-04-16",
+        "source": "Google News RSS",
+        "source_query": "China+travel+safety+alert",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "8e8733f3f074"
       }
     ]
   },
   "llm_summary": {
     "visa_policy": "- [2026-12-07] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-04] China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com\n  China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com\n- [2026-12-03] China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase\n  China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase",
-    "travel_industry": "- [2026-12-07] Xinhua Silk Road: Cultural tourism gains momentum in seaside district in Fuzhou, SE China - PR Newswire\n  Xinhua Silk Road: Cultural tourism gains momentum in seaside district in Fuzhou, SE China PR Newswire\n- [2026-12-06] China extends visa-free travel for UK travellers until end of 2028 - The Independent\n  China extends visa-free travel for UK travellers until end of 2028 The Independent\n- [2026-12-04] EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters\n  EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say Reuters",
-    "destination_news": "- [2026-12-07] Breathing new life into intangible cultural heritage - China Daily\n  Breathing new life into intangible cultural heritage China Daily\n- [2026-12-06] China, Myanmar students build cultural bridges - Mehr News Agency\n  China, Myanmar students build cultural bridges Mehr News Agency\n- [2026-12-04] Unlock an Unexpected Upgrade lauches in China - Hospitality Net\n  Unlock an Unexpected Upgrade lauches in China Hospitality Net",
+    "travel_industry": "- [2026-12-07] European Travel Commission pitches responsible travel choices to Chinese market - Travel Tomorrow\n  European Travel Commission pitches responsible travel choices to Chinese market Travel Tomorrow\n- [2026-12-07] Daegu courts Chinese tourists with K-drama locations, photo spots - The Korea Times\n  Daegu courts Chinese tourists with K-drama locations, photo spots The Korea Times\n- [2026-12-07] BEYOND SIGHTSEEING: A NEW ERA OF INBOUND TOURISM IN CHINA - Tourism Review Media\n  BEYOND SIGHTSEEING: A NEW ERA OF INBOUND TOURISM IN CHINA Tourism Review Media",
+    "destination_news": "- [2026-12-07] Broad vision and years of work behind Chinese cuisine’s UNESCO intangible heritage listing: expert - Global Times\n  Broad vision and years of work behind Chinese cuisine’s UNESCO intangible heritage listing: expert Global Times\n- [2026-12-07] Cultural salon in Malta celebrates Chinese cuisine’s UNESCO inscription - China Daily\n  Cultural salon in Malta celebrates Chinese cuisine’s UNESCO inscription China Daily\n- [2026-12-06] UNESCO meeting in China adds 60 elements to intangible cultural heritage lists - CCTV.com English\n  UNESCO meeting in China adds 60 elements to intangible cultural heritage lists CCTV.com English",
     "safety_alerts": "- [2026-12-01] China Resources & Transportation Updates Debt Restructuring and Financing Discussions - The Globe and Mail\n  China Resources & Transportation Updates Debt Restructuring and Financing Discussions The Globe and Mail\n- [2026-12-01] China Visa-Free Travel - A Complete Guide - China Briefing\n  China Visa-Free Travel - A Complete Guide China Briefing\n- [2026-10-28] Mercedes readies 2030 strategy update with China at its core - Reuters\n  Mercedes readies 2030 strategy update with China at its core Reuters"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 37
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -452,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-07T04:23:42.687372+00:00"
+  "official_state_checked_at": "2026-12-07T20:55:39.275371+00:00"
 }
