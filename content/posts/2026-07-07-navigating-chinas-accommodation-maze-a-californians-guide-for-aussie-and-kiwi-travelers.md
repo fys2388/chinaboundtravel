@@ -182,6 +182,8 @@ Finding the well-suited accommodation in China can be a challenge, but with a li
 
 - [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
 
+- [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

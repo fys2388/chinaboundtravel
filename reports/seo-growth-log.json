@@ -15017,6 +15017,198 @@
       "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-06T11:35:37.689836"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-07T12:53:56.521858"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "detail": "'Tea Ceremony China: History & Types' -> 'Tea Ceremony China: History & Types' (keyword: tea ceremony china)",
+      "timestamp": "2026-12-07T12:53:57.699730"
+    },
+    {
+      "type": "internal_link",
+      "target": "2026-05-27-how-to-survive-chinese-train-station -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-07T12:54:00.873141"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-07T12:54:02.112678"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-language-survival-phrases-guide -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-07T12:54:03.341425"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls",
+      "detail": "score=2",
+      "timestamp": "2026-12-07T12:54:04.587083"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-insurance-do-you-really-need-it-and-how-to-choose -> chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:05.861682"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> china-high-speed-rail-how-to-book-tickets",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:07.081771"
+    },
+    {
+      "type": "internal_link",
+      "target": "a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:08.338874"
+    },
+    {
+      "type": "internal_link",
+      "target": "transportation-guide -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:09.554568"
+    },
+    {
+      "type": "internal_link",
+      "target": "travel-safety-guide -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:11.150371"
+    },
+    {
+      "type": "internal_link",
+      "target": "navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:12.523689"
+    },
+    {
+      "type": "internal_link",
+      "target": "navigating-chinas-transportation-a-californians-guide-for-european-travelers -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:13.746402"
+    },
+    {
+      "type": "internal_link",
+      "target": "navigating-china-with-confidence-a-californians-guide-to-travel-safety -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:14.992710"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> chinese-language-survival-phrases-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-07T12:54:16.257764"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> chinese-language-survival-phrases-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:17.993407"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> china-airport-transfer-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:19.241903"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:20.459737"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:21.678474"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> 144-hour-visa-free-transit-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:22.924158"
+    },
+    {
+      "type": "internal_link",
+      "target": "kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide -> 144-hour-visa-free-transit-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:24.967068"
+    },
+    {
+      "type": "internal_link",
+      "target": "sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance -> china-business-travel-guide-meetings-dining-and-networking",
+      "detail": "score=1",
+      "timestamp": "2026-12-07T12:54:26.223293"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:26.833733"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-language-survival-phrases-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:27.099518"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:27.439367"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/how-to-survive-chinese-train-station/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:27.692733"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:27.971361"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/accommodation-tips-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:28.321183"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:28.596895"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:28.871056"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:29.190698"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-07T12:54:29.530151"
     }
   ]
 }

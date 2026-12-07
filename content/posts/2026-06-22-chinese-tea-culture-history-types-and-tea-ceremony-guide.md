@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-12-06"
+last_updated: "2026-12-07"
 
 ---
 ## How a Single Cup of Tea Changed Everything
