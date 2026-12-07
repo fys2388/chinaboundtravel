@@ -2936,6 +2936,17 @@
       "error_message": "##[error]Process completed with exit code 1.",
       "status": "pending",
       "attempts": 0
+    },
+    {
+      "id": "err_20261207_064827",
+      "timestamp": "2026-12-07T06:48:27.789808",
+      "workflow_name": "AI Agent Orchestrator - 6 Agents Weekly Run",
+      "run_id": "47765868238",
+      "category": "build_timeout",
+      "category_name": "构建超时",
+      "error_message": "Traceback (most recent call last):\nKeyError: 'maturity'\n##[error]Process completed with exit code 1.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

@@ -3,12 +3,12 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-07_content",
   "created_at": "2026-12-07T01:00:27.246962+00:00",
-  "updated_at": "2026-12-07T06:30:18.465196",
+  "updated_at": "2026-12-07T06:48:29.593821",
   "target_date": "2026-12-07",
-  "issue_count": 17,
+  "issue_count": 18,
   "severity_summary": {
     "critical": 0,
-    "high": 5,
+    "high": 6,
     "medium": 12,
     "low": 0
   },
@@ -72,6 +72,26 @@
       "assigned": true,
       "assigned_to": "content",
       "detected_at": "2026-12-07T01:00:27.246231+00:00"
+    },
+    {
+      "id": "workflow-47765868238-build_timeout",
+      "type": "build_timeout",
+      "title": "AI Agent Orchestrator - 6 Agents Weekly Run 失败：构建超时",
+      "description": "Run 6 AI Agents Orchestrator / Run 6 Agents Orchestrator",
+      "page": "AI Agent Orchestrator - 6 Agents Weekly Run",
+      "file": "AI Agent Orchestrator - 6 Agents Weekly Run",
+      "evidence": "Traceback (most recent call last):\nKeyError: 'maturity'\n##[error]Process completed with exit code 1.",
+      "recommended_action": "构建超时，检查是否有死循环或大文件处理，可增加 timeout-minutes 或优化构建流程。",
+      "severity": "high",
+      "agent": "content",
+      "action": "manual_review",
+      "source": "workflow_failure",
+      "source_file": "",
+      "task_source": "workflow_failure",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-07T06:48:27.791612+00:00"
     },
     {
       "id": "site_health-60a32e2140f7bf95",
