@@ -31,23 +31,23 @@ Top 20 query opportunities (28-day window). ctr is a ratio (0.05 = 5%); page col
 
 | page | query | impressions | clicks | ctr | position | opportunity_type | recommended_action |
 |---|---|---|---|---|---|---|---|
-| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 676 | 0 | 0.0% | 60.47 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 676 | 0 | 0.0% | 60.47 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 293 | 2 | 0.7% | 19.67 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 293 | 2 | 0.7% | 19.67 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
-| https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/ |  | 285 | 0 | 0.0% | 6.46 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/ |  | 285 | 0 | 0.0% | 6.46 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 182 | 0 | 0.0% | 21.02 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 182 | 0 | 0.0% | 21.02 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 152 | 0 | 0.0% | 5.45 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 152 | 0 | 0.0% | 5.45 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 152 | 3 | 2.0% | 9.18 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 152 | 3 | 2.0% | 9.18 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
-| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 114 | 0 | 0.0% | 67.28 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 114 | 0 | 0.0% | 67.28 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ |  | 104 | 0 | 0.0% | 61.01 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ |  | 104 | 0 | 0.0% | 61.01 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 91 | 1 | 1.1% | 33.19 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 91 | 1 | 1.1% | 33.19 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
-| https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-07-monthly-update/ |  | 87 | 0 | 0.0% | 6.95 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-07-monthly-update/ |  | 87 | 0 | 0.0% | 6.95 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 817 | 0 | 0.0% | 56.17 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 817 | 0 | 0.0% | 56.17 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 388 | 3 | 0.8% | 20.6 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 388 | 3 | 0.8% | 20.6 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
+| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 332 | 0 | 0.0% | 5.65 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 332 | 0 | 0.0% | 5.65 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 301 | 5 | 1.7% | 11.96 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 301 | 5 | 1.7% | 11.96 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
+| https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ |  | 255 | 0 | 0.0% | 33.35 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ |  | 255 | 0 | 0.0% | 33.35 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 212 | 0 | 0.0% | 21.66 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 212 | 0 | 0.0% | 21.66 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 187 | 1 | 0.5% | 34.75 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 187 | 1 | 0.5% | 34.75 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
+| https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/ |  | 145 | 0 | 0.0% | 7.71 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/ |  | 145 | 0 | 0.0% | 7.71 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ |  | 142 | 0 | 0.0% | 64.84 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ |  | 142 | 0 | 0.0% | 64.84 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 124 | 0 | 0.0% | 66.17 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 124 | 0 | 0.0% | 66.17 | D_HIGH_IMP_ZERO_CLICK | TITLE |
