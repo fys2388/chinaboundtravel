@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-06T14:50:00.604966",
-  "data_date": "2026-12-05",
+  "pull_time": "2026-12-07T17:47:09.422963",
+  "data_date": "2026-12-06",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 476,
-    "sessions": 494,
-    "screenPageViews": 506,
-    "engagedSessions": 95,
-    "bounceRate": 0.8076923076923077,
-    "averageSessionDuration": 7.043953311740891,
-    "engagementRate": 0.19230769230769232,
-    "newUsers": 474
+    "activeUsers": 504,
+    "sessions": 521,
+    "screenPageViews": 535,
+    "engagedSessions": 98,
+    "bounceRate": 0.8119001919385797,
+    "averageSessionDuration": 10.05610495009597,
+    "engagementRate": 0.18809980806142035,
+    "newUsers": 502
   },
   "daily": [
-    {
-      "date": "2026-11-09",
-      "sessions": 7,
-      "activeUsers": 7,
-      "pageviews": 10
-    },
     {
       "date": "2026-11-10",
       "sessions": 11,
@@ -179,17 +173,29 @@
     },
     {
       "date": "2026-12-06",
-      "sessions": 36,
-      "activeUsers": 36,
-      "pageviews": 36
+      "sessions": 38,
+      "activeUsers": 38,
+      "pageviews": 39
+    },
+    {
+      "date": "2026-12-07",
+      "sessions": 14,
+      "activeUsers": 14,
+      "pageviews": 14
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 67,
-      "sessions": 67
+      "pageviews": 70,
+      "sessions": 70
+    },
+    {
+      "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
+      "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
+      "pageviews": 18,
+      "sessions": 18
     },
     {
       "path": "/posts/food-recommendations-guide/",
@@ -210,10 +216,22 @@
       "sessions": 13
     },
     {
-      "path": "/posts/144-hour-visa-free-transit-guide/",
-      "title": "China 144 Hour Transit Visa: Complete Guide",
+      "path": "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
+      "title": "Is China Safe for Tourists in 2026? | ChinaBound Travel",
       "pageviews": 13,
       "sessions": 13
+    },
+    {
+      "path": "/posts/144-hour-visa-free-transit-guide/",
+      "title": "China 144 Hour Transit Visa: Complete Guide",
+      "pageviews": 12,
+      "sessions": 12
+    },
+    {
+      "path": "/posts/7-day-china-itinerary/",
+      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
+      "pageviews": 12,
+      "sessions": 11
     },
     {
       "path": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
@@ -228,16 +246,10 @@
       "sessions": 12
     },
     {
-      "path": "/posts/7-day-china-itinerary/",
-      "title": "Free 7-Day China Itinerary Template (2026)",
+      "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
       "pageviews": 11,
-      "sessions": 9
-    },
-    {
-      "path": "/posts/7-day-china-itinerary/",
-      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
-      "pageviews": 11,
-      "sessions": 10
+      "sessions": 11
     },
     {
       "path": "/best-china-itineraries-for-10-days-three-routes-compared/",
@@ -246,58 +258,46 @@
       "sessions": 10
     },
     {
-      "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
+      "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
+      "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
       "pageviews": 10,
       "sessions": 10
     },
     {
-      "path": "/posts/alipay-wechat-pay-foreigners-guide/",
-      "title": "How to Use Alipay & WeChat Pay in China 2026",
-      "pageviews": 9,
-      "sessions": 9
+      "path": "/posts/7-day-china-itinerary/",
+      "title": "Free 7-Day China Itinerary Template (2026)",
+      "pageviews": 10,
+      "sessions": 8
     },
     {
       "path": "/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/",
       "title": "Alipay vs WeChat Pay: Which Payment App | ChinaBound Travel",
-      "pageviews": 8,
-      "sessions": 7
-    },
-    {
-      "path": "/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers/",
-      "title": "APEC 2026 in Shenzhen: What the Summit's Outcomes Mean for T",
-      "pageviews": 8,
-      "sessions": 8
-    },
-    {
-      "path": "/posts/paypal-alipay-wechat-pay-qr-code-support/",
-      "title": "PayPal Supports Alipay & WeChat Pay QR | ChinaBound Travel",
-      "pageviews": 8,
-      "sessions": 8
+      "pageviews": 10,
+      "sessions": 9
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 346,
-      "activeUsers": 342,
-      "engagementRate": 0.0029
+      "sessions": 360,
+      "activeUsers": 356,
+      "engagementRate": 0.0028
     },
     {
       "channel": "Organic Social",
-      "sessions": 96,
-      "activeUsers": 89,
-      "engagementRate": 0.875
+      "sessions": 91,
+      "activeUsers": 84,
+      "engagementRate": 0.8681
     },
     {
       "channel": "Organic Search",
-      "sessions": 44,
-      "activeUsers": 42,
-      "engagementRate": 0.2273
+      "sessions": 63,
+      "activeUsers": 61,
+      "engagementRate": 0.2857
     },
     {
       "channel": "Unassigned",
-      "sessions": 5,
+      "sessions": 4,
       "activeUsers": 2,
       "engagementRate": 0.0
     },
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-05"
+    "data_date": "2026-12-06"
   }
 }
