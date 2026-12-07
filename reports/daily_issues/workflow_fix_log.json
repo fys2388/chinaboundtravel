@@ -1126,6 +1126,13 @@
       "fixed_by": "auto_error_router:ops",
       "fix_note": "已发送飞书告警(category=git_push_failed)",
       "fixed_at": "2026-12-07T07:02:46.109105"
+    },
+    {
+      "workflow": "Ops Dashboard Refresh",
+      "status": "needs_manual",
+      "fixed_by": "auto_error_router:orchestrator",
+      "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/129",
+      "fixed_at": "2026-12-07T09:32:03.587384"
     }
   ]
 }

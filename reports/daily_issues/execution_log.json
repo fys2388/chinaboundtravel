@@ -33,7 +33,7 @@
       "failed": 0,
       "manual_review": 1,
       "in_progress": 0,
-      "last_run": "2026-12-07T07:02:46.458128"
+      "last_run": "2026-12-07T09:32:03.929508"
     },
     "revenue": {
       "total": 1,
@@ -116355,8 +116355,24 @@
       "failed": 0,
       "note": "resolved=0, need_manual=6, failed=0",
       "executed_at": "2026-12-07T09:30:35.891924"
+    },
+    {
+      "task_id": "task_2026-12-07_ops",
+      "status": "in_progress",
+      "resolved": 0,
+      "failed": 0,
+      "note": null,
+      "executed_at": "2026-12-07T09:32:03.828278"
+    },
+    {
+      "task_id": "task_2026-12-07_ops",
+      "status": "partial",
+      "resolved": 0,
+      "failed": 0,
+      "note": "resolved=0, need_manual=4, failed=0",
+      "executed_at": "2026-12-07T09:32:03.929508"
     }
   ],
-  "last_run": "2026-12-07T09:30:35.891940",
-  "total_executions": 14538
+  "last_run": "2026-12-07T09:32:03.929522",
+  "total_executions": 14540
 }
