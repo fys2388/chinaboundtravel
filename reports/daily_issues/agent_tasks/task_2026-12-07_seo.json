@@ -3,7 +3,7 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-12-07_seo",
   "created_at": "2026-12-07T01:00:27.247625+00:00",
-  "updated_at": "2026-12-07T05:17:04.120269",
+  "updated_at": "2026-12-07T05:30:20.684491",
   "target_date": "2026-12-07",
   "issue_count": 1,
   "severity_summary": {
@@ -14,13 +14,13 @@
   },
   "issues": [
     {
-      "id": "site_health-3c1bb3284be53315",
+      "id": "site_health-778ad913d4903666",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
-      "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-      "evidence": "Meta description过长(182字符)",
+      "page": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+      "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+      "evidence": "Meta description过长(186字符)",
       "recommended_action": "Review and remediate the reported issue.",
       "severity": "medium",
       "agent": "seo",
@@ -31,17 +31,17 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-12-07T05:17:03.602877+00:00"
+      "detected_at": "2026-12-07T05:30:20.455026+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-3c1bb3284be53315",
+    "id": "site_health-778ad913d4903666",
     "type": "meta_description_too_long",
     "title": "meta_description_too_long",
     "description": "meta_description_too_long",
-    "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-    "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-    "evidence": "Meta description过长(182字符)",
+    "page": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+    "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+    "evidence": "Meta description过长(186字符)",
     "recommended_action": "Review and remediate the reported issue.",
     "severity": "medium",
     "agent": "seo",
@@ -52,7 +52,7 @@
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2026-12-07T05:17:03.602877+00:00"
+    "detected_at": "2026-12-07T05:30:20.455026+00:00"
   },
   "expected_actions": [
     "manual_review"
@@ -61,7 +61,7 @@
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
-    "completed_at": "2026-12-07T05:17:04.120279",
+    "completed_at": "2026-12-07T05:30:20.684503",
     "note": "resolved=0, need_manual=0, failed=0"
   }
 }
