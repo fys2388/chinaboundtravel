@@ -266,6 +266,8 @@ Local regulations in China can have a significant impact on
 
 - [Chinese Street Market: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
 
+- [Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-Download](/posts/7-day-china-itinerary/)
+
 ## FAQ
 
 ### What should I know about travel insurance for china?

@@ -15209,6 +15209,198 @@
       "target": "https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-07T12:54:29.530151"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-08T14:02:42.306007"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "detail": "'Tea Ceremony China: History & Types' -> 'Tea Ceremony China: History & Types' (keyword: tea ceremony china)",
+      "timestamp": "2026-12-08T14:02:44.139931"
+    },
+    {
+      "type": "internal_link",
+      "target": "transportation-guide -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:45.938160"
+    },
+    {
+      "type": "internal_link",
+      "target": "food-recommendations-guide -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:47.427405"
+    },
+    {
+      "type": "internal_link",
+      "target": "cultural-etiquette-guide -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:49.212283"
+    },
+    {
+      "type": "internal_link",
+      "target": "cultural-etiquette-guide -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:50.710792"
+    },
+    {
+      "type": "internal_link",
+      "target": "foodies-guide-to-china-a-gastronomic-adventure -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:52.226212"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-photography-guide-capturing-the-wonders-of-the-middle-kingdom -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:53.743876"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> chinese-language-survival-phrases-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:55.247683"
+    },
+    {
+      "type": "internal_link",
+      "target": "wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide -> china-business-travel-guide-meetings-dining-and-networking",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:56.768421"
+    },
+    {
+      "type": "internal_link",
+      "target": "guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026 -> china-business-travel-guide-meetings-dining-and-networking",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:58.252285"
+    },
+    {
+      "type": "internal_link",
+      "target": "yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide -> china-business-travel-guide-meetings-dining-and-networking",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:02:59.781068"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-tea-culture-history-types-and-tea-ceremony-guide -> 7-day-china-itinerary",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:03:01.279392"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-insurance-do-you-really-need-it-and-how-to-choose -> 7-day-china-itinerary",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:03:02.773421"
+    },
+    {
+      "type": "internal_link",
+      "target": "yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-08T14:03:04.269327"
+    },
+    {
+      "type": "internal_link",
+      "target": "a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-08T14:03:05.782796"
+    },
+    {
+      "type": "internal_link",
+      "target": "a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-08T14:03:07.288057"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> china-remote-work-guide-a-californians-5-year-chengdu-experience",
+      "detail": "score=2",
+      "timestamp": "2026-12-08T14:03:08.787104"
+    },
+    {
+      "type": "internal_link",
+      "target": "internet-connection-china-esim-vpn-guide -> china-remote-work-guide-a-californians-5-year-chengdu-experience",
+      "detail": "score=2",
+      "timestamp": "2026-12-08T14:03:10.280100"
+    },
+    {
+      "type": "internal_link",
+      "target": "sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance -> china-remote-work-guide-a-californians-5-year-chengdu-experience",
+      "detail": "score=1",
+      "timestamp": "2026-12-08T14:03:11.849146"
+    },
+    {
+      "type": "internal_link",
+      "target": "xian-terracotta-army-history-discovery-and-insider-tips -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=3",
+      "timestamp": "2026-12-08T14:03:13.358904"
+    },
+    {
+      "type": "internal_link",
+      "target": "how-to-use-wechat-pay-as-a-foreigner -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=2",
+      "timestamp": "2026-12-08T14:03:14.885699"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:15.553325"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:15.858193"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/food-recommendations-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:16.104338"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:16.377385"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:16.681339"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:16.968103"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:17.195526"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:17.437095"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:17.631174"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-08T14:03:17.917783"
     }
   ]
 }

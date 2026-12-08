@@ -284,3 +284,5 @@ WeChat Pay transforms your travel experience in China from a constant scramble f
 - [China Remote Work Guide: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
+
+- [Traveling To China For Business 2026: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)

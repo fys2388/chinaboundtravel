@@ -216,6 +216,8 @@ For more China travel tips and stories, explore our other guides: [Chengdu Panda
 
 - [Traveling To China For Business 2026: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)
 
+- [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?
