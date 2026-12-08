@@ -3,18 +3,18 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-12-08_seo",
   "created_at": "2026-12-08T01:00:22.458817+00:00",
-  "updated_at": "2026-12-08T09:03:45.493415",
+  "updated_at": "2026-12-08T09:30:22.424290",
   "target_date": "2026-12-08",
-  "issue_count": 2,
+  "issue_count": 1,
   "severity_summary": {
     "critical": 0,
     "high": 0,
-    "medium": 2,
+    "medium": 1,
     "low": 0
   },
   "issues": [
     {
-      "id": "site_health-12c618bd8ce3e8e4",
+      "id": "site_health-5d7b50e845bcfec0",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
@@ -31,31 +31,11 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-12-08T09:03:45.251608+00:00"
-    },
-    {
-      "id": "site_health-4b6e8a54b6ece86b",
-      "type": "title_too_long",
-      "title": "title_too_long",
-      "description": "title_too_long",
-      "page": "content/posts/2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
-      "file": "content/posts/2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
-      "evidence": "Title过长(84字符，模板上限60): Getting A Chinese Sim Card And Esim As A...",
-      "recommended_action": "Review and remediate the reported issue.",
-      "severity": "medium",
-      "agent": "seo",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "seo",
-      "detected_at": "2026-12-08T09:03:45.251612+00:00"
+      "detected_at": "2026-12-08T09:30:22.204321+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-12c618bd8ce3e8e4",
+    "id": "site_health-5d7b50e845bcfec0",
     "type": "meta_description_too_long",
     "title": "meta_description_too_long",
     "description": "meta_description_too_long",
@@ -72,16 +52,16 @@
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2026-12-08T09:03:45.251608+00:00"
+    "detected_at": "2026-12-08T09:30:22.204321+00:00"
   },
   "expected_actions": [
     "manual_review"
   ],
-  "status": "partial",
+  "status": "completed",
   "execution": {
-    "resolved_count": 1,
+    "resolved_count": 0,
     "failed_count": 0,
-    "completed_at": null,
-    "note": "resolved=1, need_manual=0, failed=0"
+    "completed_at": "2026-12-08T09:30:22.424302",
+    "note": "resolved=0, need_manual=0, failed=0"
   }
 }
