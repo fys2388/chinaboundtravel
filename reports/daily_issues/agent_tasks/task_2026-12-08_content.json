@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-08_content",
   "created_at": "2026-12-08T01:00:22.458296+00:00",
-  "updated_at": "2026-12-08T01:08:24.915750",
+  "updated_at": "2026-12-08T01:30:18.978266",
   "target_date": "2026-12-08",
   "issue_count": 17,
   "severity_summary": {
@@ -74,7 +74,27 @@
       "detected_at": "2026-12-08T01:00:22.457709+00:00"
     },
     {
-      "id": "site_health-6a94ca4568eb6b26",
+      "id": "site_health-7068e92daa53caf9",
+      "type": "draft_leak",
+      "title": "draft_leak",
+      "description": "draft_leak",
+      "page": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
+      "file": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
+      "evidence": "draft:true的文章可能已发布到线上",
+      "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
+      "severity": "high",
+      "agent": "content",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-08T01:30:18.654391+00:00"
+    },
+    {
+      "id": "site_health-2bcc4a9447e16c29",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,27 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-08T01:08:24.293720+00:00"
-    },
-    {
-      "id": "site_health-447dcaeab6423576",
-      "type": "draft_leak",
-      "title": "draft_leak",
-      "description": "draft_leak",
-      "page": "content/_archived/2026-08-25-china-nightlife-guide-bars-clubs-and-evening-culture-guide-attempt1.md",
-      "file": "content/_archived/2026-08-25-china-nightlife-guide-bars-clubs-and-evening-culture-guide-attempt1.md",
-      "evidence": "draft:true的文章可能已发布到线上",
-      "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
-      "severity": "high",
-      "agent": "content",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "content",
-      "detected_at": "2026-12-08T01:08:24.293716+00:00"
+      "detected_at": "2026-12-08T01:30:18.654395+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -314,7 +314,7 @@
       "detected_at": "2026-12-08T01:08:24.233687"
     },
     {
-      "id": "site_health-42860d696f92856c",
+      "id": "site_health-702f5cecd9a7e06",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -331,7 +331,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-08T01:08:24.293775+00:00"
+      "detected_at": "2026-12-08T01:30:18.654442+00:00"
     },
     {
       "id": "issue_bec0b1b2ba9a",
