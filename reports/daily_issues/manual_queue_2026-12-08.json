@@ -1,7 +1,7 @@
 {
   "queue_type": "manual",
   "reason": "issue type 不在 agent_task_executor.AUTO_FIXABLE_TYPES 内，executor 会返回 need_manual。改为一次性落盘，不再每天重派 agent 任务。",
-  "generated_at": "2026-12-08T09:03:45.197244",
+  "generated_at": "2026-12-08T22:58:44.568846",
   "target_date": "2026-12-08",
   "issue_count": 5,
   "by_agent": {
@@ -33,7 +33,7 @@
       "agent": "social",
       "action": "audit_links_and_cta",
       "source_file": "social_daily_2026-12-07.json",
-      "detected_at": "2026-12-08T09:03:45.191053",
+      "detected_at": "2026-12-08T22:58:44.561881",
       "status": "new",
       "assigned": false,
       "auto_fixable": false
@@ -46,7 +46,7 @@
       "agent": "ops",
       "action": "diagnose_and_fix",
       "source_file": "subscription_health_20261019_210005.json",
-      "detected_at": "2026-12-08T09:03:45.194922",
+      "detected_at": "2026-12-08T22:58:44.566259",
       "status": "new",
       "assigned": false,
       "auto_fixable": false
@@ -59,7 +59,7 @@
       "agent": "seo",
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-08.json",
-      "detected_at": "2026-12-08T09:03:45.195251",
+      "detected_at": "2026-12-08T22:58:44.566576",
       "status": "new",
       "assigned": false,
       "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
@@ -73,7 +73,7 @@
       "agent": "seo",
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-08.json",
-      "detected_at": "2026-12-08T09:03:45.195253",
+      "detected_at": "2026-12-08T22:58:44.566579",
       "status": "new",
       "assigned": false,
       "file": "content/posts/7-day-china-itinerary.md",
@@ -87,7 +87,7 @@
       "agent": "seo",
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-08.json",
-      "detected_at": "2026-12-08T09:03:45.195256",
+      "detected_at": "2026-12-08T22:58:44.566582",
       "status": "new",
       "assigned": false,
       "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
