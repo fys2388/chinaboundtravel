@@ -114,46 +114,6 @@
       ],
       "success": false
     },
-    "a3aabc9f72f4": {
-      "title": "What China's first Antarctic law means for science, tourism ",
-      "posted_at": "2026-11-08T07:02:29.236009+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "ebb06b3a57fc": {
-      "title": "China tourist hotspot offers $3,000 job filming snowy landsc",
-      "posted_at": "2026-11-08T07:02:31.411073+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "e105a944134b": {
-      "title": "Nearly 1000 inheritors gather in Chongqing for cultural heri",
-      "posted_at": "2026-11-08T07:02:33.658839+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "f1eb1d5056fd": {
-      "title": "(W.E. Talk) Daren Tang: What can Dunhuang's millennia-old le",
-      "posted_at": "2026-11-08T07:02:35.489522+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "52d25236c902": {
-      "title": "China’s intangible cultural heritage expo showcases innovati",
-      "posted_at": "2026-11-08T07:02:37.287959+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "ea99568d0b6c": {
       "title": "Southern travelers head north for snow as China's ice-snow t",
       "posted_at": "2026-11-09T07:46:40.537923+00:00",
@@ -1257,7 +1217,7 @@
     },
     "768492ef87fd": {
       "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - dee",
-      "posted_at": "2026-12-07T09:36:41.538147+00:00",
+      "posted_at": "2026-12-08T11:44:26.289450+00:00",
       "platforms": [
         "x"
       ],
@@ -1302,9 +1262,57 @@
         "x"
       ],
       "success": true
+    },
+    "2993ccf951fc": {
+      "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Throug",
+      "posted_at": "2026-12-08T11:44:25.156682+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
+    },
+    "fddcafcc067d": {
+      "title": "Elon Musk encourages 'China visit' as inbound foreign touris",
+      "posted_at": "2026-12-08T11:44:28.274871+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "aa6e90d8d9a8": {
+      "title": "European Travel Commission pitches responsible travel choice",
+      "posted_at": "2026-12-08T11:44:30.765542+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "13dfcadbd386": {
+      "title": "Daegu courts Chinese tourists with K-drama locations, photo ",
+      "posted_at": "2026-12-08T11:44:33.133232+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "c9828707d5bd": {
+      "title": "More than what is on the plate: Chinese cuisine as living cu",
+      "posted_at": "2026-12-08T11:44:34.628554+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
+    },
+    "06ac6e432107": {
+      "title": "Broad vision and years of work behind Chinese cuisine’s UNES",
+      "posted_at": "2026-12-08T11:44:36.070042+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-07T09:36:47.070726+00:00",
-  "total_posts": 157,
-  "total_failures": 129
+  "last_run": "2026-12-08T11:44:36.070061+00:00",
+  "total_posts": 156,
+  "total_failures": 132
 }
