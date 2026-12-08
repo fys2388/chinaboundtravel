@@ -1,12 +1,23 @@
 {
-  "timestamp": "2026-12-01 19:01:17",
+  "timestamp": "2026-12-08 13:02:41",
   "site_url": "https://www.chinaboundtravel.com/",
   "status": "success",
-  "indexed_count": 11,
+  "indexed_count": 13,
   "submitted_count": 20,
   "total_sitemap_urls": 50,
   "submitted_urls": 20,
   "results": [
+    {
+      "url": "https://www.chinaboundtravel.com/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/",
+      "status": "success",
+      "message": "indexing request submitted",
+      "inspect": {
+        "url": "https://www.chinaboundtravel.com/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/",
+        "verdict": "PASS",
+        "indexingState": "INDEXING_ALLOWED",
+        "status": "success"
+      }
+    },
     {
       "url": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
       "status": "success",
@@ -112,8 +123,8 @@
       "message": "indexing request submitted",
       "inspect": {
         "url": "https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/",
-        "verdict": "NEUTRAL",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "verdict": "PASS",
+        "indexingState": "INDEXING_ALLOWED",
         "status": "success"
       }
     },
@@ -145,8 +156,8 @@
       "message": "indexing request submitted",
       "inspect": {
         "url": "https://www.chinaboundtravel.com/subscribe/",
-        "verdict": "NEUTRAL",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "verdict": "PASS",
+        "indexingState": "INDEXING_ALLOWED",
         "status": "success"
       }
     },
@@ -211,17 +222,6 @@
       "message": "indexing request submitted",
       "inspect": {
         "url": "https://www.chinaboundtravel.com/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/",
-        "verdict": "PASS",
-        "indexingState": "INDEXING_ALLOWED",
-        "status": "success"
-      }
-    },
-    {
-      "url": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-where-to-experience-authentic-teahouses/",
-      "status": "success",
-      "message": "indexing request submitted",
-      "inspect": {
-        "url": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-where-to-experience-authentic-teahouses/",
         "verdict": "PASS",
         "indexingState": "INDEXING_ALLOWED",
         "status": "success"
