@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T01:08:21.717657+00:00",
+  "timestamp": "2026-12-08T09:03:43.095978+00:00",
   "agent": "site_health",
   "permission_level": "L2",
   "summary": {
@@ -9,11 +9,11 @@
     "medium": 2,
     "low": 4,
     "auto_fixed": 8,
-    "need_manual": 30,
-    "resolved": 22,
+    "need_manual": 29,
+    "resolved": 23,
     "inherited_resolved": 27,
     "in_progress": 0,
-    "last_updated": "2026-12-08T01:08:24.915114"
+    "last_updated": "2026-12-08T09:03:45.715964"
   },
   "issues": [
     {
@@ -327,7 +327,11 @@
       "fix_hint": "缩短 front matter title 至 60 字符以内；若需保留“| ChinaBound Travel”后缀，建议控制在前 40 字符内",
       "agent": "seo",
       "fix_status": "fixed",
-      "fix_message": "title 已缩短: 84->50字符"
+      "fix_message": "title 已缩短: 84->50字符",
+      "status": "resolved",
+      "assigned": true,
+      "resolved_by": "seo_agent",
+      "resolution_note": "title已合规(50字符)"
     },
     {
       "type": "title_too_long",
