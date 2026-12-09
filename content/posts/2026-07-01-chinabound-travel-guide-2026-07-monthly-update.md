@@ -154,3 +154,5 @@ Visit [chinaboundtravel.com/pricing](/pricing) to get the latest guide.
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)

@@ -236,6 +236,8 @@ Safe travels, and zhu nǐ lǚxíng yúkuài — ! (Have a great trip!)
 
 - [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
 
+- [Traveling To China For Business 2026: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

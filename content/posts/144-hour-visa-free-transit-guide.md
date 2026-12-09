@@ -320,6 +320,8 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### Is china 240 hour transit visa still valid in 2026?

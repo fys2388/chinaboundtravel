@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-12-08"
+last_updated: "2026-12-09"
 
 ---
 ## How a Single Cup of Tea Changed Everything
@@ -167,6 +167,8 @@ For more China travel insights, check out our [Hangzhou West Lake Tea Culture Gu
 - [China High-Speed Rail: Complete Ticket Booking Guide for](/posts/china-high-speed-rail-how-to-book-tickets/)
 
 - [Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-Download](/posts/7-day-china-itinerary/)
+
+- [How to Order Food Delivery in China: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
 
 ## FAQ
 

@@ -185,6 +185,8 @@ International credit cards are accepted at major hotels, high-end restaurants, a
 
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
+- [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
+
 ## FAQ
 
 ### What should I know about traveling to china for business?

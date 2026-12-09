@@ -84,6 +84,8 @@ If you're combining Shenzhen with Hong Kong or a wider Guangdong loop, start wit
 
 - [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
 
+- [Traveling To China For Business 2026: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)
+
 ## Related Reading
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
