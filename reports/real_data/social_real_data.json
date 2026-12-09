@@ -1,12 +1,12 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-08T17:23:02.295123",
-  "data_date": "2026-12-08",
+  "pull_time": "2026-12-09T19:36:13.867659",
+  "data_date": "2026-12-09",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 23,
+    "total_impressions": 10,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -14,11 +14,43 @@
   },
   "posts": [
     {
-      "id": "6b17eda2d28f4e9135ae1acf",
-      "text": "🗺️ DESTINATION UPDATE\n\nBroad vision and years of work behind Chinese cuisine’s UNESCO intangible heritage listing: expert...\n\nBroad vision and years of work behind Chinese cuisine’s UNESCO intangible ",
+      "id": "6b194a3482d9b3519eb38dca",
+      "text": "Everything you need to know about Itinerary — in one practical guide.\n\n· 7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: https://www.chinaboundtravel.com/7-day-china-itiner",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-09T14:33:59.428Z",
+      "status": "sent",
+      "metrics_available": false,
+      "has_impression_metric": false,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b194a3097ce14ed7cbd89d3",
+      "text": "What travelers discover about Food — practical lessons from the ground.\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-09T14:33:56.282Z",
+      "status": "sent",
+      "metrics_available": false,
+      "has_impression_metric": false,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b194a2d21653b800a0f099b",
+      "text": "What travelers discover about Visa — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-08T13:44:46.209Z",
+      "published_at": "2026-12-09T14:32:31.042Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -30,59 +62,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b17ed9f2e48a7bacf155b47",
-      "text": "📊 INDUSTRY NEWS\n\nDaegu courts Chinese tourists with K-drama locations, photo spots - The Korea Times\n\nDaegu courts Chinese tourists with K-drama locations, photo spots The Korea Times\n\nSource: Google ",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-08T13:44:46.214Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b17ed9d0c74e2fb784a7f23",
-      "text": "📊 INDUSTRY NEWS\n\nEuropean Travel Commission pitches responsible travel choices to Chinese market - Travel Tomorrow\n\nEuropean Travel Commission pitches responsible travel choices to Chinese market Trav",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-08T13:44:31.326Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b17ed9b2e48a7bacf1555de",
-      "text": "📊 INDUSTRY NEWS\n\nElon Musk encourages 'China visit' as inbound foreign tourism rises by 20 pct - Awani International\n\nElon Musk encourages 'China visit' as inbound foreign tourism rises by 20 pct Awan",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-08T13:44:31.216Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b17710b633bd0885ba5ac89",
-      "text": "Visual guide to Train: what to see and capture.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-stati",
+      "id": "6b194a2921653b800a0f07b3",
+      "text": "Visual guide to China travel: what to see and capture.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=f",
       "platform": "facebook",
       "channel_name": "ChinaBound Travel",
-      "published_at": "2026-12-08T04:53:06.093Z",
+      "published_at": "2026-12-09T14:32:35.972Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -94,27 +78,91 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1771088f7a00e624e8db9d",
-      "text": "Essential Food tips most first-time visitors miss.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies",
-      "platform": "facebook",
-      "channel_name": "ChinaBound Travel",
-      "published_at": "2026-12-08T04:53:06.050Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b177100fefd84487b35d01b",
-      "text": "What travelers discover about China travel — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_",
+      "id": "6b19499454c08164b6744274",
+      "text": "🗺️ DESTINATION UPDATE\n\nChina’s living heritage model praised in wake of Apec soft power cultural boost - South China...\n\nChina’s living heritage model praised in wake of Apec soft power cultural boost",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-08T04:53:01.286Z",
+      "published_at": "2026-12-09T14:29:16.454Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1949920939607f5535c3d1",
+      "text": "🗺️ DESTINATION UPDATE\n\nFrom Chinese cuisine to Barbadian road tennis: UNESCO adds 60 living traditions to its Intangible...\n\nFrom Chinese cuisine to Barbadian road tennis: UNESCO adds 60 living tradit",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-09T14:29:16.377Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b19498f97ce14ed7cbd0296",
+      "text": "📊 INDUSTRY NEWS\n\nChina is opening up to the world, 30 days at a time - The Economist\n\nChina is opening up to the world, 30 days at a time The Economist\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #Touris",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-09T14:29:16.219Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b19498e0939607f5535bf33",
+      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: Mercedes readies 2030 strategy update with China at its core - Reuters\n\nMercedes readies 2030 strategy update with China at its core Reuters\n\nSource: Google News RSS\n\n\n\n#Tr",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-09T14:29:16.279Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1899dfb87eb98b6da6575d",
+      "text": "Research-backed facts about Alipay every traveler should know.\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=ig&utm_medium=social&utm_campaign=c",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-09T01:59:40.971Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1899dbb87eb98b6da656af",
+      "text": "Research-backed facts about Alipay. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261201&utm_content=x_v1",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-09T01:59:31.321Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -123,54 +171,6 @@
       "shares": 0,
       "clicks": 0,
       "impressions": 2,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b167ed726ab8c0d8dfed7ea",
-      "text": "What travelers discover about Train — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=x&utm_medium=social&utm_camp",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-07T11:39:46.104Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 14,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b167ed31564ffd5b8a3a9b5",
-      "text": "Food: everything you need in one guide. China Food Guide for European → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_sour",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-07T11:39:46.132Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 7,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b167ed00764dcea344165ad",
-      "text": "Research-backed facts about Visa every traveler should know.\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_s",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-07T11:39:40.371Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
       "engagement_rate": 0.0
     },
     {
@@ -218,7 +218,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -234,7 +234,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -250,7 +250,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -266,7 +266,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -282,7 +282,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -298,7 +298,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -314,7 +314,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     },
     {
@@ -330,24 +330,24 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 1,
       "engagement_rate": 0.0
     }
   ],
   "by_platform": {
-    "twitter": {
-      "posts": 7,
-      "impressions": 23,
-      "clicks": 0,
-      "likes": 0
-    },
-    "facebook": {
-      "posts": 2,
+    "instagram": {
+      "posts": 3,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
-    "instagram": {
+    "twitter": {
+      "posts": 6,
+      "impressions": 2,
+      "clicks": 0,
+      "likes": 0
+    },
+    "facebook": {
       "posts": 1,
       "impressions": 0,
       "clicks": 0,
@@ -355,7 +355,7 @@
     },
     "pinterest": {
       "posts": 10,
-      "impressions": 0,
+      "impressions": 8,
       "clicks": 0,
       "likes": 0
     }
@@ -363,12 +363,12 @@
   "raw_source": "Buffer GraphQL API",
   "status": "OK",
   "error": null,
-  "metrics_available_count": 20,
-  "impression_metric_count": 20,
+  "metrics_available_count": 18,
+  "impression_metric_count": 18,
   "freshness_info": {
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-08"
+    "data_date": "2026-12-09"
   }
 }
