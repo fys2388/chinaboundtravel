@@ -1,0 +1,97 @@
+{
+  "queue_type": "manual",
+  "reason": "issue type 不在 agent_task_executor.AUTO_FIXABLE_TYPES 内，executor 会返回 need_manual。改为一次性落盘，不再每天重派 agent 任务。",
+  "generated_at": "2026-12-09T08:38:07.853106",
+  "target_date": "2026-12-09",
+  "issue_count": 5,
+  "by_agent": {
+    "ops": {
+      "count": 1,
+      "types": [
+        "mailerlite_not_configured"
+      ]
+    },
+    "seo": {
+      "count": 3,
+      "types": [
+        "meta_description_too_long"
+      ]
+    },
+    "social": {
+      "count": 1,
+      "types": [
+        "social_no_traffic"
+      ]
+    }
+  },
+  "issues": [
+    {
+      "id": "issue_fa9dbd367fe8",
+      "type": "social_no_traffic",
+      "description": "社媒曝光67但点击为0，需检查帖子链接和CTA",
+      "severity": "high",
+      "agent": "social",
+      "action": "audit_links_and_cta",
+      "source_file": "social_daily_2026-12-07.json",
+      "detected_at": "2026-12-09T08:38:07.848095",
+      "status": "new",
+      "assigned": false,
+      "auto_fixable": false
+    },
+    {
+      "id": "issue_4f1522e59b4e",
+      "type": "mailerlite_not_configured",
+      "description": "MailerLite 未配置/未连接（MAILERLITE_API_TOKEN 未配置），邮件订阅无法收集；需人工补 MailerLite API token（密钥，agent 不自动补）",
+      "severity": "high",
+      "agent": "ops",
+      "action": "diagnose_and_fix",
+      "source_file": "subscription_health_20261019_210005.json",
+      "detected_at": "2026-12-09T08:38:07.851364",
+      "status": "new",
+      "assigned": false,
+      "auto_fixable": false
+    },
+    {
+      "id": "issue_96a1bc7c92c2",
+      "type": "meta_description_too_long",
+      "description": "Meta description过长(186字符)",
+      "severity": "low",
+      "agent": "seo",
+      "action": "optimize_meta",
+      "source_file": "site_health_issues_2026-12-09.json",
+      "detected_at": "2026-12-09T08:38:07.851612",
+      "status": "new",
+      "assigned": false,
+      "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+      "auto_fixable": false
+    },
+    {
+      "id": "issue_f3525ae8c12e",
+      "type": "meta_description_too_long",
+      "description": "Meta description过长(184字符)",
+      "severity": "low",
+      "agent": "seo",
+      "action": "optimize_meta",
+      "source_file": "site_health_issues_2026-12-09.json",
+      "detected_at": "2026-12-09T08:38:07.851615",
+      "status": "new",
+      "assigned": false,
+      "file": "content/posts/7-day-china-itinerary.md",
+      "auto_fixable": false
+    },
+    {
+      "id": "issue_04ccbbced005",
+      "type": "meta_description_too_long",
+      "description": "Meta description过长(182字符)",
+      "severity": "low",
+      "agent": "seo",
+      "action": "optimize_meta",
+      "source_file": "site_health_issues_2026-12-09.json",
+      "detected_at": "2026-12-09T08:38:07.851617",
+      "status": "new",
+      "assigned": false,
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "auto_fixable": false
+    }
+  ]
+}
