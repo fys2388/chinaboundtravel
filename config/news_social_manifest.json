@@ -16,14 +16,6 @@
       ],
       "success": true
     },
-    "191a9b20c91f": {
-      "title": "Visa-free foreign entries rise 24.1% in Q3 as ‘China Haul’ r",
-      "posted_at": "2026-11-09T07:46:38.507432+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
     "454c6d010498": {
       "title": "China attracts 15.6% surge in foreign visitors as visa-free ",
       "posted_at": "2026-11-10T08:07:02.516461+00:00",
@@ -50,11 +42,9 @@
     },
     "e848ebb2cc94": {
       "title": "Mercedes readies 2030 strategy update with China at its core",
-      "posted_at": "2026-12-01T17:10:07.711302+00:00",
+      "posted_at": "2026-12-09T12:29:03.362643+00:00",
       "platforms": [
-        "x",
-        "facebook",
-        "instagram"
+        "x"
       ],
       "success": true
     },
@@ -114,22 +104,6 @@
       ],
       "success": false
     },
-    "ea99568d0b6c": {
-      "title": "Southern travelers head north for snow as China's ice-snow t",
-      "posted_at": "2026-11-09T07:46:40.537923+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "8c1b7c8c0032": {
-      "title": "AI brings Xi’an’s cultural heritage back to life through mus",
-      "posted_at": "2026-11-09T07:46:42.784620+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "c9915ae30a33": {
       "title": "Only a fraction of World Heritage sites are in Africa. China",
       "posted_at": "2026-11-25T09:41:25.198397+00:00",
@@ -137,14 +111,6 @@
         "x"
       ],
       "success": false
-    },
-    "841345362c56": {
-      "title": "China's cultural remix: Not just games, old traditions hidin",
-      "posted_at": "2026-11-09T07:46:46.093345+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "f4d5d5467f12": {
       "title": "​Visa-Free Policy Fuels Inbound Tourism and Bridges Cultures",
@@ -1217,7 +1183,7 @@
     },
     "768492ef87fd": {
       "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - dee",
-      "posted_at": "2026-12-08T11:44:26.289450+00:00",
+      "posted_at": "2026-12-09T12:29:00.849722+00:00",
       "platforms": [
         "x"
       ],
@@ -1265,7 +1231,7 @@
     },
     "2993ccf951fc": {
       "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Throug",
-      "posted_at": "2026-12-08T11:44:25.156682+00:00",
+      "posted_at": "2026-12-09T12:28:59.650701+00:00",
       "platforms": [
         "x"
       ],
@@ -1310,9 +1276,33 @@
         "x"
       ],
       "success": true
+    },
+    "8c61eae47b69": {
+      "title": "China is opening up to the world, 30 days at a time - The Ec",
+      "posted_at": "2026-12-09T12:29:04.891299+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "a5b116268a6c": {
+      "title": "From Chinese cuisine to Barbadian road tennis: UNESCO adds 6",
+      "posted_at": "2026-12-09T12:29:07.435691+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "03e9632a6916": {
+      "title": "China’s living heritage model praised in wake of Apec soft p",
+      "posted_at": "2026-12-09T12:29:09.982440+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-08T11:44:36.070061+00:00",
-  "total_posts": 156,
-  "total_failures": 132
+  "last_run": "2026-12-09T12:29:09.982464+00:00",
+  "total_posts": 158,
+  "total_failures": 134
 }
