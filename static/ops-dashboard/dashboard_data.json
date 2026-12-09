@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09 16:38:08",
+  "generated_at": "2026-12-09 17:00:24",
   "site": {
     "url": "chinaboundtravel.com",
     "status": 200,
     "up": true,
-    "response_ms": 55,
+    "response_ms": 188,
     "server": "cloudflare"
   },
   "workflows": [
@@ -256,8 +256,8 @@
       "name": "Ops Dashboard Refresh",
       "id": "ops-dashboard-hourly",
       "frequency": "每日",
-      "last_status": "success",
-      "last_run": "2026-12-09T08:30:03Z",
+      "last_status": "",
+      "last_run": "2026-12-09T09:00:03Z",
       "last_event": "workflow_dispatch"
     },
     {
@@ -293,7 +293,7 @@
       "id": "retry-failed",
       "frequency": "手动",
       "last_status": "skipped",
-      "last_run": "2026-12-09T08:30:49Z",
+      "last_run": "2026-12-09T08:38:38Z",
       "last_event": "workflow_run"
     },
     {
@@ -337,7 +337,7 @@
       "name": "Site Health Daily Check (Full Closed Loop)",
       "id": "site-health-daily",
       "frequency": "每周",
-      "last_status": "",
+      "last_status": "success",
       "last_run": "2026-12-09T08:37:32Z",
       "last_event": "schedule"
     },
@@ -442,7 +442,7 @@
     }
   ],
   "agents": {
-    "checked_at": "2026-12-09 08:38",
+    "checked_at": "2026-12-09 09:00",
     "overall": "⚠️ 注意",
     "kill_switch": "✅ 未激活",
     "unified_report": {
@@ -610,9 +610,9 @@
       "date": "2026-12-08"
     },
     "ga4_daily": {
-      "visitors": 10,
-      "sessions": 10,
-      "pageviews": 10,
+      "visitors": 11,
+      "sessions": 11,
+      "pageviews": 11,
       "new_users": 949,
       "bounce_rate": 60.3,
       "date": "2026-12-09",
@@ -1142,16 +1142,16 @@
         },
         {
           "date": "2026-12-09",
-          "sessions": 10,
-          "activeUsers": 10,
-          "pageviews": 10
+          "sessions": 11,
+          "activeUsers": 11,
+          "pageviews": 11
         }
       ],
       "ranges": {
         "today": {
-          "visitors": 10,
-          "sessions": 10,
-          "pageviews": 10,
+          "visitors": 11,
+          "sessions": 11,
+          "pageviews": 11,
           "date_range": "2026-12-09 ~ 2026-12-09",
           "days": 1
         },
@@ -1163,23 +1163,23 @@
           "days": 1
         },
         "7d": {
-          "visitors": 176,
-          "sessions": 185,
-          "pageviews": 189,
+          "visitors": 177,
+          "sessions": 186,
+          "pageviews": 190,
           "date_range": "2026-12-03 ~ 2026-12-09",
           "days": 7
         },
         "30d": {
-          "visitors": 548,
-          "sessions": 565,
-          "pageviews": 577,
+          "visitors": 549,
+          "sessions": 566,
+          "pageviews": 578,
           "date_range": "2026-11-10 ~ 2026-12-09",
           "days": 30
         },
         "90d": {
-          "visitors": 972,
-          "sessions": 1029,
-          "pageviews": 1098,
+          "visitors": 973,
+          "sessions": 1030,
+          "pageviews": 1099,
           "date_range": "2026-09-11 ~ 2026-12-09",
           "days": 88
         },
@@ -1975,7 +1975,7 @@
   },
   "quality": {
     "available": true,
-    "generated_at": "2026-12-09T08:38:05.762544+00:00",
+    "generated_at": "2026-12-09T09:00:23.826472+00:00",
     "total": 17,
     "P0": 0,
     "P1": 6,
@@ -2032,7 +2032,7 @@
       },
       "site_health": {
         "available": true,
-        "generated_at": "2026-12-08T22:58:42.211008+00:00",
+        "generated_at": "2026-12-09T08:38:05.852432+00:00",
         "issues": 10,
         "P0": 0,
         "P1": 4,
@@ -2052,7 +2052,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-media-2026-10-26-how-to-choose-your-first-city-in-china-a-decision-guide.md",
@@ -2066,7 +2066,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-media-2026-10-31-china-winter-travel-guide-where-to-go-and-how-to-pack.md",
@@ -2080,24 +2080,24 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-01T08:36:03.065906+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
-        "id": "site_health-1873f3e41a05fc07",
+        "id": "site_health-4ced5801d676a0bb",
         "severity": "P1",
         "source": "site_health",
         "type": "draft_leak",
         "title": "draft_leak",
-        "page": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
+        "page": "content/_archived/2026-08-25-china-nightlife-guide-bars-clubs-and-evening-culture-guide-attempt1.md",
         "evidence": "draft:true的文章可能已发布到线上",
         "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
         "owner": "content",
         "status": "accepted_risk",
-        "first_seen": "2026-12-09T08:38:05.762544+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "first_seen": "2026-12-09T09:00:23.826472+00:00",
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
-        "id": "site_health-1b003187b8386d12",
+        "id": "site_health-2a52602d0bbb690d",
         "severity": "P1",
         "source": "site_health",
         "type": "garbled_text",
@@ -2107,8 +2107,8 @@
         "recommended_action": "[WL-006] content/_archived/ 目录存放已归档的历史文章，保留原始编码状态是设计意图（不修改历史内容）。这些文件不影响生产站点（已发布文章在 content/posts/ 有对应副本）。",
         "owner": "content",
         "status": "accepted_risk",
-        "first_seen": "2026-12-09T08:38:05.762544+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "first_seen": "2026-12-09T09:00:23.826472+00:00",
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "eda93581fbec80e3",
@@ -2122,7 +2122,7 @@
         "owner": "engineering",
         "status": "open",
         "first_seen": "2026-10-01T23:25:56.543892+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -2136,7 +2136,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-09-14T07:48:21.009166+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md",
@@ -2150,7 +2150,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-10-25T07:12:22.874361+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md",
@@ -2164,7 +2164,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-10-25T07:12:22.874361+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
@@ -2178,7 +2178,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-29T11:44:36.458964+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
@@ -2192,7 +2192,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
@@ -2206,7 +2206,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-25T08:03:21.559048+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-7-day-china-itinerary.md",
@@ -2220,7 +2220,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-23T01:45:05.132843+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
@@ -2234,7 +2234,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-22T09:13:59.515733+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
         "id": "content-seo-china-extends-144-hour-visa-free-transit-policy-to-more-countries.md",
@@ -2248,10 +2248,10 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
-        "id": "site_health-47408d9bbc5c48af",
+        "id": "site_health-5895f2769a73d253",
         "severity": "P2",
         "source": "site_health",
         "type": "ai_forbidden_word",
@@ -2261,22 +2261,22 @@
         "recommended_action": "无替换表: ai_forbidden_word",
         "owner": "content",
         "status": "need_manual",
-        "first_seen": "2026-12-09T08:38:05.762544+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "first_seen": "2026-12-09T09:00:23.826472+00:00",
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       },
       {
-        "id": "site_health-25c1b25db86fd235",
+        "id": "site_health-66d062eba052efbf",
         "severity": "P2",
         "source": "site_health",
         "type": "meta_description_too_long",
         "title": "meta_description_too_long",
-        "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-        "evidence": "Meta description过长(182字符)",
+        "page": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+        "evidence": "Meta description过长(186字符)",
         "recommended_action": "Review and remediate the reported issue.",
         "owner": "seo",
         "status": "open",
-        "first_seen": "2026-12-09T08:38:05.762544+00:00",
-        "last_seen": "2026-12-09T08:38:05.762544+00:00"
+        "first_seen": "2026-12-09T09:00:23.826472+00:00",
+        "last_seen": "2026-12-09T09:00:23.826472+00:00"
       }
     ]
   },
@@ -2303,7 +2303,7 @@
         "failed": 0,
         "manual_review": 1,
         "in_progress": 0,
-        "last_run": "2026-12-09T08:38:08.398562"
+        "last_run": "2026-12-09T09:00:24.070957"
       },
       "seo": {
         "total": 1,
@@ -2311,7 +2311,7 @@
         "failed": 0,
         "manual_review": 0,
         "in_progress": 0,
-        "last_run": "2026-12-09T08:38:08.541211"
+        "last_run": "2026-12-09T09:00:24.223561"
       },
       "ops": {
         "total": 1,
@@ -2336,7 +2336,7 @@
     "reason": "OK"
   },
   "data_freshness": {
-    "generated_at": "2026-12-09 16:38:08",
+    "generated_at": "2026-12-09 17:00:24",
     "thresholds": {
       "ga4_daily": 2,
       "gsc_daily": 5,
@@ -2419,7 +2419,7 @@
       },
       "quality": {
         "name": "quality",
-        "updated_at": "2026-12-09T08:38:05.762544+00:00",
+        "updated_at": "2026-12-09T09:00:23.826472+00:00",
         "age_days": 0,
         "threshold_days": 2,
         "status": "fresh",
@@ -2435,7 +2435,7 @@
       }
     },
     "publish_path_gap": {
-      "dashboard_generated_at": "2026-12-09 16:38:08",
+      "dashboard_generated_at": "2026-12-09 17:00:24",
       "agent_kpi_updated_at": "2026-12-01T18:35:04.683745",
       "agent_kpi_age_days": 8,
       "agent_kpi_threshold_days": 35,
