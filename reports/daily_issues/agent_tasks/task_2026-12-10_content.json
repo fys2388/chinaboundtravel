@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-10_content",
   "created_at": "2026-12-10T01:00:26.176304+00:00",
-  "updated_at": "2026-12-10T12:07:23.226545",
+  "updated_at": "2026-12-10T12:30:20.222098",
   "target_date": "2026-12-10",
   "issue_count": 17,
   "severity_summary": {
@@ -74,27 +74,7 @@
       "detected_at": "2026-12-10T01:00:26.175588+00:00"
     },
     {
-      "id": "site_health-3431f68cb19d4bc5",
-      "type": "draft_leak",
-      "title": "draft_leak",
-      "description": "draft_leak",
-      "page": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
-      "file": "content/_archived/2026-05-20-shanghai-like-a-local-hidden-neighborhoods-tourist.md",
-      "evidence": "draft:true的文章可能已发布到线上",
-      "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
-      "severity": "high",
-      "agent": "content",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "content",
-      "detected_at": "2026-12-10T12:07:23.022062+00:00"
-    },
-    {
-      "id": "site_health-5045dd68f29582a4",
+      "id": "site_health-37be10eb58fc00cf",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +91,27 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-10T12:07:23.022065+00:00"
+      "detected_at": "2026-12-10T12:30:19.612239+00:00"
+    },
+    {
+      "id": "site_health-1663e8f499a60d59",
+      "type": "draft_leak",
+      "title": "draft_leak",
+      "description": "draft_leak",
+      "page": "content/_archived/2026-07-22-cultural-etiquette-guide.md",
+      "file": "content/_archived/2026-07-22-cultural-etiquette-guide.md",
+      "evidence": "draft:true的文章可能已发布到线上",
+      "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
+      "severity": "high",
+      "agent": "content",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-10T12:30:19.612232+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -314,26 +314,6 @@
       "detected_at": "2026-12-10T02:13:54.898419"
     },
     {
-      "id": "site_health-5071d61f0be06f6b",
-      "type": "ai_forbidden_word",
-      "title": "ai_forbidden_word",
-      "description": "ai_forbidden_word",
-      "page": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-      "file": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-      "evidence": "AI禁用词: cheapest",
-      "recommended_action": "无替换表: ai_forbidden_word",
-      "severity": "medium",
-      "agent": "content",
-      "action": "manual_review",
-      "source": "site_health",
-      "source_file": "",
-      "task_source": "quality_gate",
-      "status": "new",
-      "assigned": true,
-      "assigned_to": "content",
-      "detected_at": "2026-12-10T12:07:23.022114+00:00"
-    },
-    {
       "id": "issue_ba0e0b92a85f",
       "type": "ai_forbidden_word",
       "title": "AI禁用词: cheapest",
@@ -352,6 +332,26 @@
       "assigned": true,
       "assigned_to": "content",
       "detected_at": "2026-12-10T02:13:54.898419"
+    },
+    {
+      "id": "site_health-2ec303414bd76664",
+      "type": "ai_forbidden_word",
+      "title": "ai_forbidden_word",
+      "description": "ai_forbidden_word",
+      "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "evidence": "AI禁用词: cheapest",
+      "recommended_action": "无替换表: cheapest",
+      "severity": "medium",
+      "agent": "content",
+      "action": "manual_review",
+      "source": "site_health",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-10T12:30:19.612318+00:00"
     }
   ],
   "priority_issue": {
