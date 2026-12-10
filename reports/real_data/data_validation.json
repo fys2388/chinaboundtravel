@@ -1,11 +1,11 @@
 {
-  "validation_time": "2026-12-09T19:36:19.344830",
+  "validation_time": "2026-12-10T21:34:37.590931",
   "overall_status": "PASS",
   "sources": {
     "ga4": {
       "is_real_data": true,
       "is_fresh": true,
-      "data_date": "2026-12-08",
+      "data_date": "2026-12-09",
       "status": "OK",
       "error": null,
       "disabled_reason": null,
@@ -14,7 +14,7 @@
     "gsc": {
       "is_real_data": true,
       "is_fresh": true,
-      "data_date": "2026-12-06",
+      "data_date": "2026-12-07",
       "status": "OK",
       "error": null,
       "disabled_reason": null,
@@ -23,7 +23,7 @@
     "social": {
       "is_real_data": true,
       "is_fresh": true,
-      "data_date": "2026-12-09",
+      "data_date": "2026-12-10",
       "status": "OK",
       "error": null,
       "disabled_reason": null,
@@ -32,7 +32,7 @@
     "content": {
       "is_real_data": true,
       "is_fresh": true,
-      "data_date": "2026-12-09",
+      "data_date": "2026-12-10",
       "status": "UNKNOWN",
       "error": null,
       "disabled_reason": null,

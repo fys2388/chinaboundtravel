@@ -1,13 +1,13 @@
 {
   "source": "content_analytics",
-  "pull_time": "2026-12-09T19:36:19.328587",
-  "data_date": "2026-12-09",
+  "pull_time": "2026-12-10T21:34:37.577447",
+  "data_date": "2026-12-10",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_articles": 76,
     "articles_this_week": 0,
-    "avg_word_count": 2289,
+    "avg_word_count": 2291,
     "articles_with_affiliate_links": 39,
     "articles_with_internal_links": 75
   },
@@ -44,7 +44,7 @@
     },
     {
       "slug": "2026-05-26-7-day-china-itinerary-beijing-xian-shanghai-first-timers",
-      "word_count": 2273,
+      "word_count": 2279,
       "has_affiliate_links": true,
       "has_internal_links": true
     },
