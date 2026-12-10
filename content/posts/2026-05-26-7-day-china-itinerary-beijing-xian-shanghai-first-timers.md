@@ -249,6 +249,8 @@ No — China is massive and 7 days only covers three cities. But this itinerary 
 
 - [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### What should I know about china travel 7 day itinerary?

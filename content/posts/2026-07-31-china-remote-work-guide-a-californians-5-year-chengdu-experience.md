@@ -183,6 +183,8 @@ So what are you waiting for? Start planning your China remote work adventure tod
 
 - [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
 
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
+
 ## FAQ
 
 ### What should I know about remote consultation before a chengdu visit?

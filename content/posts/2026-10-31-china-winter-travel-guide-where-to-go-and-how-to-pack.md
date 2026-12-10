@@ -175,3 +175,5 @@ You might also be interested in our [Xi'an Terracotta Army: History, Discovery, 
 - [China Extends 240-Hour Visa-Free Transit to 57 Countries (2026)](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
 - [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
+
+- [How to Order Food Delivery in China: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)

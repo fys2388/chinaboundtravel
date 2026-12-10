@@ -198,6 +198,8 @@ Account restrictions usually happen when Alipay's security system flags unusual 
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 
+- [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
+
 ## FAQ
 
 ### Can foreigners use how to use alipay?

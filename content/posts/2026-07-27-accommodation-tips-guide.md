@@ -246,6 +246,8 @@ Here are some related articles on chinaboundtravel.com that you might find inter
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

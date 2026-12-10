@@ -268,6 +268,8 @@ Local regulations in China can have a significant impact on
 
 - [Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-Download](/posts/7-day-china-itinerary/)
 
+- [How to Order Food Delivery in China: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
+
 ## FAQ
 
 ### What should I know about travel insurance for china?
