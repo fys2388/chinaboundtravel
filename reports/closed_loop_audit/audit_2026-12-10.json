@@ -1,6 +1,6 @@
 {
   "audit_date": "2026-12-10",
-  "audited_at": "2026-12-10T02:13:55.922155",
+  "audited_at": "2026-12-10T12:07:23.524676",
   "score": {
     "total_score": 75,
     "max_score": 100,
@@ -61,7 +61,7 @@
         "need_manual": 30,
         "resolved": 23,
         "execution_log_exists": true,
-        "total_executions": 14960
+        "total_executions": 15048
       }
     },
     {
