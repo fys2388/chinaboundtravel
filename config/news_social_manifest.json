@@ -16,14 +16,6 @@
       ],
       "success": true
     },
-    "454c6d010498": {
-      "title": "China attracts 15.6% surge in foreign visitors as visa-free ",
-      "posted_at": "2026-11-10T08:07:02.516461+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
     "fa31abf1d061": {
       "title": "U.S. Adds Wrongful Detention Warning to China Travel Advisor",
       "posted_at": "2026-11-25T09:41:20.083385+00:00",
@@ -50,11 +42,9 @@
     },
     "ee35e9a70e9e": {
       "title": "Is it safe to go to China right now? What the U.S. State Dep",
-      "posted_at": "2026-12-01T17:10:11.456493+00:00",
+      "posted_at": "2026-12-10T15:10:53.566274+00:00",
       "platforms": [
-        "x",
-        "facebook",
-        "instagram"
+        "x"
       ],
       "success": true
     },
@@ -112,22 +102,6 @@
       ],
       "success": false
     },
-    "f4d5d5467f12": {
-      "title": "​Visa-Free Policy Fuels Inbound Tourism and Bridges Cultures",
-      "posted_at": "2026-11-10T08:07:02.109537+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "6acbc3239a6f": {
-      "title": "Thick fog disrupts UK travel as another weather warning issu",
-      "posted_at": "2026-11-10T08:07:04.449073+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "8f537a18c6a9": {
       "title": "China’s Forland Expands Its Presence in Libya with Local Man",
       "posted_at": "2026-12-01T17:10:02.931252+00:00",
@@ -135,54 +109,6 @@
         "x",
         "facebook",
         "instagram"
-      ],
-      "success": true
-    },
-    "8ca221a91ddc": {
-      "title": "China expands visa-free access and digital payments to suppo",
-      "posted_at": "2026-11-10T08:07:07.443057+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "f855116b73f6": {
-      "title": "​Visa-Free Policy Fuels Inbound Tourism and Bridges Cultures",
-      "posted_at": "2026-11-10T08:07:09.253238+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "a4078584917e": {
-      "title": "Japan refuses to kowtow to China even with tourists gone, ra",
-      "posted_at": "2026-11-10T08:07:10.849019+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "4bb63a8c92b4": {
-      "title": "At the Exhibition | \"Enduring Heritage, Harmonious Asia-Paci",
-      "posted_at": "2026-11-10T08:07:12.118340+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "0f586d8638ea": {
-      "title": "Only a fraction of World Heritage sites are in Africa. China",
-      "posted_at": "2026-11-10T08:07:14.080345+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "37d5b006629b": {
-      "title": "Chinese intangible cultural heritage expo brings traditions ",
-      "posted_at": "2026-11-10T08:07:15.826510+00:00",
-      "platforms": [
-        "x"
       ],
       "success": true
     },
@@ -1300,9 +1226,65 @@
         "x"
       ],
       "success": true
+    },
+    "094528124f11": {
+      "title": "South Korea to ease visa rules for three Asian countries - V",
+      "posted_at": "2026-12-10T15:10:43.937875+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "1c7b49682fcf": {
+      "title": "China extends visa-free entry for 49 countries through 2028 ",
+      "posted_at": "2026-12-10T15:10:47.741509+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "7d9859d2ab5a": {
+      "title": "Could inbound tourism be China's next economic growth engine",
+      "posted_at": "2026-12-10T15:10:57.147926+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "602001dc49b9": {
+      "title": "Tourism tailwind: China-South Korea flights soar to top of g",
+      "posted_at": "2026-12-10T15:11:00.221719+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "5e5f46b235ca": {
+      "title": "China leads destination growth in 2026 according to Amadeus ",
+      "posted_at": "2026-12-10T15:11:02.702926+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "f237b16eb35c": {
+      "title": "Five Reputable Authentic TCM Wellness Experience Providers i",
+      "posted_at": "2026-12-10T15:11:06.248163+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "814185124618": {
+      "title": "Intangible Cultural Heritage in China Well Protected - 中国科技网",
+      "posted_at": "2026-12-10T15:11:09.896752+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-09T12:29:09.982464+00:00",
-  "total_posts": 158,
+  "last_run": "2026-12-10T15:11:09.896772+00:00",
+  "total_posts": 156,
   "total_failures": 134
 }
