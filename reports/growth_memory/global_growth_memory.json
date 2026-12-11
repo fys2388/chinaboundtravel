@@ -1,53 +1,53 @@
 {
   "version": "1.0",
   "created_at": "2026-08-31T01:16:40.176953",
-  "last_updated": "2026-12-10T21:34:38.093183",
+  "last_updated": "2026-12-11T22:36:50.161583",
   "agents": {
     "social": {
       "name": "Social Learning",
-      "last_run": "2026-12-10T21:34:37.882504",
+      "last_run": "2026-12-11T22:36:49.945443",
       "status": "success",
-      "strategy_version": "2.1-20261210_213437_quality_gated",
+      "strategy_version": "2.1-20261211_223649_quality_gated",
       "strategy_changes": 0,
       "learning_insights": 1
     },
     "content": {
       "name": "Content Learning",
-      "last_run": "2026-12-10T21:34:37.920161",
+      "last_run": "2026-12-11T22:36:49.982537",
       "status": "success",
-      "strategy_version": "2.0-20261210_213437",
+      "strategy_version": "2.0-20261211_223649",
       "strategy_changes": 0,
       "learning_insights": 1
     },
     "conversion": {
       "name": "Conversion Learning",
-      "last_run": "2026-12-10T21:34:37.954818",
+      "last_run": "2026-12-11T22:36:50.016791",
       "status": "success",
-      "strategy_version": "2.0-20261210_213437",
+      "strategy_version": "2.0-20261211_223650",
       "strategy_changes": 0,
       "learning_insights": 2
     },
     "seo": {
       "name": "SEO Learning",
-      "last_run": "2026-12-10T21:34:38.007227",
+      "last_run": "2026-12-11T22:36:50.070504",
       "status": "success",
-      "strategy_version": "2.0-20261210_213437",
+      "strategy_version": "2.0-20261211_223650",
       "strategy_changes": 2,
       "learning_insights": 2
     },
     "user": {
       "name": "User Learning",
-      "last_run": "2026-12-10T21:34:38.043084",
+      "last_run": "2026-12-11T22:36:50.109942",
       "status": "success",
-      "strategy_version": "2.0-20261210_213438",
+      "strategy_version": "2.0-20261211_223650",
       "strategy_changes": 1,
       "learning_insights": 2
     },
     "revenue": {
       "name": "Revenue Learning",
-      "last_run": "2026-12-10T21:34:38.093139",
+      "last_run": "2026-12-11T22:36:50.161522",
       "status": "success",
-      "strategy_version": "2.0-20261210_213438",
+      "strategy_version": "2.0-20261211_223650",
       "strategy_changes": 0,
       "learning_insights": 2
     }
