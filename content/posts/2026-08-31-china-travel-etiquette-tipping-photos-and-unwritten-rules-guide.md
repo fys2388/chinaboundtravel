@@ -176,3 +176,5 @@ Reading Chinese menus, asking questions on the street, and translating a quick W
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
 
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
+
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)

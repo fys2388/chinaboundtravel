@@ -297,6 +297,8 @@ Set up Alipay or WeChat Pay first, get a Chinese number or eSIM, and you're read
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

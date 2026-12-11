@@ -185,6 +185,8 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
 
+- [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

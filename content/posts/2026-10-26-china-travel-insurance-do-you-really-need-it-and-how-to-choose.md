@@ -270,6 +270,8 @@ Local regulations in China can have a significant impact on
 
 - [How to Order Food Delivery in China: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
 
+- [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
+
 ## FAQ
 
 ### What should I know about travel insurance for china?

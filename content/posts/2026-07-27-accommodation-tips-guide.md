@@ -248,6 +248,8 @@ Here are some related articles on chinaboundtravel.com that you might find inter
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

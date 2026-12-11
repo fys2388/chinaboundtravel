@@ -190,6 +190,8 @@ Another thing to keep in mind when visiting the Chengdu Panda Base is the crowds
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
 ## FAQ
 
 ### What should I know about dos and donts in china?
