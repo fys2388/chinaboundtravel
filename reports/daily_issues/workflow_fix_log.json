@@ -1175,6 +1175,13 @@
       "fixed_by": "auto_error_router:orchestrator",
       "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/129",
       "fixed_at": "2026-12-12T13:01:03.350730"
+    },
+    {
+      "workflow": "Test Regression Gate (回归闸门)",
+      "status": "needs_manual",
+      "fixed_by": "auto_error_router:orchestrator",
+      "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/128",
+      "fixed_at": "2026-12-12T22:37:01.782518"
     }
   ]
 }
