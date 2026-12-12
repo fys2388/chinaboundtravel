@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-11T22:36:40.310339",
-  "data_date": "2026-12-10",
+  "pull_time": "2026-12-12T21:12:31.403552",
+  "data_date": "2026-12-11",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 525,
-    "sessions": 549,
-    "screenPageViews": 563,
+    "activeUsers": 528,
+    "sessions": 553,
+    "screenPageViews": 567,
     "engagedSessions": 89,
-    "bounceRate": 0.8378870673952641,
-    "averageSessionDuration": 11.371271515482697,
-    "engagementRate": 0.1621129326047359,
-    "newUsers": 523
+    "bounceRate": 0.8390596745027125,
+    "averageSessionDuration": 11.29749307414105,
+    "engagementRate": 0.1609403254972875,
+    "newUsers": 526
   },
   "daily": [
-    {
-      "date": "2026-11-14",
-      "sessions": 16,
-      "activeUsers": 16,
-      "pageviews": 16
-    },
     {
       "date": "2026-11-15",
       "sessions": 16,
@@ -182,26 +176,26 @@
       "sessions": 12,
       "activeUsers": 11,
       "pageviews": 12
+    },
+    {
+      "date": "2026-12-12",
+      "sessions": 10,
+      "activeUsers": 9,
+      "pageviews": 12
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 79,
-      "sessions": 79
+      "pageviews": 82,
+      "sessions": 82
     },
     {
       "path": "/contact/",
       "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 19,
-      "sessions": 18
-    },
-    {
-      "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
-      "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
-      "pageviews": 18,
-      "sessions": 18
+      "pageviews": 20,
+      "sessions": 19
     },
     {
       "path": "/posts/food-recommendations-guide/",
@@ -214,6 +208,12 @@
       "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
       "pageviews": 17,
       "sessions": 16
+    },
+    {
+      "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
+      "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
+      "pageviews": 17,
+      "sessions": 17
     },
     {
       "path": "/posts/accommodation-tips-guide/",
@@ -258,42 +258,42 @@
       "sessions": 11
     },
     {
+      "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
+      "title": "WeChat Pay Setup Guide for Foreigners (2026)",
+      "pageviews": 11,
+      "sessions": 11
+    },
+    {
+      "path": "/about/",
+      "title": "About Joran & ChinaBound Travel | ChinaBound Travel",
+      "pageviews": 10,
+      "sessions": 10
+    },
+    {
       "path": "/posts/7-day-china-itinerary/",
       "title": "Free 7-Day China Itinerary Template (2026)",
       "pageviews": 10,
       "sessions": 8
-    },
-    {
-      "path": "/posts/paypal-alipay-wechat-pay-qr-code-support/",
-      "title": "PayPal Supports Alipay & WeChat Pay QR | ChinaBound Travel",
-      "pageviews": 10,
-      "sessions": 10
-    },
-    {
-      "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
-      "title": "WeChat Pay Setup Guide for Foreigners (2026)",
-      "pageviews": 10,
-      "sessions": 10
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 386,
-      "activeUsers": 381,
-      "engagementRate": 0.0052
+      "sessions": 390,
+      "activeUsers": 385,
+      "engagementRate": 0.0051
     },
     {
       "channel": "Organic Social",
-      "sessions": 79,
-      "activeUsers": 72,
-      "engagementRate": 0.8608
+      "sessions": 80,
+      "activeUsers": 73,
+      "engagementRate": 0.8625
     },
     {
       "channel": "Organic Search",
-      "sessions": 77,
-      "activeUsers": 67,
-      "engagementRate": 0.2468
+      "sessions": 75,
+      "activeUsers": 64,
+      "engagementRate": 0.24
     },
     {
       "channel": "Unassigned",
@@ -303,8 +303,8 @@
     },
     {
       "channel": "Referral",
-      "sessions": 3,
-      "activeUsers": 2,
+      "sessions": 4,
+      "activeUsers": 3,
       "engagementRate": 0.0
     }
   ],
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-10"
+    "data_date": "2026-12-11"
   }
 }
