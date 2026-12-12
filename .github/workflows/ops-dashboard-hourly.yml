@@ -81,22 +81,61 @@ jobs:
           cp ops-dashboard/ops-center.html static/ops/ops-center.html
           cp ops-dashboard/dashboard_data.json static/ops/dashboard_data.json
           cp ops-dashboard/js/echarts.min.js static/ops/js/echarts.min.js
-          git add static/ops-dashboard/index.html static/ops-dashboard/dashboard_data.json ops-dashboard/dashboard_data.json static/ops/ops-center.html static/ops/dashboard_data.json static/ops/js/echarts.min.js reports/daily_issues/agent_tasks reports/daily_issues/execution_log.json
+          # 只提交本流程产物 + 本流程步骤生成的报告。
+          # 历史教训：2026-12-12 13:00 一次运行把 30 分钟前其他 agent 会话写好的
+          # reports/daily_issues/agent_tasks/* 一并 commit，rebase 时与 30 分钟内的
+          # 并发提交撞在 task_*.json / execution_log.json 上 → 整条 run 失败 →
+          # error-alert 判成 unknown → 飞书每天同一张卡轰炸。
+          # 那些 agent task 文件由 error-alert 自己的 "Commit knowledge base updates"
+          # 步骤负责提交，本流程不应代劳。
+          git add static/ops-dashboard/index.html static/ops-dashboard/dashboard_data.json ops-dashboard/dashboard_data.json static/ops/ops-center.html static/ops/dashboard_data.json static/ops/js/echarts.min.js
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
             git commit -m "chore(ops): auto-refresh dashboard $(date -u '+%Y-%m-%d %H:%M')"
             # push 前必须 rebase：多个机器人每 ~30 分钟向 main 提交，push 被拒
             # 是常态（见 AGENTS.md "自动化并发纪律"）。--autostash 处理工作区残留。
-            git pull --rebase --autostash origin main || {
-              echo "::error title=Rebase 冲突::ops-dashboard commit 无法 rebase，请人工介入"
-              git rebase --abort 2>/dev/null || true
-              exit 1
-            }
-            git push origin main || {
-              echo "::error title=Push 失败::ops-dashboard commit 已 commit 但 push 被拒（多个机器人每 ~30 分钟提交，push 被拒是常态）"
-              exit 1
-            }
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin main; then
+                break
+              fi
+              echo "::warning::rebase 冲突（第 ${attempt} 次），取上游版本后重试"
+              # rebase 中断时 HEAD = upstream tip，--ours 即上游版本
+              for f in $(git diff --name-only --diff-filter=U); do
+                git checkout --ours -- "$f" 2>/dev/null || git checkout HEAD -- "$f" 2>/dev/null || true
+                git add "$f" 2>/dev/null || true
+              done
+              if ! git rebase --continue 2>/dev/null; then
+                git rebase --abort 2>/dev/null || true
+                if [ "$attempt" -lt 3 ]; then sleep 5; continue; fi
+                echo "::error title=Rebase 冲突::ops-dashboard commit 三次自动 rebase 仍失败，本轮跳过 push（非致命）"
+                exit 0
+              fi
+              break
+            done
+            push_ok=0
+            for attempt in 1 2 3; do
+              if git push origin main; then
+                push_ok=1
+                break
+              fi
+              echo "::warning::push 被拒（第 ${attempt} 次，多个机器人并发提交），rebase 后重试"
+              if git pull --rebase origin main; then
+                sleep 2
+                continue
+              fi
+              # rebase 冲突：取上游版本后继续
+              for f in $(git diff --name-only --diff-filter=U); do
+                git checkout --ours -- "$f" 2>/dev/null || git checkout HEAD -- "$f" 2>/dev/null || true
+                git add "$f" 2>/dev/null || true
+              done
+              git rebase --continue 2>/dev/null || git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+            if [ "$push_ok" -eq 0 ]; then
+              echo "::error title=Push 失败::三次自动重试后 push 仍被拒，本轮放弃（非致命，下个 30 分钟周期重刷）"
+              exit 0
+            fi
             echo "Dashboard updated and pushed"
             sleep 2
             gh workflow run "Post-deploy Tasks" || echo "Deploy trigger failed (non-fatal)"
