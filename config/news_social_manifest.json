@@ -107,62 +107,6 @@
       ],
       "success": true
     },
-    "a7b079a4a350": {
-      "title": "China visa rules: 6 documents Indian applicants need to keep",
-      "posted_at": "2026-11-12T08:04:22.782174+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "18346042cc6f": {
-      "title": "India's new visa rules: Tourist visa replaced, 70% less pape",
-      "posted_at": "2026-11-12T08:04:25.065430+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "b5b42adc2046": {
-      "title": "Community in China's Xizang improves quality of cultural and",
-      "posted_at": "2026-11-12T08:04:27.586186+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "7dc2a5549dd1": {
-      "title": "China Rips Taiwan Over Tourist Told to Back Island’s Soverei",
-      "posted_at": "2026-11-12T08:04:29.424543+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "ab42aa4c326a": {
-      "title": "Outcry after Taiwan asks mainland Chinese tourist to sign in",
-      "posted_at": "2026-11-12T08:04:31.125191+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "117dc5764f46": {
-      "title": "Iran to present three intangible heritage nominations at UNE",
-      "posted_at": "2026-11-12T08:04:33.124303+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "20e3f484891a": {
-      "title": "Written in bone: China bets on ancient scripts for modern so",
-      "posted_at": "2026-11-12T08:04:35.219698+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "bd7cb5053763": {
       "title": "India Visa Rules 2026: New Visitor Visa, 9 Categories, Appli",
       "posted_at": "2026-11-13T07:41:54.431499+00:00",
@@ -1000,11 +944,11 @@
     },
     "98bb2ff433bf": {
       "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
-      "posted_at": "2026-12-05T08:53:08.043630+00:00",
+      "posted_at": "2026-12-12T15:28:17.131559+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "e8aa5e5c44a3": {
       "title": "Shipping from China to Australia [Updated December 2026 ] - ",
@@ -1253,9 +1197,49 @@
         "x"
       ],
       "success": true
+    },
+    "677076adf481": {
+      "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Confe",
+      "posted_at": "2026-12-12T15:28:16.526918+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "d4ec2670779b": {
+      "title": "Jordan Joins China International Travel Mart as Guest of Hon",
+      "posted_at": "2026-12-12T15:28:19.081636+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "ec6cc4139ad2": {
+      "title": "FITUR 2027 to Strengthen Tourism Ties Between Spain and Chin",
+      "posted_at": "2026-12-12T15:28:21.000879+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "49d0e04b84c6": {
+      "title": "How China preserves ancient heritage through digital innovat",
+      "posted_at": "2026-12-12T15:28:23.007191+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "42a7fdbb10f5": {
+      "title": "A flowing feast: How Chinese cuisine enriches global dining ",
+      "posted_at": "2026-12-12T15:28:25.051596+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-11T16:12:23.563157+00:00",
-  "total_posts": 154,
-  "total_failures": 136
+  "last_run": "2026-12-12T15:28:25.051623+00:00",
+  "total_posts": 150,
+  "total_failures": 137
 }
