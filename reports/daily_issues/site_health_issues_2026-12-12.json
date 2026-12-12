@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-12-12T04:59:31.780661+00:00",
+  "source": "site_health_agent",
+  "issues": [
+    {
+      "type": "ai_forbidden_word",
+      "severity": "medium",
+      "file": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
+      "message": "AI禁用词: cheapest",
+      "auto_fixable": false,
+      "agent": "content",
+      "assigned": false,
+      "assigned_to": "content",
+      "assigned_at": "2026-12-12T04:59:34.233287",
+      "status": "need_manual",
+      "resolved_by": "content_agent",
+      "resolution_note": "无替换表: ai_forbidden_word",
+      "updated_at": "2026-12-12T04:59:34.860080"
+    },
+    {
+      "type": "ai_forbidden_word",
+      "severity": "medium",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "message": "AI禁用词: cheapest",
+      "auto_fixable": false,
+      "agent": "content",
+      "assigned": false,
+      "assigned_to": "content",
+      "assigned_at": "2026-12-12T04:59:34.233289",
+      "status": "need_manual",
+      "resolved_by": "content_agent",
+      "resolution_note": "无替换表: cheapest",
+      "updated_at": "2026-12-12T04:59:34.863641"
+    },
+    {
+      "type": "meta_description_too_long",
+      "severity": "low",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "message": "Meta description过长(182字符)",
+      "auto_fixable": false,
+      "agent": "seo"
+    },
+    {
+      "type": "meta_description_too_long",
+      "severity": "low",
+      "file": "content/posts/7-day-china-itinerary.md",
+      "message": "Meta description过长(184字符)",
+      "auto_fixable": false,
+      "agent": "seo"
+    },
+    {
+      "type": "meta_description_too_long",
+      "severity": "low",
+      "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+      "message": "Meta description过长(186字符)",
+      "auto_fixable": false,
+      "agent": "seo"
+    }
+  ]
+}

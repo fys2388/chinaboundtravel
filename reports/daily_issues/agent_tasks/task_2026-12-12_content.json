@@ -3,13 +3,13 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-12_content",
   "created_at": "2026-12-12T01:00:20.339439+00:00",
-  "updated_at": "2026-12-12T04:30:28.080452",
+  "updated_at": "2026-12-12T04:59:34.864979",
   "target_date": "2026-12-12",
-  "issue_count": 15,
+  "issue_count": 17,
   "severity_summary": {
     "critical": 0,
     "high": 5,
-    "medium": 10,
+    "medium": 12,
     "low": 0
   },
   "issues": [
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-12T01:00:20.338843+00:00"
     },
     {
-      "id": "site_health-753053aa37bfe94b",
+      "id": "site_health-15bc3bf6de5cb2ca",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-12T04:30:27.843661+00:00"
+      "detected_at": "2026-12-12T04:59:34.287971+00:00"
     },
     {
-      "id": "site_health-b4b881800d867e4",
+      "id": "site_health-18a7e8dba051415e",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-12T04:30:27.843666+00:00"
+      "detected_at": "2026-12-12T04:59:34.287975+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -294,7 +294,27 @@
       "detected_at": "2026-12-12T01:00:20.338918+00:00"
     },
     {
-      "id": "site_health-78ed5bee7c88e761",
+      "id": "issue_d7d69cf814d3",
+      "type": "ai_forbidden_word",
+      "title": "AI禁用词: cheapest",
+      "description": "AI禁用词: cheapest",
+      "page": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
+      "file": "content/posts/2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
+      "evidence": "AI禁用词: cheapest",
+      "recommended_action": "Review the issue and apply the documented remediation.",
+      "severity": "medium",
+      "agent": "content",
+      "action": "safe_normalize",
+      "source": "daily_issue_router",
+      "source_file": "site_health_issues_2026-12-12.json",
+      "task_source": "daily_issue_router",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-12T04:59:34.231352"
+    },
+    {
+      "id": "site_health-5817229196980114",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -311,7 +331,27 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-12T04:30:27.843726+00:00"
+      "detected_at": "2026-12-12T04:59:34.288036+00:00"
+    },
+    {
+      "id": "issue_d7d69cf814d3",
+      "type": "ai_forbidden_word",
+      "title": "AI禁用词: cheapest",
+      "description": "AI禁用词: cheapest",
+      "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "evidence": "AI禁用词: cheapest",
+      "recommended_action": "Review the issue and apply the documented remediation.",
+      "severity": "medium",
+      "agent": "content",
+      "action": "safe_normalize",
+      "source": "daily_issue_router",
+      "source_file": "site_health_issues_2026-12-12.json",
+      "task_source": "daily_issue_router",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-12T04:59:34.231357"
     }
   ],
   "priority_issue": {
@@ -335,13 +375,14 @@
     "detected_at": "2026-12-12T01:00:20.338820+00:00"
   },
   "expected_actions": [
-    "manual_review"
+    "manual_review",
+    "safe_normalize"
   ],
   "status": "partial",
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
     "completed_at": null,
-    "note": "resolved=0, need_manual=4, failed=0"
+    "note": "resolved=0, need_manual=6, failed=0"
   }
 }
