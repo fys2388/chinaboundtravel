@@ -187,6 +187,8 @@ So what are you waiting for? Start planning your China remote work adventure tod
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
+- [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
 ## FAQ
 
 ### What should I know about remote consultation before a chengdu visit?

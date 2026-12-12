@@ -18,7 +18,7 @@ cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-07-01-chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls.webp"
 categories: ["food"]
 tags: ["ChinaTravel", "TravelGuide", "China", "EuropeToChina", "Chengdu"]
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 
 ---
 ## Your First Night at a Chinese Night Market
@@ -177,3 +177,5 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
 - [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
+
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)

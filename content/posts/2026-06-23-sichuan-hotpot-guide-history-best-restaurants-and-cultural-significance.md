@@ -218,6 +218,8 @@ For more China travel tips and stories, explore our other guides: [Chengdu Panda
 
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

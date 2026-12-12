@@ -187,6 +187,8 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?
