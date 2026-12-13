@@ -6,6 +6,7 @@ e:
     - cron: '15 */6 * * *'
   workflow_disp
 atch:
+    # 允许手动触发，便于调试/验证浏览器审计步骤
 
 concurrency:
   group: quality-monitor
