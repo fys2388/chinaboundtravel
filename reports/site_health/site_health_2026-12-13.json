@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T03:48:28.164108+00:00",
+  "timestamp": "2026-12-13T10:52:21.118794+00:00",
   "agent": "site_health",
   "permission_level": "L2",
   "summary": {
@@ -13,7 +13,7 @@
     "resolved": 23,
     "inherited_resolved": 28,
     "in_progress": 0,
-    "last_updated": "2026-12-13T03:48:31.515988"
+    "last_updated": "2026-12-13T10:52:23.883624"
   },
   "issues": [
     {
