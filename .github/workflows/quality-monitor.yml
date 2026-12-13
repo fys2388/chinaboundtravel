@@ -1,16 +1,12 @@
 name: Quality Monitor (6-hour)
 
 on:
-  schedul
-e:
+  schedule:
     - cron: '15 */6 * * *'
-  workflow_disp
-atch:
-    # 允许手动触发，便于调试/验证浏览器审计步骤
+  workflow_dispatch:
 
 concurrency:
   group: quality-monitor
-
   cancel-in-progress: false
 
 jobs:
