@@ -3,13 +3,13 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-13_content",
   "created_at": "2026-12-13T03:48:30.523551+00:00",
-  "updated_at": "2026-12-13T10:52:23.884288",
+  "updated_at": "2026-12-13T15:23:35.965085",
   "target_date": "2026-12-13",
-  "issue_count": 17,
+  "issue_count": 18,
   "severity_summary": {
     "critical": 0,
     "high": 5,
-    "medium": 12,
+    "medium": 13,
     "low": 0
   },
   "issues": [
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-13T03:48:30.580989+00:00"
     },
     {
-      "id": "site_health-67303a46c8b4d3d5",
+      "id": "site_health-60fa1690b409f4c9",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-13T10:52:23.460007+00:00"
+      "detected_at": "2026-12-13T15:23:35.662561+00:00"
     },
     {
-      "id": "site_health-3022993b4eec806b",
+      "id": "site_health-53a8e7e9061fbda3",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-13T10:52:23.460012+00:00"
+      "detected_at": "2026-12-13T15:23:35.662564+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -234,6 +234,26 @@
       "detected_at": "2026-12-13T03:48:30.581059+00:00"
     },
     {
+      "id": "content-seo-2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
+      "type": "content_seo",
+      "title": "文章 SEO 字段或结构需要优化",
+      "description": "文章 SEO 字段或结构需要优化",
+      "page": "2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
+      "file": "2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
+      "evidence": "title_too_long",
+      "recommended_action": "修正标题、描述长度和正文标题层级。",
+      "severity": "medium",
+      "agent": "content",
+      "action": "manual_review",
+      "source": "content",
+      "source_file": "",
+      "task_source": "quality_gate",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "content",
+      "detected_at": "2026-12-13T15:23:35.662595+00:00"
+    },
+    {
       "id": "content-seo-7-day-china-itinerary.md",
       "type": "content_seo",
       "title": "文章 SEO 字段或结构需要优化",
@@ -314,7 +334,7 @@
       "detected_at": "2026-12-13T03:48:30.522003"
     },
     {
-      "id": "site_health-1263988d22f8b901",
+      "id": "site_health-42f5d80dc90b7f94",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -331,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-13T10:52:23.460067+00:00"
+      "detected_at": "2026-12-13T15:23:35.662607+00:00"
     },
     {
       "id": "issue_072e97ad049b",

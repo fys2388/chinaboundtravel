@@ -1702,6 +1702,34 @@
       "passed": true
     },
     {
+      "file": "2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
+      "frontmatter_ok": true,
+      "content_id_ok": true,
+      "url_ok": true,
+      "canonical_ok": true,
+      "brand_issues": [],
+      "language_issues": [],
+      "mojibake_issues": [],
+      "encoding_errors": [],
+      "fact_issues": [],
+      "seo_issues": [
+        "title_too_long"
+      ],
+      "media_issues": [],
+      "cover_ok": true,
+      "cover_image": "https://www.chinaboundtravel.com/img/china-dest/budget/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.jpg",
+      "scores": {
+        "brand": 100,
+        "fact": 100,
+        "language": 100,
+        "mojibake": 100,
+        "seo": 80,
+        "media": 100
+      },
+      "trust_score": 97.0,
+      "passed": true
+    },
+    {
       "file": "7-day-china-itinerary.md",
       "frontmatter_ok": true,
       "content_id_ok": true,
@@ -2049,6 +2077,6 @@
       "passed": true
     }
   ],
-  "passed_count": 75,
-  "total": 75
+  "passed_count": 76,
+  "total": 76
 }
