@@ -1,160 +1,297 @@
 name: Quality Monitor (6-hour)
 
 on:
-  schedule:
+  schedul
+e:
     - cron: '15 */6 * * *'
-  workflow_dispatch:
+  workflow_disp
+atch:
 
 concurrency:
   group: quality-monitor
+
   cancel-in-progress: false
 
 jobs:
-  quality-monitor:
+  quality-
+monitor:
     runs-on: ubuntu-22.04
-    timeout-minutes: 45
+    timeou
+t-minutes: 45
     permissions:
-      contents: write
+      contents
+: write
     steps:
-      - name: Checkout repository
+      - name: Checkout rep
+ository
         uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+  
+    - name: Setup Python
+        uses: action
+s/setup-python@v5
         with:
-          python-version: '3.12'
+          pyt
+hon-version: '3.12'
 
-      - name: Install quality dependencies
+      - name: Install qu
+ality dependencies
         run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements-quality.txt
+          p
+ython -m pip install --upgrade pip
+          
+python -m pip install -r requirements-quality
+.txt
 
-      - name: Install Playwright Chromium
-        run: python -m playwright install --with-deps chromium
+      - name: Install Playwright Chromi
+um
+        run: python -m playwright install 
+--with-deps chromium
 
-      - name: Run online semantic and SEO audit
+      - name: Run onlin
+e semantic and SEO audit
         run: |
-          python scripts/site_quality_audit.py \
-            --base-url https://www.chinaboundtravel.com \
+     
+     python scripts/site_quality_audit.py \
+ 
+           --base-url https://www.chinaboundt
+ravel.com \
             --timeout 20 \
-            --workers 8
+      
+      --workers 8
 
-      - name: Run production browser audit
+      - name: Run producti
+on browser audit
+        # 历史教训（2026-12-13 13:16 等 8 次连续 cancelled）：
+        # 外部取消信号会把 browser audit 步骤直接掐掉，但 job 级
+        # timeout-minutes 到点不会救它，导致 quality 数据源永远停更。
+        # 用 bash -c timeout 360s 把步骤本身封顶 6 分钟，取消或卡死
+        # 都会以步骤超时（failure）而不是 cancelled 结束，
+        # 后续 Merge/Feishu/Commit 步骤仍有机会把已有报告落盘。
         run: |
-          python scripts/site_visual_audit.py \
+          bash -c 'timeout 360 python scripts/site_visual_audit.py \
             --base-url https://www.chinaboundtravel.com \
             --max-pages 10 \
-            --timeout 30
+            --timeout 30'
 
-      - name: Merge quality issues
+      - name: Merge quality issu
+es
+        # browser audit 超时/被取消时仍要合并已有报告并落盘
+        if: always()
         run: |
-          python scripts/merge_quality_issues.py
+          python scripts/me
+rge_quality_issues.py || true
 
-      - name: Dispatch quality issues to Agents
+      - name: Dispatch
+ quality issues to Agents
+        if: always()
         run: |
-          python scripts/dispatch_quality_issues.py || true
-          python scripts/agent_task_executor.py --date "$(date -u +%F)" || true
+    
+      python scripts/dispatch_quality_issues.
+py || true
+          python scripts/agent_tas
+k_executor.py --date "$(date -u +%F)" || true
+
 
       - name: Evaluate release risk
-        id: evaluate
+       
+ id: evaluate
         continue-on-error: true
+        if: always()
         run: |
           python - <<'PY'
-          import json
-          from pathlib import Path
+   
+       import json
+          from pathlib imp
+ort Path
 
           report = json.loads(
-              Path("reports/quality/quality_issues.json").read_text(encoding="utf-8")
-          )
+    
+          Path("reports/quality/quality_issue
+s.json").read_text(encoding="utf-8")
+        
+  )
           summary = report["summary"]
-          print(
-              f"quality gate: total={summary['total']} "
-              f"P0={summary['P0']} P1={summary['P1']} P2={summary['P2']}"
+   
+       print(
+              f"quality gate: t
+otal={summary['total']} "
+              f"P0=
+{summary['P0']} P1={summary['P1']} P2={summar
+y['P2']}"
           )
-          if summary["P0"] or summary["P1"]:
-              raise SystemExit(1)
+          if summary["P
+0"] or summary["P1"]:
+              raise Sys
+temExit(1)
           PY
 
-      - name: Send Feishu alert
-        if: steps.evaluate.outcome == 'failure'
+      - name: Send F
+eishu alert
+        if: always() && steps.evaluate.outcom
+e == 'failure'
         env:
-          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_
+WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }
+}
         run: |
-          if [ -z "$FEISHU_WEBHOOK_URL" ]; then
-            echo "FEISHU_WEBHOOK_URL is not configured"
-            exit 0
+          if [ -z "$FEISHU_W
+EBHOOK_URL" ]; then
+            echo "FEISHU_
+WEBHOOK_URL is not configured"
+            ex
+it 0
           fi
-          python - <<'PY' >/tmp/cbt-quality-alert.json
-          import json
+          python - <<'PY' >
+/tmp/cbt-quality-alert.json
+          import 
+json
           from pathlib import Path
 
-          report = json.loads(
-              Path("reports/quality/quality_issues.json").read_text(encoding="utf-8")
+    
+      report = json.loads(
+              Path
+("reports/quality/quality_issues.json").read_
+text(encoding="utf-8")
           )
-          summary = report["summary"]
-          issues = report.get("issues", [])[:8]
-          lines = [
-              "ChinaBound 网站质量告警",
+          
+summary = report["summary"]
+          issues 
+= report.get("issues", [])[:8]
+          line
+s = [
+              "ChinaBound 网站质量�
+��警",
               (
-                  f"P0={summary['P0']} P1={summary['P1']} "
-                  f"P2={summary['P2']} 总计={summary['total']}"
+                  f"P
+0={summary['P0']} P1={summary['P1']} "
+      
+            f"P2={summary['P2']} 总计={summ
+ary['total']}"
               ),
           ]
-          for issue in issues:
-              lines.append(
-                  f"[{issue['severity']}] {issue.get('page', '')} "
-                  f"{issue.get('title') or issue.get('type', 'issue')}"
+ 
+         for issue in issues:
+              l
+ines.append(
+                  f"[{issue['sev
+erity']}] {issue.get('page', '')} "
+         
+         f"{issue.get('title') or issue.get('
+type', 'issue')}"
               )
-          print(
+          p
+rint(
               json.dumps(
-                  {
-                      "msg_type": "text",
-                      "content": {"text": "\n".join(lines)},
+             
+     {
+                      "msg_type": "tex
+t",
+                      "content": {"text":
+ "\n".join(lines)},
                   },
-                  ensure_ascii=False,
-              )
+    
+              ensure_ascii=False,
+           
+   )
           )
           PY
-          curl -sS -X POST "$FEISHU_WEBHOOK_URL" \
-            -H "Content-Type: application/json" \
-            --data-binary @/tmp/cbt-quality-alert.json
+          curl 
+-sS -X POST "$FEISHU_WEBHOOK_URL" \
+         
+   -H "Content-Type: application/json" \
+    
+        --data-binary @/tmp/cbt-quality-alert
+.json
 
       - name: Commit quality reports
-        if: always()
+ 
+       if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          # Only add files this workflow writes. Do NOT `git add reports/daily_issues/`
-          # — those files are written by daily_issue_router.py / agent_task_executor.py
-          # and constantly rewritten by concurrent bots, which forces rebase conflicts
-          # on every push. The artifact upload below preserves the full data.
-          git add reports/quality/quality_*.json reports/quality/visual_audit.json reports/quality/site_audit.json
-          if git diff --cached --quiet; then
-            echo "No quality report changes"
-            exit 0
+          
+git config user.name "github-actions[bot]"
+  
+        git config user.email "github-actions
+[bot]@users.noreply.github.com"
+          # O
+nly add files this workflow writes. Do NOT `g
+it add reports/daily_issues/`
+          # —
+ those files are written by daily_issue_route
+r.py / agent_task_executor.py
+          # and
+ constantly rewritten by concurrent bots, whi
+ch forces rebase conflicts
+          # on eve
+ry push. The artifact upload below preserves 
+the full data.
+          git add reports/qual
+ity/quality_*.json reports/quality/visual_aud
+it.json reports/quality/site_audit.json
+     
+     if git diff --cached --quiet; then
+     
+       echo "No quality report changes"
+     
+       exit 0
           fi
-          git commit -m "chore(quality): refresh website audit reports [skip ci]"
-          # --autostash: 审计脚本会写到 reports/quality/ 之外的目录（例如
-          # ops-dashboard/、static/ops/、reports/site_health/），那些改动会留在
-          # 工作区；`git pull --rebase` 遇到 unstaged changes 会以 "cannot pull
-          # with rebase: You have unstaged changes" 失败，整个「发现→报警→写报告
-          # →commit→push」闭环断在最后一步。
-          git pull --rebase --autostash origin main || {
-            # 冲突不等于数据丢失：quality-monitor-reports artifact 已保留全部报告，
-            # 下一次运行会重新生成。这里只 abort rebase 并 warning，让 job 以 success 结束。
-            echo "::warning title=Rebase 冲突::quality report commit 无法 rebase；数据已保留在 quality-monitor-reports artifact 中，请人工介入"
-            git rebase --abort 2>/dev/null || true
-            exit 0
+          git comm
+it -m "chore(quality): refresh website audit 
+reports [skip ci]"
+          # --autostash: �
+��计脚本会写到 reports/quality/ 之外�
+��目录（例如
+          # ops-dashboard/�
+��static/ops/、reports/site_health/），那
+些改动会留在
+          # 工作区；`g
+it pull --rebase` 遇到 unstaged changes 会
+以 "cannot pull
+          # with rebase: You
+ have unstaged changes" 失败，整个「发
+现→报警→写报告
+          # →commi
+t→push」闭环断在最后一步。
+      
+    git pull --rebase --autostash origin main
+ || {
+            # 冲突不等于数据丢�
+��：quality-monitor-reports artifact 已保�
+��全部报告，
+            # 下一次运�
+��会重新生成。这里只 abort rebase �
+� warning，让 job 以 success 结束。
+   
+         echo "::warning title=Rebase 冲突:
+:quality report commit 无法 rebase；数据
+已保留在 quality-monitor-reports artifact
+ 中，请人工介入"
+            git rebas
+e --abort 2>/dev/null || true
+            exi
+t 0
           }
-          git push origin main || {
-            echo "::error title=Push 失败::quality reports 已 commit 但 push 被拒（多个机器人每 ~30 分钟提交，push 被拒是常态）"
+          git push origin mai
+n || {
+            echo "::error title=Push �
+��败::quality reports 已 commit 但 push �
+�拒（多个机器人每 ~30 分钟提交，
+push 被拒是常态）"
             exit 1
-          }
+ 
+         }
 
-      - name: Upload quality reports
+      - name: Upload quality repo
+rts
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: action
+s/upload-artifact@v4
         with:
-          name: quality-monitor-reports
-          path: reports/quality/
-          retention-days: 30
+          
+name: quality-monitor-reports
+          path:
+ reports/quality/
+          retention-days: 3
+0
+
+
