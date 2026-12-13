@@ -1,12 +1,12 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-12T21:12:40.347369",
-  "data_date": "2026-12-12",
+  "pull_time": "2026-12-13T20:33:39.046280",
+  "data_date": "2026-12-13",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 8,
+    "total_impressions": 2,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -14,11 +14,11 @@
   },
   "posts": [
     {
-      "id": "6b1d6818669944ad5fdfe7a4",
-      "text": "🗺️ DESTINATION UPDATE\n\nA flowing feast: How Chinese cuisine enriches global dining - China Daily\n\nA flowing feast: How Chinese cuisine enriches global dining China Daily\n\nSource: Google News RSS\n\n\n\n#C",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-12T17:28:31.204Z",
+      "id": "6b1ea8b6cc218f1d97ad0bbd",
+      "text": "🗺️ DESTINATION UPDATE\n\nHunan Museum Unveils \"Spirit of the Earth: World Jade Culture Exhibition\" - The Globe and Mail\n\nHunan Museum Unveils \"Spirit of the Earth: World Jade Culture Exhibition\" The Glo",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-13T18:16:34.126Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -30,11 +30,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1d6816eb81417f37186be1",
-      "text": "🗺️ DESTINATION UPDATE\n\nHow China preserves ancient heritage through digital innovation - CGTN\n\nHow China preserves ancient heritage through digital innovation CGTN\n\nSource: Google News RSS\n\n\n\n#ChinaTr",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-12T17:28:31.208Z",
+      "id": "6b1ea8b44e5641fbccc90d87",
+      "text": "📊 INDUSTRY NEWS\n\nTechnology transforms China's appeal to international tourists - China Daily\n\nTechnology transforms China's appeal to international tourists China Daily\n\nSource: Google News RSS\n\nhttp",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-13T18:16:34.038Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -46,11 +46,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1d6813669944ad5fdfe784",
-      "text": "📊 INDUSTRY NEWS\n\nFITUR 2027 to Strengthen Tourism Ties Between Spain and China - Yahoo Finance\n\nFITUR 2027 to Strengthen Tourism Ties Between Spain and China Yahoo Finance\n\nSource: Google News RSS\n\n\n\n",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-12T17:28:31.187Z",
+      "id": "6b1ea8b15764005428825352",
+      "text": "📊 INDUSTRY NEWS\n\nChina's Tourism Model Offers Lessons for Nepal - Ratopati\n\nChina's Tourism Model Offers Lessons for Nepal Ratopati\n\nSource: Google News RSS\n\nhttps://news.google.com/rss/articles/CBMim",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-13T18:16:33.988Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -62,11 +62,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1d68126424bceeb224990b",
-      "text": "📊 INDUSTRY NEWS\n\nJordan Joins China International Travel Mart as Guest of Honor - وكالة الانباء الاردنية\n\nJordan Joins China International Travel Mart as Guest of Honor وكالة الانباء الاردنية\n\nSource:",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-12T17:28:31.129Z",
+      "id": "6b1ea8ae576400542882534e",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com\n\nChina Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com\n\nSource: Google News RSS\n\nht",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-13T18:16:20.117Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -78,11 +78,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1d680f6424bceeb22498a2",
-      "text": "📋 VISAS UPDATE\n\nIMPORTANT: Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 - 中华人民共和国外交部\n\nForeign Ministry Spokesperson Mao Ning’s Regular Press Conference on Dece",
+      "id": "6b1ea8b64e5641fbccc90d89",
+      "text": "🗺️ DESTINATION UPDATE\n\nHunan Museum Unveils \"Spirit of the Earth: World Jade Culture Exhibition\" - The Globe and Mail\n\nHunan Museum Unveils \"Spirit of the Earth: World Jade Culture Exhibition\" The Glo",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-12T17:28:16.534Z",
+      "published_at": "2026-12-13T16:16:31.172Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -94,11 +94,75 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1ce93af30f22d706ad43f9",
-      "text": "Research-backed facts about Train every traveler should know.\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&ut",
+      "id": "6b1ea8b3bee0e9daaee65cfd",
+      "text": "📊 INDUSTRY NEWS\n\nTechnology transforms China's appeal to international tourists - China Daily\n\nTechnology transforms China's appeal to international tourists China Daily\n\nSource: Google News RSS\n\n\n\n#C",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-13T16:16:31.172Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1ea8b04e5641fbccc90d76",
+      "text": "📊 INDUSTRY NEWS\n\nChina's Tourism Model Offers Lessons for Nepal - Ratopati\n\nChina's Tourism Model Offers Lessons for Nepal Ratopati\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismNews #TravelIndustr",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-13T16:16:31.273Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1e28422efac0defcf9152f",
+      "text": "What travelers discover about China travel — practical lessons from the ground.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-13T07:08:34.598Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1e283f74fb13340932116b",
+      "text": "Visual guide to Itinerary: what to see and capture.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shangh",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-13T07:08:20.120Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1e283b576400542858f487",
+      "text": "Everything you need to know about Visa — in one practical guide.\n\n· China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/",
       "platform": "instagram",
       "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-12T08:27:26.238Z",
+      "published_at": "2026-12-13T07:08:27.252Z",
       "status": "sent",
       "metrics_available": false,
       "has_impression_metric": false,
@@ -110,11 +174,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1ce937f30f22d706ad43d5",
-      "text": "Essential China travel tips most first-timers miss. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=x&utm_medium=social&utm_ca",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-12T08:27:16.360Z",
+      "id": "6b1e28464e5641fbcca0dc75",
+      "text": "Chinese Train Stations: Survival Guide for | Essential Train tips most first-time visitors miss.\n\nChinese Train Stations: Survival Guide for\n\n📌 Save this for your China trip planning.\n\nFull guide: htt",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-13T18:08:31.287Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -123,54 +187,6 @@
       "shares": 0,
       "clicks": 0,
       "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1ce933bc9ba00e324e019d",
-      "text": "What travelers discover about Itinerary — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=x&utm_medium=so",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-12T08:27:02.189Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1c20e5b64bd9c0f1d3bc19",
-      "text": "🗺️ DESTINATION UPDATE\n\n[Graphic News] Koreans increasingly favor Asian travel destinations - The Korea Herald\n\n[Graphic News] Koreans increasingly favor Asian travel destinations The Korea Herald\n\nSou",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-11T18:12:31.346Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 1,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1c20e1f0acc85badce8c95",
-      "text": "📊 INDUSTRY NEWS\n\nFour unique villages in China make the UN's best tourism village list - CGTN\n\nFour unique villages in China make the UN's best tourism village list CGTN\n\nSource: Google News RSS\n\n\n\n#C",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-11T18:12:31.350Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 4,
       "engagement_rate": 0.0
     },
     {
@@ -316,28 +332,18 @@
       "clicks": 0,
       "impressions": 1,
       "engagement_rate": 0.0
-    },
-    {
-      "id": "6b12c09bb8335b08b403af6f",
-      "text": "Is China Safe for Tourists in 2026? Honest | Research-backed facts about China travel every traveler should know.\n\nIs China Safe for Tourists in 2026? Honest\n\n📌 Save this for your China trip planning.",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-05T02:31:16.244Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 1,
-      "engagement_rate": 0.0
     }
   ],
   "by_platform": {
+    "facebook": {
+      "posts": 6,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0
+    },
     "twitter": {
-      "posts": 9,
-      "impressions": 5,
+      "posts": 3,
+      "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
@@ -349,7 +355,7 @@
     },
     "pinterest": {
       "posts": 10,
-      "impressions": 3,
+      "impressions": 2,
       "clicks": 0,
       "likes": 0
     }
@@ -363,6 +369,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-12"
+    "data_date": "2026-12-13"
   }
 }
