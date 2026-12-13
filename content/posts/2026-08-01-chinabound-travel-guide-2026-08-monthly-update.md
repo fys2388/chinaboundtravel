@@ -223,6 +223,8 @@ If you have topics you'd like to see covered in a future update, reply to any of
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### Do I need a visa for China?

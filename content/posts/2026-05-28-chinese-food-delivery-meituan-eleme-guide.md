@@ -299,6 +299,8 @@ Set up Alipay or WeChat Pay first, get a Chinese number or eSIM, and you're read
 
 - [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

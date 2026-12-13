@@ -178,3 +178,5 @@ Reading Chinese menus, asking questions on the street, and translating a quick W
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
+
+- [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)

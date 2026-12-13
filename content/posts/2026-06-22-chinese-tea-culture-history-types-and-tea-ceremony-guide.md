@@ -1,7 +1,7 @@
 ---
 content_id: "cbt-698862ce2129"
 
-title: "Tea Ceremony China: History & Types"
+title: "How To Tea Ceremony For Outdoor Enthusiasts: History & Types"
 cover:
   image: "/img/china-dest/chengdu/chinese-tea-culture-ceremony.webp"
 date: "2026-06-22T10:00:00+08:00"
@@ -23,7 +23,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 categories: ["culture", "travel"]
-last_updated: "2026-12-12"
+last_updated: "2026-12-13"
 
 ---
 ## How a Single Cup of Tea Changed Everything
@@ -169,6 +169,8 @@ For more China travel insights, check out our [Hangzhou West Lake Tea Culture Gu
 - [Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-Download](/posts/7-day-china-itinerary/)
 
 - [How to Order Food Delivery in China: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
+
+- [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
 ## FAQ
 

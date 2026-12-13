@@ -16169,6 +16169,198 @@
       "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-12T17:53:36.701439"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "detail": "'Tea Ceremony China: History & Types' -> 'How To Tea Ceremony For Outdoor Enthusiasts: History & Types' (keyword: how to tea ceremony for outdoor enthusiasts)",
+      "timestamp": "2026-12-13T17:12:46.050473"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-13T17:12:47.509972"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:12:49.581696"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:12:51.343806"
+    },
+    {
+      "type": "internal_link",
+      "target": "7-day-china-itinerary -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:12:53.116641"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:12:54.632308"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-etiquette-tipping-photos-and-unwritten-rules-guide -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:12:56.130791"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-09-monthly-update -> chinese-tea-culture-history-types-and-tea-ceremony-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:12:57.625103"
+    },
+    {
+      "type": "internal_link",
+      "target": "guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026 -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:12:59.134594"
+    },
+    {
+      "type": "internal_link",
+      "target": "yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:00.628752"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-08-monthly-update -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:02.101635"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-insurance-do-you-really-need-it-and-how-to-choose -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:03.584318"
+    },
+    {
+      "type": "internal_link",
+      "target": "how-to-choose-your-first-city-in-china-a-decision-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:05.139280"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-airport-transfer-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:06.613032"
+    },
+    {
+      "type": "internal_link",
+      "target": "kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide -> china-remote-work-guide-a-californians-5-year-chengdu-experience",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:13:08.107246"
+    },
+    {
+      "type": "internal_link",
+      "target": "shanghai-vs-beijing-which-chinese-city-should-you-visit-first-guide -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:09.593007"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:11.125976"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-09-monthly-update -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=2",
+      "timestamp": "2026-12-13T17:13:12.638952"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-food-delivery-meituan-eleme-guide -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:13:14.122838"
+    },
+    {
+      "type": "internal_link",
+      "target": "paypal-alipay-wechat-pay-qr-code-support -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:13:16.419792"
+    },
+    {
+      "type": "internal_link",
+      "target": "ultimate-guide-to-china-visa-for-tourists -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:13:17.909707"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-tea-culture-history-types-and-tea-ceremony-guide -> china-photography-guide-capturing-the-wonders-of-the-middle-kingdom",
+      "detail": "score=1",
+      "timestamp": "2026-12-13T17:13:19.406197"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/how-to-choose-your-first-city-in-china-a-decision-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:20.043695"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-09-monthly-update/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:20.307872"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:20.611935"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-travel-etiquette-tipping-photos-and-unwritten-rules-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:20.912434"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:21.220084"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:21.438050"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:21.649596"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:21.925012"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:22.164125"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-13T17:13:22.420058"
     }
   ]
 }

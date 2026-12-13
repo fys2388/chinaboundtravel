@@ -272,6 +272,8 @@ Local regulations in China can have a significant impact on
 
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
+
 ## FAQ
 
 ### What should I know about travel insurance for china?
