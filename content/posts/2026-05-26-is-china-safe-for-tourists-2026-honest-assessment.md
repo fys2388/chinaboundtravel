@@ -213,3 +213,5 @@ And for the GPS waypoints to the hospitals in Beijing, Shanghai, Chengdu, and Xi
 - [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
+- [Is China Safe For Solo Female Travelers: Honest 2026 Guide](/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/)

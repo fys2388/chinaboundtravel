@@ -88,6 +88,8 @@ If you're combining Shenzhen with Hong Kong or a wider Guangdong loop, start wit
 
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
+- [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)
+
 ## Related Reading
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)

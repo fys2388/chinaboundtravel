@@ -16361,6 +16361,192 @@
       "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-13T17:13:22.420058"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-14T18:47:45.370232"
+    },
+    {
+      "type": "internal_link",
+      "target": "navigating-china-with-confidence-a-californians-guide-to-travel-safety -> is-china-safe-for-solo-female-travelers-honest-2026-guide",
+      "detail": "score=5",
+      "timestamp": "2026-12-14T18:47:46.870862"
+    },
+    {
+      "type": "internal_link",
+      "target": "2026-05-26-is-china-safe-for-tourists-2026-honest-assessment -> is-china-safe-for-solo-female-travelers-honest-2026-guide",
+      "detail": "score=4",
+      "timestamp": "2026-12-14T18:47:50.391258"
+    },
+    {
+      "type": "internal_link",
+      "target": "ultimate-guide-to-china-visa-for-tourists -> is-china-safe-for-solo-female-travelers-honest-2026-guide",
+      "detail": "score=3",
+      "timestamp": "2026-12-14T18:47:51.713651"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> china-high-speed-rail-how-to-book-tickets",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:47:52.963072"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:47:54.391440"
+    },
+    {
+      "type": "internal_link",
+      "target": "apec-2026-shenzhen-outcomes-what-it-means-for-travelers -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-14T18:47:55.990461"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-extends-144-hour-visa-free-transit-policy-to-more-countries -> wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-14T18:47:57.233192"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> chinese-language-survival-phrases-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:47:58.496926"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:00.104474"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-09-monthly-update -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:01.703975"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-winter-travel-guide-where-to-go-and-how-to-pack -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:02.966085"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-winter-travel-guide-where-to-go-and-how-to-pack-au -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:04.538615"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> china-airport-transfer-guide",
+      "detail": "score=3",
+      "timestamp": "2026-12-14T18:48:05.796424"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> 144-hour-visa-free-transit-guide",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:07.454312"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> china-extends-144-hour-visa-free-transit-policy-to-more-countries",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:08.712329"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> chinese-food-delivery-meituan-eleme-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-14T18:48:09.964285"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> china-business-travel-guide-meetings-dining-and-networking",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:11.633752"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> 7-day-china-itinerary",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:12.951182"
+    },
+    {
+      "type": "internal_link",
+      "target": "is-china-safe-for-solo-female-travelers-honest-2026-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:14.696610"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-transportation-card-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=2",
+      "timestamp": "2026-12-14T18:48:15.953749"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/ultimate-guide-to-china-visa-for-tourists/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:16.570826"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:16.891675"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:17.169085"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-assessment/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:17.455260"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:17.795091"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:18.018423"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:18.257320"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:18.483824"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-transportation-card-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:18.800598"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-09-monthly-update/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-14T18:48:19.030158"
     }
   ]
 }

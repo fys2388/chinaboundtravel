@@ -187,3 +187,5 @@ Avoid sharing passport details or verification codes with third parties.
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
+- [Is China Safe For Solo Female Travelers: Honest 2026 Guide](/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/)
