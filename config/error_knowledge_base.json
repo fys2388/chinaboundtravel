@@ -894,9 +894,9 @@
       "hash": "content_quality_failed",
       "type": "选题",
       "message": "[P1] Word count 1842 is below 2000 target\n[P1] Only 1 H2 sections (target: 5-7)\n[P0] Hyphen-space compound-word artifact (1 instances): [('long', 'term')] - remove spaces around hyphens in these compound words",
-      "occurrences": 12,
+      "occurrences": 13,
       "first_seen": "2026-10-19T02:50:46.726070+00:00",
-      "last_seen": "2026-11-30T05:53:51.375305+00:00",
+      "last_seen": "2026-12-14T12:04:34.066451+00:00",
       "files": [
         "China Travel Insurance: Do You Really Need It And How To Choose Guide",
         "China Winter Travel Guide: Where to Go and How to Pack",
@@ -908,7 +908,23 @@
         "China Travel Etiquette for First - Timers: Dining, Gifts, and Social Customs",
         "China Visa - Free Entry After 31 December: What Travellers Need to Know",
         "China Travel Etiquette For First-Timers: Dining, Gifts, And Social Customs Guide",
-        "Unleashing the Wonders of China: A Hilarious and Practical Guide for European Travelers"
+        "Unleashing the Wonders of China: A Hilarious and Practical Guide for European Travelers",
+        "Trip.com Steps Up Efforts to Attract International Tourists to China"
+      ],
+      "suggestion": "避免政治敏感内容",
+      "resolved": false,
+      "priority": "P0",
+      "source": "主编终审"
+    },
+    {
+      "hash": "fabricated_personal_experience",
+      "type": "选题",
+      "message": "正文含虚构的第一人称个人经历",
+      "occurrences": 1,
+      "first_seen": "2026-12-14T11:59:03.118800+00:00",
+      "last_seen": "2026-12-14T11:59:03.118818+00:00",
+      "files": [
+        "China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits"
       ],
       "suggestion": "避免政治敏感内容",
       "resolved": false,
@@ -917,8 +933,8 @@
     }
   ],
   "resolved_count": 20,
-  "total_errors": 56,
-  "last_updated": "2026-11-30T05:53:51.375324+00:00",
+  "total_errors": 58,
+  "last_updated": "2026-12-14T12:04:34.066475+00:00",
   "external_review": {
     "source": "codebuddy.work",
     "date": "2026-06-07",

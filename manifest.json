@@ -1,9 +1,9 @@
 {
-  "month_post_count": 1,
+  "month_post_count": 2,
   "last_reset_date": "2026-12-01",
   "last_social_publish": "2026-12-07 05:47:27",
-  "daily_social_publish_date": "2026-12-07",
-  "daily_social_publish_count": 2,
+  "daily_social_publish_date": "2026-12-14",
+  "daily_social_publish_count": 0,
   "daily_social_publish_limit": 5,
   "history_topics": [
     {
@@ -131,6 +131,12 @@
       "geo_region": "EU",
       "category": "general",
       "create_date": "2026-12-07"
+    },
+    {
+      "topic": "Is China Safe for Solo Female Travelers: Honest 2026 Guide",
+      "geo_region": "AU",
+      "category": "safety",
+      "create_date": "2026-12-14"
     }
   ],
   "keyword_convert_rate": {

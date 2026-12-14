@@ -798,10 +798,11 @@
         "solo female china"
       ],
       "priority": 4,
-      "status": "pending",
+      "status": "used",
       "source": "gsc",
       "created_at": "2026-11-21T00:00:00",
-      "depth": "deep"
+      "depth": "deep",
+      "used_at": "2026-12-14T12:06:28.128697+00:00"
     },
     {
       "id": "news-396e9dab",
