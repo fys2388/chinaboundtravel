@@ -1,6 +1,6 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-14T13:07:01.680787",
+  "pull_time": "2026-12-14T23:47:28.030984",
   "data_date": "2026-12-13",
   "is_real_data": true,
   "is_fresh": true,
@@ -179,9 +179,9 @@
     },
     {
       "date": "2026-12-14",
-      "sessions": 11,
-      "activeUsers": 10,
-      "pageviews": 11
+      "sessions": 19,
+      "activeUsers": 18,
+      "pageviews": 19
     }
   ],
   "top_pages": [

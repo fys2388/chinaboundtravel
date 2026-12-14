@@ -1,18 +1,18 @@
 # 🚀 Growth Orchestrator — 统一增长决策报告
 
-**生成时间**: 2026-12-13T20:33:43.771207
+**生成时间**: 2026-12-14T23:47:39.531845
 **Orchestrator 版本**: 1.0
 
 ## 📊 数据源状态
 
 | 域 | 策略文件 | Agent报告 | 策略版本 |
 |---|---|---|---|
-| seo | ✅ | ❌ | 2.0-20261213_203343 |
-| revenue | ✅ | ✅ | 2.0-20261213_203343 |
-| conversion | ✅ | ✅ | 2.0-20261213_203343 |
-| content | ✅ | ✅ | 2.0-20261213_203343 |
-| social | ✅ | ✅ | 2.1-20261213_203343_quality_gated |
-| user | ✅ | ✅ | 2.0-20261213_203343 |
+| seo | ✅ | ❌ | 2.0-20261214_234739 |
+| revenue | ✅ | ✅ | 2.0-20261214_234739 |
+| conversion | ✅ | ✅ | 2.0-20261214_234739 |
+| content | ✅ | ✅ | 2.0-20261214_234739 |
+| social | ✅ | ✅ | 2.1-20261214_234739_quality_gated |
+| user | ✅ | ✅ | 2.0-20261214_234739 |
 
 ## 🎯 统一优先级行动（共 11 项，Top 15）
 
@@ -22,7 +22,7 @@
 | 2 | seo | 0.72 | 优先优化关键词/页面: {'keyword': 'china visa itinerary template', 'traffic_potential': 6. | seo_strategy.high_priority_keywords |
 | 3 | seo | 0.72 | 优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/free-itinerary/', 'tra | seo_strategy.high_priority_keywords |
 | 4 | seo | 0.72 | 优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/china-high-speed | seo_strategy.high_priority_keywords |
-| 5 | seo | 0.72 | 优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/2026-05-26-7-day | seo_strategy.high_priority_keywords |
+| 5 | seo | 0.72 | 优先优化关键词/页面: {'keyword': 'sample itinerary for china visa application', 'traffic_ | seo_strategy.high_priority_keywords |
 | 6 | conversion | 0.72 | CTA优化: positions = ['article_middle', 'article_bottom', 'sidebar'] | conversion_strategy.cta_rules |
 | 7 | conversion | 0.72 | CTA优化: types = ['text_link', 'button', 'banner', 'product_card'] | conversion_strategy.cta_rules |
 | 8 | conversion | 0.72 | CTA优化: best_practices = {'button_text': 'Check prices', 'min_ctas_per_article':  | conversion_strategy.cta_rules |
@@ -46,4 +46,4 @@
 5. 策略变更前自动保存回滚快照（rollback mechanism）
 
 ---
-*本报告由 Growth Orchestrator v1.0 自动生成 | 2026-12-13T20:33:43.771207*
+*本报告由 Growth Orchestrator v1.0 自动生成 | 2026-12-14T23:47:39.531845*
