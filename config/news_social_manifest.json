@@ -48,14 +48,6 @@
       ],
       "success": true
     },
-    "18966a9cd38e": {
-      "title": "US adds wrongful detention warning to China travel advisory ",
-      "posted_at": "2026-11-14T07:28:25.755770+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
     "7a3227c9b470": {
       "title": "Iran exempts ships from India, China, Iraq, Qatar from Hormu",
       "posted_at": "2026-11-25T09:41:17.872590+00:00",
@@ -114,14 +106,6 @@
         "x"
       ],
       "success": false
-    },
-    "12bf119c310b": {
-      "title": "China pavilion turns heads at London event - The Independent",
-      "posted_at": "2026-11-14T07:28:27.395498+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "86de96827a43": {
       "title": "How tourism is creating new livelihoods in China's rural vil",
@@ -787,14 +771,11 @@
     },
     "4d309977dd08": {
       "title": "China extends 30-day visa-free entry for 49 countries throug",
-      "posted_at": "2026-12-04T01:52:22.744722+00:00",
+      "posted_at": "2026-12-14T15:24:49.907840+00:00",
       "platforms": [
-        "x",
-        "facebook",
-        "instagram",
-        "pinterest"
+        "x"
       ],
-      "success": true
+      "success": false
     },
     "0c78f2e4303f": {
       "title": "China extends visa-free entry for Japanese visitors through ",
@@ -880,7 +861,7 @@
     },
     "98bb2ff433bf": {
       "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
-      "posted_at": "2026-12-12T15:28:17.131559+00:00",
+      "posted_at": "2026-12-14T15:24:53.065517+00:00",
       "platforms": [
         "x"
       ],
@@ -1201,9 +1182,57 @@
         "facebook"
       ],
       "success": true
+    },
+    "ba7eed611570": {
+      "title": "U.S. Threatens to Raise Travel Alert for China to Win Prison",
+      "posted_at": "2026-12-14T15:24:52.337537+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "e60e15865db3": {
+      "title": "Amadeus Travel Intelligence reveals top destinations over th",
+      "posted_at": "2026-12-14T15:25:10.431191+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "2ae8ea31819b": {
+      "title": "China taps global market for winter tourism - China Daily",
+      "posted_at": "2026-12-14T15:25:01.537184+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "48782a0509d8": {
+      "title": "Britain looks to India, China to boost tourism beyond London",
+      "posted_at": "2026-12-14T15:25:06.560614+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "bb51e610c1d0": {
+      "title": "Hunan Museum Unveils ‘Spirit of the Earth: World Jade Cultur",
+      "posted_at": "2026-12-14T15:25:14.968829+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "0a249a8593e1": {
+      "title": "Culinary showcase in Cambodia celebrates UNESCO-listed Chine",
+      "posted_at": "2026-12-14T15:25:18.226653+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-13T14:16:23.641591+00:00",
-  "total_posts": 146,
-  "total_failures": 137
+  "last_run": "2026-12-14T15:25:18.226679+00:00",
+  "total_posts": 150,
+  "total_failures": 139
 }
