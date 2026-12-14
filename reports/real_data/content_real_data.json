@@ -1,13 +1,13 @@
 {
   "source": "content_analytics",
-  "pull_time": "2026-12-13T20:33:43.058933",
-  "data_date": "2026-12-13",
+  "pull_time": "2026-12-14T13:07:17.945125",
+  "data_date": "2026-12-14",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "total_articles": 76,
+    "total_articles": 77,
     "articles_this_week": 0,
-    "avg_word_count": 2298,
+    "avg_word_count": 2290,
     "articles_with_affiliate_links": 39,
     "articles_with_internal_links": 76
   },

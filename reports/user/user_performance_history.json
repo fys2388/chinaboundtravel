@@ -517,8 +517,93 @@
       "metadata": {},
       "calculated": {},
       "segment": ""
+    },
+    {
+      "type": "traffic_source",
+      "segment": "Referral",
+      "date": "2026-12-13",
+      "metrics": {
+        "sessions": 5,
+        "users": 4
+      },
+      "metadata": {
+        "channel": "Referral"
+      },
+      "calculated": {},
+      "page": "",
+      "title": ""
+    },
+    {
+      "type": "page_engagement",
+      "page": "/posts/7-day-china-itinerary/",
+      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
+      "date": "2026-12-13",
+      "metrics": {
+        "pageviews": 18,
+        "sessions": 17,
+        "users": 0
+      },
+      "metadata": {},
+      "calculated": {},
+      "segment": ""
+    },
+    {
+      "type": "page_engagement",
+      "page": "/posts/china-high-speed-rail-how-to-book-tickets/",
+      "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
+      "date": "2026-12-13",
+      "metrics": {
+        "pageviews": 18,
+        "sessions": 18,
+        "users": 0
+      },
+      "metadata": {},
+      "calculated": {},
+      "segment": ""
+    },
+    {
+      "type": "page_engagement",
+      "page": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
+      "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
+      "date": "2026-12-13",
+      "metrics": {
+        "pageviews": 12,
+        "sessions": 12,
+        "users": 0
+      },
+      "metadata": {},
+      "calculated": {},
+      "segment": ""
+    },
+    {
+      "type": "page_engagement",
+      "page": "/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
+      "date": "2026-12-13",
+      "metrics": {
+        "pageviews": 12,
+        "sessions": 12,
+        "users": 0
+      },
+      "metadata": {},
+      "calculated": {},
+      "segment": ""
+    },
+    {
+      "type": "page_engagement",
+      "page": "/posts/7-day-china-itinerary/",
+      "title": "Free 7-Day China Itinerary Template (2026)",
+      "date": "2026-12-13",
+      "metrics": {
+        "pageviews": 10,
+        "sessions": 8,
+        "users": 0
+      },
+      "metadata": {},
+      "calculated": {},
+      "segment": ""
     }
   ],
   "version": "1.0",
-  "last_updated": "2026-11-16T05:30:22.759108"
+  "last_updated": "2026-12-14T13:07:18.297019"
 }

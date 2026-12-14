@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261116_053022",
-  "last_updated": "2026-11-16T05:30:22.724597",
+  "version": "2.0-20261214_130718",
+  "last_updated": "2026-12-14T13:07:18.264902",
   "keyword_rules": {
     "target_difficulty": "low_medium",
     "min_search_volume": 100,
@@ -20,6 +20,12 @@
   },
   "best_keywords": [
     {
+      "keyword": "contact person",
+      "ctr": 1,
+      "position": 6,
+      "impressions": 1
+    },
+    {
       "keyword": "https://www.chinaboundtravel.com/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/",
       "ctr": 0.33,
       "position": 13.7,
@@ -38,6 +44,12 @@
       "impressions": 8
     },
     {
+      "keyword": "sample itinerary for china visa application",
+      "ctr": 0.12,
+      "position": 5.9,
+      "impressions": 8
+    },
+    {
       "keyword": "https://www.chinaboundtravel.com/posts/shanghai-bund-french-concession-2-day-guide/",
       "ctr": 0.07,
       "position": 8.4,
@@ -50,6 +62,12 @@
       "impressions": 14
     },
     {
+      "keyword": "https://www.chinaboundtravel.com/posts/chinese-language-survival-phrases-guide/",
+      "ctr": 0.06,
+      "position": 32.8,
+      "impressions": 18
+    },
+    {
       "keyword": "https://www.chinaboundtravel.com/7-day-china-itinerary/",
       "ctr": 0.05,
       "position": 21.1,
@@ -60,24 +78,6 @@
       "ctr": 0.05,
       "position": 10.6,
       "impressions": 20
-    },
-    {
-      "keyword": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
-      "ctr": 0.02,
-      "position": 19.1,
-      "impressions": 53
-    },
-    {
-      "keyword": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "ctr": 0.02,
-      "position": 7.6,
-      "impressions": 51
-    },
-    {
-      "keyword": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "ctr": 0.02,
-      "position": 17.4,
-      "impressions": 62
     }
   ],
   "best_pages": [],
@@ -88,35 +88,35 @@
       "position": 7.6
     },
     {
+      "keyword": "china visa itinerary template",
+      "traffic_potential": 6.0,
+      "position": 7.0
+    },
+    {
       "keyword": "https://www.chinaboundtravel.com/free-itinerary/",
       "traffic_potential": 5.5,
       "position": 4.5
     },
     {
-      "keyword": "https://www.chinaboundtravel.com/posts/2026-05-26-7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
-      "traffic_potential": 3.2,
-      "position": 3.6
+      "keyword": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
+      "traffic_potential": 5.360000000000005,
+      "position": 9.2
     },
     {
-      "keyword": "https://www.chinaboundtravel.com/affiliate-disclosure/",
-      "traffic_potential": 3.12,
-      "position": 2.2
-    },
-    {
-      "keyword": "chinese visa itinerary template",
-      "traffic_potential": 2.9399999999999995,
-      "position": 7.9
+      "keyword": "sample itinerary for china visa application",
+      "traffic_potential": 3.28,
+      "position": 5.9
     }
   ],
   "learning_insights": [
     {
       "pattern": "高CTR关键词特征",
-      "description": "'https://www.chinaboundtravel.com/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/'CTR最高，达到 33.0%，排名 13.7",
+      "description": "'contact person'CTR最高，达到 100.0%，排名 6.0",
       "recommendation": "分析该关键词的标题和描述模式，复制到其他关键词"
     },
     {
       "pattern": "快速提升机会关键词",
-      "description": "发现 24 个排名在4-10之间的关键词，小幅优化即可进入Top 3",
+      "description": "发现 34 个排名在4-10之间的关键词，小幅优化即可进入Top 3",
       "recommendation": "优先优化这些关键词的页面，提升内链和内容质量",
       "keywords": [
         "https://www.chinaboundtravel.com/cancel/",
@@ -132,14 +132,14 @@
       "field": "best_keywords",
       "reason": "基于GSC数据分析，更新最佳关键词排名",
       "version": "2.1",
-      "timestamp": "2026-11-16T05:30:22.710338",
+      "timestamp": "2026-12-14T13:07:18.251490",
       "evidence": "based on performance data analysis"
     },
     {
       "field": "high_priority_keywords",
       "reason": "基于流量潜力分析，更新高优先级关键词",
       "version": "2.1",
-      "timestamp": "2026-11-16T05:30:22.710338",
+      "timestamp": "2026-12-14T13:07:18.251490",
       "evidence": "based on performance data analysis"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261116_053022",
-  "last_updated": "2026-11-16T05:30:22.759770",
+  "version": "2.0-20261214_130718",
+  "last_updated": "2026-12-14T13:07:18.305110",
   "segmentation_rules": {
     "new_user": "首次访问，无历史记录",
     "returning_user": "7天内再次访问",
@@ -69,7 +69,12 @@
       }
     }
   ],
-  "strategy_changes": [],
+  "strategy_changes": [
+    {
+      "field": "high_value_segments",
+      "reason": "基于收入分析，更新高价值用户分层"
+    }
+  ],
   "high_value_segments": [
     {
       "segment": "",
@@ -111,6 +116,12 @@
       "segment": "AI Assistant",
       "revenue_per_user": 0,
       "users": 4,
+      "conversion_rate": 0
+    },
+    {
+      "segment": "",
+      "revenue_per_user": 0,
+      "users": 0,
       "conversion_rate": 0
     }
   ]

@@ -1,7 +1,7 @@
 # ChinaBound Travel SEO Learning 闭环报告
 
-**生成时间**: 2026-11-16 05:30:22
-**策略版本**: 2.0-20261116_053022
+**生成时间**: 2026-12-14 13:07:18
+**策略版本**: 2.0-20261214_130718
 
 ---
 
@@ -16,16 +16,16 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 
 | 关键词 | CTR | 排名 | 展示量 |
 |--------|-----|------|--------|
+| contact person | 100.0% | 6.0 | 1 |
 | https://www.chinaboundtravel.com/posts/s | 33.0% | 13.7 | 3 |
 | https://www.chinaboundtravel.com/free-it | 20.0% | 4.5 | 10 |
 | https://www.chinaboundtravel.com/posts/w | 12.0% | 9.2 | 8 |
+| sample itinerary for china visa applicat | 12.0% | 5.9 | 8 |
 | https://www.chinaboundtravel.com/posts/s | 7.0% | 8.4 | 14 |
 | chinese visa itinerary template | 7.0% | 7.9 | 14 |
+| https://www.chinaboundtravel.com/posts/c | 6.0% | 32.8 | 18 |
 | https://www.chinaboundtravel.com/7-day-c | 5.0% | 21.1 | 20 |
 | https://www.chinaboundtravel.com/posts/2 | 5.0% | 10.6 | 20 |
-| https://www.chinaboundtravel.com/posts/w | 2.0% | 19.1 | 53 |
-| https://www.chinaboundtravel.com/posts/c | 2.0% | 7.6 | 51 |
-| https://www.chinaboundtravel.com/posts/7 | 2.0% | 17.4 | 62 |
 
 ---
 
@@ -34,15 +34,15 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 | 关键词 | 流量潜力 | 当前排名 |
 |--------|----------|----------|
 | https://www.chinaboundtravel.com/posts/c | 12 | 7.6 |
+| china visa itinerary template | 6 | 7.0 |
 | https://www.chinaboundtravel.com/free-it | 6 | 4.5 |
+| https://www.chinaboundtravel.com/posts/c | 5 | 9.2 |
+| sample itinerary for china visa applicat | 3 | 5.9 |
 | https://www.chinaboundtravel.com/posts/2 | 3 | 3.6 |
 | https://www.chinaboundtravel.com/affilia | 3 | 2.2 |
 | chinese visa itinerary template | 3 | 7.9 |
 | https://www.chinaboundtravel.com/posts/2 | 3 | 3.5 |
-| https://www.chinaboundtravel.com/posts/s | 2 | 8.4 |
-| https://www.chinaboundtravel.com/ebook/7 | 2 | 6.7 |
-| https://www.chinaboundtravel.com/posts/a | 2 | 1.0 |
-| https://www.chinaboundtravel.com/posts/2 | 2 | 8.3 |
+| https://www.chinaboundtravel.com/categor | 3 | 5.7 |
 
 ---
 
@@ -66,12 +66,12 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 ## 💡 学习洞察
 
 ### 1. 高CTR关键词特征
-'https://www.chinaboundtravel.com/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/'CTR最高，达到 33.0%，排名 13.7
+'contact person'CTR最高，达到 100.0%，排名 6.0
 
 **建议:** 分析该关键词的标题和描述模式，复制到其他关键词
 
 ### 2. 快速提升机会关键词
-发现 24 个排名在4-10之间的关键词，小幅优化即可进入Top 3
+发现 34 个排名在4-10之间的关键词，小幅优化即可进入Top 3
 
 **建议:** 优先优化这些关键词的页面，提升内链和内容质量
 
@@ -86,7 +86,7 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 - 行动: 扩充内容、增加内链、优化标题和描述
 
 🔴 **快速提升排名4-10的关键词**
-- 发现 24 个快速提升机会关键词
+- 发现 34 个快速提升机会关键词
 - 行动: 小幅优化即可进入Top 3，优先处理
 
 🟡 **拓展低难度关键词**

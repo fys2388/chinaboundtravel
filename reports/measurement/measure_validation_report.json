@@ -1,67 +1,67 @@
 {
-  "validation_time": "2026-11-16T05:30:22.969961",
+  "validation_time": "2026-12-14T13:07:18.537738",
   "overall_score": 67.9,
   "is_effective": true,
   "comparison": {
-    "comparison_time": "2026-11-16T05:30:22.969566",
+    "comparison_time": "2026-12-14T13:07:18.535623",
     "baseline_date": "2026-08-31",
-    "current_date": "2026-11-16",
+    "current_date": "2026-12-14",
     "categories": {
       "traffic": {
         "metrics": {
-          "averageSessionDuration": {
+          "screenPageViews": {
             "baseline": 0,
-            "current": 47.24245579629629,
-            "delta": 47.24245579629629,
-            "delta_pct": 0,
-            "trend": "improved"
-          },
-          "engagementRate": {
-            "baseline": 0,
-            "current": 0.5277777777777778,
-            "delta": 0.5277777777777778,
-            "delta_pct": 0,
-            "trend": "improved"
-          },
-          "newUsers": {
-            "baseline": 0,
-            "current": 202,
-            "delta": 202,
+            "current": 563,
+            "delta": 563,
             "delta_pct": 0,
             "trend": "improved"
           },
           "engagedSessions": {
             "baseline": 0,
-            "current": 114,
-            "delta": 114,
+            "current": 84,
+            "delta": 84,
             "delta_pct": 0,
             "trend": "improved"
           },
           "sessions": {
             "baseline": 0,
-            "current": 216,
-            "delta": 216,
-            "delta_pct": 0,
-            "trend": "improved"
-          },
-          "activeUsers": {
-            "baseline": 0,
-            "current": 204,
-            "delta": 204,
+            "current": 545,
+            "delta": 545,
             "delta_pct": 0,
             "trend": "improved"
           },
           "bounceRate": {
             "baseline": 0,
-            "current": 0.4722222222222222,
-            "delta": 0.4722222222222222,
+            "current": 0.8458715596330275,
+            "delta": 0.8458715596330275,
             "delta_pct": 0,
             "trend": "improved"
           },
-          "screenPageViews": {
+          "newUsers": {
             "baseline": 0,
-            "current": 238,
-            "delta": 238,
+            "current": 514,
+            "delta": 514,
+            "delta_pct": 0,
+            "trend": "improved"
+          },
+          "activeUsers": {
+            "baseline": 0,
+            "current": 516,
+            "delta": 516,
+            "delta_pct": 0,
+            "trend": "improved"
+          },
+          "averageSessionDuration": {
+            "baseline": 0,
+            "current": 12.47386143853211,
+            "delta": 12.47386143853211,
+            "delta_pct": 0,
+            "trend": "improved"
+          },
+          "engagementRate": {
+            "baseline": 0,
+            "current": 0.15412844036697249,
+            "delta": 0.15412844036697249,
             "delta_pct": 0,
             "trend": "improved"
           }
@@ -74,23 +74,9 @@
         "metrics": {
           "avg_word_count": {
             "baseline": 1928,
-            "current": 2247,
-            "delta": 319,
-            "delta_pct": 16.55,
-            "trend": "improved"
-          },
-          "total_articles": {
-            "baseline": 59,
-            "current": 73,
-            "delta": 14,
-            "delta_pct": 23.73,
-            "trend": "improved"
-          },
-          "articles_with_internal_links": {
-            "baseline": 10,
-            "current": 72,
-            "delta": 62,
-            "delta_pct": 620.0,
+            "current": 2290,
+            "delta": 362,
+            "delta_pct": 18.78,
             "trend": "improved"
           },
           "articles_this_week": {
@@ -100,11 +86,25 @@
             "delta_pct": 0,
             "trend": "unchanged"
           },
+          "total_articles": {
+            "baseline": 59,
+            "current": 77,
+            "delta": 18,
+            "delta_pct": 30.51,
+            "trend": "improved"
+          },
           "articles_with_affiliate_links": {
             "baseline": 4,
             "current": 39,
             "delta": 35,
             "delta_pct": 875.0,
+            "trend": "improved"
+          },
+          "articles_with_internal_links": {
+            "baseline": 10,
+            "current": 76,
+            "delta": 66,
+            "delta_pct": 660.0,
             "trend": "improved"
           }
         },
@@ -114,6 +114,13 @@
       },
       "social": {
         "metrics": {
+          "total_posts": {
+            "baseline": 0,
+            "current": 20,
+            "delta": 20,
+            "delta_pct": 0,
+            "trend": "improved"
+          },
           "total_likes": {
             "baseline": 0,
             "current": 0,
@@ -128,21 +135,14 @@
             "delta_pct": 0,
             "trend": "unchanged"
           },
-          "total_clicks": {
+          "total_impressions": {
             "baseline": 0,
-            "current": 0,
-            "delta": 0,
-            "delta_pct": 0,
-            "trend": "unchanged"
-          },
-          "total_posts": {
-            "baseline": 0,
-            "current": 20,
-            "delta": 20,
+            "current": 9,
+            "delta": 9,
             "delta_pct": 0,
             "trend": "improved"
           },
-          "avg_engagement_rate": {
+          "total_clicks": {
             "baseline": 0,
             "current": 0,
             "delta": 0,
@@ -156,12 +156,12 @@
             "delta_pct": 0,
             "trend": "unchanged"
           },
-          "total_impressions": {
+          "avg_engagement_rate": {
             "baseline": 0,
-            "current": 5,
-            "delta": 5,
+            "current": 0,
+            "delta": 0,
             "delta_pct": 0,
-            "trend": "improved"
+            "trend": "unchanged"
           }
         },
         "improved": 2,
@@ -170,33 +170,26 @@
       },
       "seo": {
         "metrics": {
-          "sitemap_pages": {
+          "indexed_pages": {
             "baseline": 0,
             "current": 0,
             "delta": 0,
             "delta_pct": 0,
             "trend": "unchanged"
           },
-          "ctr": {
-            "baseline": 0,
-            "current": 0.12,
-            "delta": 0.12,
-            "delta_pct": 0,
-            "trend": "improved"
-          },
           "clicks": {
             "baseline": 0,
-            "current": 1,
-            "delta": 1,
+            "current": 3,
+            "delta": 3,
             "delta_pct": 0,
             "trend": "improved"
           },
-          "average_position": {
+          "sitemap_pages": {
             "baseline": 0,
-            "current": 62.7,
-            "delta": 62.7,
+            "current": 0,
+            "delta": 0,
             "delta_pct": 0,
-            "trend": "improved"
+            "trend": "unchanged"
           },
           "index_errors": {
             "baseline": 0,
@@ -205,6 +198,20 @@
             "delta_pct": 0,
             "trend": "unchanged"
           },
+          "impressions": {
+            "baseline": 0,
+            "current": 3032,
+            "delta": 3032,
+            "delta_pct": 0,
+            "trend": "improved"
+          },
+          "ctr": {
+            "baseline": 0,
+            "current": 0.1,
+            "delta": 0.1,
+            "delta_pct": 0,
+            "trend": "improved"
+          },
           "sitemap_count": {
             "baseline": 0,
             "current": 1,
@@ -212,17 +219,10 @@
             "delta_pct": 0,
             "trend": "improved"
           },
-          "indexed_pages": {
+          "average_position": {
             "baseline": 0,
-            "current": 0,
-            "delta": 0,
-            "delta_pct": 0,
-            "trend": "unchanged"
-          },
-          "impressions": {
-            "baseline": 0,
-            "current": 844,
-            "delta": 844,
+            "current": 38.8,
+            "delta": 38.8,
             "delta_pct": 0,
             "trend": "improved"
           }
@@ -241,7 +241,7 @@
     }
   },
   "effectiveness": {
-    "validation_time": "2026-11-16T05:30:22.969661",
+    "validation_time": "2026-12-14T13:07:18.535725",
     "overall_score": 67.9,
     "is_effective": true,
     "effective_strategies": [

@@ -1,18 +1,82 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-13T20:33:39.046280",
-  "data_date": "2026-12-13",
+  "pull_time": "2026-12-14T13:07:06.110186",
+  "data_date": "2026-12-14",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 2,
+    "total_impressions": 9,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0
   },
   "posts": [
+    {
+      "id": "6b1f6e06409ff95798ae6dc0",
+      "text": "What travelers discover about Train — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=x&utm_medium=social&utm_camp",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-14T06:18:16.143Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1f6e02bee0e9daae1faaab",
+      "text": "Visual guide to China travel: what to see and capture.\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=ig&utm_medium=soc",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-14T06:18:26.015Z",
+      "status": "sent",
+      "metrics_available": false,
+      "has_impression_metric": false,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1f6dff4e5641fbcc0229d5",
+      "text": "Research-backed facts about Food. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=x&utm_medium=social&utm_campaign=",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-14T06:18:16.062Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b1f6dfbbee0e9daae1fa970",
+      "text": "Research-backed facts about Visa every traveler should know.\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_s",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-14T06:18:32.831Z",
+      "status": "sent",
+      "metrics_available": false,
+      "has_impression_metric": false,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
     {
       "id": "6b1ea8b6cc218f1d97ad0bbd",
       "text": "🗺️ DESTINATION UPDATE\n\nHunan Museum Unveils \"Spirit of the Earth: World Jade Culture Exhibition\" - The Globe and Mail\n\nHunan Museum Unveils \"Spirit of the Earth: World Jade Culture Exhibition\" The Glo",
@@ -90,7 +154,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 3,
       "engagement_rate": 0.0
     },
     {
@@ -106,71 +170,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1ea8b04e5641fbccc90d76",
-      "text": "📊 INDUSTRY NEWS\n\nChina's Tourism Model Offers Lessons for Nepal - Ratopati\n\nChina's Tourism Model Offers Lessons for Nepal Ratopati\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismNews #TravelIndustr",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-13T16:16:31.273Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1e28422efac0defcf9152f",
-      "text": "What travelers discover about China travel — practical lessons from the ground.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is",
-      "platform": "facebook",
-      "channel_name": "ChinaBound Travel",
-      "published_at": "2026-12-13T07:08:34.598Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1e283f74fb13340932116b",
-      "text": "Visual guide to Itinerary: what to see and capture.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shangh",
-      "platform": "facebook",
-      "channel_name": "ChinaBound Travel",
-      "published_at": "2026-12-13T07:08:20.120Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1e283b576400542858f487",
-      "text": "Everything you need to know about Visa — in one practical guide.\n\n· China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-13T07:08:27.252Z",
-      "status": "sent",
-      "metrics_available": false,
-      "has_impression_metric": false,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
+      "impressions": 4,
       "engagement_rate": 0.0
     },
     {
@@ -335,20 +335,20 @@
     }
   ],
   "by_platform": {
-    "facebook": {
-      "posts": 6,
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0
-    },
     "twitter": {
-      "posts": 3,
-      "impressions": 0,
+      "posts": 4,
+      "impressions": 7,
       "clicks": 0,
       "likes": 0
     },
     "instagram": {
-      "posts": 1,
+      "posts": 2,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0
+    },
+    "facebook": {
+      "posts": 4,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
@@ -363,12 +363,12 @@
   "raw_source": "Buffer GraphQL API",
   "status": "OK",
   "error": null,
-  "metrics_available_count": 19,
-  "impression_metric_count": 19,
+  "metrics_available_count": 18,
+  "impression_metric_count": 18,
   "freshness_info": {
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-13"
+    "data_date": "2026-12-14"
   }
 }
