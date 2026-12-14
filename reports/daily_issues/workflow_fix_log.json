@@ -1189,6 +1189,13 @@
       "fixed_by": "auto_error_router:orchestrator",
       "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/128",
       "fixed_at": "2026-12-13T22:05:24.370281"
+    },
+    {
+      "workflow": "AI Agent Orchestrator - 6 Agents Weekly Run",
+      "status": "alerted",
+      "fixed_by": "auto_error_router:content",
+      "fix_note": "已发送飞书告警(category=build_timeout)",
+      "fixed_at": "2026-12-14T12:57:43.498766"
     }
   ]
 }
