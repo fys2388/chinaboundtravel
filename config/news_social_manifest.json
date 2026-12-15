@@ -107,22 +107,6 @@
       ],
       "success": false
     },
-    "86de96827a43": {
-      "title": "How tourism is creating new livelihoods in China's rural vil",
-      "posted_at": "2026-11-15T07:40:52.537512+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "cc3c9d420780": {
-      "title": "Art exhibition showcases Chinese and Pakistani cultural heri",
-      "posted_at": "2026-11-15T07:40:54.871216+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "c545d2b74bb9": {
       "title": "UNESCO–Africa–China Workshop strengthens World Heritage capa",
       "posted_at": "2026-11-26T09:16:25.181670+00:00",
@@ -974,7 +958,7 @@
     },
     "2993ccf951fc": {
       "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Throug",
-      "posted_at": "2026-12-11T16:12:13.262716+00:00",
+      "posted_at": "2026-12-15T20:06:55.840418+00:00",
       "platforms": [
         "x"
       ],
@@ -1230,9 +1214,65 @@
         "x"
       ],
       "success": true
+    },
+    "f1c408210991": {
+      "title": "Brazil: Temporary Visa-Free Entry for Chinese Nationals Fort",
+      "posted_at": "2026-12-15T20:06:53.541987+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "306e4e34e70b": {
+      "title": "Freezing blizzards shut down central China with 830-plus fli",
+      "posted_at": "2026-12-15T20:06:58.954618+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "e0e95193bbcb": {
+      "title": "Geopolitics and the geometry of global trade: December 2026 ",
+      "posted_at": "2026-12-15T20:07:03.023473+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "12eedc6dce57": {
+      "title": "China Is Back! (Only With Smaller Checks) - Skift",
+      "posted_at": "2026-12-15T20:07:06.340799+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "6ffbdb183c40": {
+      "title": "Chinese travelers express renewed interest in US trips - Chi",
+      "posted_at": "2026-12-15T20:07:09.501006+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "e0a9b898bbd0": {
+      "title": "Henan's cultural heritage shines in the contemporary era - C",
+      "posted_at": "2026-12-15T20:07:12.066133+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "1333e815bec6": {
+      "title": "Chinese cuisine enters UNESCO intangible cultural heritage l",
+      "posted_at": "2026-12-15T20:07:16.800620+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-14T15:25:18.226679+00:00",
-  "total_posts": 150,
-  "total_failures": 139
+  "last_run": "2026-12-15T20:07:16.800641+00:00",
+  "total_posts": 154,
+  "total_failures": 140
 }
