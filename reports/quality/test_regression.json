@@ -1,15 +1,23 @@
 {
-  "generated_at": "2026-12-13T22:04:57+00:00",
+  "generated_at": "2026-12-15T02:26:49+00:00",
   "counts": {
     "collected": 1347,
-    "failed": 6,
-    "passed": 1341,
+    "failed": 7,
+    "passed": 1340,
     "skipped": 0,
     "baseline": 0,
-    "new_failures": 6,
+    "new_failures": 7,
     "fixed_failures": 0
   },
   "new_failures": [
+    {
+      "node_id": "tests.test_brand_legacy_pilot::test_internal_links_audit_clean_for_pilots",
+      "likely_stale_test": false,
+      "file": "",
+      "commit": "",
+      "author": "",
+      "subject": ""
+    },
     {
       "node_id": "tests.test_internal_links::test_markdown_audit_clean",
       "likely_stale_test": false,
@@ -61,6 +69,7 @@
   ],
   "fixed_baseline_failures": [],
   "all_current_failures": [
+    "tests.test_brand_legacy_pilot::test_internal_links_audit_clean_for_pilots",
     "tests.test_internal_links::test_markdown_audit_clean",
     "tests.test_okr_and_experiment_semantics.TestExperimentPhantom::test_registry_age_days_detects_stale",
     "tests.test_workflow_names::test_error_alert_covers_critical_workflows",
