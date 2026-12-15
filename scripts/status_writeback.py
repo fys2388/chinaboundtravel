@@ -28,6 +28,19 @@ AGENT_TASKS_DIR = ISSUES_DIR / "agent_tasks"
 EXECUTION_LOG = ISSUES_DIR / "execution_log.json"
 
 
+# 与 site_health_agent.py 的 RESOLVED_STATUSES 保持完全一致：
+# 这些状态视为「已处置」，不计入未解决，也不计入待人工。
+# 两处定义必须同步，否则日报（读 summary）与看板（读 issues）会给出不同结论。
+RESOLVED_STATUSES = {
+    "resolved", "fixed", "false_positive", "closed",
+    "accepted_risk", "external_blocked",
+}
+
+
+def _status_of(issue: dict) -> str:
+    return (issue.get("status") or "").strip().lower()
+
+
 def _load_json(path: Path) -> dict:
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
@@ -114,23 +127,46 @@ def writeback_issue(
                     issue["resolution_note"] = resolution_note
                 updated = True
 
-        # 重新计算 summary
-        issues = sh.get("issues", [])
-        summary = sh.get("summary", {})
-        summary["need_manual"] = sum(
-            1 for i in issues if i.get("status") in ("new", "", None) or not i.get("assigned")
-        )
-        summary["resolved"] = sum(
-            1 for i in issues if i.get("status") in ("resolved", "fixed", "false_positive")
-        )
-        summary["in_progress"] = sum(
-            1 for i in issues if i.get("status") in ("assigned", "in_progress")
-        )
-        summary["last_updated"] = datetime.now().isoformat()
-        sh["summary"] = summary
+        # 重新计算 summary（统一口径，见 _recompute_summary）
+        _recompute_summary(sh)
         _save_json(sh_file, sh)
 
     return updated
+
+
+def _recompute_summary(sh: dict) -> dict:
+    """
+    按 site_health_agent.py 的口径重算 site_health summary。
+
+    背景（2026-12-14 修复）：旧实现用
+        status in ("new", "", None) or not i.get("assigned")
+    判断 need_manual。但 writeback_issue 回写 reports/site_health/*.json 时
+    只写 status，从不写 `assigned` 字段，因此 `not i.get("assigned")` 对
+    几乎所有条目恒为真——结果是 status=resolved 的 23 条历史问题被全部
+    计入 need_manual，产出 need_manual=30 而真实待人工只有 6 的假数字，
+    并经 feishu_daily_report.py 原样进入日报「待人工30」。
+
+    现在 unresolved / need_manual / total_issues 全部由同一个
+    RESOLVED_STATUSES 定义推导，保证 need_manual <= total_issues 恒成立。
+    auto_fixed 保留原值：它是「本次巡检执行了多少次修复动作」的事件计数，
+    不是状态快照，不应随回写重算。
+    """
+    issues = sh.get("issues", [])
+    unresolved = [i for i in issues if _status_of(i) not in RESOLVED_STATUSES]
+    summary = sh.setdefault("summary", {})
+    summary["total_issues"] = len(unresolved)
+    for severity in ("critical", "high", "medium", "low"):
+        summary[severity] = sum(1 for i in unresolved if i.get("severity") == severity)
+    summary["need_manual"] = sum(
+        1 for i in unresolved
+        if not i.get("auto_fixable") or i.get("fix_status") == "failed"
+    )
+    summary["resolved"] = len(issues) - len(unresolved)
+    summary["in_progress"] = sum(
+        1 for i in unresolved if _status_of(i) in ("assigned", "in_progress")
+    )
+    summary["last_updated"] = datetime.now().isoformat()
+    return summary
 
 
 def writeback_agent_task(
