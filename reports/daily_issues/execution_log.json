@@ -10,13 +10,37 @@
       "manual_review": 1,
       "in_progress": 0,
       "last_run": "2026-12-15T02:27:21.885741"
+    },
+    "seo": {
+      "total": 1,
+      "fixed": 0,
+      "failed": 0,
+      "manual_review": 0,
+      "in_progress": 0,
+      "last_run": "2026-12-15T02:38:14.424870"
+    },
+    "content": {
+      "total": 1,
+      "fixed": 0,
+      "failed": 0,
+      "manual_review": 1,
+      "in_progress": 0,
+      "last_run": "2026-12-15T02:38:14.611550"
+    },
+    "frontend": {
+      "total": 1,
+      "fixed": 0,
+      "failed": 0,
+      "manual_review": 1,
+      "in_progress": 0,
+      "last_run": "2026-12-15T02:38:14.793985"
     }
   },
   "summary": {
-    "total": 1,
+    "total": 4,
     "fixed": 0,
     "failed": 0,
-    "manual_review": 1,
+    "manual_review": 3,
     "in_progress": 0
   },
   "executions": [
@@ -123427,8 +123451,56 @@
       "failed": 0,
       "note": "resolved=0, need_manual=1, failed=0",
       "executed_at": "2026-12-15T02:27:21.885741"
+    },
+    {
+      "task_id": "task_2026-12-15_seo",
+      "status": "in_progress",
+      "resolved": 0,
+      "failed": 0,
+      "note": null,
+      "executed_at": "2026-12-15T02:38:14.328697"
+    },
+    {
+      "task_id": "task_2026-12-15_seo",
+      "status": "completed",
+      "resolved": 0,
+      "failed": 0,
+      "note": "resolved=0, need_manual=0, failed=0",
+      "executed_at": "2026-12-15T02:38:14.424870"
+    },
+    {
+      "task_id": "task_2026-12-15_content",
+      "status": "in_progress",
+      "resolved": 0,
+      "failed": 0,
+      "note": null,
+      "executed_at": "2026-12-15T02:38:14.518661"
+    },
+    {
+      "task_id": "task_2026-12-15_content",
+      "status": "partial",
+      "resolved": 0,
+      "failed": 0,
+      "note": "resolved=0, need_manual=4, failed=0",
+      "executed_at": "2026-12-15T02:38:14.611550"
+    },
+    {
+      "task_id": "task_2026-12-15_frontend",
+      "status": "in_progress",
+      "resolved": 0,
+      "failed": 0,
+      "note": null,
+      "executed_at": "2026-12-15T02:38:14.702504"
+    },
+    {
+      "task_id": "task_2026-12-15_frontend",
+      "status": "partial",
+      "resolved": 0,
+      "failed": 0,
+      "note": "resolved=0, need_manual=1, failed=0",
+      "executed_at": "2026-12-15T02:38:14.793985"
     }
   ],
-  "last_run": "2026-12-15T02:27:21.885747",
-  "total_executions": 15426
+  "last_run": "2026-12-15T02:38:14.793996",
+  "total_executions": 15432
 }

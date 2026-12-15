@@ -1730,6 +1730,32 @@
       "passed": true
     },
     {
+      "file": "2026-12-14-is-china-safe-for-solo-female-travelers-honest-2026-guide.md",
+      "frontmatter_ok": true,
+      "content_id_ok": true,
+      "url_ok": true,
+      "canonical_ok": true,
+      "brand_issues": [],
+      "language_issues": [],
+      "mojibake_issues": [],
+      "encoding_errors": [],
+      "fact_issues": [],
+      "seo_issues": [],
+      "media_issues": [],
+      "cover_ok": true,
+      "cover_image": "https://www.chinaboundtravel.com/img/china-dest/safety/is-china-safe-for-solo-female-travelers-honest-2026-guide.jpg",
+      "scores": {
+        "brand": 100,
+        "fact": 100,
+        "language": 100,
+        "mojibake": 100,
+        "seo": 100,
+        "media": 100
+      },
+      "trust_score": 100.0,
+      "passed": true
+    },
+    {
       "file": "7-day-china-itinerary.md",
       "frontmatter_ok": true,
       "content_id_ok": true,
@@ -2077,6 +2103,6 @@
       "passed": true
     }
   ],
-  "passed_count": 76,
-  "total": 76
+  "passed_count": 77,
+  "total": 77
 }
