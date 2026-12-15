@@ -181,3 +181,5 @@ And as often, if you have any questions or comments, feel free to reach out to o
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
 - [Chinese Tea Culture: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
+
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)

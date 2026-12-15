@@ -322,6 +322,8 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### Is china 240 hour transit visa still valid in 2026?

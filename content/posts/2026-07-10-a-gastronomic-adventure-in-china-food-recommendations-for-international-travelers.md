@@ -206,6 +206,8 @@ If you want to learn more about China travel, be sure to check out these related
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
+- [China Transportation Guide: Trains, Subways](/posts/transportation-guide/)
+
 ## FAQ
 
 ### What should I know about best food in china?
