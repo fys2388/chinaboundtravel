@@ -2558,6 +2558,34 @@
         "position": 57.6
       },
       "result": "pending"
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
+      "file": "content/posts/2026-08-09-china-packing-list-2026-what-to-bring-and-what-to-leave-at-home.md",
+      "actions": [
+        "first_paragraph_intent_flagged"
+      ],
+      "timestamp": "2026-12-15T20:55:56.782213",
+      "metrics_before": {
+        "impressions": 460,
+        "clicks": 0,
+        "position": 7.6
+      },
+      "result": "pending"
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/accommodation-tips-guide/",
+      "file": "content/posts/2026-07-07-navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers.md",
+      "actions": [
+        "first_paragraph_intent_flagged"
+      ],
+      "timestamp": "2026-12-15T20:55:57.554164",
+      "metrics_before": {
+        "impressions": 225,
+        "clicks": 0,
+        "position": 57.4
+      },
+      "result": "pending"
     }
   ]
 }
