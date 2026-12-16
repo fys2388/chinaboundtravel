@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "generated_at": "2026-12-15T02:38:12.496351",
-  "run_id": "49448329427",
+  "generated_at": "2026-12-16T08:34:48.228472",
+  "run_id": "49754613794",
   "failed_steps": [],
   "blocking_failures": [],
   "checks": [
@@ -47,8 +47,8 @@
     }
   ],
   "content": {
-    "total": 77,
-    "passed_count": 77,
+    "total": 67,
+    "passed_count": 67,
     "mojibake_files": [],
     "encoding_error_files": [],
     "validator_parse_error": null
