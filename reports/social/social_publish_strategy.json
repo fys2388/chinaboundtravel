@@ -1,6 +1,6 @@
 {
-  "version": "2.1-20261216_014220_quality_gated",
-  "last_updated": "2026-12-16T01:42:20.884975",
+  "version": "2.1-20261216_162721_quality_gated",
+  "last_updated": "2026-12-16T16:27:21.992215",
   "platforms": {
     "pinterest": {
       "best_times": [
@@ -109,7 +109,7 @@
   "learning_insights": [
     {
       "pattern": "高CTR帖子特征",
-      "description": "Top 20%帖子平均CTR 16.25%，比Bottom 20%高 16.25个百分点",
+      "description": "Top 20%帖子平均CTR 16.18%，比Bottom 20%高 16.18个百分点",
       "common_hooks": [],
       "best_times": [
         "22:00",

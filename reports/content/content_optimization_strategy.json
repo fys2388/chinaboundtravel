@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261216_014220",
-  "last_updated": "2026-12-16T01:42:20.940718",
+  "version": "2.0-20261216_162722",
+  "last_updated": "2026-12-16T16:27:22.039698",
   "content_rules": {
     "min_word_count": 1500,
     "target_word_count": 2000,
@@ -20,18 +20,6 @@
     "cta_position": "文章中部和底部"
   },
   "high_priority_articles": [
-    {
-      "content_id": "2026-05-26-7-day-china-itinerary-beijing-xian-shanghai-first-timers",
-      "title": "2026 05 26 7 Day China Itinerary Beijing Xian Shanghai First",
-      "quality_score": 0,
-      "reason": "质量分低于平均水平"
-    },
-    {
-      "content_id": "2026-05-26-hangzhou-west-lake-tea-culture-g20-guide",
-      "title": "2026 05 26 Hangzhou West Lake Tea Culture G20 Guide",
-      "quality_score": 0,
-      "reason": "质量分低于平均水平"
-    },
     {
       "content_id": "2026-05-26-is-china-safe-for-tourists-2026-honest-assessment",
       "title": "2026 05 26 Is China Safe For Tourists 2026 Honest Assessment",
@@ -79,6 +67,18 @@
       "title": "2026 06 22 Shanghai Beyond The Bund Hidden Neighborhoods And",
       "quality_score": 0,
       "reason": "质量分低于平均水平"
+    },
+    {
+      "content_id": "2026-06-23-sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance",
+      "title": "2026 06 23 Sichuan Hotpot Guide History Best Restaurants And",
+      "quality_score": 0,
+      "reason": "质量分低于平均水平"
+    },
+    {
+      "content_id": "2026-06-30-xian-terracotta-army-history-discovery-and-insider-tips",
+      "title": "2026 06 30 Xian Terracotta Army History Discovery And Inside",
+      "quality_score": 0,
+      "reason": "质量分低于平均水平"
     }
   ],
   "learning_insights": [
@@ -92,5 +92,12 @@
       ]
     }
   ],
-  "strategy_changes": []
+  "strategy_changes": [
+    {
+      "field": "high_priority_articles",
+      "old_count": 10,
+      "new_count": 10,
+      "reason": "基于质量分分析，更新高优先级优化文章列表"
+    }
+  ]
 }

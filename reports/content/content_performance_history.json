@@ -389,8 +389,60 @@
         "revenue_per_1000_views": 0,
         "engagement_score": 0
       }
+    },
+    {
+      "title": "2026 06 23 Sichuan Hotpot Guide History Best Restaurants And Cultural Significance",
+      "slug": "2026-06-23-sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance",
+      "date": "2026-12-16",
+      "metrics": {
+        "views": 0,
+        "revenue": 0,
+        "quality_score": 0,
+        "word_count": 1554,
+        "has_affiliate_links": false,
+        "has_internal_links": true
+      },
+      "metadata": {
+        "category": "article",
+        "keywords": [],
+        "publish_date": "",
+        "cta_count": 0,
+        "internal_links": 1,
+        "external_links": 0
+      },
+      "calculated": {
+        "ctr": 0,
+        "revenue_per_1000_views": 0,
+        "engagement_score": 0
+      }
+    },
+    {
+      "title": "2026 06 30 Xian Terracotta Army History Discovery And Insider Tips",
+      "slug": "2026-06-30-xian-terracotta-army-history-discovery-and-insider-tips",
+      "date": "2026-12-16",
+      "metrics": {
+        "views": 0,
+        "revenue": 0,
+        "quality_score": 0,
+        "word_count": 3062,
+        "has_affiliate_links": false,
+        "has_internal_links": true
+      },
+      "metadata": {
+        "category": "article",
+        "keywords": [],
+        "publish_date": "",
+        "cta_count": 0,
+        "internal_links": 1,
+        "external_links": 0
+      },
+      "calculated": {
+        "ctr": 0,
+        "revenue_per_1000_views": 0,
+        "engagement_score": 0
+      }
     }
   ],
-  "last_updated": "2026-12-16T01:42:20.940208",
+  "last_updated": "2026-12-16T16:27:22.039138",
   "version": "1.0"
 }

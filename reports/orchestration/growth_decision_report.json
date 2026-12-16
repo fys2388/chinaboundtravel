@@ -1,10 +1,10 @@
 {
   "orchestrator_version": "1.0",
-  "run_time": "2026-12-16T01:42:21.213902",
+  "run_time": "2026-12-16T16:27:22.307247",
   "strategies_loaded": {
     "seo": {
-      "version": "2.0-20261216_014221",
-      "last_updated": "2026-12-16T01:42:21.029370",
+      "version": "2.0-20261216_162722",
+      "last_updated": "2026-12-16T16:27:22.117721",
       "keyword_rules": {
         "target_difficulty": "low_medium",
         "min_search_volume": 100,
@@ -136,14 +136,14 @@
           "field": "best_keywords",
           "reason": "基于GSC数据分析，更新最佳关键词排名",
           "version": "2.1",
-          "timestamp": "2026-12-16T01:42:21.014755",
+          "timestamp": "2026-12-16T16:27:22.106074",
           "evidence": "based on performance data analysis"
         }
       ]
     },
     "revenue": {
-      "version": "2.0-20261216_014221",
-      "last_updated": "2026-12-16T01:42:21.115640",
+      "version": "2.0-20261216_162722",
+      "last_updated": "2026-12-16T16:27:22.201013",
       "product_rules": {
         "priority_products": [
           "hotels",
@@ -226,8 +226,8 @@
       "strategy_changes": []
     },
     "conversion": {
-      "version": "2.0-20261216_014220",
-      "last_updated": "2026-12-16T01:42:20.974930",
+      "version": "2.0-20261216_162722",
+      "last_updated": "2026-12-16T16:27:22.070482",
       "cta_rules": {
         "positions": [
           "article_middle",
@@ -311,8 +311,8 @@
       "strategy_changes": []
     },
     "content": {
-      "version": "2.0-20261216_014220",
-      "last_updated": "2026-12-16T01:42:20.940718",
+      "version": "2.0-20261216_162722",
+      "last_updated": "2026-12-16T16:27:22.039698",
       "content_rules": {
         "min_word_count": 1500,
         "target_word_count": 2000,
@@ -332,18 +332,6 @@
         "cta_position": "文章中部和底部"
       },
       "high_priority_articles": [
-        {
-          "content_id": "2026-05-26-7-day-china-itinerary-beijing-xian-shanghai-first-timers",
-          "title": "2026 05 26 7 Day China Itinerary Beijing Xian Shanghai First",
-          "quality_score": 0,
-          "reason": "质量分低于平均水平"
-        },
-        {
-          "content_id": "2026-05-26-hangzhou-west-lake-tea-culture-g20-guide",
-          "title": "2026 05 26 Hangzhou West Lake Tea Culture G20 Guide",
-          "quality_score": 0,
-          "reason": "质量分低于平均水平"
-        },
         {
           "content_id": "2026-05-26-is-china-safe-for-tourists-2026-honest-assessment",
           "title": "2026 05 26 Is China Safe For Tourists 2026 Honest Assessment",
@@ -391,6 +379,18 @@
           "title": "2026 06 22 Shanghai Beyond The Bund Hidden Neighborhoods And",
           "quality_score": 0,
           "reason": "质量分低于平均水平"
+        },
+        {
+          "content_id": "2026-06-23-sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance",
+          "title": "2026 06 23 Sichuan Hotpot Guide History Best Restaurants And",
+          "quality_score": 0,
+          "reason": "质量分低于平均水平"
+        },
+        {
+          "content_id": "2026-06-30-xian-terracotta-army-history-discovery-and-insider-tips",
+          "title": "2026 06 30 Xian Terracotta Army History Discovery And Inside",
+          "quality_score": 0,
+          "reason": "质量分低于平均水平"
         }
       ],
       "learning_insights": [
@@ -404,11 +404,18 @@
           ]
         }
       ],
-      "strategy_changes": []
+      "strategy_changes": [
+        {
+          "field": "high_priority_articles",
+          "old_count": 10,
+          "new_count": 10,
+          "reason": "基于质量分分析，更新高优先级优化文章列表"
+        }
+      ]
     },
     "social": {
-      "version": "2.1-20261216_014220_quality_gated",
-      "last_updated": "2026-12-16T01:42:20.884975",
+      "version": "2.1-20261216_162721_quality_gated",
+      "last_updated": "2026-12-16T16:27:21.992215",
       "platforms": {
         "pinterest": {
           "best_times": [
@@ -517,7 +524,7 @@
       "learning_insights": [
         {
           "pattern": "高CTR帖子特征",
-          "description": "Top 20%帖子平均CTR 16.25%，比Bottom 20%高 16.25个百分点",
+          "description": "Top 20%帖子平均CTR 16.18%，比Bottom 20%高 16.18个百分点",
           "common_hooks": [],
           "best_times": [
             "22:00",
@@ -529,8 +536,8 @@
       "strategy_changes": []
     },
     "user": {
-      "version": "2.0-20261216_014221",
-      "last_updated": "2026-12-16T01:42:21.066344",
+      "version": "2.0-20261216_162722",
+      "last_updated": "2026-12-16T16:27:22.150649",
       "segmentation_rules": {
         "new_user": "首次访问，无历史记录",
         "returning_user": "7天内再次访问",
@@ -667,77 +674,77 @@
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/', 'traffic_potential': 12.240000000000002, 'position': 7.6}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'china visa itinerary template', 'traffic_potential': 6.0, 'position': 7.0}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/free-itinerary/', 'traffic_potential': 5.5, 'position': 4.5}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/', 'traffic_potential': 5.360000000000005, 'position': 9.2}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'sample itinerary for china visa application', 'traffic_potential': 3.28, 'position': 5.9}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: positions = ['article_middle', 'article_bottom', 'sidebar']",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261216_014220"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: types = ['text_link', 'button', 'banner', 'product_card']",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261216_014220"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: best_practices = {'button_text': 'Check prices', 'min_ctas_per_article': 2, '",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261216_014220"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "页面优化: title_length",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "页面优化: meta_description_length",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     },
     {
       "domain": "seo",
       "action": "页面优化: heading_structure",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261216_014221"
+      "strategy_version": "2.0-20261216_162722"
     }
   ],
   "domain_summary": {
