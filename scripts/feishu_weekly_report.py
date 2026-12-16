@@ -1130,6 +1130,19 @@ class FeishuWeeklyReporter:
         # 🔟 自动运营建议（基于真实数据精准生成）
         data["advice_section"] = report_advice.advice_section(data, "weekly")
 
+        # 11️⃣ 社媒周报数据（reports/social 资产库离线读取；失败不阻断周报）
+        # 数据源：social_content_agent.summarize_weekly（Buffer API + 本地 history），
+        # 经 social_reports.social_weekly_summary() 输出。模块自带策略加载日志，
+        # 这里只取结构化数据；任何异常都降级为 None，卡片侧渲染占位板块。
+        try:
+            from social_reports import social_weekly_summary
+            _sw = social_weekly_summary()
+            data["social_weekly"] = _sw
+            print(f"11️⃣ 社媒周报数据: {_sw.get('total_published', 0)} 条")
+        except Exception as _e:
+            data["social_weekly"] = None
+            print(f"   ⚠️ 社媒周报数据不可用: {_e}")
+
         return data
 
     def build_weekly_card(self, data: dict) -> dict:
@@ -1450,6 +1463,51 @@ class FeishuWeeklyReporter:
 | 本周新增 | {weekly_new_str} | - |
 {ml_diag}"""
 
+        # 📱 社媒运营（collect_data 第 11 步；数据缺失时渲染占位板块，不静默消失——
+        # 与 site_health「待人工30」教训同口径：宁可显示缺失，不可假装没有这块数据）
+        _sw = data.get("social_weekly")
+        if _sw and _sw.get("total_published"):
+            _plat = _sw.get("by_platform") or {}
+            _plat_str = " / ".join(f"{k} {v.get('published', 0)}" for k, v in _plat.items()) or "-"
+            _imp_total = sum(int(v.get("impressions", 0) or 0) for v in _plat.values())
+            _clk_total = sum(int(v.get("clicks", 0) or 0) for v in _plat.values())
+            _type_lines = "\n".join(f"- {t}" for t in (_sw.get("type_advice") or [])) or "- （无类型分布数据）"
+            _top5 = _sw.get("top5") or []
+            _has_metrics = any(
+                (int(p.get("impressions", 0) or 0) + int(p.get("clicks", 0) or 0)) > 0 for p in _top5
+            )
+            if _has_metrics:
+                _top5_rows = [
+                    f"| {p.get('platform', '?')} | {str(p.get('source_article', ''))[:48]} | "
+                    f"{p.get('impressions', 0)} | {p.get('clicks', 0)} |"
+                    for p in _top5
+                ]
+                _top5_table = ("| 平台 | 帖子来源 | 曝光 | 点击 |\n| :--- | :--- | :--- | :--- |\n"
+                               + "\n".join(_top5_rows))
+            else:
+                _top5_table = ("⚪ Top 帖子暂无分析数据（曝光/点击全为 0——analytics 通道尚未回流，"
+                               "非内容问题；回流后此表自动生效）")
+            social_section = f"""---
+## 📱 社媒运营
+| 指标 | 本周数据 |
+| :--- | :--- |
+| 发布条数 | {_sw.get('total_published', 0)} 条 |
+| 平台分布 | {_plat_str} |
+| 曝光 | {_imp_total} |
+| 点击 | {_clk_total} |
+
+### 📊 内容类型表现
+{_type_lines}
+
+### 🏆 Top 帖子
+{_top5_table}
+
+💡 **下周建议**: {_sw.get('next_week_suggestion') or '-'}"""
+        else:
+            social_section = """---
+## 📱 社媒运营
+⚪ 本周无社媒发布数据（资产库为空或不可用）"""
+
         batch_warning = ""
         if content_rate > 200:
             batch_warning = f"\n⚠️ **本周为批量发布周期**，已触发人设一致性校验；建议抽检 3-5 篇事实准确性，防控 AI 批量生成的质量滑坡风险"
@@ -1597,6 +1655,7 @@ class FeishuWeeklyReporter:
                 {"tag": "div", "text": {"tag": "lark_md", "content": seo_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": affiliate_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": email_section}},
+                {"tag": "div", "text": {"tag": "lark_md", "content": social_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": content_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": review_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": risks_section}},
