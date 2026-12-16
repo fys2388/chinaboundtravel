@@ -2,6 +2,16 @@
 http://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 
+# 2026-12-16: GA4 仍有流量但实测 404 的路径。这些规则曾放在文件末尾，
+# 部署后仅前 172 行生效、末尾规则被忽略，故移到文件前部。
+/china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
+/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ /posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ 301
+/china-family-travel-tips-a-californians-guide/ /posts/china-family-travel-tips-a-californians-guide/ 301
+/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
+/2026-05-27-how-to-survive-chinese-train-station/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
+/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/ /posts/food-recommendations-guide/ 301
+/blog/ /posts/ 301
+
 # 2) Date-prefixed post URLs -> canonical slug URLs
 # --- August 2026 ---
 /posts/china-bargaining-and-shopping-guide-guide/ /posts/china-bargaining-and-shopping-guide/ 301
@@ -170,11 +180,4 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 # 目标均已实测 200。
 /best-china-itineraries-for-10-days-three-routes-compared/ /posts/best-china-itineraries-for-10-days-three-routes-compared/ 301
 /china-airport-transfer-guide/ /posts/china-airport-transfer-guide/ 301
-/china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
-/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ /posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ 301
-/china-family-travel-tips-a-californians-guide/ /posts/china-family-travel-tips-a-californians-guide/ 301
-/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
-/2026-05-27-how-to-survive-chinese-train-station/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
-/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/ /posts/food-recommendations-guide/ 301
 # 旧列表页路径，实测 404；/posts/ 为现存的文章列表页（实测 200）
-/blog/ /posts/ 301
