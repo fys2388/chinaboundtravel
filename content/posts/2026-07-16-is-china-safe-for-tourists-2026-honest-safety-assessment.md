@@ -8,9 +8,9 @@ last_updated = "2026-07-16"
 author = "Joran"
 slug = "is-china-safe-for-tourists-2026-honest-safety-assessment"
 aliases = [
-  "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
-  "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
-  "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/"
+  "/posts/travel-safety-guide/",
+  "/posts/navigating-china-with-confidence-a-californians-guide-to-travel-safety/",
+  "/posts/is-china-safe-for-tourists-2026-honest-assessment/"
 ]
 categories = ["travel-tips", "internet"]
 tags = ["China Safety", "Is China Safe", "China Travel Safety", "China Scams", "China Travel Tips", "safety guide China"]

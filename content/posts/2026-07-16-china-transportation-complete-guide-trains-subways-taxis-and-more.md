@@ -8,10 +8,10 @@ last_updated = "2026-07-16"
 author = "Joran"
 slug = "china-transportation-complete-guide-trains-subways-taxis-and-more"
 aliases = [
-  "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/-guide/",
-  "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
+  "/posts/transportation-guide-guide/",
+  "/posts/navigating-chinas-transportation-a-californians-guide-for-european-travelers/",
   "/posts/china-high-speed-train-survival-guide-booking-classes-and-insider-tips/",
-  "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/"
+  "/posts/how-to-survive-chinese-train-station/"
 ]
 categories = ["transport", "cities"]
 tags = ["China Transportation", "high-speed train China", "China Travel Tips", "12306", "Didi", "China Subway", "China Travel Guide"]
