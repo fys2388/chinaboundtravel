@@ -1,12 +1,12 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-14T23:47:32.506351",
-  "data_date": "2026-12-14",
+  "pull_time": "2026-12-16T01:42:19.508781",
+  "data_date": "2026-12-16",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 2,
+    "total_impressions": 1,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -14,11 +14,11 @@
   },
   "posts": [
     {
-      "id": "6b200a5c6d8133d02b399eca",
-      "text": "🗺️ DESTINATION UPDATE\n\nCulinary showcase in Cambodia celebrates UNESCO-listed Chinese gastronomy - Global Times\n\nCulinary showcase in Cambodia celebrates UNESCO-listed Chinese gastronomy Global Times\n",
+      "id": "6b219df362f2d14a9bfe44fc",
+      "text": "🗺️ DESTINATION UPDATE\n\nChinese cuisine enters UNESCO intangible cultural heritage list - TravelMole\n\nChinese cuisine enters UNESCO intangible cultural heritage list TravelMole\n\nSource: Google News RSS",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:31.359Z",
+      "published_at": "2026-12-15T22:07:16.558Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -30,11 +30,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b200a597183951da0d61981",
-      "text": "🗺️ DESTINATION UPDATE\n\nHunan Museum Unveils ‘Spirit of the Earth: World Jade Culture Exhibition’ - The Detroit News\n\nHunan Museum Unveils ‘Spirit of the Earth: World Jade Culture Exhibition’ The Detro",
+      "id": "6b219dee4a64895771ecb5ec",
+      "text": "🗺️ DESTINATION UPDATE\n\nHenan's cultural heritage shines in the contemporary era - China Daily\n\nHenan's cultural heritage shines in the contemporary era China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTr",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:16.689Z",
+      "published_at": "2026-12-15T22:07:16.897Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -46,11 +46,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b200a546d8133d02b399cad",
-      "text": "🗺️ DESTINATION UPDATE\n\nAmadeus Travel Intelligence reveals top destinations over the December holiday season and travel...\n\nAmadeus Travel Intelligence reveals top destinations over the December holid",
+      "id": "6b219decc91e8ca82242fd55",
+      "text": "📊 INDUSTRY NEWS\n\nChinese travelers express renewed interest in US trips - China Daily\n\nChinese travelers express renewed interest in US trips China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #Tour",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:16.656Z",
+      "published_at": "2026-12-15T22:07:16.317Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -62,11 +62,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b200a5099ba246cf2a310d8",
-      "text": "📊 INDUSTRY NEWS\n\nBritain looks to India, China to boost tourism beyond London - CNA\n\nBritain looks to India, China to boost tourism beyond London CNA\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismN",
+      "id": "6b219de8653045a6cdc41342",
+      "text": "📊 INDUSTRY NEWS\n\nChina Is Back! (Only With Smaller Checks) - Skift\n\nChina Is Back! (Only With Smaller Checks) Skift\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismNews #TravelIndustry #ChinaTourism\n",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:16.663Z",
+      "published_at": "2026-12-15T22:07:16.402Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -78,11 +78,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b200a4c1bacbf95aed50ba7",
-      "text": "📊 INDUSTRY NEWS\n\nChina taps global market for winter tourism - China Daily\n\nChina taps global market for winter tourism China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismNews #TravelIndustr",
+      "id": "6b219de54a64895771eca944",
+      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: Geopolitics and the geometry of global trade: December 2026 update - McKinsey & Company\n\nGeopolitics and the geometry of global trade: December 2026 update McKinsey & Compa",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:06.262Z",
+      "published_at": "2026-12-15T22:07:03.019Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -94,11 +94,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b200a477183951da0d6179e",
-      "text": "📊 INDUSTRY NEWS\n\nAmadeus Travel Intelligence reveals top destinations over the December holiday season and travel...\n\nAmadeus Travel Intelligence reveals top destinations over the December holiday sea",
+      "id": "6b219de162f2d14a9bfe34ac",
+      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning...\n\nFreezing blizzards shut down central China with 830-plus flights cancel",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:06.262Z",
+      "published_at": "2026-12-15T22:07:03.244Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -110,11 +110,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b200a43333fdb9bb51e09dc",
-      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n\nU.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ\n\nSource: Google N",
+      "id": "6b219ddb653045a6cdc4115d",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n\nBrazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen\n\nSource: Google ",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T17:25:05.894Z",
+      "published_at": "2026-12-15T22:07:03.187Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -126,11 +126,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1fdc1f412c7935f3983f28",
-      "text": "🛡️ Just dropped: Is China Safe For Solo Female Travelers: Honest 2026 Guide\n\nPlanning your first trip to China? Here are the practical things international travelers should know before they arrive.\n\nI",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-14T14:08:05.175Z",
+      "id": "6b21198bdb2b2670abc67337",
+      "text": "Visual guide to Train: what to see and capture.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-stati",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-15T12:42:34.375Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -142,14 +142,14 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1fdc1d412c7935f3983f0c",
-      "text": "🛡️ Is China Safe For Solo Female Travelers: Honest 2026 Guide\n\nIs China safe for travelers in 2026? honest assessment, crime rates & common scams to avoid from the ChinaBound Travel editorial team\n\n👇 ",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-14T14:09:41.991Z",
+      "id": "6b21198786da2d3c3667780c",
+      "text": "Essential Food tips most first-time visitors miss.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-15T12:42:22.305Z",
       "status": "sent",
-      "metrics_available": false,
-      "has_impression_metric": false,
+      "metrics_available": true,
+      "has_impression_metric": true,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -158,11 +158,27 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b1f6e06409ff95798ae6dc0",
-      "text": "What travelers discover about Train — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=x&utm_medium=social&utm_camp",
+      "id": "6b21197e86da2d3c36677183",
+      "text": "What travelers discover about Food — lessons from the ground. → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_so",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-14T06:18:16.143Z",
+      "published_at": "2026-12-15T12:42:16.330Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b211982d886d15729b85b9d",
+      "text": "China 144 Hour Transit Visa: Complete Guide | Essential Visa tips most first-time visitors miss.\n\nChina 144 Hour Transit Visa: Complete Guide\n\n📌 Save this for your China trip planning.\n\nFull guide: ht",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-15T23:42:16.559Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -316,40 +332,24 @@
       "clicks": 0,
       "impressions": 1,
       "engagement_rate": 0.0
-    },
-    {
-      "id": "6b13d15ceaa13026b655c70e",
-      "text": "China Food Guide: Must-Try Dishes & | Essential Food tips most first-time visitors miss.\n\nChina Food Guide: Must-Try Dishes &\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinab",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-05T21:55:03.566Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 1,
-      "engagement_rate": 0.0
     }
   ],
   "by_platform": {
     "twitter": {
-      "posts": 9,
+      "posts": 8,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
-    "instagram": {
-      "posts": 1,
+    "facebook": {
+      "posts": 2,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
     "pinterest": {
       "posts": 10,
-      "impressions": 2,
+      "impressions": 1,
       "clicks": 0,
       "likes": 0
     }
@@ -357,12 +357,12 @@
   "raw_source": "Buffer GraphQL API",
   "status": "OK",
   "error": null,
-  "metrics_available_count": 19,
-  "impression_metric_count": 19,
+  "metrics_available_count": 20,
+  "impression_metric_count": 20,
   "freshness_info": {
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-14"
+    "data_date": "2026-12-16"
   }
 }

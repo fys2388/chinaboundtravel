@@ -1,10 +1,10 @@
 {
   "orchestrator_version": "1.0",
-  "run_time": "2026-12-14T23:47:39.531845",
+  "run_time": "2026-12-16T01:42:21.213902",
   "strategies_loaded": {
     "seo": {
-      "version": "2.0-20261214_234739",
-      "last_updated": "2026-12-14T23:47:39.323912",
+      "version": "2.0-20261216_014221",
+      "last_updated": "2026-12-16T01:42:21.029370",
       "keyword_rules": {
         "target_difficulty": "low_medium",
         "min_search_volume": 100,
@@ -28,6 +28,12 @@
           "ctr": 1,
           "position": 6,
           "impressions": 1
+        },
+        {
+          "keyword": "https://www.chinaboundtravel.com/subscribe/",
+          "ctr": 0.5,
+          "position": 2.5,
+          "impressions": 2
         },
         {
           "keyword": "https://www.chinaboundtravel.com/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/",
@@ -75,12 +81,6 @@
           "keyword": "https://www.chinaboundtravel.com/7-day-china-itinerary/",
           "ctr": 0.05,
           "position": 21.1,
-          "impressions": 20
-        },
-        {
-          "keyword": "https://www.chinaboundtravel.com/posts/2026-05-28-chinese-food-delivery-meituan-eleme-guide/",
-          "ctr": 0.05,
-          "position": 10.6,
           "impressions": 20
         }
       ],
@@ -131,11 +131,19 @@
           ]
         }
       ],
-      "strategy_changes": []
+      "strategy_changes": [
+        {
+          "field": "best_keywords",
+          "reason": "基于GSC数据分析，更新最佳关键词排名",
+          "version": "2.1",
+          "timestamp": "2026-12-16T01:42:21.014755",
+          "evidence": "based on performance data analysis"
+        }
+      ]
     },
     "revenue": {
-      "version": "2.0-20261214_234739",
-      "last_updated": "2026-12-14T23:47:39.420151",
+      "version": "2.0-20261216_014221",
+      "last_updated": "2026-12-16T01:42:21.115640",
       "product_rules": {
         "priority_products": [
           "hotels",
@@ -218,8 +226,8 @@
       "strategy_changes": []
     },
     "conversion": {
-      "version": "2.0-20261214_234739",
-      "last_updated": "2026-12-14T23:47:39.266449",
+      "version": "2.0-20261216_014220",
+      "last_updated": "2026-12-16T01:42:20.974930",
       "cta_rules": {
         "positions": [
           "article_middle",
@@ -303,8 +311,8 @@
       "strategy_changes": []
     },
     "content": {
-      "version": "2.0-20261214_234739",
-      "last_updated": "2026-12-14T23:47:39.228135",
+      "version": "2.0-20261216_014220",
+      "last_updated": "2026-12-16T01:42:20.940718",
       "content_rules": {
         "min_word_count": 1500,
         "target_word_count": 2000,
@@ -399,8 +407,8 @@
       "strategy_changes": []
     },
     "social": {
-      "version": "2.1-20261214_234739_quality_gated",
-      "last_updated": "2026-12-14T23:47:39.168511",
+      "version": "2.1-20261216_014220_quality_gated",
+      "last_updated": "2026-12-16T01:42:20.884975",
       "platforms": {
         "pinterest": {
           "best_times": [
@@ -509,7 +517,7 @@
       "learning_insights": [
         {
           "pattern": "高CTR帖子特征",
-          "description": "Top 20%帖子平均CTR 16.40%，比Bottom 20%高 16.40个百分点",
+          "description": "Top 20%帖子平均CTR 16.25%，比Bottom 20%高 16.25个百分点",
           "common_hooks": [],
           "best_times": [
             "22:00",
@@ -521,8 +529,8 @@
       "strategy_changes": []
     },
     "user": {
-      "version": "2.0-20261214_234739",
-      "last_updated": "2026-12-14T23:47:39.364481",
+      "version": "2.0-20261216_014221",
+      "last_updated": "2026-12-16T01:42:21.066344",
       "segmentation_rules": {
         "new_user": "首次访问，无历史记录",
         "returning_user": "7天内再次访问",
@@ -659,77 +667,77 @@
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/', 'traffic_potential': 12.240000000000002, 'position': 7.6}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'china visa itinerary template', 'traffic_potential': 6.0, 'position': 7.0}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/free-itinerary/', 'traffic_potential': 5.5, 'position': 4.5}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/', 'traffic_potential': 5.360000000000005, 'position': 9.2}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'sample itinerary for china visa application', 'traffic_potential': 3.28, 'position': 5.9}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: positions = ['article_middle', 'article_bottom', 'sidebar']",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014220"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: types = ['text_link', 'button', 'banner', 'product_card']",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014220"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: best_practices = {'button_text': 'Check prices', 'min_ctas_per_article': 2, '",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014220"
     },
     {
       "domain": "seo",
       "action": "页面优化: title_length",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "seo",
       "action": "页面优化: meta_description_length",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     },
     {
       "domain": "seo",
       "action": "页面优化: heading_structure",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261214_234739"
+      "strategy_version": "2.0-20261216_014221"
     }
   ],
   "domain_summary": {
