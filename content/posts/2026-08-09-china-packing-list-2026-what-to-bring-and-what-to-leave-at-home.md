@@ -167,7 +167,7 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [Free 7-Day China Itinerary Template (2026)](/posts/7-day-china-itinerary/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 

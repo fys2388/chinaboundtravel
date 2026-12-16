@@ -219,7 +219,7 @@ No — China is massive and 7 days only covers three cities. But this itinerary 
 
 - [Travel To China Requirements 2026: August](/posts/chinabound-travel-guide-2026-08-monthly-update/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [Can Foreigners Use WeChat Pay in China? 2026](/posts/how-to-use-wechat-pay-as-a-foreigner/)
 
@@ -227,7 +227,7 @@ No — China is massive and 7 days only covers three cities. But this itinerary 
 
 - [How To Use Alipay In China: Complete](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
 - [Free 7-Day China Itinerary Template (2026)](/posts/7-day-china-itinerary/)
 

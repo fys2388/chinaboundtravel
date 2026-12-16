@@ -180,7 +180,7 @@ Using the official app gives you a clear transaction history, which helps with b
 - [Internet in China: eSIM vs SIM vs VPN (2026)](https://www.chinaboundtravel.com/posts/internet-connection-china-esim-vpn-guide/)
 - [China Business Travel Guide: Meetings, Dining, and Networking](https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [China Cultural Etiquette: Dos and Don'ts](/posts/cultural-etiquette-guide/)
 
@@ -196,7 +196,7 @@ Using the official app gives you a clear transaction history, which helps with b
 
 - [Top-rated China Itineraries for 10 Days: Three Routes Compared](/posts/best-china-itineraries-for-10-days-three-routes-compared/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
 - [Kung Fu and Martial Arts in China: Where to See and Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train/)
 

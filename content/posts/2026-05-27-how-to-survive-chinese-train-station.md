@@ -3,7 +3,7 @@ content_id: "cbt-6f28480baea0"
 title: "Chinese Train Stations: Survival Guide for"
 date: 2026-05-23T09:00:00+08:00
 draft: false
-canonicalURL: "https://www.chinaboundtravel.com/posts/how-to-survive-chinese-train-station/"
+canonicalURL: "https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/"
 tags: ["ChinaTravel", "ChinaTransportation", "ChinaTrainStation", "ChinaTravelTips"]
 description: "Chinese train stations are bigger than airports, and more confusing. Buy tickets and find your platform without a meltdown."
 author: "Joran"
@@ -187,7 +187,7 @@ If you didn't book online, here's how to buy at the window:
 
 Chinese train stations are intimidating the first time. But they're actually incredibly well-organized once you understand the system. The signage is in Chinese and English, staff are helpful, and the process is faster than airports once you know it.
 
-Remember: **find your platform, know your carriage number, keep your passport handy, and do not cry by the vending machine.** Chinese train stations are also very safe — [China is one of the safest countries for tourists](/posts/is-china-safe-for-tourists-2026-honest-assessment/), and stations have heavy security presence.
+Remember: **find your platform, know your carriage number, keep your passport handy, and do not cry by the vending machine.** Chinese train stations are also very safe — [China is one of the safest countries for tourists](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/), and stations have heavy security presence.
 
 ### Further Reading
 
@@ -227,7 +227,7 @@ Remember: **find your platform, know your carriage number, keep your passport ha
 
 - [Ele.Me China 2026: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [Travel To China Requirements 2026: August](/posts/chinabound-travel-guide-2026-08-monthly-update/)
 

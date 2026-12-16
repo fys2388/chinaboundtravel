@@ -40,7 +40,7 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 
 ## The Quick Answer
 
-Booking China high-speed rail tickets as a foreigner is straightforward once you know the right platforms. Use **Trip.com** (English interface, accepts foreign cards) for the easiest experience, or the official **12306** app (no fee, Chinese-only). Tickets go on sale 15 days before departure, and you'll need your passport at booking and boarding. This guide covers ticket classes, station procedures, and common mistakes — updated for 2026. If you've never navigated a Chinese station, read our [train station survival guide](/posts/how-to-survive-chinese-train-station/) first. Before taking trains, travelers may also need a local [transportation card](/posts/china-transportation-card-guide/) for metro and bus travel around the city.
+Booking China high-speed rail tickets as a foreigner is straightforward once you know the right platforms. Use **Trip.com** (English interface, accepts foreign cards) for the easiest experience, or the official **12306** app (no fee, Chinese-only). Tickets go on sale 15 days before departure, and you'll need your passport at booking and boarding. This guide covers ticket classes, station procedures, and common mistakes — updated for 2026. If you've never navigated a Chinese station, read our [train station survival guide](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/) first. Before taking trains, travelers may also need a local [transportation card](/posts/china-transportation-card-guide/) for metro and bus travel around the city.
 
 ---
 
@@ -213,7 +213,7 @@ Yes — the physical passport matching the booking is required at station ID che
 
 ### Further Reading
 
-- [How to Survive a Chinese Train Station](/posts/how-to-survive-chinese-train-station/) — Finding your platform without a breakdown
+- [How to Survive a Chinese Train Station](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/) — Finding your platform without a breakdown
 - [Shanghai Bund & French Concession 2-Day Guide](/posts/shanghai-bund-french-concession-2-day-guide/) — Many great rail routes start or end here`n- [China Transportation Card Guide](/posts/china-transportation-card-guide/) — Metro cards, transit apps, and payment options for getting around the city
 - [China Airport Transfer Guide](/posts/china-airport-transfer-guide/) — Arrival planning: express trains, metro, taxis, and private transfers from Chinese airports
 
@@ -287,7 +287,7 @@ For airport transfers, pre-booking a registered ride or using the metro often sa
 
 ## Related Reading
 
-- [Chinese Train Stations: Survival Guide for](https://www.chinaboundtravel.com/posts/how-to-survive-chinese-train-station/)
+- [Chinese Train Stations: Survival Guide for](https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 - [Can Foreigners Use WeChat Pay in China?](https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/)
 - [China Business Travel Guide: Meetings, Dining, and Networking](https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/)
 - [Western Sichuan Overland Camping: 7-Day Route](https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/)
@@ -295,7 +295,7 @@ For airport transfers, pre-booking a registered ride or using the metro often sa
 
 - [China Cultural Etiquette: Dos and Don'ts](/posts/cultural-etiquette-guide/)
 
-- [China Transportation Guide: Trains, Subways](/posts/transportation-guide/)
+- [China Transportation Guide: Trains, Subways](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 
 - [Ele.Me China 2026: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
 
@@ -307,7 +307,7 @@ For airport transfers, pre-booking a registered ride or using the metro often sa
 
 - [Travel To China Requirements 2026: August](/posts/chinabound-travel-guide-2026-08-monthly-update/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [Can Foreigners Use WeChat Pay in China? 2026](/posts/how-to-use-wechat-pay-as-a-foreigner/)
 
@@ -317,9 +317,9 @@ For airport transfers, pre-booking a registered ride or using the metro often sa
 
 - [How To Use Alipay In China: Complete](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
-- [Is China Safe in 2026? Honest Guide](/posts/navigating-china-with-confidence-a-californians-guide-to-travel-safety/)
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)
 
 - [Accommodation In China: Complete 2026 Guide](/posts/accommodation-tips-guide/)
 

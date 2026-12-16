@@ -411,7 +411,7 @@ Safe travels, and welcome to China.
 
 - [Travel To China Requirements 2026: August](/posts/chinabound-travel-guide-2026-08-monthly-update/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [ Validation Program 2026: New Countries](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
@@ -429,7 +429,7 @@ Safe travels, and welcome to China.
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 
-- [Is China Safe in 2026? Honest Guide (Còn Trung Quốc)](/posts/navigating-china-with-confidence-a-californians-guide-to-travel-safety/)
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)
 
 - [Where to Stay in China: Complete 2026 Guide](/posts/accommodation-tips-guide/)
 

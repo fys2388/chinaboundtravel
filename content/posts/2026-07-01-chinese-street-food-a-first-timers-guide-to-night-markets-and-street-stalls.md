@@ -132,9 +132,9 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 
 - [How Chinese Food Evolved: 2 Million Years](/posts/chinas-food-through-the-ages-guide/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
-- [China Transportation Guide: Trains, Subways](/posts/transportation-guide/)
+- [China Transportation Guide: Trains, Subways](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 
 - [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
 
@@ -152,7 +152,7 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 
 - [Can Foreigners Use WeChat Pay in China? 2026](/posts/how-to-use-wechat-pay-as-a-foreigner/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 

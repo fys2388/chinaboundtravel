@@ -154,7 +154,7 @@ And don't forget to check out some of the other articles on chinaboundtravel.com
 
 - [How Chinese Food Evolved: 2 Million Years](/posts/chinas-food-through-the-ages-guide/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [ Validation Program 2026: New Countries](/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
 
@@ -172,13 +172,13 @@ And don't forget to check out some of the other articles on chinaboundtravel.com
 
 - [Kung Fu And Martial Arts In China: Where To See And Train Guide](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
-- [Where to Stay in China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Where to Stay in China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
 - [Free 7-Day China Itinerary Template (2026)](/posts/7-day-china-itinerary/)
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 
-- [Is China Safe in 2026? Honest Guide (Còn Trung Quốc)](/posts/navigating-china-with-confidence-a-californians-guide-to-travel-safety/)
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)
 
 - [Where to Stay in China: Complete 2026 Guide](/posts/accommodation-tips-guide/)
 

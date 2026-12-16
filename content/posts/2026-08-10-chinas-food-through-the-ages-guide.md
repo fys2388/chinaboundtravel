@@ -71,7 +71,7 @@ Here is the practical part: you do not need a time machine to eat this history. 
 - **Sichuan** — hotpot and mapo tofu carry a 2,000-year lineage of chili, peppercorn, and theatrical spice. Start with my full [Sichuan hotpot guide](https://www.chinaboundtravel.com/posts/sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance/) before you order.
 - **Any night market** — the cold snacks of the Spring and Autumn period evolved into today's stinky tofu and grilled everything. See my [street food survival guide](https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/).
 - **Xi'an** — eat a roujiamo where it was born, right next to the Terracotta Army. The [Terracotta Army guide](https://www.chinaboundtravel.com/posts/xian-terracotta-army-history-discovery-and-insider-tips/) will get you there with time left over for lunch.
-- **Everywhere** — order the dish the province is famous for, even if it is not on your list. That is the whole point of the red map. My [foodie's guide to eating across China](https://www.chinaboundtravel.com/posts/foodies-guide-to-china-a-gastronomic-adventure/) is basically a decade of these orders in one place.
+- **Everywhere** — order the dish the province is famous for, even if it is not on your list. That is the whole point of the red map. My [foodie's guide to eating across China](https://www.chinaboundtravel.com/posts/food-recommendations-guide/) is basically a decade of these orders in one place.
 
 ## The Dish That Waits for You
 

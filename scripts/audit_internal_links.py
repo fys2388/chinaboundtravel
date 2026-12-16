@@ -91,7 +91,16 @@ KNOWN_SPECIAL = {
 
 def classify(url, content_urls, static_urls, redirect_map):
     n = normalize(url)
-    if n in content_urls or n in static_urls or n in KNOWN_SPECIAL:
+    # 冲突检测必须在 200 之前：一个 URL 同时是「某篇文章的 canonical slug」和
+    # 「_redirects 的 301 源」，说明那篇文章被合并走了但文件没删。旧实现先判
+    # content_urls 就 return 200，冲突被完全吞掉——2026-12 就是这样漏掉了 10 处
+    # （how-to-survive-chinese-train-station 等），连 12-14 的内链修复都被它
+    # 判成"已修好"。
+    if n in content_urls:
+        if n in redirect_map:
+            return 'conflict', redirect_map[n]
+        return '200', None
+    if n in static_urls or n in KNOWN_SPECIAL:
         return '200', None
     if n in redirect_map:
         return '301', redirect_map[n]
@@ -229,7 +238,7 @@ def audit(verbose=True):
                 url = to_local(url)
                 status, suggested = classify(url, content_urls, static_urls, redirect_map)
                 stats[status] += 1
-                if status in ('404', '301', 'taxonomy'):
+                if status in ('404', '301', 'conflict', 'taxonomy'):
                     rows.append((rel, i, url, status, suggested))
 
     if verbose:
@@ -237,11 +246,12 @@ def audit(verbose=True):
         print(f'total internal links: {sum(stats.values())}')
         print(f'200/static: {stats.get("200", 0)}')
         print(f'301 (redirect target needed): {stats.get("301", 0)}')
+        print(f'CONFLICT (page exists but its URL is 301-ed away): {stats.get("conflict", 0)}')
         print(f'taxonomy: {stats.get("taxonomy", 0)}')
         print(f'404: {stats.get("404", 0)}')
         print(f'malformed links: {len(malformed)}')
         print()
-        print('--- 404 / 301 links ---')
+        print('--- 404 / 301 / CONFLICT links ---')
         for rel, line, url, status, suggested in rows:
             sug = f'  -> suggest: {suggested}' if suggested else ''
             print(f'{status}  {rel}:{line}  {url}{sug}')
@@ -255,6 +265,7 @@ def audit(verbose=True):
         'total': sum(stats.values()),
         'ok': stats.get('200', 0),
         'redirect': stats.get('301', 0),
+        'conflict': stats.get('conflict', 0),
         'taxonomy': stats.get('taxonomy', 0),
         'broken': stats.get('404', 0),
         'malformed': len(malformed),

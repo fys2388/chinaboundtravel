@@ -161,7 +161,7 @@ Hangzhou is China's most livable city  clean, beautiful, well-organized, and gen
 ### Further Reading
 
 - [Shanghai Bund & French Concession 2-Day Guide](/posts/shanghai-bund-french-concession-2-day-guide/) — Pair Hangzhou with a Shanghai visit
-- [Is China Safe for Tourists?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — Hangzhou is one of China's safest cities
+- [Is China Safe for Tourists?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — Hangzhou is one of China's safest cities
 - [Chinese Tea Culture Guide](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/) — Deep dive into the tradition behind Longjing and other famous teas
 
 ---
@@ -200,7 +200,7 @@ Hangzhou is China's most livable city  clean, beautiful, well-organized, and gen
 
 - [Travel To China Requirements 2026: August](/posts/chinabound-travel-guide-2026-08-monthly-update/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [Chinese Language Survival Phrases Guide 2026](/posts/chinese-language-survival-phrases-guide/)
 

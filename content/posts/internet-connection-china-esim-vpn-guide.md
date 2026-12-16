@@ -213,7 +213,7 @@ Having reliable connectivity also gives you access to essential travel tools lik
 
 ### Further Reading
 
-- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — A VPN is also a privacy and safety tool; this guide explains why
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — A VPN is also a privacy and safety tool; this guide explains why
 - [ Visa-Free Transit Guide](/posts/144-hour-visa-free-transit-guide/) — Many travelers using the transit policy need to get online quickly
 - [Top Travel Insurance for China](/posts/best-travel-insurance-china/) — You'll need internet to access your insurance app in an emergency
 

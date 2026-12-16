@@ -150,7 +150,7 @@ Our editorial team believes this is just the beginning. China is becoming more w
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/) — The well-suited trip to fit within (or extend beyond) a 240-hour transit
 - [Internet in China: eSIM & VPN Guide](/posts/internet-connection-china-esim-vpn-guide/) — Get connected before you land
-- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — An honest safety assessment
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — An honest safety assessment
 
 This is great news for anyone who wants to experience China's rich culture, delicious food, and amazing landscapes.
 

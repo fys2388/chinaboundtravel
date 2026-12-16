@@ -216,7 +216,7 @@ If rejected, you can reapply after addressing the reasons for rejection. Common 
 
 ---
 
-Ready to start your China adventure? Once your visa is sorted, our [7-day Beijing-Xi'an-Shanghai itinerary](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/) is the ideal first trip to plan. Before departure, set up [Alipay or WeChat Pay](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/) for cashless payments and [book high-speed rail tickets](/posts/china-high-speed-rail-how-to-book-tickets/) for intercity travel. Review our [China safety assessment](/posts/is-china-safe-for-tourists-2026-honest-assessment/) for practical travel tips.
+Ready to start your China adventure? Once your visa is sorted, our [7-day Beijing-Xi'an-Shanghai itinerary](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/) is the ideal first trip to plan. Before departure, set up [Alipay or WeChat Pay](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/) for cashless payments and [book high-speed rail tickets](/posts/china-high-speed-rail-how-to-book-tickets/) for intercity travel. Review our [China safety assessment](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) for practical travel tips.
 
 ---
 
@@ -284,9 +284,9 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 - [China Travel Guide: August 2026 Updates](https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-08-monthly-update/)
 - [Is China Safe in 2026? Honest Guide](https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
-- [China Transportation Guide: Trains, Subways](/posts/transportation-guide/)
+- [China Transportation Guide: Trains, Subways](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 
 - [Ele.Me China 2026: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)
 
@@ -302,13 +302,13 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [Can Foreigners Use WeChat Pay in China? 2026](/posts/how-to-use-wechat-pay-as-a-foreigner/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
-- [Is China Safe in 2026? Honest Guide (Còn Trung Quốc)](/posts/navigating-china-with-confidence-a-californians-guide-to-travel-safety/)
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 
-- [China Transportation Guide for European (2026 Guide)](/posts/navigating-chinas-transportation-a-californians-guide-for-european-travelers/)
+- [China Transportation Guide for European (2026 Guide)](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 
 - [Accommodation In China: Complete 2026 Guide](/posts/accommodation-tips-guide/)
 

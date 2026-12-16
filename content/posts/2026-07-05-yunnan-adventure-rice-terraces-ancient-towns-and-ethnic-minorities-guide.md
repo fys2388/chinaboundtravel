@@ -210,7 +210,7 @@ The Hani built the Yuanyang terraces and still farm them today. You'll see Hani 
 
 This budget assumes you're traveling as a couple or small group (sharing room and transport costs). Solo travelers should add 20-30% to accommodation and transport. Luxury travelers can expect to spend ¥6,000-10,000+ (~€750-1,250+) for the same itinerary with boutique hotels and private drivers.
 
-For more on eating well in China without overspending, read our [Gastronomic Adventure in China: A Foodie's Guide for European Travelers](/posts/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/).
+For more on eating well in China without overspending, read our [Gastronomic Adventure in China: A Foodie's Guide for European Travelers](/posts/food-recommendations-guide/).
 
 ## Things Nobody Tells You
 

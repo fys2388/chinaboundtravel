@@ -103,7 +103,7 @@ Guilin cuisine is distinct from the rest of Guangxi — heavier on rice noodles,
 
 > **Breakfast strategy:** Skip your hotel breakfast. Walk to any noodle shop with a line of locals between 6:30-8:00 AM. A bowl of Guilin rice noodles costs ¥6-8 and takes 5 minutes. Follow it with a cup of oil tea at the shop next door. That's a well-spent ¥15 (~€1.90) for the whole day.
 
-> **Actionable tip:** For the full street food experience, visit the Yangshuo night market behind West Street after 8 PM. Grilled skewers, steamed buns, mango sticky rice, and fresh-squeezed sugarcane juice (¥5/cup, ~€0.60). For more on navigating Chinese night markets as a foreigner, see our [Chinese Street Food guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/). And if you're exploring Chinese regional cuisine, the [Gastronomic Food Guide](/posts/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/) covers eight culinary traditions across the country.
+> **Actionable tip:** For the full street food experience, visit the Yangshuo night market behind West Street after 8 PM. Grilled skewers, steamed buns, mango sticky rice, and fresh-squeezed sugarcane juice (¥5/cup, ~€0.60). For more on navigating Chinese night markets as a foreigner, see our [Chinese Street Food guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/). And if you're exploring Chinese regional cuisine, the [Gastronomic Food Guide](/posts/food-recommendations-guide/) covers eight culinary traditions across the country.
 
 ## How to Get There
 
@@ -183,7 +183,7 @@ If you're planning a nature-focused China trip, [Zhangjiajie's Avatar Mountains]
 - [China High-Speed Train Survival Guide](/posts/china-high-speed-train-survival-guide-booking-classes-and-insider-tips/) — How to book, find your platform, and choose the right class
 - [How to Use Alipay as a Foreigner](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/) — Set up mobile payments before you arrive
 - [Chinese Street Food: A First-Timer's Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/) — Essential for Yangshuo night markets
-- [A Gastronomic Adventure in China](/posts/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/) — For understanding Guangxi cuisine in the broader context of China's eight culinary traditions
+- [A Gastronomic Adventure in China](/posts/food-recommendations-guide/) — For understanding Guangxi cuisine in the broader context of China's eight culinary traditions
 
 {{< affiliate-hotel >}}
 

@@ -54,7 +54,7 @@ So go. Take the flight. Wake up early. Don't try to hug one. And if you see a pa
 
 ### Further Reading
 
-- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — An honest safety assessment for foreign travelers
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — An honest safety assessment for foreign travelers
 - [How to Get Internet in China (eSIM & VPN Guide)](/posts/internet-connection-china-esim-vpn-guide/) — Stay connected before you land
 
 {{< affiliate-hotel >}}
@@ -81,7 +81,7 @@ So go. Take the flight. Wake up early. Don't try to hug one. And if you see a pa
 
 - [Shanghai 48-Hour: Bund & French Concession](https://www.chinaboundtravel.com/posts/shanghai-bund-french-concession-2-day-guide/)
 - [ Visa-Free Transit: New Countries](https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)
-- [Chinese Train Stations: Survival Guide for](https://www.chinaboundtravel.com/posts/how-to-survive-chinese-train-station/)
+- [Chinese Train Stations: Survival Guide for](https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 - [Hangzhou Travel Guide: West Lake & Tea](https://www.chinaboundtravel.com/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 - [Chinese Food Delivery 2026: Meituan & Ele.me](https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/)
 

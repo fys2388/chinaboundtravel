@@ -97,7 +97,7 @@ Remember, China is a vast diverse country, and there's something for everyone to
 
 {{< affiliate-esim >}}
 
-Related: [Where to Stay in China: Hotels & Budget Options](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+Related: [Where to Stay in China: Hotels & Budget Options](/posts/accommodation-tips-guide/)
 
 Related: [China Cultural Etiquette Guide: Dos and Don](/posts/cultural-etiquette-guide/)
 
@@ -140,7 +140,7 @@ Avoid sharing passport details or verification codes with third parties.
 - [China Travel Safety 2026: Guide for Travelers](https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)
 - [China Photography Guide: Top Spots & Tips](https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
-- [Foodie's Guide to China: Dishes You Must Try](/posts/foodies-guide-to-china-a-gastronomic-adventure/)
+- [Foodie's Guide to China: Dishes You Must Try](/posts/food-recommendations-guide/)
 
 - [Travel To China Requirements 2026: August](/posts/chinabound-travel-guide-2026-08-monthly-update/)
 
@@ -162,7 +162,7 @@ Avoid sharing passport details or verification codes with third parties.
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)
 
-- [China Transportation Guide for European (2026 Guide)](/posts/navigating-chinas-transportation-a-californians-guide-for-european-travelers/)
+- [China Transportation Guide for European (2026 Guide)](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 
 - [Yunnan Travel Guide 2026: 7-Day Itinerary, Rice Terraces & Ancient Towns](/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/)
 

@@ -26,6 +26,12 @@ def test_markdown_audit_clean():
     assert result["broken"] == 0, result["links"]
     assert result["redirect"] == 0, result["links"]
     assert result["malformed"] == 0, result["malformed_list"]
+    # conflict = 该 URL 既是一篇文章的 canonical slug、又被 _redirects 301 走。
+    # 这种页面线上访问会被跳转带走、内容等于不存在，但旧实现因 content_urls
+    # 优先返回 200 而完全看不见（2026-12 漏掉 106 处）。单独断言，避免回归。
+    assert result["conflict"] == 0, [
+        l for l in result["links"] if l["status"] == "conflict"
+    ]
 
 
 @pytest.fixture(scope="module")

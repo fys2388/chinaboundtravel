@@ -134,7 +134,7 @@ If you have extra time, take Metro Line 17 to **Zhujiajiao**. This water town is
 
 ## Bottom Line
 
-Shanghai is the easiest city in China for foreigners. It's also one of the [safest cities for tourists](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — violent crime is extremely rare. The metro is world-class, payment is seamless with your phone, people are accustomed to tourists, and there's enough English signage to get around. The real challenge is not spending all your money on xiaolongbao. If you want to dig deeper into Shanghai's local culture beyond the tourist trail, check out our guide to [Shanghai beyond the Bund](/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/).
+Shanghai is the easiest city in China for foreigners. It's also one of the [safest cities for tourists](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — violent crime is extremely rare. The metro is world-class, payment is seamless with your phone, people are accustomed to tourists, and there's enough English signage to get around. The real challenge is not spending all your money on xiaolongbao. If you want to dig deeper into Shanghai's local culture beyond the tourist trail, check out our guide to [Shanghai beyond the Bund](/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/).
 
 ### Further Reading
 

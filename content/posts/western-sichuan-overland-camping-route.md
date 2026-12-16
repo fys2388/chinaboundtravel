@@ -170,7 +170,7 @@ This isn't just a road trip — it's a journey into the heart of China's wild we
 ### Further Reading
 
 - [Top Travel Insurance for China](/posts/best-travel-insurance-china/) — Essential for high-altitude adventure travel; World Nomads covers trekking above 5,000m
-- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — Western Sichuan is safe but remote; know the risks
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — Western Sichuan is safe but remote; know the risks
 - [China High-Speed Rail Guide](/posts/china-high-speed-rail-how-to-book-tickets/) — Get to Chengdu by rail from Beijing or Shanghai to start your road trip
 
 You'll meet people who live lives completely different from yours. You'll see landscapes that make you question if you're still on Earth. And you'll come back changed - humbler, more grateful, and with stories that will last a lifetime.
@@ -206,7 +206,7 @@ So what are you waiting for? Pack your bags, grab your passport, and let's go ex
 ## Related Reading
 
 - [China Etiquette Guide for Aussie & Kiwi](https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/)
-- [Chinese Train Stations: Survival Guide for](https://www.chinaboundtravel.com/posts/how-to-survive-chinese-train-station/)
+- [Chinese Train Stations: Survival Guide for](https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 - [Chengdu Panda Base: See Pandas Like a Local](https://www.chinaboundtravel.com/posts/dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/)
 - [Shanghai 48-Hour: Bund & French Concession](https://www.chinaboundtravel.com/posts/shanghai-bund-french-concession-2-day-guide/)
 - [ Visa-Free Transit: New Countries](https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/)

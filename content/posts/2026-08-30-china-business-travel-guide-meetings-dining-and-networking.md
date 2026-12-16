@@ -99,7 +99,7 @@ Fourth, be willing to listen. Networking is not just about talking about yoursel
 
 Finally, be patient. Building relationships in China takes time and effort. Don't expect to make a deal or close a business opportunity right away. Be patient, be persistent, and be willing to invest the time and energy into building long-term relationships.
 
-**Make the most of free time between meetings**: China's cities are walkable business hubs. If your schedule has downtime, our [Shanghai 2-day Bund & French Concession guide](/posts/shanghai-bund-french-concession-2-day-guide/) and [Guilin & Yangshuo itinerary](/posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026/) are great ways to recharge. Also check [Is China Safe for Business Travelers?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) before finalizing your itinerary.
+**Make the most of free time between meetings**: China's cities are walkable business hubs. If your schedule has downtime, our [Shanghai 2-day Bund & French Concession guide](/posts/shanghai-bund-french-concession-2-day-guide/) and [Guilin & Yangshuo itinerary](/posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026/) are great ways to recharge. Also check [Is China Safe for Business Travelers?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) before finalizing your itinerary.
 
 ## Conclusion
 
@@ -135,7 +135,7 @@ International credit cards are accepted at major hotels, high-end restaurants, a
 - [China Tourist Visa Guide: Apply in 2026](/posts/ultimate-guide-to-china-visa-for-tourists/) — L-visa application process, requirements, and fees
 - [China High-Speed Rail Tickets: How to Book](/posts/china-high-speed-rail-how-to-book-tickets/) — Intercity travel between business hubs
 - [How to Use Alipay as a Foreigner](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/) — Payment setup for business expenses
-- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-assessment/) — Safety assessment for business travelers
+- [Is China Safe for Tourists in 2026?](/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/) — Safety assessment for business travelers
 
 {{< affiliate-hotel >}}
 
@@ -171,7 +171,7 @@ International credit cards are accepted at major hotels, high-end restaurants, a
 
 - [Can Foreigners Use WeChat Pay in China? 2026](/posts/how-to-use-wechat-pay-as-a-foreigner/)
 
-- [Accommodation In China: Hotels & Budget](/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/)
+- [Accommodation In China: Hotels & Budget](/posts/accommodation-tips-guide/)
 
 - [Free 7-Day China Itinerary Template (2026)](/posts/7-day-china-itinerary/)
 
