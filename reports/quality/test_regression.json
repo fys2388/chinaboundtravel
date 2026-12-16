@@ -1,16 +1,27 @@
 {
-  "generated_at": "2026-12-16T02:32:27+00:00",
+  "generated_at": "2026-12-16T17:28:50+00:00",
   "counts": {
-    "collected": 1347,
-    "failed": 0,
+    "collected": 1348,
+    "failed": 1,
     "passed": 1347,
     "skipped": 0,
     "baseline": 0,
-    "new_failures": 0,
+    "new_failures": 1,
     "fixed_failures": 0
   },
-  "new_failures": [],
+  "new_failures": [
+    {
+      "node_id": "tests.test_buffer_content_id::test_real_article_frontmatter_content_id_is_parsed",
+      "likely_stale_test": false,
+      "file": "",
+      "commit": "",
+      "author": "",
+      "subject": ""
+    }
+  ],
   "fixed_baseline_failures": [],
-  "all_current_failures": [],
-  "blocking": false
+  "all_current_failures": [
+    "tests.test_buffer_content_id::test_real_article_frontmatter_content_id_is_parsed"
+  ],
+  "blocking": true
 }
