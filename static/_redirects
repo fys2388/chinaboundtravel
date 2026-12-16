@@ -1,9 +1,7 @@
-# 1) Non-www -> www redirect (keep first)
+# 规则必须集中在文件前部：实测 Cloudflare Pages 部署后约 172 行之后的规则被忽略。
+# 历史注释统一移到文件末尾，避免把规则推到截止线之后。
 http://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
-
-# 2026-12-16: GA4 仍有流量但实测 404 的路径。这些规则曾放在文件末尾，
-# 部署后仅前 172 行生效、末尾规则被忽略，故移到文件前部。
 /china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
 /china-extends-144-hour-visa-free-transit-policy-to-more-countries/ /posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ 301
 /china-family-travel-tips-a-californians-guide/ /posts/china-family-travel-tips-a-californians-guide/ 301
@@ -11,9 +9,6 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /2026-05-27-how-to-survive-chinese-train-station/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
 /a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/ /posts/food-recommendations-guide/ 301
 /blog/ /posts/ 301
-
-# 2) Date-prefixed post URLs -> canonical slug URLs
-# --- August 2026 ---
 /posts/china-bargaining-and-shopping-guide-guide/ /posts/china-bargaining-and-shopping-guide/ 301
 /posts/2026-08-07-china-bargaining-and-shopping-guide-guide/ /posts/china-bargaining-and-shopping-guide/ 301
 /posts/2026-08-03-chinese-language-survival-phrases-guide/ /posts/chinese-language-survival-phrases-guide/ 301
@@ -21,8 +16,6 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/ /posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/ 301
 /posts/2026-08-01-chinabound-travel-guide-2026-08-monthly-update/ /posts/chinabound-travel-guide-2026-08-monthly-update/ 301
 /posts/2026-08-03-chinabound-travel-guide-2026-08-monthly-update/ /posts/chinabound-travel-guide-2026-08-monthly-update/ 301
-
-# --- July 2026 ---
 /posts/2026-07-27-accommodation-tips-guide/ /posts/accommodation-tips-guide/ 301
 /posts/2026-07-25-cultural-etiquette-in-china-a-californians-guide/ /posts/cultural-etiquette-guide/ 301
 /posts/2026-07-23-foodies-guide-to-china-a-gastronomic-adventure/ /posts/food-recommendations-guide/ 301
@@ -49,8 +42,6 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/2026-07-02-wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/ /posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/ 301
 /posts/2026-07-01-chinabound-travel-guide-2026-07-monthly-update/ /posts/chinabound-travel-guide-2026-07-monthly-update/ 301
 /posts/2026-07-01-chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/ /posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/ 301
-
-# --- June 2026 ---
 /posts/2026-06-30-zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/ /posts/zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/ 301
 /posts/2026-06-30-xian-terracotta-army-history-discovery-and-insider-tips/ /posts/xian-terracotta-army-history-discovery-and-insider-tips/ 301
 /posts/2026-06-23-sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance/ /posts/sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance/ 301
@@ -58,8 +49,6 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/2026-06-22-chinese-tea-culture-history-types-and-tea-ceremony-guide/ /posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/ 301
 /posts/2026-06-19-the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/ /posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/ 301
 /posts/2026-06-02-ultimate-guide-to-china-visa-for-tourists/ /posts/ultimate-guide-to-china-visa-for-tourists/ 301
-
-# --- May 2026 ---
 /posts/2026-05-29-paypal-alipay-wechat-pay-qr-code-support/ /posts/paypal-alipay-wechat-pay-qr-code-support/ 301
 /posts/2026-05-28-chinese-food-delivery-meituan-eleme-guide/ /posts/chinese-food-delivery-meituan-eleme-guide/ 301
 /posts/2026-05-27-how-to-survive-chinese-train-station/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
@@ -70,26 +59,15 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/2026-05-26-hangzhou-west-lake-tea-culture-g20-guide/ /posts/hangzhou-west-lake-tea-culture-g20-guide/ 301
 /posts/2026-05-22-how-to-use-wechat-pay-as-a-foreigner/ /posts/how-to-use-wechat-pay-as-a-foreigner/ 301
 /posts/2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/ /posts/dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/ 301
-
-# 3) Orphaned social media posts -> canonical article
 /posts/2026-07-03-144-hour-visa-free-transit-how-to-use-it-and-which-cities-you-can-visit/ /posts/144-hour-visa-free-transit-guide/ 301
-
-# 4) Legacy top-level category URLs -> canonical (matches main menu)
 /visa-guides   /visa/      301
 /payment-tips  /payments/  301
 /city-guides   /cities/    301
 /posts/2026-08-08-china-bargaining-and-shopping-guide/ /posts/china-bargaining-and-shopping-guide/ 301
-# P0: regional variant 301 redirects (point to canonical articles)
-
-
 /posts/cultural-etiquette-guide-aussie-kiwi/ /posts/cultural-etiquette-guide/ 301
-
-
 /posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026-guide/ /posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/ 301
 /posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026-guide/ /posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026/ 301
 /posts/transportation-guide-guide/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
-
-# 3) Legacy missing pages -> canonical (2026-08-10 SEO audit)
 /disclosure/ /affiliate-disclosure/ 301
 /disclosure /affiliate-disclosure/ 301
 /tags/china-guide/ /tags/china/ 301
@@ -99,16 +77,10 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/cultural-etiquette-in-china-a-californians-guide/ /posts/cultural-etiquette-guide/ 301
 /posts/navigating-chinas-transportation-maze-a-californians-guide/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
 /posts/china-remote-work-guide-a-californians-5-year-adventure-in-chengdu/ /posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ 301
-
-# V6-3: legacy hero image -> existing Chengdu hero asset
 /images/hero-chengdu.jpg /img/china-dest/chengdu/chengdu-hotpot-street.jpg 301
-
-# ===== P0 2026-08-27 audit: legacy soft-redirect stubs -> hard 301 =====
 /posts/how-to-survive-chinese-train-station/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
 /posts/is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
 /about/page/1/ /about/ 301
-
-# ===== P0 2026-08-27 audit: canonical-consolidation pages -> final canonical (align HTTP with declared canonical) =====
 /posts/transportation-guide/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
 /posts/foodies-guide-to-china-a-gastronomic-adventure/ /posts/food-recommendations-guide/ 301
 /posts/travel-safety-guide/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
@@ -117,13 +89,45 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/ /posts/food-recommendations-guide/ 301
 /posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/ /posts/accommodation-tips-guide/ 301
 /posts/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/ /posts/food-recommendations-guide/ 301
+/posts/2026-08-30-china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
+/ops-dashboard/    /ops/ops-center  301
+/ops/index         /ops/ops-center  301
+/ops/agent-kpi     /ops/ops-center  301
+/ops/agent-growth  /ops/ops-center  301
+/ops/              /ops/ops-center  301
+/china-bargaining-and-shopping-guide/ /posts/china-bargaining-and-shopping-guide/ 301
+/posts/2026-09-01-chinabound-travel-guide-2026-09-monthly-update/ /posts/chinabound-travel-guide-2026-09-monthly-update/ 301
+/alipay-for-foreigners-guide/ /posts/alipay-for-foreigners-guide/ 301
+/alipay-wechat-pay-foreigners-guide/ /posts/alipay-wechat-pay-foreigners-guide/ 301
+/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/ /posts/food-recommendations-guide/ 301
+/accommodation-tips-guide/ /posts/accommodation-tips-guide/ 301
+/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ /posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ 301
+/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ /posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ 301
+/144-hour-visa-free-transit-guide/ /posts/144-hour-visa-free-transit-guide/ 301
+/is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
+/7-day-china-itinerary/ /posts/7-day-china-itinerary/ 301
+/best-china-itineraries-for-10-days-three-routes-compared/ /posts/best-china-itineraries-for-10-days-three-routes-compared/ 301
+/china-airport-transfer-guide/ /posts/china-airport-transfer-guide/ 301
 
+# 1) Non-www -> www redirect (keep first)
+# 2026-12-16: GA4 仍有流量但实测 404 的路径。这些规则曾放在文件末尾，
+# 部署后仅前 172 行生效、末尾规则被忽略，故移到文件前部。
+# 2) Date-prefixed post URLs -> canonical slug URLs
+# --- August 2026 ---
+# --- July 2026 ---
+# --- June 2026 ---
+# --- May 2026 ---
+# 3) Orphaned social media posts -> canonical article
+# 4) Legacy top-level category URLs -> canonical (matches main menu)
+# P0: regional variant 301 redirects (point to canonical articles)
+# 3) Legacy missing pages -> canonical (2026-08-10 SEO audit)
+# V6-3: legacy hero image -> existing Chengdu hero asset
+# ===== P0 2026-08-27 audit: legacy soft-redirect stubs -> hard 301 =====
+# ===== P0 2026-08-27 audit: canonical-consolidation pages -> final canonical (align HTTP with declared canonical) =====
 # ===== 2026-09-21: seo-links fixes =====
 # Date-prefixed URL for business travel guide -> slug version.
 # The post file (2026-08-30-...md) has slug set, so Hugo only generates the
 # slug URL; the date-prefixed URL was never created. 3 posts link to it.
-/posts/2026-08-30-china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
-
 # ===== 统一运营中心（2026-09-16 修正方向）=====
 # /ops/ops-center(.html) = 手工维护的「统一运营中心」（看板/监控/考核/成长/营收/KPI 全量版）
 # /ops-dashboard/        = ops-dashboard/build.py 生成的精简监控页
@@ -135,19 +139,11 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 #    会把 /ops/ops-center.html 308 到 /ops/ops-center；若再配 /ops/ops-center → /ops/ops-center.html
 #    就构成死循环（浏览器报 5 次重定向超限）。所以目标直接用无扩展名 /ops/ops-center，只一跳。
 # 2) 规则必须是精确匹配（不带 *）。/ops/*.json 是运行时数据请求，不能被重定向吞掉。
-/ops-dashboard/    /ops/ops-center  301
-/ops/index         /ops/ops-center  301
-/ops/agent-kpi     /ops/ops-center  301
-/ops/agent-growth  /ops/ops-center  301
-/ops/              /ops/ops-center  301
-
 # ===== 2026-09-21: 活体 404 =====
 # GA4 top_pages 显示 /china-bargaining-and-shopping-guide/（无 /posts/ 前缀）
 # 返回 404，11 pageviews / 10 sessions，是除内部运营页外最大的流量损失点。
 # 内容实际存在于 /posts/ 下（slug 见 2026-08-07-...md 的 front matter）。
 # 用户从社媒分享/旧链接直接访问顶层 slug 是最常见入口，按观察到的 404 逐条补。
-/china-bargaining-and-shopping-guide/ /posts/china-bargaining-and-shopping-guide/ 301
-
 # ===== 2026-09-22: 补 2026-09 月报的日期前缀软跳转（AUDIT-OPS-001 唯一缺 301 补偿的孤儿）=====
 # content/posts/2026-09-01-chinabound-travel-guide-2026-09-monthly-update.md 的
 # front-matter 有 slug="chinabound-travel-guide-2026-09-monthly-update"，
@@ -156,28 +152,13 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 # 目录的软跳转 HTML（<link rel=canonical> + <meta noindex> + <meta http-equiv=refresh>）。
 # 其余 3 个同型孤儿（05-26 / 05-27 / transportation-guide-guide）已在 _redirects:55/56/80
 # 配了 301，本条补齐月报这条唯一缺口。与 _redirects:55/56 的模式完全一致。
-/posts/2026-09-01-chinabound-travel-guide-2026-09-monthly-update/ /posts/chinabound-travel-guide-2026-09-monthly-update/ 301
-
 # ===== 2026-10-10: 根级 slug 301（GA4 实证 404 死链吸量，社媒推根级 URL）=====
 # 社媒/书签/搜索点入的根级 /<slug>/ 命中 404，内容实际在 /posts/<slug>/。
 # 现有 _redirects 只挡 /posts/日期-slug/，未挡根级 /slug/。逐条补 8 条根级 301。
-/alipay-for-foreigners-guide/ /posts/alipay-for-foreigners-guide/ 301
-/alipay-wechat-pay-foreigners-guide/ /posts/alipay-wechat-pay-foreigners-guide/ 301
-/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/ /posts/food-recommendations-guide/ 301
-/accommodation-tips-guide/ /posts/accommodation-tips-guide/ 301
-/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ /posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ 301
-/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ /posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ 301
-/144-hour-visa-free-transit-guide/ /posts/144-hour-visa-free-transit-guide/ 301
-/is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
-
 # 2026-10-20: root-level draft -> posts/ canonical
-/7-day-china-itinerary/ /posts/7-day-china-itinerary/ 301
-
 # 2026-12-16: GA4 pagePath 里仍有真实流量、但实测 404 的路径。
 # 前 5 条是旧站结构（文章 slug 没有 /posts/ 前缀）的残留，与文件上方那批
 # 同类规则同源，只是当初漏补；后 3 条是合并文章的错形 URL（其中两条还带
 # 日期前缀，与已登记的 /posts/2026-05-xx-.../ 形式不同，故单独列出）。
 # 目标均已实测 200。
-/best-china-itineraries-for-10-days-three-routes-compared/ /posts/best-china-itineraries-for-10-days-three-routes-compared/ 301
-/china-airport-transfer-guide/ /posts/china-airport-transfer-guide/ 301
 # 旧列表页路径，实测 404；/posts/ 为现存的文章列表页（实测 200）
