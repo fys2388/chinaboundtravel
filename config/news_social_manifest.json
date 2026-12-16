@@ -115,30 +115,6 @@
       ],
       "success": false
     },
-    "ebf2f8ea0257": {
-      "title": "China leads in seamless digital travel experiences: European",
-      "posted_at": "2026-11-16T07:46:16.097988+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "523a8efe3ea8": {
-      "title": "Visa-free policies, rising outbound demand fuel China’s glob",
-      "posted_at": "2026-11-16T07:46:18.318993+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "92053275faa1": {
-      "title": "China's inbound tourism surges on visa-free policies, word-o",
-      "posted_at": "2026-11-16T07:46:20.400328+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "295912ca76ac": {
       "title": "15 of the best China tours - The Times",
       "posted_at": "2026-12-11T16:12:23.563135+00:00",
@@ -1270,9 +1246,33 @@
         "x"
       ],
       "success": true
+    },
+    "bfac807d9288": {
+      "title": "Winter Storms Disrupt Travel in China and Saskatchewan - cwi",
+      "posted_at": "2026-12-16T12:10:00.112741+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
+    },
+    "ccc833ce0440": {
+      "title": "Nepal promotes adventure tourism at China travel mart - The ",
+      "posted_at": "2026-12-16T12:10:02.655544+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "8aa9161227bd": {
+      "title": "Incredible India Pavilion Wins Two Awards at CITM 2026 - htt",
+      "posted_at": "2026-12-16T12:10:05.928653+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-15T20:07:16.800641+00:00",
-  "total_posts": 154,
-  "total_failures": 140
+  "last_run": "2026-12-16T12:10:05.928672+00:00",
+  "total_posts": 153,
+  "total_failures": 141
 }
