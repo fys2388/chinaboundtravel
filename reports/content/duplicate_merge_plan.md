@@ -1,6 +1,6 @@
 # Duplicate Draft Merge Plan
 
-Generated 2026-12-15 20:55 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
+Generated 2026-12-16 12:56 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
 
 **Dry run — no files modified.** Re-run with `--apply` to merge.
 
@@ -18,6 +18,6 @@ Generated 2026-12-15 20:55 UTC by `scripts/content_dedup_merge.py` (deterministi
 - action: skip: target is a policy-gated article; not merged
 
 ## `2026-12-14-tripcom-steps-up-efforts-to-attract-international-tourists-to-china-attempt2.md`
-- kind: `publishable`  sim=0.287
+- kind: `publishable`  sim=0.237
 - paragraphs: 34 total, 0 mergeable
 - action: none: no conflict, leave for normal publishing
