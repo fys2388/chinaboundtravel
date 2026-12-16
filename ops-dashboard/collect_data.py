@@ -427,7 +427,16 @@ try:
         sh = json.loads(open(sh_files[-1], encoding="utf-8").read())
         issues = sh.get("issues", [])
 
-        RESOLVED_STATUSES = {"resolved", "fixed", "false_positive", "closed"}
+        # 单一事实源：与 site_health_agent.py / status_writeback.py 用同一份定义。
+        # 此前这里硬编码 {resolved, fixed, false_positive, closed}，少了
+        # accepted_risk 与 external_blocked，导致同一份巡检文件算出两套结论：
+        # 看板 10 条未解决 / 待人工 7，日报读 summary 是 6 条 / 待人工 6。
+        # 差额恰好是 4 条 accepted_risk（白名单豁免，巡检 agent 已判为已处置）。
+        try:
+            from status_writeback import RESOLVED_STATUSES as RESOLVED_STATUSES
+        except Exception:
+            RESOLVED_STATUSES = {"resolved", "fixed", "false_positive", "closed",
+                                 "accepted_risk", "external_blocked"}
         resolved_count = 0
         today_fixed = 0
         today_str = datetime.now().strftime("%Y-%m-%d")
@@ -661,8 +670,16 @@ try:
             "visitors": latest.get("activeUsers", m.get("activeUsers", 0)),
             "sessions": latest.get("sessions", m.get("sessions", 0)),
             "pageviews": latest.get("pageviews", m.get("screenPageViews", 0)),
-            "new_users": m.get("newUsers", 0),
-            "bounce_rate": round(m.get("bounceRate", 0) * 100, 1),
+            # 口径修复 2026-12-16：daily 序列只含 activeUsers/sessions/pageviews，
+            # 当日 newUsers 与 bounceRate 拿不到。此前两者直接取 m（整段汇总，
+            # days=90），于是同一条 payload 里 visitors=6（当日）旁边挂着
+            # new_users=1003、bounce_rate=63.1%（90 天累计），读的人无法判断口径。
+            # 现在当日不可得就置 None，整段汇总另存 *_period 字段，口径自明。
+            "new_users": latest.get("newUsers"),
+            "bounce_rate": (round(latest["bounceRate"] * 100, 1)
+                            if latest.get("bounceRate") is not None else None),
+            "new_users_period": m.get("newUsers", 0),
+            "bounce_rate_period": round(m.get("bounceRate", 0) * 100, 1),
             "date": latest.get("date", ga4_daily.get("data_date", "")),
             "status": "OK",
             "daily": ga4_daily.get("daily", []),

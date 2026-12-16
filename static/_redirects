@@ -162,3 +162,19 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 
 # 2026-10-20: root-level draft -> posts/ canonical
 /7-day-china-itinerary/ /posts/7-day-china-itinerary/ 301
+
+# 2026-12-16: GA4 pagePath 里仍有真实流量、但实测 404 的路径。
+# 前 5 条是旧站结构（文章 slug 没有 /posts/ 前缀）的残留，与文件上方那批
+# 同类规则同源，只是当初漏补；后 3 条是合并文章的错形 URL（其中两条还带
+# 日期前缀，与已登记的 /posts/2026-05-xx-.../ 形式不同，故单独列出）。
+# 目标均已实测 200。
+/best-china-itineraries-for-10-days-three-routes-compared/ /posts/best-china-itineraries-for-10-days-three-routes-compared/ 301
+/china-airport-transfer-guide/ /posts/china-airport-transfer-guide/ 301
+/china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
+/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ /posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ 301
+/china-family-travel-tips-a-californians-guide/ /posts/china-family-travel-tips-a-californians-guide/ 301
+/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
+/2026-05-27-how-to-survive-chinese-train-station/ /posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ 301
+/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/ /posts/food-recommendations-guide/ 301
+# 旧列表页路径，实测 404；/posts/ 为现存的文章列表页（实测 200）
+/blog/ /posts/ 301
