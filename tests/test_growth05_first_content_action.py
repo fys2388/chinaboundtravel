@@ -23,16 +23,33 @@ SITE = "https://www.chinaboundtravel.com"
 EXPERIMENT_COMMIT = "60f1c17"
 
 EXPECTED_CANONICALS = {
-    "2026-07-10-a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers.md":
-        SITE + "/posts/food-recommendations-guide/",
     "2026-07-01-chinabound-travel-guide-2026-07-monthly-update.md":
         SITE + "/posts/chinabound-travel-guide-2026-07-monthly-update/",
-    "2026-07-13-navigating-china-with-confidence-a-californians-guide-to-travel-safety.md":
-        SITE + "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
-    "2026-07-14-transportation-guide-guide.md":
-        SITE + "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
-    "2026-07-20-travel-safety-guide.md":
-        SITE + "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
+}
+
+# 2026-12-16：重复主题文章已合并，源文件删除。原先这里登记的是"源文件的
+# canonical 指向合并后目标页"，源文件不在了就无从检查。改为检查相反方向——
+# 目标页的 aliases 必须覆盖每个被删除的源 URL，否则旧链接会 404 而不是 301。
+EXPECTED_MERGED_ALIASES = {
+    "2026-07-16-food-recommendations-guide.md": [
+        "/posts/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/",
+        "/posts/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/",
+        "/posts/foodies-guide-to-china-a-gastronomic-adventure/",
+    ],
+    "2026-07-16-is-china-safe-for-tourists-2026-honest-safety-assessment.md": [
+        "/posts/is-china-safe-for-tourists-2026-honest-assessment/",
+        "/posts/navigating-china-with-confidence-a-californians-guide-to-travel-safety/",
+        "/posts/travel-safety-guide/",
+    ],
+    "2026-07-16-china-transportation-complete-guide-trains-subways-taxis-and-more.md": [
+        "/posts/how-to-survive-chinese-train-station/",
+        "/posts/navigating-chinas-transportation-a-californians-guide-for-european-travelers/",
+        "/posts/transportation-guide/",
+        "/posts/transportation-guide-guide/",
+    ],
+    "2026-07-27-accommodation-tips-guide.md": [
+        "/posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/",
+    ],
 }
 
 
@@ -62,11 +79,25 @@ def test_canonical_declarations_match_expected():
         assert _fm_value(text, "draft") != "true", fname
 
 
+def test_merged_targets_declare_aliases_for_deleted_sources():
+    """每个被合并删除的源 URL，目标页 aliases 必须声明它。
+
+    源文件删除后，旧 URL 只能靠 aliases（Hugo 生成 301）和 static/_redirects
+    兜底。若有人删了源文件却忘了补 alias，旧链接会 404，而单靠 _redirects
+    是单点依赖。本测试把这条约束固化下来。
+    """
+    for target, expected_aliases in EXPECTED_MERGED_ALIASES.items():
+        text = _read(target)
+        for alias in expected_aliases:
+            assert alias in text, f"{target} 缺少 alias {alias}"
+
+
 def test_transportation_guide_keeps_old_alias_but_not_rail_url():
     """transportation-guide-guide stays an alias, but the rail page URL is no longer consumed
     (P1-GROWTH-07B: the rail page must render real content at its own canonical URL)."""
     text = _read("2026-07-16-china-transportation-complete-guide-trains-subways-taxis-and-more.md")
     assert "/posts/transportation-guide-guide/" in text
+    assert "/posts/china-high-speed-train-survival-guide-booking-classes-and-insider-tips/" in text
     assert "/posts/china-high-speed-rail-how-to-book-tickets/" not in text
 
 

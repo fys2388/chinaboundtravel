@@ -229,7 +229,10 @@ def test_content_ids_unique():
     rows = build_inventory()
     assert all(r["content_id"] for r in rows), "every inventory row needs content_id"
     cids = {r["content_id"] for r in rows}
-    assert len(cids) >= 45, f"expected affiliate posts, got {len(cids)}"
+    # 2026-12-16：重复主题文章合并（food/safety/transport/accommodation 四组，
+    # 共删 10 个源文件，其中 8 个含联盟链接），带联盟链接的文章数从 49 降到 41。
+    # 阈值随之下调到 41；低于这个数说明又发生了删除或解析退化，需要人工确认。
+    assert len(cids) >= 41, f"expected affiliate posts, got {len(cids)}"
 
 
 def test_drive_script_exactly_once():

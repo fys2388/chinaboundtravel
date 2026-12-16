@@ -5,6 +5,10 @@ date: "2026-07-16T10:00:00+08:00"
 lastmod: "2026-07-16T10:00:00+08:00"
 author: "Joran"
 slug: "food-recommendations-guide"
+aliases:
+  - /posts/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/
+  - /posts/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/
+  - /posts/foodies-guide-to-china-a-gastronomic-adventure/
 tags:
   - ChinaTravel
   - TravelGuide

@@ -5,6 +5,8 @@ date: "2026-07-27T10:00:00+08:00"
 lastmod: "2026-07-27T10:00:00+08:00"
 author: "Joran"
 slug: "accommodation-tips-guide"
+aliases:
+  - /posts/navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers/
 tags:
   - ChinaTravel
   - TravelGuide

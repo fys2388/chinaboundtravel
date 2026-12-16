@@ -9,6 +9,7 @@ author = "Joran"
 slug = "china-transportation-complete-guide-trains-subways-taxis-and-more"
 aliases = [
   "/posts/transportation-guide-guide/",
+  "/posts/transportation-guide/",
   "/posts/navigating-chinas-transportation-a-californians-guide-for-european-travelers/",
   "/posts/china-high-speed-train-survival-guide-booking-classes-and-insider-tips/",
   "/posts/how-to-survive-chinese-train-station/"
