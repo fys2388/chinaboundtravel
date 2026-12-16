@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "total_published": 4,
-  "total_impressions": 9,
+  "total_impressions": 8,
   "total_clicks": 0,
   "total_uv": 0,
   "by_platform": {
@@ -19,13 +19,13 @@
     },
     "x": {
       "published": 1,
-      "impressions": 9,
+      "impressions": 7,
       "clicks": 0,
       "uv": 0
     },
     "fb": {
       "published": 2,
-      "impressions": 0,
+      "impressions": 1,
       "clicks": 0,
       "uv": 0
     }
@@ -33,5 +33,5 @@
   "analytics_status": "ok",
   "analytics_source": "buffer_api",
   "analytics_reason": "",
-  "analytics_post_count": 11
+  "analytics_post_count": 10
 }
