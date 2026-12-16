@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-16T07:26:32.457439+00:00",
+  "last_updated": "2026-12-16T18:11:13.662330+00:00",
   "last_updated_date": "2026-12-16",
   "total_items": 39,
   "digest": {
@@ -25,17 +25,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "f1c408210991"
-      },
-      {
-        "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 - deeparrival.com",
-        "summary": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 deeparrival.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzRyVlludUlWQngwamdNNGRJcHdqQXI5Y1lqVjQ5VzZkeXN4WFMzR1ROR1NvLU8zOXd5Xy1mUGREN3R1UUV5dkJSWk5tSGJKVFNrNFQtUC1qLW5md3B2YzFpZWVBM2FLUmRQSUZmd2otNnczbmNtOFJMZ0JvUmJtajJoU3h6SEFiYWFnZENsVFNTY016d3lMdmtn?oc=5",
-        "date": "2026-12-05",
-        "source": "Google News RSS",
-        "source_query": "China+passport+policy+update",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "2993ccf951fc"
       },
       {
         "title": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase",
@@ -104,39 +93,61 @@
         "_hash": "efb21885bc59"
       },
       {
-        "title": "China extends visa-free policy to end-2028 - The Straits Times",
-        "summary": "China extends visa-free policy to end-2028 The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTVlQ1ZyM0kxZnZqRHlNUTBzeUZmM3pFQ0xUb2hQU1dlVTlnOFJkVXJrVGxuODh6LTBzT3FzVkFxRmFSTk1rdmtxQlctWjZNWFpZM1lpVms3eHYyQV9TYXV5MXFVM0NrRmVndU1wWWZLZWgzZURXT1ZMZFJNb3Z1SENOeGtxNGgtYmlJU2R3MA?oc=5",
+        "title": "China extends visa-free entry for 49 countries through December 31, 2028 - VisasNews",
+        "summary": "China extends visa-free entry for 49 countries through December 31, 2028 VisasNews",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2tqV1lWNElWUmlFdEJhVmVKMkxYVE1XRmhYanc4RVZZWl9ucEZwOVU5SnpxUzlwanJtNjZ6LTJWZU1FeTlXMVByWWVlMm5CY0lheDFELVRtcXRrVzhLY09PaFBLeUVTUlA4WUphX1dydjVPcEYtajFIWTNsWDFSMENmaWN1ZzBjV1cxNkJOLXZKZGctVlRNN1ZmZkRBQQ?oc=5",
         "date": "2026-12-01",
         "source": "Google News RSS",
-        "source_query": "China+passport+policy+update",
+        "source_query": "China+entry+policy+foreign+travelers",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "e2c5b987d6df"
+        "_hash": "5bcde0c806f6"
+      },
+      {
+        "title": "China's 240-hour visa-free transit policy - English.gov.cn",
+        "summary": "China's 240-hour visa-free transit policy English.gov.cn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
+        "date": "2026-08-21",
+        "source": "Google News RSS",
+        "source_query": "China+visa+free+transit+240+hour",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "007efa1b5d47"
       }
     ],
     "travel_industry": [
       {
+        "title": "Eyes on Hainan | Tourism fair showcases destinations from China and abroad - Anhui News",
+        "summary": "Eyes on Hainan | Tourism fair showcases destinations from China and abroad Anhui News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmVCUU85SHlkMkdVSXlobTVvQkNJZGEzTi1yay13SUxmWGdLQ2Zhc25BRW90a0ZiZzJrNjZ2YklHTWNIazNucTUtSkpQWUNEemt2cWFlT1BCZ1diM1hFVHRVNzVyT2RReDZaMmp4YmlDY0dxU2JzekplbUtTZHNRUXVXajI?oc=5",
+        "date": "2026-12-16",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "246d441beafc"
+      },
+      {
+        "title": "Why this Arctic island nation is now a hot spot for Chinese tourists - CTV News",
+        "summary": "Why this Arctic island nation is now a hot spot for Chinese tourists CTV News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW93andXbHhqZWUtX2puZzNFVXUtVV9CMEpKYWxIemh4ZTdLcnRrSFhFNTB4d0FDbGVtY2NjYnpjX0xDQWZWbGRTY3FHWkFjb2l6QUFQVW1nbUs3SjNFS00wQnRFbWEycVY3RGNrVXpQSTFHYmVnd3lZQzRqekY5U0JQWTZybUxTa2lUWklGeHBwSWRvQWZndnBlalppZEdhY0hXRF9tMElMa0ZPczJV?oc=5",
+        "date": "2026-12-16",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "e79a226983d6"
+      },
+      {
         "title": "Nepal promotes adventure tourism at China travel mart - The Tourism Times",
         "summary": "Nepal promotes adventure tourism at China travel mart The Tourism Times",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2hYc2RuNTZIZG5mWV9pcVhsT0VnaEdNaEJMYkwzdW5xdHVRbmNjNEh5SHNWMTg5XzcxaHhMTTlLaEwwUS1sejkxWllRemd6Z0VlU3VjRXFLaFMxYy1kMGI3elZuNlI1U25SZURQeVZKb3hPVElQQWFpNktUdU1Tc1FqNmVaNlhjZ2hlcDc1S2wxZWZTQkhfSk5DVDVCeGR0WEN3?oc=5",
-        "date": "2026-12-16",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "ccc833ce0440"
-      },
-      {
-        "title": "Incredible India Pavilion Wins Two Awards at CITM 2026 - https://www.newsage.in/",
-        "summary": "Incredible India Pavilion Wins Two Awards at CITM 2026 https://www.newsage.in/",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdG5FUlM4SjZ6SzhNaDJMX1hRQVpMSGw0SjlhSDNuNkpqZFpWOUhqZldUSFhBZGFjeDdGb19yOC13cGx2OUJuWC1UVVNRZE95cTFKTW5UbkRDRWNyRFZmOTROUjUySFprNXJXc1dOaFJNS3Vsc1ZBSWt3LVNVT0NHRktIZUlFMXJIWVBNbFFUWEU0VHhmZVRETmFMY2Vtdw?oc=5",
         "date": "2026-12-15",
         "source": "Google News RSS",
         "source_query": "China+travel+industry+2026",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "8aa9161227bd"
+        "_hash": "ccc833ce0440"
       },
       {
         "title": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News",
@@ -150,17 +161,6 @@
         "_hash": "e60e15865db3"
       },
       {
-        "title": "China Is Back! (Only With Smaller Checks) - Skift",
-        "summary": "China Is Back! (Only With Smaller Checks) Skift",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zak5WbnlJeG1MU2dIaFhVZkhqZlRRaVoxN2RUQmY2X3VvSzl3anQ3MHpIVk1oVThKTXk4LWJTUXJ0Nkp3V3UzYzU3dGNUbjdhd0loQldOb2tueVRNbVd1cmFFYU00TXNvRFBkUlJYZFZLVXJLX19v?oc=5",
-        "date": "2026-12-14",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "12eedc6dce57"
-      },
-      {
         "title": "Why tourism between Hungary and China is booming - Daily News Hungary",
         "summary": "Why tourism between Hungary and China is booming Daily News Hungary",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01Y0JCZDFlcXhEcGFWajhtSFd4dkJtT2VqQ1Y4WmFkWnBqVFhCVENRa3FLbk92b0xWTkJBRVBaS0w4Xy03V2x5YjM1NWExbFhXV2NQcDVWSVYtR0doc0VLaU5La1FTY2tKalJaMUZsV1N3LXRLaFl5SzBwMDljZw?oc=5",
@@ -170,17 +170,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "925f4dafda45"
-      },
-      {
-        "title": "Chinese travelers express renewed interest in US trips - China Daily",
-        "summary": "Chinese travelers express renewed interest in US trips China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQRGVuVnVTREFBRGozSkVoZndCWWU3YTVIUHBvYW8xTzd6NlQ1N3NocU42M1Y4QzRhcG9wc2NIYU5fREg4WUdzWGxybnJ1SzhoZ3ZsemRKSmtsWWF3d0hFcTBZbnZaSGc2WkY1dmx0MXl5VGpRMDY0SWVpUGJNZw?oc=5",
-        "date": "2026-12-14",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "6ffbdb183c40"
       },
       {
         "title": "When Shanghai Welcomes Its 10 Millionth Inbound Tourist: Key Insights & Impacts - 36Kr",
@@ -225,6 +214,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "d5bb78f10bff"
+      },
+      {
+        "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
+        "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
+        "date": "2026-10-02",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "f9c470f71dbe"
       }
     ],
     "destination_news": [
@@ -240,15 +240,15 @@
         "_hash": "e60e15865db3"
       },
       {
-        "title": "Hunan Museum Unveils ‘Spirit of the Earth: World Jade Culture Exhibition’ - The Detroit News",
-        "summary": "Hunan Museum Unveils ‘Spirit of the Earth: World Jade Culture Exhibition’ The Detroit News",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVRMVDhUMVlCMnMzNl94aWlwMXJUeE9FZWFUcjQyNGRGYVJ1dk9iVE9EeFBod1g2VldpZ3FDMGRtdC1kS19OY0IzelhzZGV1eXdwQkhhZU5WNFhUUW9BbmNfcVVFQUxtTVlRVktLUGVja0c3eGtEQ0gwN3RxVE9famRYY1U2ZVpnblRkZEhDbmQ3bEdsamVsZ0pLNzZmVlRENGtUb0pwdHJNdm8wZDl5amh3YnIxQWJyUDlJSjZuM2FtS0Zo?oc=5",
+        "title": "Henan's cultural heritage shines in the contemporary era - China Daily",
+        "summary": "Henan's cultural heritage shines in the contemporary era China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02eHBLSEJsbnNKQndWTWZ4cmg3RFI3YTJyVUp4QWdDZHZwdUVpUFY3NVZUNjczSlJKb3o4WWRnaFpRNm9fbG9hM3JNNzFpWXJuVjh2TFlkUXpJUzl6LTZwQWxDdEdkaWhDZ2lWQ2pwLXhTREVCSGU4OFE3bGREZw?oc=5",
         "date": "2026-12-14",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "bb51e610c1d0"
+        "_hash": "e0a9b898bbd0"
       },
       {
         "title": "Chinese cuisine enters UNESCO intangible cultural heritage list - TravelMole",
@@ -306,6 +306,17 @@
         "_hash": "6fe72a77cb3a"
       },
       {
+        "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
+        "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
+        "date": "2026-09-04",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "a4a3bb151462"
+      },
+      {
         "title": "The Best Private China Tours in 2026/2027 - Luxury Travel Magazine",
         "summary": "The Best Private China Tours in 2026/2027 Luxury Travel Magazine",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjg5bVhDUTRPbWFlZXBMQXZaR2ltM0NfYzE0d2cxdVdXcmI1ZVdhb0ZBWWxFZGNmZ0RPeWhnM2xkd0dGa21yTVFyWUlVdUtudEZiLWl1dHUtTVRHY2dIX1hLUnJMNVBlNGpXWW1fbVJYb1ZSNzg3WEx6OGpRNmlXVTZBT0E1YUo4c3hz?oc=5",
@@ -326,20 +337,20 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "50db6fcb2739"
-      },
-      {
-        "title": "Top 20 theme parks in Asia - www.amusementsandattractions.com",
-        "summary": "Top 20 theme parks in Asia www.amusementsandattractions.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2NOeTJRRnhjZWs3ZFZCV1o1VlZxYkQ5OGhzdjdkT0lqZFlGZzBTSXMxdnIxVmswUTZjblhzeGVuQ3FpM3laN1I3dFNrTVVKVHdGSnM4RG1jd1dXbzREME9tdkIzLU10MXptaXpuZW4xS3h1VUJ3U1FQUnBaQ1RkUzRiZ1UwQ3owVjZ3MElSV2ZrQQ?oc=5",
-        "date": "2026-07-08",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "fa74ef47c59f"
       }
     ],
     "safety_alerts": [
+      {
+        "title": "China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media",
+        "summary": "China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWt4VnNJcmFPdUlUeVR6aVh2Y0RsNXVta2o4b21yaDV3dWotcmFFTHJaSUVEUjB6Q3NQNHlXWXNGT0s1eF9pQVNGWVhfRVJCeUlEcmNPUEtOVkV1dHg1eERKLTVrYTkxZWJQcjJ0WjJZeHRYcjg0TUxkYlRQR3R1ZVNRX3BBbS1pSWppSnRJSU8wUDRGZEoyNm5TZVdkRjB4cDRfTUhzQVZWd28wZ2FSNjRhWkNPZUdubkE?oc=5",
+        "date": "2026-12-16",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "afbb7daf5802"
+      },
       {
         "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post",
         "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post",
@@ -350,17 +361,6 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "306e4e34e70b"
-      },
-      {
-        "title": "Winter Storms Disrupt Travel in China and Saskatchewan - cwibc.co.id",
-        "summary": "Winter Storms Disrupt Travel in China and Saskatchewan cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsOUJHNlJXSnRGNUFVSElldm4zaE80Y1NBZ3BBeFV1TnFhdmN2V19ySW13eGlaWHdSYS1XUG9jakFBSjBCcDVjSE05UlFEMWJyaGZQYkI3d24tSlZldmVJRA?oc=5",
-        "date": "2026-12-15",
-        "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "bfac807d9288"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -407,17 +407,6 @@
         "_hash": "e848ebb2cc94"
       },
       {
-        "title": "US adds ‘wrongful detention’ warning for Americans travelling to China - South China Morning Post",
-        "summary": "US adds ‘wrongful detention’ warning for Americans travelling to China South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVETjJPRS1DMEZHUmNsRU5uRFN3TlRnaFdNczR4S1NPejVscWFqQ1lHNzJwQzhLRWtqQ3Z2cEhENDk0MTBIaVdUTTBxWjRGakxCTnBmU1JWNG83M2dFQjFEYXVMRnZidWx6azZGYy0zSldLcDNkSE5TNnpuQmZjMGUwY1NWdWJGdC12aGotR1cwYXRjYzdoQ0NjN2g1YVhEd3FWNFNaQmRDb1d1Qjh5NGRVR0JMeEVXdVdN0gG7AUFVX3lxTE4zaEFHU19wX0VlWWdTZDNOekZXSmJIVjdnVWo5aUxuZ0VGZU9KMXpSVEtCLU5ra2RjeGNPbmxra0tESml6TDllUmVjYTZxSlBaSlhPNlQ2aGxUSTJUUXFUMlZuRU51WkNOX3N6blBNVnhxaU00WmZyVE1ZMHk5TFM4MVNkTXFJV2JNSjlXYUpyNUh6QzhDY3VTTW1qVGlXR3Faa1VKNnpKVElqRVB6OTM0QU1TOC1FanFpWTg?oc=5",
-        "date": "2026-10-20",
-        "source": "Google News RSS",
-        "source_query": "China+travel+safety+alert",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "38c86176c05c"
-      },
-      {
         "title": "U.S. Issues New Travel Warnings for Multiple Countries - Fodors Travel Guide",
         "summary": "U.S. Issues New Travel Warnings for Multiple Countries Fodors Travel Guide",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczZ5UnlzYzBsYnFXT2dfUDk1VWJINWlsNDh2bUZNOVV0ckpBeTNDZm1GRkZjVWx3NmtsRXdEWS1ZMUdHT01MZmd1X2NyRVRLako4TjR6anNrTWdVLUR3QWhaN1JJMXM2VVM5ZGJFQzRLdnFUWXYxeFFESXVzUWoyTjlZUkFaYmNLNWEteUNFWWpmZw?oc=5",
@@ -427,6 +416,17 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "b81f67611792"
+      },
+      {
+        "title": "US adds ‘wrongful detention’ warning for Americans travelling to China - South China Morning Post",
+        "summary": "US adds ‘wrongful detention’ warning for Americans travelling to China South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGVETjJPRS1DMEZHUmNsRU5uRFN3TlRnaFdNczR4S1NPejVscWFqQ1lHNzJwQzhLRWtqQ3Z2cEhENDk0MTBIaVdUTTBxWjRGakxCTnBmU1JWNG83M2dFQjFEYXVMRnZidWx6azZGYy0zSldLcDNkSE5TNnpuQmZjMGUwY1NWdWJGdC12aGotR1cwYXRjYzdoQ0NjN2g1YVhEd3FWNFNaQmRDb1d1Qjh5NGRVR0JMeEVXdVdN?oc=5",
+        "date": "2026-10-20",
+        "source": "Google News RSS",
+        "source_query": "China+travel+safety+alert",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "38c86176c05c"
       },
       {
         "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
@@ -442,10 +442,10 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-16] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-14] Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen\n- [2026-12-05] China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 - deeparrival.com\n  China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 deeparrival.com",
-    "travel_industry": "- [2026-12-16] Nepal promotes adventure tourism at China travel mart - The Tourism Times\n  Nepal promotes adventure tourism at China travel mart The Tourism Times\n- [2026-12-15] Incredible India Pavilion Wins Two Awards at CITM 2026 - https://www.newsage.in/\n  Incredible India Pavilion Wins Two Awards at CITM 2026 https://www.newsage.in/\n- [2026-12-14] Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News\n  Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News",
-    "destination_news": "- [2026-12-14] Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News\n  Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News\n- [2026-12-14] Hunan Museum Unveils ‘Spirit of the Earth: World Jade Culture Exhibition’ - The Detroit News\n  Hunan Museum Unveils ‘Spirit of the Earth: World Jade Culture Exhibition’ The Detroit News\n- [2026-12-14] Chinese cuisine enters UNESCO intangible cultural heritage list - TravelMole\n  Chinese cuisine enters UNESCO intangible cultural heritage list TravelMole",
-    "safety_alerts": "- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post\n- [2026-12-15] Winter Storms Disrupt Travel in China and Saskatchewan - cwibc.co.id\n  Winter Storms Disrupt Travel in China and Saskatchewan cwibc.co.id\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
+    "visa_policy": "- [2026-12-16] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-14] Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen\n- [2026-12-03] China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase\n  China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase",
+    "travel_industry": "- [2026-12-16] Eyes on Hainan | Tourism fair showcases destinations from China and abroad - Anhui News\n  Eyes on Hainan | Tourism fair showcases destinations from China and abroad Anhui News\n- [2026-12-16] Why this Arctic island nation is now a hot spot for Chinese tourists - CTV News\n  Why this Arctic island nation is now a hot spot for Chinese tourists CTV News\n- [2026-12-15] Nepal promotes adventure tourism at China travel mart - The Tourism Times\n  Nepal promotes adventure tourism at China travel mart The Tourism Times",
+    "destination_news": "- [2026-12-14] Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News\n  Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News\n- [2026-12-14] Henan's cultural heritage shines in the contemporary era - China Daily\n  Henan's cultural heritage shines in the contemporary era China Daily\n- [2026-12-14] Chinese cuisine enters UNESCO intangible cultural heritage list - TravelMole\n  Chinese cuisine enters UNESCO intangible cultural heritage list TravelMole",
+    "safety_alerts": "- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
   },
   "sources": {
     "State Council 57-country notice": 1,
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-16T07:26:32.457649+00:00"
+  "official_state_checked_at": "2026-12-16T18:11:13.662517+00:00"
 }
