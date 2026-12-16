@@ -41,6 +41,11 @@ ERROR_ROUTES = {
     "network_error": {"action": "retry_only", "agent": "ops", "retry": True},
     "permission_denied": {"action": "alert_with_fix_guide", "agent": "ops", "retry": False},
     "unknown": {"action": "create_issue", "agent": "orchestrator", "retry": False},
+    # 测试回归闸门（test-regression.yml）发现「新增失败」。日志里只有
+    # `##[error]Process completed with exit code 1.`，此前被判成 unknown ->
+    # create_issue 给 Orchestrator，每天一张「未分类错误」飞书卡（用户反馈）。
+    # 真正的证据是 pytest 的 FAILED 行，这里给它明确归属。
+    "regression_gate_failed": {"action": "alert_with_fix_guide", "agent": "content", "retry": False},
 }
 
 AGENT_CONTACT = {
@@ -72,6 +77,7 @@ CATEGORY_LABELS = {
     "shortcode_missing": "Shortcode 缺失",
     "encoding_corruption": "编码损坏",
     "unknown": "未分类错误",
+    "regression_gate_failed": "测试回归闸门未通过（新增失败）",
 }
 
 ANSI_ESCAPE_RE = re.compile(r"(?:\x1b|\^\[)\[[0-9;]*m")
@@ -343,6 +349,16 @@ def classify_error_extended(error_message):
         return "permission_denied"
     if "exit code 127" in classification_log or "command not found" in msg_lower:
         return "dependency_missing"
+    # 测试回归闸门（test-regression.yml）：gate 步骤只有 `exit 1`，
+    # 关键错误行就是 `##[error]Process completed with exit code 1.`，此前落到
+    # unknown。真正的证据在 pytest 输出里（FAILED 行 / short test summary），
+    # 放在 ErrorHandler 之后、unknown 之前，避免覆盖更具体的分类。
+    if (
+        re.search(r"^\s*FAILED\s+\S+::", classification_log, re.MULTILINE)
+        or "short test summary info" in classification_log
+        or "新增失败" in classification_log
+    ):
+        return "regression_gate_failed"
     return "unknown"
 
 
@@ -363,6 +379,7 @@ def get_fix_guide(category):
         "content_audit_script_error": "内容巡检脚本自身异常，不是内容 P0。查看失败步骤的 Traceback 和 validator_output.json，先修复脚本数据结构或异常处理。",
         "visual_quality_failed": "视觉质量门禁未通过。打开 reports/quality/visual_audit.json，按 P0/P1 页面、视口和 evidence 逐项修复。",
         "predeploy_quality_failed": "部署前静态质量门禁未通过。检查 reports/quality/predeploy_quality.json 中的页面与问题类型。",
+        "regression_gate_failed": "测试回归闸门发现新增失败。打开失败运行的 reports/quality/test_regression_report.md 看「新增失败」清单，逐个修掉；若确认是基线变更（例如有意调整阈值），用 test_regression_gate.py --update-baseline 收敛基线。注意基线收敛只用于已知存量失败，不能用来掩盖新回归。",
     }
     return guides.get(category, "请查看日志详情，人工分析根因。")
 
@@ -673,6 +690,12 @@ def main():
             failed_steps, "失败步骤 + 关键错误行",
         )
 
+    elif route["action"] == "log_only":
+        # 已知非致命（例如 GNU timeout 主动杀死的步骤）：只保留上面的知识库
+        # 记录，不建 issue、不发飞书。必须显式分支——否则会掉进下面的 else
+        # 兜底分支继续建 issue + 推飞书，正是「每天都在推送报错」的来源。
+        print(f"  [log_only] {category}: 非致命，跳过 issue 与飞书告警")
+
     else:
         issue_url = create_github_issue(workflow_name, run_id, category, error_snippet)
         result["issue_url"] = issue_url
@@ -699,6 +722,9 @@ def main():
     elif result.get("issue_url"):
         fix_status = "needs_manual"
         fix_note = f"已创建Issue: {result['issue_url']}"
+    elif route["action"] == "log_only":
+        fix_status = "suppressed"
+        fix_note = f"已知非致命({category})，仅记录未告警"
     else:
         fix_status = "alerted"
         fix_note = f"已发送飞书告警(category={category})"
