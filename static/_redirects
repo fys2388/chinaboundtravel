@@ -2,6 +2,9 @@
 # 历史注释统一移到文件末尾，避免把规则推到截止线之后。
 http://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
+# 2026-12-16: 这两条规则放在文件末尾时未生效，提到最前验证位置假设
+/best-china-itineraries-for-10-days-three-routes-compared/ /posts/best-china-itineraries-for-10-days-three-routes-compared/ 301
+/china-airport-transfer-guide/ /posts/china-airport-transfer-guide/ 301
 /china-business-travel-guide-meetings-dining-and-networking/ /posts/china-business-travel-guide-meetings-dining-and-networking/ 301
 /china-extends-144-hour-visa-free-transit-policy-to-more-countries/ /posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/ 301
 /china-family-travel-tips-a-californians-guide/ /posts/china-family-travel-tips-a-californians-guide/ 301
@@ -106,8 +109,6 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /144-hour-visa-free-transit-guide/ /posts/144-hour-visa-free-transit-guide/ 301
 /is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
 /7-day-china-itinerary/ /posts/7-day-china-itinerary/ 301
-/best-china-itineraries-for-10-days-three-routes-compared/ /posts/best-china-itineraries-for-10-days-three-routes-compared/ 301
-/china-airport-transfer-guide/ /posts/china-airport-transfer-guide/ 301
 
 # 1) Non-www -> www redirect (keep first)
 # 2026-12-16: GA4 仍有流量但实测 404 的路径。这些规则曾放在文件末尾，
