@@ -160,3 +160,5 @@ Visit [chinaboundtravel.com/pricing](/pricing) to get the latest guide.
 - [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 
 - [China Transportation Guide: Trains, Subways](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
+
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)

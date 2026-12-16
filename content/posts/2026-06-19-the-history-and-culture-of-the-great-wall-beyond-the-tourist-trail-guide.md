@@ -183,3 +183,5 @@ And as often, if you have any questions or comments, feel free to reach out to o
 - [Chinese Tea Culture: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
