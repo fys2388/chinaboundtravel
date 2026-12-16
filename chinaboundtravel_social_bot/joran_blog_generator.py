@@ -1900,6 +1900,27 @@ class BlogGenerator:
         chinese_chars = re.findall(r'[\u4e00-\u9fff]', content)
         if len(chinese_chars) > 3:
             issues.append(f"[P0] {len(chinese_chars)} Chinese characters detected - use Pinyin/English only")
+
+        # 6b. Non-English Latin script (Vietnamese et al.)
+        # 2026-12-16: 两篇已发布文章带着越南语标题上线（"Còn Trung Quốc: Guide for
+        # Travelers"、"Is China Safe in 2026? Honest Guide (Còn Trung Quốc)"），
+        # 由 2026-07-13 / 07-20 的 auto publish 提交推上去的。prompt 已写明
+        # ENGLISH ONLY，但模型没遵守，而上面第 6 项只查 CJK（[\u4e00-\u9fff]）——
+        # 越南语用拉丁字母加变音符号，两个检查都漏过去了。这里补上。
+        #
+        # 判定用两路：越南语专用字符（U+1EA0–U+1EF9 与 Ă/Đ/Ơ/Ư）命中即算；
+        # 再加上关键词兜底，因为 "Còn" 里的 ò 与法语意大利语共用，单看码位会误伤
+        # café/résumé，所以只在它成词时才算。
+        _scan = f"{content}\n{title or ''}"
+        _vi_chars = re.findall(
+            r'[\u1EA0-\u1EF9\u0102\u0103\u0110\u0111\u01A0\u01A1\u01AF\u01B0]', _scan)
+        _vi_terms = ("Trung Quốc", "Việt Nam", "Còn Trung", "Ẩm thực",
+                     "Du lịch", "Khách sạn", "Hướng dẫn")
+        _vi_hits = [t for t in _vi_terms if t.lower() in _scan.lower()]
+        if _vi_hits or len(_vi_chars) > 2:
+            _detail = _vi_hits or [f"{len(_vi_chars)} Vietnamese diacritics"]
+            issues.append(
+                f"[P0] Non-English (Vietnamese) text detected: {_detail} - write in ENGLISH only")
         
         # 7. Check for banned emoji/symbols
         emoji_pattern = re.findall(r'[→✅❌🇨🇳←→⬆⬇🚀💡🌟⭐🔥❤️👍👎✓✗]', content)
