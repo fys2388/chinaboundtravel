@@ -213,20 +213,44 @@ def social_weekly_summary(end: date = None) -> dict:
     return summarize_weekly(data, end)
 
 
-def _load_history() -> list:
-    """读取 reports/social/social_performance_history.json。
+_SAMPLE_ID = re.compile(r"^post_\d+$")
 
-    这是唯一含真实社媒指标的来源：1088 条记录（2026-08-01 起），带
-    impressions/clicks/likes/comments/shares/engagement。content/social/
-    inventory.json 的 28 条"已发布"记录 metrics 全为 0，只能反映生产队列，
-    不能当发布/效果数据用。
+
+def _is_seed_record(record: dict) -> bool:
+    """识别种子/示例数据（非真实运营数据）。
+
+    2026-08-31 的提交 33e07a45b 首次写入 social_performance_history.json 时，
+    为"填补空数据"预置了 50 条示例记录：post_id 形如 post_001..post_050，
+    hook 字面为 "Sample caption for tip post on instagram"。它们占了全文件
+    97.6% 的曝光（21,411 / 21,937），若混入报表会把"种子数据"读成"运营成绩"。
+
+    判定用两个独立特征（任一命中即排除），避免误伤真实 Buffer 记录：
+    - post_id 完全匹配 post_<数字>（Buffer 的 post_id 是 24 位十六进制）
+    - hook 含 "sample"（真实记录为真实文案）
+    """
+    hook = str((record.get("content") or {}).get("hook") or "")
+    return "sample" in hook.lower() or bool(_SAMPLE_ID.match(str(record.get("post_id") or "")))
+
+
+def _load_history() -> list:
+    """读取 reports/social/social_performance_history.json，剔除种子数据。
+
+    这是唯一含社媒指标的来源，但**同时混有种子数据**：全文件 1088 条中，
+    50 条是 2026-08-31 预置的示例记录（见 _is_seed_record），带 21,411 次曝光；
+    真实记录 1038 条（2026-08-26 起）只有 526 次曝光、2 次点击、0 互动。
+    content/social/inventory.json 的 28 条"已发布"记录 metrics 全为 0，只能
+    反映生产队列，不能当效果数据用。
+
+    返回时把种子条数挂在调用方可见的位置由调用方决定是否展示。
     """
     path = BLOG_ROOT / "reports" / "social" / "social_performance_history.json"
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
-        return payload.get("records", []) or []
+        records = payload.get("records", []) or []
     except (OSError, ValueError):
-        return []
+        return [], 0
+    real = [r for r in records if not _is_seed_record(r)]
+    return real, len(records) - len(real)
 
 
 def social_period_summary(days: int, end: date = None) -> dict:
@@ -246,8 +270,9 @@ def social_period_summary(days: int, end: date = None) -> dict:
     start = end - timedelta(days=max(int(days), 1) - 1)
     lo, hi = start.isoformat(), end.isoformat()
 
+    all_records, seed_count = _load_history()
     records = [
-        r for r in _load_history()
+        r for r in all_records
         if lo <= (r.get("date") or "")[:10] <= hi
     ]
 
@@ -324,6 +349,8 @@ def social_period_summary(days: int, end: date = None) -> dict:
         "total_shares": totals["shares"],
         "total_engagement": totals["engagement"],
         "metrics_available": has_metrics,
+        # 全文件里被剔除的种子数据条数（不随窗口变化，供报表脚注说明口径）
+        "seed_excluded": seed_count,
         "by_platform": by_platform,
         "by_type": by_type,
         "top5": scored[:5],
@@ -432,6 +459,13 @@ def social_period_section_md(summary: dict, empty_msg: str = "⚪ 本周期无�
 
     start = summary.get("period_start") or summary.get("week_start") or "?"
     end = summary.get("period_end") or summary.get("week_end") or "?"
+
+    seed = int(summary.get("seed_excluded", 0) or 0)
+    caliber_note = (
+        f"\n📐 **口径**：已剔除 {seed} 条种子/示例数据（2026-08-31 预置，"
+        f"hook 为 \"Sample caption...\"）。下表仅统计真实发布记录。"
+    ) if seed else ""
+
     return f"""---
 ## 📱 社媒运营（{start} ~ {end}）
 | 指标 | 本周期数据 |
@@ -443,7 +477,7 @@ def social_period_section_md(summary: dict, empty_msg: str = "⚪ 本周期无�
 | 💬 评论 | {cm} |
 | 🔁 转发 | {sh} |
 | 互动合计 | {eng_total}（互动率 {eng_rate}） |
-{flow_note}
+{flow_note}{caliber_note}
 
 ### 📊 平台明细
 {plat_table}
