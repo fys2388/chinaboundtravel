@@ -7,9 +7,9 @@
 
 | Metric | Value |
 |--------|-------|
-| Active subscribers | 10 |
+| Active subscribers | 13 |
 | Unsubscribed | 0 |
-| Total list size | 10 |
+| Total list size | 13 |
 
 *Campaign data unavailable*
 
@@ -25,7 +25,7 @@
 
 - Email-driven affiliate clicks: **0**
 - Total affiliate revenue (period): $0.00
-- Total affiliate clicks (period): 15
+- Total affiliate clicks (period): 19
 - Estimated email revenue share: 0.0%
 - Estimated email-driven revenue: $0.00
 - Email RPM (revenue per 1000 emails): $0.0000
@@ -41,4 +41,4 @@
 - GA4 Data API: email-channel sessions, pageviews, conversions, affiliate clicks
 - Travelpayouts API: total affiliate revenue (email share estimated by click ratio)
 
-_Generated: 2026-12-16T00:56:15.337151_
+_Generated: 2026-12-16T15:49:36.777046_
