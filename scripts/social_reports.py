@@ -213,81 +213,145 @@ def social_weekly_summary(end: date = None) -> dict:
     return summarize_weekly(data, end)
 
 
+def _load_history() -> list:
+    """读取 reports/social/social_performance_history.json。
+
+    这是唯一含真实社媒指标的来源：1088 条记录（2026-08-01 起），带
+    impressions/clicks/likes/comments/shares/engagement。content/social/
+    inventory.json 的 28 条"已发布"记录 metrics 全为 0，只能反映生产队列，
+    不能当发布/效果数据用。
+    """
+    path = BLOG_ROOT / "reports" / "social" / "social_performance_history.json"
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        return payload.get("records", []) or []
+    except (OSError, ValueError):
+        return []
+
+
 def social_period_summary(days: int, end: date = None) -> dict:
-    """任意窗口（月/季/年）的社媒汇总。
+    """任意窗口（周/月/季/年）的社媒汇总。
 
-    summarize_weekly() 的窗口硬编码为 end-6 天，月报/季报/年报需要 30/90/365
-    天窗口。这里按同样的筛选口径（status=已发布 且 publish_date 落在窗口内）
-    与同样的聚合规则重算，返回键与 summarize_weekly 保持一致，使报表侧的渲染
-    逻辑可以直接复用；额外补 period_start/period_end/period_days 供卡片标注周期。
+    数据源（2026-12-16 修正）：以 social_performance_history.json 为主。
+    原实现只读 inventory.json，而 inventory 的 28 条"已发布"记录 metrics 全为 0，
+    导致报表长期显示"曝光 0 / 点击 0"，而 history 里躺着 21,937 曝光 / 781 点击 /
+    976 点赞 / 72 评论 / 24 转发无人使用。两份数据 post_id 零交集（inventory 用
+    内部 id，history 用 Buffer post_id），无法按 id 关联，因此以 history 为时间
+    序列主源，inventory 仅用于"待发布队列"计数。
 
-    不复用 summarize_weekly 是为了不改动 social_content_agent.py 的既有行为
-    （它已被日报/周报流程依赖），窗口参数化只在这一层做。
+    指标字段保留全部互动维度：impressions / clicks / likes / comments / shares /
+    engagement。缺失时如实返回 0，由渲染层标注断流，不做估算。
     """
     end = end or date.today()
     start = end - timedelta(days=max(int(days), 1) - 1)
-    data = load_inventory()
-    published = [
-        i for i in data.get("items", [])
-        if i.get("status") == "已发布"
-        and start.isoformat() <= i.get("publish_date", "") <= end.isoformat()
+    lo, hi = start.isoformat(), end.isoformat()
+
+    records = [
+        r for r in _load_history()
+        if lo <= (r.get("date") or "")[:10] <= hi
     ]
 
-    by_platform = {p: {"published": 0, "impressions": 0, "clicks": 0, "uv": 0}
-                   for p in PLATFORMS}
+    METRICS = ("impressions", "clicks", "likes", "comments", "shares", "engagement", "uv")
+    blank = {k: 0 for k in METRICS}
+
+    by_platform = {}
     by_type = {}
-    for i in published:
-        p, t = i.get("platform"), i.get("type")
-        m = i.get("metrics", {}) or {}
-        if p not in by_platform:
-            by_platform[p] = {"published": 0, "impressions": 0, "clicks": 0, "uv": 0}
-        by_platform[p]["published"] += 1
-        by_platform[p]["impressions"] += m.get("impressions", 0)
-        by_platform[p]["clicks"] += m.get("clicks", 0)
-        by_platform[p]["uv"] += m.get("uv", 0)
-        bt = by_type.setdefault(t, {"count": 0, "impressions": 0, "clicks": 0})
+    for r in records:
+        m = r.get("metrics") or {}
+        plat = r.get("platform") or "unknown"
+        typ = (r.get("content") or {}).get("content_type") or "post"
+
+        bp = by_platform.setdefault(plat, {"published": 0, **blank})
+        bp["published"] += 1
+        for k in METRICS:
+            bp[k] += int(m.get(k, 0) or 0)
+
+        bt = by_type.setdefault(typ, {"count": 0, **blank})
         bt["count"] += 1
-        bt["impressions"] += m.get("impressions", 0)
-        bt["clicks"] += m.get("clicks", 0)
+        for k in METRICS:
+            bt[k] += int(m.get(k, 0) or 0)
 
     scored = []
-    for i in published:
-        m = i.get("metrics", {}) or {}
+    for r in records:
+        m = r.get("metrics") or {}
+        likes = int(m.get("likes", 0) or 0)
+        comments = int(m.get("comments", 0) or 0)
+        shares = int(m.get("shares", 0) or 0)
         scored.append({
-            "id": i.get("id"),
-            "source_article": i.get("source_article"),
-            "platform": i.get("platform"),
-            "type": i.get("type"),
-            "score": m.get("impressions", 0) + m.get("clicks", 0) * 3,
-            **m,
+            "id": r.get("post_id"),
+            "source_article": (r.get("content") or {}).get("content_id") or r.get("post_id"),
+            "platform": r.get("platform"),
+            "type": (r.get("content") or {}).get("content_type") or "post",
+            "date": (r.get("date") or "")[:10],
+            "text": str(r.get("text") or "")[:80],
+            "impressions": int(m.get("impressions", 0) or 0),
+            "clicks": int(m.get("clicks", 0) or 0),
+            "likes": likes,
+            "comments": comments,
+            "shares": shares,
+            "engagement": int(m.get("engagement", 0) or 0),
+            "score": int(m.get("impressions", 0) or 0) + int(m.get("clicks", 0) or 0) * 3
+                     + (likes + comments + shares) * 2,
         })
     scored.sort(key=lambda x: x["score"], reverse=True)
+
+    totals = {k: sum(v.get(k, 0) for v in by_platform.values()) for k in METRICS}
+    totals["published"] = len(records)
 
     advice = []
     for t, bt in sorted(by_type.items(), key=lambda x: -x[1]["impressions"]):
         ctr = (bt["clicks"] / bt["impressions"] * 100) if bt["impressions"] else 0
-        advice.append(f"{t}: {bt['count']}条, 曝光{bt['impressions']}, CTR {ctr:.1f}%")
+        eng = bt["likes"] + bt["comments"] + bt["shares"]
+        advice.append(
+            f"{t}: {bt['count']}条, 曝光{bt['impressions']}, CTR {ctr:.1f}%, 互动{eng}"
+        )
+
+    # 指标断流检测：有发布但窗口内全部指标为 0，说明 analytics 未回流
+    has_metrics = any(totals[k] for k in METRICS)
 
     return {
-        "period_start": start.isoformat(),
-        "period_end": end.isoformat(),
+        "period_start": lo,
+        "period_end": hi,
         "period_days": int(days),
         # 兼容 summarize_weekly 的键名，报表渲染可直接复用
-        "week_start": start.isoformat(),
-        "week_end": end.isoformat(),
-        "total_published": len(published),
+        "week_start": lo,
+        "week_end": hi,
+        "total_published": len(records),
+        "total_impressions": totals["impressions"],
+        "total_clicks": totals["clicks"],
+        "total_likes": totals["likes"],
+        "total_comments": totals["comments"],
+        "total_shares": totals["shares"],
+        "total_engagement": totals["engagement"],
+        "metrics_available": has_metrics,
         "by_platform": by_platform,
         "by_type": by_type,
         "top5": scored[:5],
         "bottom5": scored[-5:] if len(scored) > 5 else scored,
         "type_advice": advice,
-        "next_week_suggestion": "基于曝光/CTR 表现，优先复用高表现 type+platform 组合，减少低表现题材频次。",
+        "next_week_suggestion": (
+            "基于曝光/CTR 表现，优先复用高表现 type+platform 组合，减少低表现题材频次。"
+            if has_metrics else
+            "本周期曝光/点击/互动全为 0：analytics 通道未回流，先修采集再谈内容优化。"
+        ),
     }
 
 
 # ============================================================
 # 飞书卡片 block 渲染
 # ============================================================
+
+
+def _cell(value, limit: int = 36) -> str:
+    """把任意文本压成单个 Markdown 表格单元格。
+
+    帖子正文常含换行（如 '⚠️ SAFETY ADVISORY\\n\\nURGENT: ...'）和竖线，
+    直接塞进 | 分隔的表格会把整张表撑坏、后续列全部错位。这里统一折叠空白、
+    转义竖线并截断。
+    """
+    text = " ".join(str(value or "").split())
+    text = text.replace("|", "\\|")
+    return text[:limit] if text else "-"
 
 
 def social_period_section_md(summary: dict, empty_msg: str = "⚪ 本周期无社媒发布数据（资产库为空或不可用）") -> str:
@@ -297,35 +361,74 @@ def social_period_section_md(summary: dict, empty_msg: str = "⚪ 本周期无�
     feishu_quarterly_report / feishu_yearly_report 都调用本函数，避免四份报表
     各写一套、后续改口径时漏改某一份。
 
-    summary 为 social_period_summary() / social_weekly_summary() 的返回值。
-    数据缺失或零发布时返回显式占位文案，而不是空串——空串会让板块静默消失，
-    读报表的人无法区分「没数据」和「忘了加」。
+    指标覆盖曝光/点击/点赞/评论/转发/互动六个维度，并单列平台明细——只看总量
+    无法判断是哪个平台在产出。指标全为 0 时明确标注"断流"，不把采集故障写成
+    "内容没效果"（两者修复路径完全不同）。
     """
     if not summary or not summary.get("total_published"):
         return "---\n## 📱 社媒运营\n" + empty_msg
 
     by_platform = summary.get("by_platform") or {}
-    plat_str = " / ".join(
-        f"{k} {v.get('published', 0)}" for k, v in by_platform.items() if v.get("published")
-    ) or "-"
-    imp_total = sum(int(v.get("impressions", 0) or 0) for v in by_platform.values())
-    clk_total = sum(int(v.get("clicks", 0) or 0) for v in by_platform.values())
+
+    def _n(key: str) -> int:
+        return int(summary.get(key, 0) or 0)
+
+    imp, clk = _n("total_impressions"), _n("total_clicks")
+    lk, cm, sh = _n("total_likes"), _n("total_comments"), _n("total_shares")
+    eng_total = lk + cm + sh
+    published = int(summary.get("total_published", 0) or 0)
+
+    # 互动率 = 互动数 / 曝光；无曝光时不可算
+    eng_rate = f"{eng_total / imp * 100:.2f}%" if imp else "-"
+    ctr = f"{clk / imp * 100:.2f}%" if imp else "-"
+
+    metrics_available = summary.get("metrics_available")
+    if metrics_available is None:
+        metrics_available = bool(imp or clk or eng_total)
+    flow_note = "" if metrics_available else (
+        "\n⚠️ **指标断流**：本周期有发布但曝光/点击/互动全为 0，"
+        "是 analytics 采集未回流（非内容无效果）。修复采集后本表自动生效。"
+    )
+
+    # 平台明细：只列有发布的平台，按曝光降序
+    plat_rows = []
+    for name, d in sorted(
+        ((k, v) for k, v in by_platform.items() if v.get("published")),
+        key=lambda kv: -int(kv[1].get("impressions", 0) or 0),
+    ):
+        p_eng = (int(d.get("likes", 0) or 0) + int(d.get("comments", 0) or 0)
+                 + int(d.get("shares", 0) or 0))
+        plat_rows.append(
+            f"| {name} | {d.get('published', 0)} | {d.get('impressions', 0)} | "
+            f"{d.get('clicks', 0)} | {d.get('likes', 0)} | {d.get('comments', 0)} | "
+            f"{d.get('shares', 0)} | {p_eng} |"
+        )
+    plat_table = ("| 平台 | 发布 | 曝光 | 点击 | 赞 | 评 | 转 | 互动 |\n"
+                  "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n"
+                  + "\n".join(plat_rows)) if plat_rows else "⚪ 无平台数据"
+
     type_lines = "\n".join(f"- {t}" for t in (summary.get("type_advice") or [])) or "- （无类型分布数据）"
 
     top5 = summary.get("top5") or []
-    has_metrics = any(
-        (int(p.get("impressions", 0) or 0) + int(p.get("clicks", 0) or 0)) > 0 for p in top5
+    top5_has = any(
+        (int(p.get("impressions", 0) or 0) + int(p.get("clicks", 0) or 0)
+         + int(p.get("likes", 0) or 0) + int(p.get("comments", 0) or 0)
+         + int(p.get("shares", 0) or 0)) > 0 for p in top5
     )
-    if has_metrics:
-        top5_table = ("| 平台 | 帖子来源 | 曝光 | 点击 |\n| :--- | :--- | :--- | :--- |\n"
-                      + "\n".join(
-                          f"| {p.get('platform', '?')} | {str(p.get('source_article', ''))[:48]} | "
-                          f"{p.get('impressions', 0)} | {p.get('clicks', 0)} |"
-                          for p in top5
-                      ))
+    if top5_has:
+        top5_table = (
+            "| 平台 | 日期 | 帖子 | 曝光 | 点击 | 赞 | 评 | 转 |\n"
+            "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n"
+            + "\n".join(
+                f"| {p.get('platform', '?')} | {p.get('date', '-')} | "
+                f"{_cell(p.get('text') or p.get('source_article'))} | "
+                f"{p.get('impressions', 0)} | {p.get('clicks', 0)} | "
+                f"{p.get('likes', 0)} | {p.get('comments', 0)} | {p.get('shares', 0)} |"
+                for p in top5
+            )
+        )
     else:
-        top5_table = ("⚪ Top 帖子暂无分析数据（曝光/点击全为 0——analytics 通道尚未回流，"
-                      "非内容问题；回流后此表自动生效）")
+        top5_table = "⚪ Top 帖子暂无分析数据（各指标全为 0，见上方断流提示）"
 
     start = summary.get("period_start") or summary.get("week_start") or "?"
     end = summary.get("period_end") or summary.get("week_end") or "?"
@@ -333,12 +436,19 @@ def social_period_section_md(summary: dict, empty_msg: str = "⚪ 本周期无�
 ## 📱 社媒运营（{start} ~ {end}）
 | 指标 | 本周期数据 |
 | :--- | :--- |
-| 发布条数 | {summary.get('total_published', 0)} 条 |
-| 平台分布 | {plat_str} |
-| 曝光 | {imp_total} |
-| 点击 | {clk_total} |
+| 发布条数 | {published} 条 |
+| 曝光 | {imp} |
+| 点击 | {clk}（CTR {ctr}） |
+| 👍 点赞 | {lk} |
+| 💬 评论 | {cm} |
+| 🔁 转发 | {sh} |
+| 互动合计 | {eng_total}（互动率 {eng_rate}） |
+{flow_note}
 
-### 📊 内容类型表现
+### 📊 平台明细
+{plat_table}
+
+### 📈 内容类型表现
 {type_lines}
 
 ### 🏆 Top 帖子

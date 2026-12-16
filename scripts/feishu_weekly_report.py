@@ -1130,15 +1130,19 @@ class FeishuWeeklyReporter:
         # 🔟 自动运营建议（基于真实数据精准生成）
         data["advice_section"] = report_advice.advice_section(data, "weekly")
 
-        # 11️⃣ 社媒周报数据（reports/social 资产库离线读取；失败不阻断周报）
-        # 数据源：social_content_agent.summarize_weekly（Buffer API + 本地 history），
-        # 经 social_reports.social_weekly_summary() 输出。模块自带策略加载日志，
-        # 这里只取结构化数据；任何异常都降级为 None，卡片侧渲染占位板块。
+        # 11️⃣ 社媒周报数据（失败不阻断周报）
+        # 数据源统一为 social_period_summary(7)：以 reports/social/
+        # social_performance_history.json 为主（唯一含真实曝光/点击/点赞/评论/转发
+        # 的来源），不再走 social_weekly_summary→summarize_weekly→inventory 那条链
+        # ——inventory 的 28 条"已发布"metrics 全为 0，会让板块长期显示 0。
+        # 任何异常都降级为 None，卡片侧渲染占位板块。
         try:
-            from social_reports import social_weekly_summary
-            _sw = social_weekly_summary()
+            from social_reports import social_period_summary
+            _sw = social_period_summary(7)
             data["social_weekly"] = _sw
-            print(f"11️⃣ 社媒周报数据: {_sw.get('total_published', 0)} 条")
+            print(f"11️⃣ 社媒周报数据: {_sw.get('total_published', 0)} 条 | "
+                  f"曝光 {_sw.get('total_impressions', 0)} | 互动 "
+                  f"{_sw.get('total_likes', 0) + _sw.get('total_comments', 0) + _sw.get('total_shares', 0)}")
         except Exception as _e:
             data["social_weekly"] = None
             print(f"   ⚠️ 社媒周报数据不可用: {_e}")
