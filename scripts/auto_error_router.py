@@ -12,6 +12,11 @@ import urllib.request
 import urllib.error
 from datetime import datetime
 
+try:
+    import requests as _requests
+except ImportError:  # 本地无依赖时回落到标准库（CI 已 pip install requests）
+    _requests = None
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from error_handler import ErrorHandler
 from status_writeback import writeback_workflow
@@ -113,7 +118,20 @@ def http_post(url, payload, headers=None):
 
 
 def http_get(url, headers=None):
-    """用标准库发 GET 请求，返回 (status, body)。与 http_post 同风格。"""
+    """发 GET 请求，返回 (status, body)。
+
+    优先用 requests：标准库 urllib 在读取 ~400KB 的 issues 列表响应时会抛
+    IncompleteRead（chunked + 大响应），http_get 只能返回 (0, 错误串)，于是
+    find_open_issue_by_title 永远拿不到 issue 列表 -> 同标题 issue 反复新建。
+    2026-12-16 实测 per_page=100 时 urllib 稳定失败、requests 正常返回 100 条。
+    error-alert.yml 已 pip install requests，缺失时回落到标准库。
+    """
+    if _requests is not None:
+        try:
+            resp = _requests.get(url, headers=headers or {}, timeout=30)
+            return resp.status_code, resp.text
+        except Exception as e:
+            return 0, str(e)
     req = urllib.request.Request(url, method="GET")
     if headers:
         for k, v in headers.items():
@@ -485,16 +503,28 @@ def find_open_issue_by_title(workflow_name, category):
     if not GITHUB_TOKEN:
         return None
     issue_title = f"⚠️ [自动创建] {workflow_name} 失败 - {category}"
-    url = (f"https://api.github.com/repos/{REPO}/issues"
-           f"?state=open&per_page=50")
-    status, body = http_get(url, {"Authorization": f"Bearer {GITHUB_TOKEN}",
-                                  "Accept": "application/vnd.github.v3+json"})
-    if status != 200:
-        return None
-    try:
-        issues = json.loads(body)
-    except Exception:
-        return None
+    # 必须翻页：原来只查前 50 个 open issue。open 超过 50 个之后，同标题的
+    # 旧单就查不到了，于是每次失败都新建一个——2026-12-16 仓库里堆到 100 个
+    # open issue，其中 49 个是同一个 workflow（Test Regression Gate）的重复单。
+    issues = []
+    page = 1
+    while page <= 10:
+        url = (f"https://api.github.com/repos/{REPO}/issues"
+               f"?state=open&per_page=100&page={page}")
+        status, body = http_get(url, {"Authorization": f"Bearer {GITHUB_TOKEN}",
+                                      "Accept": "application/vnd.github.v3+json"})
+        if status != 200:
+            break
+        try:
+            batch = json.loads(body)
+        except Exception:
+            break
+        if not isinstance(batch, list) or not batch:
+            break
+        issues.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
     for it in issues:
         # 跳过 PR（GitHub issues API 会连带返回 PR）
         if "pull_request" in it:
