@@ -899,6 +899,19 @@ class FeishuMonthlyReporter:
         # 9️⃣ 自动运营建议（基于真实数据精准生成）
         data["advice_section"] = report_advice.advice_section(data, "monthly")
 
+        # 🔟 社媒月度数据（reports/social 资产库离线读取；失败不阻断月报）
+        # social_period_summary(30) 按与 summarize_weekly 相同的筛选/聚合口径重算
+        # 30 天窗口，返回键与周报一致，卡片渲染逻辑可直接复用。
+        try:
+            from social_reports import social_period_summary
+            _sw = social_period_summary(30)
+            data["social_period"] = _sw
+            print(f"🔟 社媒月度数据: {_sw.get('total_published', 0)} 条 "
+                  f"({_sw.get('period_start')} ~ {_sw.get('period_end')})")
+        except Exception as _e:
+            data["social_period"] = None
+            print(f"   ⚠️ 社媒月度数据不可用: {_e}")
+
         return data
 
     def build_monthly_card(self, data: dict) -> dict:
@@ -1111,7 +1124,7 @@ class FeishuMonthlyReporter:
 
 - **GSC 状态**：{gsc_status}｜预估可收录 {len(list(POSTS_DIR.glob("*.md"))) if POSTS_DIR.exists() else 0} 页
 - **GSC 曝光页面**：{indexed_display} 页
-- **实测索引率**：{self._index_rate_note()}（双口径：已索引/{submitted} 提交 = 按提交、已索引/50 sitemap = 按全量；Agent 洞察里的"16%"为陈旧快照，以本行实测为准）
+- **实测索引率**：{self._index_rate_note()}（Agent 洞察里的"16%"为陈旧快照，以本行实测为准）
 - **联盟链接覆盖率**：{coverage_display} {coverage_status}
 - **人设冲突**：{posts_with_conflict} 篇 {conflict_status}
 - **结构化数据**：{schema_status}
@@ -1137,6 +1150,10 @@ class FeishuMonthlyReporter:
 | 总订阅人数 | {total_sub_str} |
 | {month_label}新增 | {monthly_new_str} |
 | 转化率 | {round(monthly_new_subscribers / max(month_users, 1) * 100, 2)}% |"""
+
+        # 📱 社媒运营（collect_data 第 🔟 步；渲染逻辑见 social_reports.social_period_section_md）
+        from social_reports import social_period_section_md
+        social_section = social_period_section_md(data.get("social_period"))
 
         content_section = f"""---
 ## 📝 内容运营巡检
@@ -1200,6 +1217,7 @@ class FeishuMonthlyReporter:
                 {"tag": "div", "text": {"tag": "lark_md", "content": seo_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": affiliate_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": email_section}},
+                {"tag": "div", "text": {"tag": "lark_md", "content": social_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": content_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": risks_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": okr_review_section}},

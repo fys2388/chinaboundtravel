@@ -467,6 +467,18 @@ class FeishuQuarterlyReporter:
 
         # 自动运营建议（基于真实数据精准生成）
         data["advice_section"] = report_advice.advice_section(data, "quarterly")
+
+        # 社媒季度数据（reports/social 资产库离线读取；失败不阻断季报）
+        try:
+            from social_reports import social_period_summary
+            _sw = social_period_summary(90)
+            data["social_period"] = _sw
+            print(f"📱 社媒季度数据: {_sw.get('total_published', 0)} 条 "
+                  f"({_sw.get('period_start')} ~ {_sw.get('period_end')})")
+        except Exception as _e:
+            data["social_period"] = None
+            print(f"   ⚠️ 社媒季度数据不可用: {_e}")
+
         return data
 
     # ---------- 卡片 ----------
@@ -523,6 +535,10 @@ class FeishuQuarterlyReporter:
 
         okr_section = data.get("okr_section", "")
 
+        # 📱 社媒运营（collect_data 末尾采集；渲染逻辑见 social_reports.social_period_section_md）
+        from social_reports import social_period_section_md
+        social_section = social_period_section_md(data.get("social_period"))
+
         review = f"""---
 ## ✅ 上季度计划复盘（OKR 对齐）
 | 计划项 | 优先级 | 状态 | 周期 |
@@ -545,6 +561,7 @@ class FeishuQuarterlyReporter:
                 ({"tag": "div", "text": {"tag": "lark_md", "content": okr_section}} if okr_section else None),
                 ({"tag": "div", "text": {"tag": "lark_md", "content": data.get("advice_section", "")}} if data.get("advice_section") else None),
                 {"tag": "div", "text": {"tag": "lark_md", "content": seo}},
+                {"tag": "div", "text": {"tag": "lark_md", "content": social_section}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": review}},
                 {"tag": "div", "text": {"tag": "lark_md", "content": plan}},
             ],

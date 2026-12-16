@@ -213,9 +213,138 @@ def social_weekly_summary(end: date = None) -> dict:
     return summarize_weekly(data, end)
 
 
+def social_period_summary(days: int, end: date = None) -> dict:
+    """任意窗口（月/季/年）的社媒汇总。
+
+    summarize_weekly() 的窗口硬编码为 end-6 天，月报/季报/年报需要 30/90/365
+    天窗口。这里按同样的筛选口径（status=已发布 且 publish_date 落在窗口内）
+    与同样的聚合规则重算，返回键与 summarize_weekly 保持一致，使报表侧的渲染
+    逻辑可以直接复用；额外补 period_start/period_end/period_days 供卡片标注周期。
+
+    不复用 summarize_weekly 是为了不改动 social_content_agent.py 的既有行为
+    （它已被日报/周报流程依赖），窗口参数化只在这一层做。
+    """
+    end = end or date.today()
+    start = end - timedelta(days=max(int(days), 1) - 1)
+    data = load_inventory()
+    published = [
+        i for i in data.get("items", [])
+        if i.get("status") == "已发布"
+        and start.isoformat() <= i.get("publish_date", "") <= end.isoformat()
+    ]
+
+    by_platform = {p: {"published": 0, "impressions": 0, "clicks": 0, "uv": 0}
+                   for p in PLATFORMS}
+    by_type = {}
+    for i in published:
+        p, t = i.get("platform"), i.get("type")
+        m = i.get("metrics", {}) or {}
+        if p not in by_platform:
+            by_platform[p] = {"published": 0, "impressions": 0, "clicks": 0, "uv": 0}
+        by_platform[p]["published"] += 1
+        by_platform[p]["impressions"] += m.get("impressions", 0)
+        by_platform[p]["clicks"] += m.get("clicks", 0)
+        by_platform[p]["uv"] += m.get("uv", 0)
+        bt = by_type.setdefault(t, {"count": 0, "impressions": 0, "clicks": 0})
+        bt["count"] += 1
+        bt["impressions"] += m.get("impressions", 0)
+        bt["clicks"] += m.get("clicks", 0)
+
+    scored = []
+    for i in published:
+        m = i.get("metrics", {}) or {}
+        scored.append({
+            "id": i.get("id"),
+            "source_article": i.get("source_article"),
+            "platform": i.get("platform"),
+            "type": i.get("type"),
+            "score": m.get("impressions", 0) + m.get("clicks", 0) * 3,
+            **m,
+        })
+    scored.sort(key=lambda x: x["score"], reverse=True)
+
+    advice = []
+    for t, bt in sorted(by_type.items(), key=lambda x: -x[1]["impressions"]):
+        ctr = (bt["clicks"] / bt["impressions"] * 100) if bt["impressions"] else 0
+        advice.append(f"{t}: {bt['count']}条, 曝光{bt['impressions']}, CTR {ctr:.1f}%")
+
+    return {
+        "period_start": start.isoformat(),
+        "period_end": end.isoformat(),
+        "period_days": int(days),
+        # 兼容 summarize_weekly 的键名，报表渲染可直接复用
+        "week_start": start.isoformat(),
+        "week_end": end.isoformat(),
+        "total_published": len(published),
+        "by_platform": by_platform,
+        "by_type": by_type,
+        "top5": scored[:5],
+        "bottom5": scored[-5:] if len(scored) > 5 else scored,
+        "type_advice": advice,
+        "next_week_suggestion": "基于曝光/CTR 表现，优先复用高表现 type+platform 组合，减少低表现题材频次。",
+    }
+
+
 # ============================================================
 # 飞书卡片 block 渲染
 # ============================================================
+
+
+def social_period_section_md(summary: dict, empty_msg: str = "⚪ 本周期无社媒发布数据（资产库为空或不可用）") -> str:
+    """周期报表（周/月/季/年）通用的社媒板块 Markdown。
+
+    渲染逻辑单一事实源：feishu_weekly_report / feishu_monthly_report /
+    feishu_quarterly_report / feishu_yearly_report 都调用本函数，避免四份报表
+    各写一套、后续改口径时漏改某一份。
+
+    summary 为 social_period_summary() / social_weekly_summary() 的返回值。
+    数据缺失或零发布时返回显式占位文案，而不是空串——空串会让板块静默消失，
+    读报表的人无法区分「没数据」和「忘了加」。
+    """
+    if not summary or not summary.get("total_published"):
+        return "---\n## 📱 社媒运营\n" + empty_msg
+
+    by_platform = summary.get("by_platform") or {}
+    plat_str = " / ".join(
+        f"{k} {v.get('published', 0)}" for k, v in by_platform.items() if v.get("published")
+    ) or "-"
+    imp_total = sum(int(v.get("impressions", 0) or 0) for v in by_platform.values())
+    clk_total = sum(int(v.get("clicks", 0) or 0) for v in by_platform.values())
+    type_lines = "\n".join(f"- {t}" for t in (summary.get("type_advice") or [])) or "- （无类型分布数据）"
+
+    top5 = summary.get("top5") or []
+    has_metrics = any(
+        (int(p.get("impressions", 0) or 0) + int(p.get("clicks", 0) or 0)) > 0 for p in top5
+    )
+    if has_metrics:
+        top5_table = ("| 平台 | 帖子来源 | 曝光 | 点击 |\n| :--- | :--- | :--- | :--- |\n"
+                      + "\n".join(
+                          f"| {p.get('platform', '?')} | {str(p.get('source_article', ''))[:48]} | "
+                          f"{p.get('impressions', 0)} | {p.get('clicks', 0)} |"
+                          for p in top5
+                      ))
+    else:
+        top5_table = ("⚪ Top 帖子暂无分析数据（曝光/点击全为 0——analytics 通道尚未回流，"
+                      "非内容问题；回流后此表自动生效）")
+
+    start = summary.get("period_start") or summary.get("week_start") or "?"
+    end = summary.get("period_end") or summary.get("week_end") or "?"
+    return f"""---
+## 📱 社媒运营（{start} ~ {end}）
+| 指标 | 本周期数据 |
+| :--- | :--- |
+| 发布条数 | {summary.get('total_published', 0)} 条 |
+| 平台分布 | {plat_str} |
+| 曝光 | {imp_total} |
+| 点击 | {clk_total} |
+
+### 📊 内容类型表现
+{type_lines}
+
+### 🏆 Top 帖子
+{top5_table}
+
+💡 **下周期建议**: {summary.get('next_week_suggestion') or '-'}"""
 
 
 def social_daily_block(summary: dict) -> list:

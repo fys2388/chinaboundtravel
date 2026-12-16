@@ -82,7 +82,7 @@ class FeishuYearlyReporter:
                 if suggestion:
                     lines.append(f"  - 💡 建议: {suggestion}")
             else:
-                lines.append(f"- **{key}}: {value}")
+                lines.append(f"- **{key}**: {value}")
         lines.append("")
         lines.append("*以上洞察由自主 Agent 分析生成，仅供参考*")
         return "\n".join(lines)
@@ -378,6 +378,18 @@ class FeishuYearlyReporter:
 
         # 自动运营建议（基于真实数据精准生成）
         data["advice_section"] = report_advice.advice_section(data, "yearly")
+
+        # 社媒年度数据（reports/social 资产库离线读取；失败不阻断年报）
+        try:
+            from social_reports import social_period_summary
+            _sw = social_period_summary(365)
+            data["social_period"] = _sw
+            print(f"📱 社媒年度数据: {_sw.get('total_published', 0)} 条 "
+                  f"({_sw.get('period_start')} ~ {_sw.get('period_end')})")
+        except Exception as _e:
+            data["social_period"] = None
+            print(f"   ⚠️ 社媒年度数据不可用: {_e}")
+
         return data
 
     # ---------- 卡片 ----------
@@ -415,6 +427,10 @@ class FeishuYearlyReporter:
 - 联盟佣金：**${tp_rev:.2f}**
 - 邮件订阅：**{ml_total} 人**"""
 
+        # 📱 社媒运营（collect_data 末尾采集；渲染逻辑见 social_reports.social_period_section_md）
+        from social_reports import social_period_section_md
+        social_section = social_period_section_md(data.get("social_period"))
+
         review = f"""---
 ## ✅ 去年计划复盘（OKR 对齐）
 | 计划项 | 优先级 | 状态 | 周期 |
@@ -433,6 +449,7 @@ class FeishuYearlyReporter:
                        "content": f"📊 ChinaBound Travel 年度运营报告 | {label}"}},
             "elements": [
                 {"tag": "div", "text": {"tag": "lark_md", "content": main}},
+                {"tag": "div", "text": {"tag": "lark_md", "content": social_section}},
                 ({"tag": "div", "text": {"tag": "lark_md", "content": self._build_agent_insights_section()}} if self.agent_insights else None),
                 ({"tag": "div", "text": {"tag": "lark_md", "content": data.get("okr_section", "")}}
                  if data.get("okr_section") else None),
