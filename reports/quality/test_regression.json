@@ -1,81 +1,16 @@
 {
-  "generated_at": "2026-12-15T02:26:49+00:00",
+  "generated_at": "2026-12-16T02:32:27+00:00",
   "counts": {
     "collected": 1347,
-    "failed": 7,
-    "passed": 1340,
+    "failed": 0,
+    "passed": 1347,
     "skipped": 0,
     "baseline": 0,
-    "new_failures": 7,
+    "new_failures": 0,
     "fixed_failures": 0
   },
-  "new_failures": [
-    {
-      "node_id": "tests.test_brand_legacy_pilot::test_internal_links_audit_clean_for_pilots",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    },
-    {
-      "node_id": "tests.test_internal_links::test_markdown_audit_clean",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    },
-    {
-      "node_id": "tests.test_okr_and_experiment_semantics.TestExperimentPhantom::test_registry_age_days_detects_stale",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    },
-    {
-      "node_id": "tests.test_workflow_names::test_error_alert_covers_critical_workflows",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    },
-    {
-      "node_id": "tests.test_workflow_names::test_monitored_names_exist_in_repo",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    },
-    {
-      "node_id": "tests.test_workflow_names::test_retry_failed_matches_real_names",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    },
-    {
-      "node_id": "tests.test_workflow_yaml::test_all_workflows_parse",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    }
-  ],
+  "new_failures": [],
   "fixed_baseline_failures": [],
-  "all_current_failures": [
-    "tests.test_brand_legacy_pilot::test_internal_links_audit_clean_for_pilots",
-    "tests.test_internal_links::test_markdown_audit_clean",
-    "tests.test_okr_and_experiment_semantics.TestExperimentPhantom::test_registry_age_days_detects_stale",
-    "tests.test_workflow_names::test_error_alert_covers_critical_workflows",
-    "tests.test_workflow_names::test_monitored_names_exist_in_repo",
-    "tests.test_workflow_names::test_retry_failed_matches_real_names",
-    "tests.test_workflow_yaml::test_all_workflows_parse"
-  ],
-  "blocking": true
+  "all_current_failures": [],
+  "blocking": false
 }
