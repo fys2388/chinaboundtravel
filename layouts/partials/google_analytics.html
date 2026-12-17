@@ -25,6 +25,10 @@
     function gtag() {
       try { dataLayer.push(arguments); } catch (e) { /* silent */ }
     }
+    // 暴露到全局：cookie-consent.html 与 single.html 里的
+    // `typeof gtag === 'function'` 依赖全局 gtag。IIFE 内的局部声明对它们
+    // 不可见，会导致 page_view 补发和 affiliate_click 事件被静默跳过。
+    window.gtag = gtag;
 
     // Consent Mode v2 - default denied until user chooses (GDPR compliant).
     // Returning visitors with saved consent are read inline so page_view is
@@ -49,11 +53,39 @@
       }
     } catch (e) { /* ignore */ }
 
+    // 来源兜底：t.co / 社媒 referrer 且 URL 无 utm_source 时补写。
+    // t.co 跳转会丢掉发布时带的 query，落地页因此拿不到来源；这里按 referrer
+    // 把来源补回 URL，配合 cookie-consent 在同意后补发的 page_view 一起生效。
+    try {
+      if (!/[?&]utm_source=/.test(window.location.search)) {
+        var ref = document.referrer || '';
+        var src = '';
+        if (/t\.co|(^|\.)x\.com|twitter\.com/i.test(ref)) src = 'x';
+        else if (/instagram\.com/i.test(ref)) src = 'instagram';
+        else if (/facebook\.com/i.test(ref)) src = 'facebook';
+        else if (/pinterest\.com/i.test(ref)) src = 'pinterest';
+        if (src) {
+          var d = new Date();
+          var stamp = d.getFullYear().toString()
+            + ('0' + (d.getMonth() + 1)).slice(-2)
+            + ('0' + d.getDate()).slice(-2);
+          var sep = window.location.search ? '&' : '?';
+          history.replaceState(null, '', window.location.href + sep
+            + 'utm_source=' + src
+            + '&utm_medium=social'
+            + '&utm_campaign=cbt_social_' + stamp
+            + '&utm_content=' + src + '_v1');
+        }
+      }
+    } catch (e) { /* ignore */ }
+
     try {
       gtag('consent', 'default', defaultConsent);
       gtag('js', new Date());
+      // send_page_view 关闭：denied 状态下发出的 page_view 不会进报告，
+      // 改由 cookie-consent 在用户同意后补发，避免首次落地浏览永久丢失。
       gtag('config', '{{ site.Params.analytics.google.TrackingID }}', {
-        'send_page_view': true
+        'send_page_view': false
       });
       // 动态注入 gtag.js：只有非内部访问才走到这里。内部访问在上面的 return
       // 已退出，永远不会创建这个 script 元素 → GA4 零事件。

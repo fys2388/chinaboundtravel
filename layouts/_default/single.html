@@ -129,8 +129,10 @@
             if (link) send(link);
         });
         // mid-content CTA links (P1-GROWTH-12 REV-001): same affiliate_click event, only placement differs
+        // 2026-12-17: 去掉 data-affiliate-placement 硬性要求。表格/保险 shortcode 生成的
+        // affiliate-link 不带该属性，导致这些 CTA 只被 GA4 增强测量捕获、丢失归因参数。
         document.addEventListener('click', function (e) {
-            var link = e.target && e.target.closest ? e.target.closest('a.affiliate-link[data-affiliate-placement]') : null;
+            var link = e.target && e.target.closest ? e.target.closest('a.affiliate-link') : null;
             if (!link || !link.closest || link.closest('.article-affiliate')) return;
             send(link);
         });
