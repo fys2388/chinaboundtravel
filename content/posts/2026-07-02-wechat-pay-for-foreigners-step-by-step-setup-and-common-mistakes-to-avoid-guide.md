@@ -286,3 +286,5 @@ WeChat Pay transforms your travel experience in China from a constant scramble f
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
 - [Traveling To China For Business 2026: Meetings, Dining &](/posts/china-business-travel-guide-meetings-dining-and-networking/)
+
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)

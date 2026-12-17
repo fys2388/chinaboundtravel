@@ -337,3 +337,5 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
 - [Is China Safe For Solo Female Travelers: Honest 2026 Guide](/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/)
+
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)

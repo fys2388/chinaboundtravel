@@ -194,6 +194,8 @@ Another thing to keep in mind when visiting the Chengdu Panda Base is the crowds
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### What should I know about dos and donts in china?
