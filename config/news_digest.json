@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-16T18:11:13.662330+00:00",
-  "last_updated_date": "2026-12-16",
+  "last_updated": "2026-12-17T03:23:31.595859+00:00",
+  "last_updated_date": "2026-12-17",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,7 +9,7 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -27,6 +27,28 @@
         "_hash": "f1c408210991"
       },
       {
+        "title": "China extends visa-free entry for 49 countries through 2028 - GoKunming",
+        "summary": "China extends visa-free entry for 49 countries through 2028 GoKunming",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjljR3JhNGRLQ3liVkhUU0ZLaG1KbVYxZ1hzaXFiWjVIVGFBS1l0Uk10NU8xM0xwRHk4NVVNVUh4amZrOXVidTNuWEE3OXMxUE1USTRoYVM0TzEweWEyeklSVFZPSUotVWprUGF0bXo5b2s0RG9TQ1NsT2xhSWdvYWk1UWduTTlHVnNZYzN3bVhfdXd2QmNsdUplNThRNVFSOGhKNFN3?oc=5",
+        "date": "2026-12-07",
+        "source": "Google News RSS",
+        "source_query": "China+visa+free+transit+240+hour",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "1c7b49682fcf"
+      },
+      {
+        "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 - deeparrival.com",
+        "summary": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 deeparrival.com",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzRyVlludUlWQngwamdNNGRJcHdqQXI5Y1lqVjQ5VzZkeXN4WFMzR1ROR1NvLU8zOXd5Xy1mUGREN3R1UUV5dkJSWk5tSGJKVFNrNFQtUC1qLW5md3B2YzFpZWVBM2FLUmRQSUZmd2otNnczbmNtOFJMZ0JvUmJtajJoU3h6SEFiYWFnZENsVFNTY016d3lMdmtn?oc=5",
+        "date": "2026-12-05",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "2993ccf951fc"
+      },
+      {
         "title": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase",
         "summary": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFNpTmpvSHh4bzlleGZzV0RQWlNuU1pISGZqOXVla3g2czk0UjJvcDVYRGJXZVp5RkI0aG93a2ZHNnVXVjlDNkdlUkRvSmxEYWh2WXV2cmk3WjdVSDhfMDJMSFBUUHA2ZjNaTlFId2UyeGFzMUx3R2hfWlF3cC1teU9kQ01xbktJUGRYbzc4LWhyTkZmWTFNYnNGcDZGeF91SWR6Njl0anhNT3dFRnc?oc=5",
@@ -36,17 +58,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "b3c42ebf72b8"
-      },
-      {
-        "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com",
-        "summary": "China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYVc1RVhUU1lQWlV5cHk1c3k1dDVpWFVsalIxQnBkSXZNQkdsMFNFdm1MRHdHYzdlaHRib1QtdnlDbXBWZ0ZMWjhQcFJWTWhJT29KYVRNNlhqQ25aUmpxcG5QeXdUdHQwUHZqOTZBdUd0V3d6?oc=5",
-        "date": "2026-12-03",
-        "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "768492ef87fd"
       },
       {
         "title": "China extends 30-day visa-free entry for 49 countries through 2028 - Yahoo Finance",
@@ -82,72 +93,50 @@
         "_hash": "98bb2ff433bf"
       },
       {
-        "title": "China Extends Visa-Free Policy Until 2028 for 49 Countries—Full List - Newsweek",
-        "summary": "China Extends Visa-Free Policy Until 2028 for 49 Countries—Full List Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3VrSjduUFViY2lGMzhMNVN4Y052N3RsMEI2MEp3WTZMeW5kN1FVcXlBUlJrdEFNRnduRUJtbV8waFlfaF91OE1LcEVkTWVZMnI3WVVXdE9vYXdUWWJmOEw2NjJJa09sS00yUm5Ta0pGSmY1a1hOdHFmdVEzekQ1SkQ0aHBSbFpaZi0xZnhLc0Zjd2gxcjFLV2U5ZndSdjNBRmhXbQ?oc=5",
+        "title": "China extends visa-free entry for 49 countries through the end of 2028 - Global Times",
+        "summary": "China extends visa-free entry for 49 countries through the end of 2028 Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pOHNNVEFNN0NZQU9XMjJIQk9UZ2ZVVXVUbkx6V2UySHlNZFhvUWZwaGcxeXlWRmpJQVN3ZTY5WUZfQ0p5azR5MmhnejdpVFV3b3lTc0RnV2d2cDNZNktqN0Vn?oc=5",
         "date": "2026-12-01",
         "source": "Google News RSS",
         "source_query": "China+entry+policy+foreign+travelers",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "efb21885bc59"
+        "_hash": "f28764b337d9"
       },
       {
-        "title": "China extends visa-free entry for 49 countries through December 31, 2028 - VisasNews",
-        "summary": "China extends visa-free entry for 49 countries through December 31, 2028 VisasNews",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2tqV1lWNElWUmlFdEJhVmVKMkxYVE1XRmhYanc4RVZZWl9ucEZwOVU5SnpxUzlwanJtNjZ6LTJWZU1FeTlXMVByWWVlMm5CY0lheDFELVRtcXRrVzhLY09PaFBLeUVTUlA4WUphX1dydjVPcEYtajFIWTNsWDFSMENmaWN1ZzBjV1cxNkJOLXZKZGctVlRNN1ZmZkRBQQ?oc=5",
+        "title": "China extends visa-free policy to end-2028 - The Straits Times",
+        "summary": "China extends visa-free policy to end-2028 The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTVlQ1ZyM0kxZnZqRHlNUTBzeUZmM3pFQ0xUb2hQU1dlVTlnOFJkVXJrVGxuODh6LTBzT3FzVkFxRmFSTk1rdmtxQlctWjZNWFpZM1lpVms3eHYyQV9TYXV5MXFVM0NrRmVndU1wWWZLZWgzZURXT1ZMZFJNb3Z1SENOeGtxNGgtYmlJU2R3MA?oc=5",
         "date": "2026-12-01",
         "source": "Google News RSS",
-        "source_query": "China+entry+policy+foreign+travelers",
+        "source_query": "China+passport+policy+update",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "5bcde0c806f6"
-      },
-      {
-        "title": "China's 240-hour visa-free transit policy - English.gov.cn",
-        "summary": "China's 240-hour visa-free transit policy English.gov.cn",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
-        "date": "2026-08-21",
-        "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "007efa1b5d47"
+        "_hash": "e2c5b987d6df"
       }
     ],
     "travel_industry": [
       {
-        "title": "Eyes on Hainan | Tourism fair showcases destinations from China and abroad - Anhui News",
-        "summary": "Eyes on Hainan | Tourism fair showcases destinations from China and abroad Anhui News",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmVCUU85SHlkMkdVSXlobTVvQkNJZGEzTi1yay13SUxmWGdLQ2Zhc25BRW90a0ZiZzJrNjZ2YklHTWNIazNucTUtSkpQWUNEemt2cWFlT1BCZ1diM1hFVHRVNzVyT2RReDZaMmp4YmlDY0dxU2JzekplbUtTZHNRUXVXajI?oc=5",
-        "date": "2026-12-16",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "246d441beafc"
-      },
-      {
-        "title": "Why this Arctic island nation is now a hot spot for Chinese tourists - CTV News",
-        "summary": "Why this Arctic island nation is now a hot spot for Chinese tourists CTV News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW93andXbHhqZWUtX2puZzNFVXUtVV9CMEpKYWxIemh4ZTdLcnRrSFhFNTB4d0FDbGVtY2NjYnpjX0xDQWZWbGRTY3FHWkFjb2l6QUFQVW1nbUs3SjNFS00wQnRFbWEycVY3RGNrVXpQSTFHYmVnd3lZQzRqekY5U0JQWTZybUxTa2lUWklGeHBwSWRvQWZndnBlalppZEdhY0hXRF9tMElMa0ZPczJV?oc=5",
-        "date": "2026-12-16",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "e79a226983d6"
-      },
-      {
-        "title": "Nepal promotes adventure tourism at China travel mart - The Tourism Times",
-        "summary": "Nepal promotes adventure tourism at China travel mart The Tourism Times",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2hYc2RuNTZIZG5mWV9pcVhsT0VnaEdNaEJMYkwzdW5xdHVRbmNjNEh5SHNWMTg5XzcxaHhMTTlLaEwwUS1sejkxWllRemd6Z0VlU3VjRXFLaFMxYy1kMGI3elZuNlI1U25SZURQeVZKb3hPVElQQWFpNktUdU1Tc1FqNmVaNlhjZ2hlcDc1S2wxZWZTQkhfSk5DVDVCeGR0WEN3?oc=5",
-        "date": "2026-12-15",
+        "title": "Broadening China's tourism appeal - chinadailyhk",
+        "summary": "Broadening China's tourism appeal chinadailyhk",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NVXRtcTcwSE9WZ0FMbEJ4ZGtlM3V2MjlZcnNfQXhFYXR4QTlxNi1pYUFHRm94VVRsT1FORWZXbnc4S2NMZDVpWUVBbXJYUWd1WUFEV3B3ZjU?oc=5",
+        "date": "2026-12-17",
         "source": "Google News RSS",
         "source_query": "China+travel+industry+2026",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "ccc833ce0440"
+        "_hash": "f0b4f9fea3ee"
+      },
+      {
+        "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo! Finance Canada",
+        "summary": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWpzZS0xSW9YMWxxY0VjbGNpaHRZZjJuUk5KQTZYNkJZWkN6eGJVdFdhVU1JaEs4NU92cFhnTzlvSmZEUTd2OGZYejlhWU5zMzFzWFBxWWcyVzFDejQtd1Zfdkx4bF9Jd2lpNDZWd3o5RTNTeldwenBFYTdKc2ZWaTUxdGZKa0w4X0pTLUJPMkJYUHNF?oc=5",
+        "date": "2026-12-16",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "fc27176d826a"
       },
       {
         "title": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News",
@@ -183,15 +172,15 @@
         "_hash": "d63881bb7473"
       },
       {
-        "title": "Could inbound tourism be China's next economic growth engine? - CNBC",
-        "summary": "Could inbound tourism be China's next economic growth engine? CNBC",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPREljRUNCWmxXa3RWSW8xTnRFaGJWSVMwaGlQT2Q3eW1MLVlGV29UbEtqb1pDUjAzQVltdzFacjg3czl4MmRwaDRXc0p0WXVlbGR5bjBLdGpOU0RwbS11UUlGQm1QYU9XNlFZRjMyWmhBVy0xcFRSd0lfczdzbGdld214RjVLbXdJQmx3MTFMNFg0YmZYWUZUMFNyWkZQM3FScTlpMmp3MVpPMUVVbHc?oc=5",
-        "date": "2026-12-10",
+        "title": "China is opening up to the world, 30 days at a time - The Economist",
+        "summary": "China is opening up to the world, 30 days at a time The Economist",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHE1RXdYVlNRUmZZcF9UWURzckpIQkNKSGhHUlNLUExWTHRTVUloaGhzeW5oVmhmMzZPOUZxMnlMWWRoaWstdVNOQjg1MHVaZWVfVVhWMnh0bjUwUTJDdnhMZ0JtM25sZVFERDcwNDA1ZFlYcFJFTXBKU2ptajhmd2ozS2dINHdDQ1l5QXhqeFRNV1lCVVZVaA?oc=5",
+        "date": "2026-12-07",
         "source": "Google News RSS",
         "source_query": "China+inbound+tourism",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "7d9859d2ab5a"
+        "_hash": "8c61eae47b69"
       },
       {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
@@ -205,17 +194,6 @@
         "_hash": "98bb2ff433bf"
       },
       {
-        "title": "China’s Inbound Tourism Has Room to Grow, Trip.com CEO Says - Caixin Global",
-        "summary": "China’s Inbound Tourism Has Room to Grow, Trip.com CEO Says Caixin Global",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYUVkcHp6aHVKYUVqdjk3Q1kyY2VtanAtTjR0Z0txYWJjSmFXN1YzcjluUUwtX1lJTDZvTjZPV3k4SDdUZGNhak5qd1JRWGVYeElaRHFwWlNvOFNVN242SHNTU3lDa1pLUG5udHB6bkFvcXNCcFJoZUtrR2hhc3h1ZnJzWnhsUG5IdTg0cHVpckJYMzRraHcxSTk4TjNsRW1ka1dVemEyZll5MW5vSi1NNA?oc=5",
-        "date": "2026-11-20",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "d5bb78f10bff"
-      },
-      {
         "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
         "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
@@ -225,6 +203,28 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "f9c470f71dbe"
+      },
+      {
+        "title": "China tightens travel restrictions for citizens - BBC",
+        "summary": "China tightens travel restrictions for citizens BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HN2R0OGJtZHhZNXdSNnZQNGtKcGgyTGpJY1JxWEZWckNfQ0NIX1J5Y0lFNkZnV3lncXEzZFhEY1Q2aGJpMEcyVVIwdENwTWwtcl9JRTIzQ2lGek0?oc=5",
+        "date": "2026-09-15",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "a670e57dd7ee"
+      },
+      {
+        "title": "China Issues New Regulations on Exit and Entry Administration - Newland Chase",
+        "summary": "China Issues New Regulations on Exit and Entry Administration Newland Chase",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJYbmlYX19xLVBDcVpmRElGQ2V5a3RSZmk4dGRUT3B2TTVRaWd0Um9zYmdlZnpIckctcm1sbzBDclNLM096MF9IUlEwWjNKSks2QnQ4M0NLZ1hqLWhMZlR3OFRJUUV3VmhSNnJ2eUhsLUdzRENfY3FBd0RyS2dpV0Y5TzdDbks0emNxMm5nWEc?oc=5",
+        "date": "2026-08-06",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "f6400329b9d7"
       }
     ],
     "destination_news": [
@@ -306,6 +306,17 @@
         "_hash": "6fe72a77cb3a"
       },
       {
+        "title": "Chongqing Sees Holiday Tourism Gains as Cross-Provincial Travel Picks Up - iChongqing",
+        "summary": "Chongqing Sees Holiday Tourism Gains as Cross-Provincial Travel Picks Up iChongqing",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWN5Y1UxWTdsYmo0OUFKaHhkT2hzX2Q4TmViYW5FRzdSWG1NNmV1MG9Cakk3eXVSTE9nMnl4aW81d25QSmxGbjJ4Mm9Cek94SVFmMFRrYTlNdGpiTUVsZWhZamNPXzc2eDU0RmRBZzBsLVE1SGtsVGl1MHBzXzduSUhUdXowLW1RT3IyZFE5TDI1ZXBaNTNKU3hxRnVlTzd5S2dkX0k5eVowRnQydGRFUk530gG3AUFVX3lxTE5VRV9vSXVTeC16QUpfZG1aSWt5UEdzZ2ZkRWNaTUZKRUg2S3AxREVmM0d5SW5ITDJKSjAzRlU2VTRuWXlsOW1IUGtHY0J0LVBzaDNOTkNLWmR0VEZsZll6TF9BNEhEalI2Q3NXb2gwQXlQZWhXRG5tZWpQRS0yajhERi1Dc0xSY0pSNjF1cy1LeXJDZ0dyREViRWNVNE5iY0tCVWtnckxEVTdtSjBlV2NqbDBvalZTbw?oc=5",
+        "date": "2026-10-10",
+        "source": "Google News RSS",
+        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "5889336961d7"
+      },
+      {
         "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
         "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
@@ -326,20 +337,20 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "a1f287a01061"
-      },
-      {
-        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
-        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
-        "date": "2026-07-23",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "50db6fcb2739"
       }
     ],
     "safety_alerts": [
+      {
+        "title": "China to boost extreme weather warnings by 2027 amid rising climate threats - China Labour Bulletin",
+        "summary": "China to boost extreme weather warnings by 2027 amid rising climate threats China Labour Bulletin",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkFCbEpuRG92cm4yS1FNZlJQZ3dQeGpKNlo4VnJHOEJaeUVlY09JT19TRkxQTkY5R0tfUG42djVFR0lrUlh6Yi1sV2dXN0s5WFhwdmhaVGI0VGJET2NGd3FJNnlpOF93YnJmSTN4bGRjUlczVDBnMG5sOVpUZ3FESWJtSE4xNzJCb2dWUG9xdUdEMnV0VU1tUHBR?oc=5",
+        "date": "2026-12-16",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "a857e21ff8df"
+      },
       {
         "title": "China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media",
         "summary": "China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media",
@@ -352,15 +363,15 @@
         "_hash": "afbb7daf5802"
       },
       {
-        "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post",
-        "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post",
+        "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - SCMP",
+        "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled SCMP",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX29Td1lLdUtFNVhoODFQRExWamc0TTdWSTI4VTQ1aTlwY2tyVGtVOWZEVGxtb2N1dUpHWl9iOTN0MGtCRVo4RGVkakFFYW4xMy1UOTBSbTQ1RVZyOVNxYmVqMFFmVXZSUGJTRjEyd0lHOWg3VUZQSzJCNDhya0JHa3B6R2ZoellDaEhJQm9KSGZrcGpITDJWMVpwTDl0SS1LRWtDTUcyZ3VQLUxCUVcxWndjNUl6RVd5QkV0b0hSVlBNQ1p3aFRyX0Q0QkLSAcwBQVVfeXFMUHYydXdKa1h4NGxvTDI4elZaOHZud2kweTFxT010bzlrVW1HM1EzYW1pSS04V3lyMlVWc0FBMnFjSDZ6WUU5TVR3bllHb1Y0anE1LVVnV2lyNFNlQURLQXJCemtMTlpfbC1lblRIVUFERm92ZVpTcHJ0RmdlSktjQVl4bVh2X25QNU4tRk4ycEh3RmxPamNPaHJodjVCM3hVVml3cGk2aXY5Nm1nVFVXa21iVWJBdWNjbktiRl9ScFNNZS1EVkhaSkxqUTJC?oc=5",
         "date": "2026-12-15",
         "source": "Google News RSS",
         "source_query": "China+weather+warning+travel",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "306e4e34e70b"
+        "_hash": "55977ea711cd"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -427,25 +438,14 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "38c86176c05c"
-      },
-      {
-        "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
-        "summary": "Weather Alert: Typhoon Dolphin U.S. Embassy & Consulates in China",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yV3hGMHA1WU54b3BGVEpYeGFhMVJueXlyMHV4blV1STJBb1dVeFY2NmZJWDlrVGFwdURYQ2hTMmN4V2tyMzl4Vko2S3Rmc21mUHBVX0lMWW9kQlZ0MHZnWXh4RGctZWp6WGJmSDAzMjBUQi1jVGc?oc=5",
-        "date": "2026-08-07",
-        "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "dc0c52f4626a"
       }
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-16] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-14] Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen\n- [2026-12-03] China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase\n  China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase",
-    "travel_industry": "- [2026-12-16] Eyes on Hainan | Tourism fair showcases destinations from China and abroad - Anhui News\n  Eyes on Hainan | Tourism fair showcases destinations from China and abroad Anhui News\n- [2026-12-16] Why this Arctic island nation is now a hot spot for Chinese tourists - CTV News\n  Why this Arctic island nation is now a hot spot for Chinese tourists CTV News\n- [2026-12-15] Nepal promotes adventure tourism at China travel mart - The Tourism Times\n  Nepal promotes adventure tourism at China travel mart The Tourism Times",
+    "visa_policy": "- [2026-12-17] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-14] Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Brazil: Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen\n- [2026-12-07] China extends visa-free entry for 49 countries through 2028 - GoKunming\n  China extends visa-free entry for 49 countries through 2028 GoKunming",
+    "travel_industry": "- [2026-12-17] Broadening China's tourism appeal - chinadailyhk\n  Broadening China's tourism appeal chinadailyhk\n- [2026-12-16] Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo! Finance Canada\n  Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows Yahoo! Finance Canada\n- [2026-12-14] Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News\n  Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News",
     "destination_news": "- [2026-12-14] Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News\n  Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News\n- [2026-12-14] Henan's cultural heritage shines in the contemporary era - China Daily\n  Henan's cultural heritage shines in the contemporary era China Daily\n- [2026-12-14] Chinese cuisine enters UNESCO intangible cultural heritage list - TravelMole\n  Chinese cuisine enters UNESCO intangible cultural heritage list TravelMole",
-    "safety_alerts": "- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
+    "safety_alerts": "- [2026-12-16] China to boost extreme weather warnings by 2027 amid rising climate threats - China Labour Bulletin\n  China to boost extreme weather warnings by 2027 amid rising climate threats China Labour Bulletin\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - SCMP\n  Freezing blizzards shut down central China with 830-plus flights cancelled SCMP"
   },
   "sources": {
     "State Council 57-country notice": 1,
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-16T18:11:13.662517+00:00"
+  "official_state_checked_at": "2026-12-17T03:23:31.596059+00:00"
 }
