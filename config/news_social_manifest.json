@@ -1270,9 +1270,49 @@
         "x"
       ],
       "success": true
+    },
+    "a857e21ff8df": {
+      "title": "China to boost extreme weather warnings by 2027 amid rising ",
+      "posted_at": "2026-12-17T06:58:30.700837+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "afbb7daf5802": {
+      "title": "China to expand extreme weather warnings in 2027 after deadl",
+      "posted_at": "2026-12-17T06:58:32.890391+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "55977ea711cd": {
+      "title": "Freezing blizzards shut down central China with 830-plus fli",
+      "posted_at": "2026-12-17T06:58:34.907033+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "f0b4f9fea3ee": {
+      "title": "Broadening China's tourism appeal - chinadailyhk",
+      "posted_at": "2026-12-17T06:58:36.529811+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "fc27176d826a": {
+      "title": "Experience China Highlights Local Culture and Independent Tr",
+      "posted_at": "2026-12-17T06:58:38.641433+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-16T12:10:05.928672+00:00",
-  "total_posts": 153,
+  "last_run": "2026-12-17T06:58:38.641453+00:00",
+  "total_posts": 158,
   "total_failures": 141
 }
