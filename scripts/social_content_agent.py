@@ -158,50 +158,53 @@ _PLATFORM_CTAS = {
     "x":         {},  # X 跳过 CTA 注入，字符数限制严格
 }
 
-# 平台专属 Hook 模板（按内容类型区分，替代策略文件中的零碎关键词）
-_PLATFORM_HOOK_TEMPLATES = {
-    "ig": {
-        "knowledge": "Research-backed facts about {topic} every traveler should know.",
-        "tip":       "Essential {topic} tips most first-time visitors miss.",
-        "story":     "What travelers discover about {topic} — practical lessons from the ground.",
-        "visual":    "Visual guide to {topic}: what to see and capture.",
-        "conversion":"Everything you need to know about {topic} — in one practical guide.",
-    },
-    "pinterest": {
-        "knowledge": "{title} | Research-backed facts about {topic} every traveler should know.",
-        "tip":       "{title} | Essential {topic} tips most first-time visitors miss.",
-        "story":     "{title} | What travelers discover about {topic} — practical lessons from the ground.",
-        "visual":    "{title} | Visual guide to {topic}: what to see and capture.",
-        "conversion":"{title} | Everything you need to know about {topic} — in one practical guide.",
-    },
-    "fb": {
-        "knowledge": "Research-backed facts about {topic} every traveler should know.",
-        "tip":       "Essential {topic} tips most first-time visitors miss.",
-        "story":     "What travelers discover about {topic} — practical lessons from the ground.",
-        "visual":    "Visual guide to {topic}: what to see and capture.",
-        "conversion":"Everything you need to know about {topic} — in one practical guide.",
-    },
-    "x": {
-        "knowledge": "Research-backed facts about {topic}.",
-        "tip":       "Essential {topic} tips most first-timers miss.",
-        "story":     "What travelers discover about {topic} — lessons from the ground.",
-        "visual":    "Visual guide to {topic}.",
-        "conversion":"{topic}: everything you need in one guide.",
-    },
+# Hook 生成：2026-12-17 重写。
+# 旧实现把关键词塞进 "Research-backed facts about X" / "Essential X tips" 这类句式，
+# 四个平台输出几乎一样，读起来就是填空。现在改为按内容类型从 description 取
+# 不同句子，同一篇文章的多个帖子不会说同一句话。
+_CTYPE_SENTENCE_INDEX = {
+    "knowledge": 0,
+    "tip": 1,
+    "story": 2,
+    "visual": 3,
+    "conversion": 4,
 }
 
 
+def _sentences(text: str) -> list:
+    """把 description 切成句子，过滤太短/太长的碎片。"""
+    if not text:
+        return []
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    return [p.strip() for p in parts if 20 < len(p.strip()) < 300]
+
+
 def _build_platform_hook(article: dict, platform: str, ctype: str) -> str:
-    """根据平台和类型，从模板生成 Hook（替代策略文件中破碎的 🔥 keyword 注入）。"""
-    kws = _article_keywords(article)
-    topic = kws[0].replace("-", " ").title() if kws else "China travel"
-    title = truncate(article.get("title") or "", 60)
-    templates = _PLATFORM_HOOK_TEMPLATES.get(platform, _PLATFORM_HOOK_TEMPLATES["ig"])
-    tpl = templates.get(ctype, templates["knowledge"])
-    try:
-        return tpl.format(topic=topic, title=title)
-    except KeyError:
-        return tpl.format(topic=topic)
+    """用文章的具体内容生成 Hook，而不是把关键词填进固定句式。
+
+    按 ctype 取 description 的不同句子；句子不够时退回最后一句或标题。
+    平台只做包装差异：Pinterest 用标题做搜索词，X 要短，visual 用标题。
+    """
+    sents = _sentences(article.get("description", ""))
+    title = truncate((article.get("title") or "").strip(), 90)
+    idx = _CTYPE_SENTENCE_INDEX.get(ctype, 0)
+    if idx < len(sents):
+        piece = sents[idx]
+    elif sents:
+        piece = sents[-1]
+    else:
+        piece = ""
+    piece = piece or truncate(title, 80) or "China travel"
+
+    if platform == "pinterest":
+        if title and title[:20].lower() != piece[:20].lower():
+            return f"{title} — {piece}"
+        return piece
+    if platform == "x":
+        return truncate(piece, 100)
+    if ctype == "visual":
+        return truncate(title, 90) or piece
+    return truncate(piece, 155)
 
 
 def apply_strategy_to_caption(caption: str, platform: str, content_type: str) -> str:
@@ -584,36 +587,56 @@ def _image_scene(article: dict) -> str:
             return scene
     return "iconic China travel scene, landmarks and culture"
 
+# 光线与构图变体：避免所有配图都是同一种「明亮自然光 + 完美构图」的 AI 感。
+_LIGHT_VARIANTS = [
+    "soft morning light with gentle shadows",
+    "late afternoon sun, warm long shadows",
+    "overcast diffused light, muted natural colors",
+    "blue hour, cool ambient light",
+    "harsh midday sun, strong contrast",
+    "window light falling across the subject",
+]
+
+_FRAMING_VARIANTS = [
+    "wide establishing shot",
+    "tight detail shot",
+    "low angle looking up",
+    "layered depth with foreground interest",
+    "symmetrical centred composition",
+    "candid off-centre framing",
+]
+
+
+def _pick(variants: list, seed: str) -> str:
+    """按稳定 seed 选变体，同一输入每次结果一致。"""
+    h = hashlib.md5(seed.encode("utf-8")).digest()[0]
+    return variants[h % len(variants)]
+
+
 def build_image_prompt(article: dict, ctype: str, platform: str) -> str:
-    """配图生成提示词：文章主题 × 平台比例 × 内容类型三因素差异化（保证每条帖子提示词唯一）。"""
+    """配图提示词：场景 × 平台比例 × 内容类型 × 光线 × 构图。
+
+    2026-12-17 重写：去掉 "Ultra-detailed / 8k resolution / award-winning magazine
+    quality" 这类词。它们会把每一张图推向同一种「完美 AI 旅游图」质感，正是
+    肉眼能看出 AI 味的来源。改成 documentary 纪实风格 + 可变化的光线和构图。
+    """
     title = article.get("title") or "China travel"
     desc = (article.get("description") or "").strip()
     scene = _image_scene(article)
+    seed = f"{title}|{platform}|{ctype}"
+    light = _pick(_LIGHT_VARIANTS, seed + "|light")
+    framing = _pick(_FRAMING_VARIANTS, seed + "|frame")
     ratio_map = {
-        "ig": "vertical 4:5 composition",
-        "pinterest": "vertical 2:3 composition",
-        "x": "wide landscape 16:9 composition",
-        "fb": "landscape 16:9 composition",
+        "ig": "vertical 4:5 frame",
+        "pinterest": "vertical 2:3 frame",
+        "x": "wide 16:9 frame",
+        "fb": "wide 16:9 frame",
     }
-    ctype_angle = {
-        "knowledge": "educational",
-        "tip": "clean and practical",
-        "story": "evocative storytelling",
-        "visual": "striking instagram-worthy",
-        "conversion": "inviting click-worthy",
-    }
-    desc_extra = f" Key elements: {desc[:140]}." if desc else ""
+    desc_extra = f" Showing: {desc[:120]}." if desc else ""
     return (
-        f"Ultra-detailed professional travel photography of {scene}, "
-        f"for social media '{title}'. {ratio_map.get(platform, 'travel')} composition, "
-        f"{ctype_angle.get(ctype, 'high quality')} style, natural lighting, "
-        f"vibrant natural colors, photorealistic, 8k resolution, sharp focus, "
-        f"award-winning travel magazine quality, no text, no watermark, "
-        f"realistic photography only, no abstract, no illustration, no cartoon, "
-        f"no vector, no 3d render, no digital art, no minimalism, ZERO people, "
-        f"ZERO persons, ZERO faces, ZERO portraits, ZERO human figures, ZERO humans, "
-        f"ZERO crowd, ZERO tourists, ZERO man woman child, empty scene, pure "
-        f"architecture landscape food objects only, absolutely no human beings whatsoever{desc_extra}"
+        f"{scene}. {ratio_map.get(platform, 'natural frame')}, {framing}, {light}."
+        f"{desc_extra} Documentary travel photography, natural colour, real texture, "
+        f"unposed. No text, no watermark, no people, no faces."
     )
 
 

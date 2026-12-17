@@ -22,7 +22,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 cover:
-  image: "https://www.chinaboundtravel.com/img/china-dest/general/alipay-wechat-pay-foreigners-guide.webp"
+  image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-09-08-alipay-vs-wechat-pay-which-tourists-should-use-china-2026.jpg"
 categories: ["payment", "tech"]
 last_updated: "2026-09-08"
 fact_checked: "2026-09-13"
