@@ -15,7 +15,7 @@
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: ai_forbidden_word",
-      "updated_at": "2026-12-17T03:56:42.300360"
+      "updated_at": "2026-12-17T14:26:54.464284"
     },
     {
       "type": "ai_forbidden_word",
@@ -30,7 +30,7 @@
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: cheapest",
-      "updated_at": "2026-12-17T03:56:42.306907"
+      "updated_at": "2026-12-17T14:26:54.471387"
     },
     {
       "type": "meta_description_too_long",
