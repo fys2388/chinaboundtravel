@@ -14,7 +14,7 @@ description: "China extends 240-hour visa-free transit to 57 countries in 2026. 
 ShowToc: true
 TocOpen: false
 cover:
-  image: "https://www.chinaboundtravel.com/img/china-dest/general/china-extends-144-hour-visa-free-transit-policy-to-more-countries.webp"
+  image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-07-08-travel-safety-guide.webp"
 canonicalURL: "https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/"
 categories: ["visa", "cities"]
 last_updated: "2026-11-28"
