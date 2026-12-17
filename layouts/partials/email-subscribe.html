@@ -106,6 +106,15 @@
             });
             var data = await resp.json();
             msg.style.display = 'block';
+            // 2026-12-17: 订阅转化事件。此前表单无任何 GA4 事件，订阅行为在
+            // GA4 中完全不可见，只能从 MailerLite 后台看到。
+            if (resp.ok && data.success && typeof gtag === 'function') {
+                gtag('event', 'subscribe', {
+                    page_path: window.location.pathname,
+                    lead_magnet: form.dataset.magnet || 'visa-free-checklist',
+                    source: form.dataset.source || 'article'
+                });
+            }
             // P0-FIX (2026-09-20): 不能只看 success。旧实现下 success 恒为 true，
             // 而 delivered_pdf 可能为 false（PDF 邮件实际没发出去），客户会被告知
             // 「指南在路上」然后永远收不到。按客户真正收到的东西分三档，并给兜底直链。

@@ -201,6 +201,20 @@
         localStorage.setItem(STORAGE_KEY, JSON.stringify(consent));
     }
 
+    // page_view 补发：google_analytics.html 已关闭 send_page_view，
+    // 由这里在同意（或返回访客已同意）后补发一次，避免首次浏览丢失。
+    // 同一页面只发一次，防止保存设置时重复计数。
+    var pageViewSent = false;
+    function sendPageViewOnce() {
+        if (pageViewSent) return;
+        pageViewSent = true;
+        if (typeof gtag !== 'function') return;
+        gtag('event', 'page_view', {
+            page_location: window.location.href,
+            page_title: document.title
+        });
+    }
+
     function showBanner() {
         var el = document.getElementById(BANNER_ID);
         if (el) el.style.display = 'block';
@@ -237,6 +251,8 @@
                 'analytics_storage': consent.analytics ? 'granted' : 'denied'
             });
         }
+        // 同意后补发 page_view（send_page_view 已关闭）
+        if (consent.analytics) sendPageViewOnce();
         // --- Legacy fallback: ga-disable flag (belt-and-suspenders) ---
         var disableKey = 'ga-disable-' + GA_ID;
         if (!consent.analytics) {
