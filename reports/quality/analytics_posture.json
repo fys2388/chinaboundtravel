@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T20:42:56.521387+00:00",
+  "checked_at": "2026-12-17T03:56:40.992179+00:00",
   "base_url": "https://www.chinaboundtravel.com",
   "pages_checked": [
     "/",
@@ -16,7 +16,7 @@
       "destinations": [
         "G-GECBME3YVJ"
       ],
-      "payload_bytes": 552378
+      "payload_bytes": 552292
     }
   },
   "measurement_ids": [
