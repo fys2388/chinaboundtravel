@@ -141,12 +141,13 @@ def test_validate_copy_rejects_first_person():
 
 
 def test_image_prompt_present(article):
-    # build_image_prompt 把 platform/ctype 映射成语义描述词（ig->竖构图 4:5，
-    # visual->striking instagram-worthy 风格），不再注入原始字面量。
-    # 断言映射产物存在，验证「平台比例 × 内容类型」差异化仍然生效。
+    # build_image_prompt 把 platform/ctype 映射成语义描述词（ig->竖构图 4:5）。
+    # 2026-12-17 改为 documentary 纪实风格 + 光线/构图变体，去掉
+    # "8k resolution / award-winning magazine quality" 这类 AI 味词。
     p = sga.build_image_prompt(article, "visual", "ig")
-    assert "vertical 4:5 composition" in p   # ig 平台构图
-    assert "striking instagram-worthy" in p  # visual 内容类型风格
+    assert "vertical 4:5 frame" in p          # ig 平台构图
+    assert "Documentary travel photography" in p  # 纪实风格
+    assert "award-winning" not in p           # 不再有 AI 味形容词
 
 
 # ============================================================

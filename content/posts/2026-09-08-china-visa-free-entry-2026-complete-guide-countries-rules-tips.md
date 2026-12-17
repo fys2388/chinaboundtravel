@@ -21,7 +21,7 @@ ShowToc: "true"
 TocOpen: "false"
 weight: "1"
 cover:
-  image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-06-02-ultimate-guide-to-china-visa-for-tourists.webp"
+  image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-09-08-china-visa-free-entry-2026-complete-guide-countries-rules-tips.jpg"
 categories: ["visa", "travel"]
 last_updated: "2026-09-08"
 fact_checked: "2026-09-13"

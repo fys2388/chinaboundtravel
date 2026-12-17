@@ -10,7 +10,7 @@ layout: "single"
 draft: false
 author: "Joran"
 cover:
-  image: "https://www.chinaboundtravel.com/img/china-dest/zhangjiajie/2026-06-30-zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park.webp"
+  image: "https://www.chinaboundtravel.com/img/china-dest/beijing/7-day-china-first-timer-itinerary-beijing-xian-shanghai.webp"
   alt: "China travel itinerary planning"
 keywords: ["china itinerary", "china travel plan", "7 days china", "china visa", "china guide", "china visa itinerary", "china visa application itinerary", "china itinerary sample", "7 day china visa itinerary"]
 ---
