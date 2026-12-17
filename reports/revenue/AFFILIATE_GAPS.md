@@ -1,6 +1,6 @@
 # AFFILIATE GAPS
 
-- Generated: 2026-12-10
+- Generated: 2026-12-17
 
 Detection rules:
 - A: high commercial intent + no affiliate
@@ -32,17 +32,16 @@ Detection rules:
 | cbt-95d9a1b95440 | https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-07-monthly-update/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
 | cbt-698862ce2129 | https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=4 |
 | cbt-6a164e0e8077 | https://www.chinaboundtravel.com/posts/dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=5 |
-| cbt-1005a037234b | https://www.chinaboundtravel.com/posts/food-recommendations-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=4 |
-| cbt-6f28480baea0 | https://www.chinaboundtravel.com/posts/how-to-survive-chinese-train-station/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=2 |
+| cbt-0897b4c56074 | https://www.chinaboundtravel.com/posts/food-recommendations-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=4 |
 | cbt-a349eee78670 | https://www.chinaboundtravel.com/posts/internet-connection-china-esim-vpn-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=1 |
-| cbt-673e981fe6f2 | https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-assessment/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
 | cbt-abb64a856c29 | https://www.chinaboundtravel.com/posts/paypal-alipay-wechat-pay-qr-code-support/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=2 |
 | cbt-558f85f45e9a | https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=6 |
 | cbt-73f33c49bc51 | https://www.chinaboundtravel.com/posts/ultimate-guide-to-china-visa-for-tourists/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
 | cbt-b4ff4381a014 | https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ | C_HIGH_IMPRESSION_ZERO_CLICK | impressions=107.0, clicks=0, partners=3 |
-| cbt-52a577c1b2b8 | https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ | C_HIGH_IMPRESSION_ZERO_CLICK | impressions=107.0, clicks=0, partners=2 |
+| cbt-17c6738ffb32 | https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/ | C_HIGH_IMPRESSION_ZERO_CLICK | impressions=107.0, clicks=0, partners=4 |
 | cbt-e464169c4991 | https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ | C_HIGH_IMPRESSION_ZERO_CLICK | impressions=159.0, clicks=0, partners=2 |
 | cbt-c885da2cf5d9 | https://www.chinaboundtravel.com/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ | D_MULTI_PARTNER_PAGE | distinct partners=5 |
+| cbt-baa2f6fba2f0 | https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ | D_MULTI_PARTNER_PAGE | distinct partners=5 |
 | cbt-92448be1e0ca | https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ | D_MULTI_PARTNER_PAGE | distinct partners=6 |
 | cbt-80ac63165adb | https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-08-monthly-update/ | D_MULTI_PARTNER_PAGE | distinct partners=6 |
 | cbt-6a164e0e8077 | https://www.chinaboundtravel.com/posts/dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/ | D_MULTI_PARTNER_PAGE | distinct partners=5 |
