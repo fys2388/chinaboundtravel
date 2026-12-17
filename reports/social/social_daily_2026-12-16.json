@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "total_published": 8,
-  "total_impressions": 17,
+  "total_impressions": 19,
   "total_clicks": 0,
   "total_uv": 0,
   "by_platform": {
@@ -25,7 +25,7 @@
     },
     "fb": {
       "published": 1,
-      "impressions": 1,
+      "impressions": 3,
       "clicks": 0,
       "uv": 0
     }
