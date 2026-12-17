@@ -74,6 +74,11 @@ jobs:
           echo "首次运行：登记当前存量失败为基线（不阻断）"
           python scripts/test_regression_gate.py --update-baseline
 
+      - name: Check content image duplicates
+        # 防止配图重复回归：cover 重复 / 社媒图重复 / 社媒与博文交叉重复 / 文件缺失。
+        # 2026-12-17 修过 4 组（长城文章用了 7 天行程图、7-day 用了张家界图等）。
+        run: python scripts/content_image_dedupe.py --strict
+
       - name: Run regression gate
         id: gate
         continue-on-error: true
