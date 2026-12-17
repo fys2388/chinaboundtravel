@@ -2265,8 +2265,13 @@ class FeishuDailyReporter:
             yesterday = (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d")
             two_days_ago = (datetime.now() - timedelta(days=2)).strftime("%Y-%m-%d")
             # 周同比：上周同日（D-7）；月同比：上月同日（D-30）
-            last_week_day = (datetime.now() - timedelta(days=7)).strftime("%Y-%m-%d")
-            last_month_day = (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")
+            # D 指昨天（yesterday = now-1），所以 D-7 = now-8、D-30 = now-31。
+            # 2026-12-17 修复：原实现写成 now-7 / now-30，等于拿「昨天」跟
+            # 「上周的前一天 / 上月的前一天」比，整体错位一天。实测 12-16(19人)
+            # 对比 now-7 的 12-10(9人) 得出 +111.1%，而正确的上周同日 12-09 是
+            # 22 人，真实同比为 -13.6%——把「下降」报成了「翻倍增长」。
+            last_week_day = (datetime.now() - timedelta(days=8)).strftime("%Y-%m-%d")
+            last_month_day = (datetime.now() - timedelta(days=31)).strftime("%Y-%m-%d")
             
             print(f"   🔍 正在调用 GA4 API ({yesterday})...")
             
@@ -2820,25 +2825,47 @@ class FeishuDailyReporter:
                 print(f"   ⚠️ MailerLite 总订阅获取失败: {e}")
                 return {"ml_available": False, "ml_error": f"MailerLite API 请求异常: {e}"}
             
-            # 获取昨日新增订阅者（通过 group activity 或 subscribers 列表筛选）
+            # 获取昨日新增订阅者
+            # 2026-12-17 修复：原实现带 params={"sort": "created_at:desc"}，
+            # 而 MailerLite v2 的 /subscribers 不接受 sort 参数，直接返回 HTTP 400。
+            # 代码只在 status_code == 200 时统计，400 不抛异常，于是 new_subscribers
+            # 恒为 0——93 份日报（2026-09-16 起）全部显示"昨日新增 0"，而同期总订阅
+            # 从 3 涨到 18。2026-12-16 实际有 8 人订阅，被报成 0。
+            # filter[created_at] 同样不被支持（Allowed: group, automation, status,
+            # subscribed_from, subscribed_to），所以改用拉全量后本地按日期筛选。
             yesterday = (datetime.now() - timedelta(days=1)).strftime("%Y-%m-%d")
             new_subscribers = 0
             try:
-                resp = requests.get(
-                    "https://connect.mailerlite.com/api/subscribers",
-                    headers=headers,
-                    params={"limit": 100, "sort": "created_at:desc"},
-                    timeout=15
-                )
-                if resp.status_code == 200:
-                    data = resp.json()
-                    subscribers = data.get("data", [])
-                    for sub in subscribers:
-                        created = sub.get("created_at", "")[:10]
-                        if created == yesterday:
+                cursor = None
+                scanned = 0
+                while True:
+                    params = {"limit": 100}
+                    if cursor:
+                        params["cursor"] = cursor
+                    resp = requests.get(
+                        "https://connect.mailerlite.com/api/subscribers",
+                        headers=headers,
+                        params=params,
+                        timeout=15,
+                    )
+                    if resp.status_code != 200:
+                        # 不再静默吞掉：API 失败必须让调用方看见，否则又变回假 0
+                        print(f"   ⚠️ MailerLite 昨日新增查询 HTTP {resp.status_code}: "
+                              f"{resp.text[:150]}")
+                        raise RuntimeError(f"MailerLite subscribers HTTP {resp.status_code}")
+                    payload = resp.json()
+                    for sub in payload.get("data", []):
+                        if (sub.get("created_at") or "")[:10] == yesterday:
                             new_subscribers += 1
+                    scanned += len(payload.get("data", []))
+                    cursor = (payload.get("meta") or {}).get("next_cursor")
+                    if not cursor or scanned >= 10000:
+                        break
             except Exception as e:
                 print(f"   ⚠️ MailerLite 昨日新增获取失败: {e}")
+                # 明确标记不可用，避免把"查询失败"渲染成"新增 0"
+                return {"ml_available": False,
+                        "ml_error": f"昨日新增查询失败: {e}"}
             
             return {
                 "ml_available": True,
