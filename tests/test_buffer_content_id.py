@@ -130,7 +130,9 @@ def test_real_article_frontmatter_content_id_is_parsed():
     sys.path.insert(0, str(SOCIAL_PUBLISHER.parent))
     import social_publisher as sp
 
-    sample = REPO_ROOT / "content" / "posts" / "2026-07-13-navigating-china-with-confidence-a-californians-guide-to-travel-safety.md"
+    # 原样本文章已在内容合并中被删除（8d395f06f "delete 10 merged duplicate
+    # articles"），测试未同步更新，导致 gate 长期红。换一篇仍在库的文章。
+    sample = REPO_ROOT / "content" / "posts" / "144-hour-visa-free-transit-guide.md"
     assert sample.exists()
     info = sp.get_article_info(sample)
     assert re.fullmatch(r"cbt-[0-9a-f]{12}", info["content_id"]), info["content_id"]
