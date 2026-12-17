@@ -3,7 +3,7 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-12-17_seo",
   "created_at": "2026-12-17T03:56:41.640793+00:00",
-  "updated_at": "2026-12-17T15:12:48.193844",
+  "updated_at": "2026-12-17T17:34:37.389113",
   "target_date": "2026-12-17",
   "issue_count": 1,
   "severity_summary": {
@@ -14,7 +14,7 @@
   },
   "issues": [
     {
-      "id": "site_health-7186929c7d5ada6",
+      "id": "site_health-3bb02cacd7821199",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
@@ -31,11 +31,11 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-12-17T15:12:47.819530+00:00"
+      "detected_at": "2026-12-17T17:34:37.015480+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-7186929c7d5ada6",
+    "id": "site_health-3bb02cacd7821199",
     "type": "meta_description_too_long",
     "title": "meta_description_too_long",
     "description": "meta_description_too_long",
@@ -52,7 +52,7 @@
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2026-12-17T15:12:47.819530+00:00"
+    "detected_at": "2026-12-17T17:34:37.015480+00:00"
   },
   "expected_actions": [
     "manual_review"
@@ -61,7 +61,7 @@
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
-    "completed_at": "2026-12-17T15:12:48.193849",
+    "completed_at": "2026-12-17T17:34:37.389119",
     "note": "resolved=0, need_manual=0, failed=0"
   }
 }

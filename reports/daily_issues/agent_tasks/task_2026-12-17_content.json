@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-17_content",
   "created_at": "2026-12-17T03:56:41.591527+00:00",
-  "updated_at": "2026-12-17T15:12:48.046275",
+  "updated_at": "2026-12-17T17:34:37.234756",
   "target_date": "2026-12-17",
   "issue_count": 18,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-17T03:56:41.639712+00:00"
     },
     {
-      "id": "site_health-4dc823dc9fcb568b",
+      "id": "site_health-19396be8000c6dc5",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-17T15:12:47.819470+00:00"
+      "detected_at": "2026-12-17T17:34:37.015422+00:00"
     },
     {
-      "id": "site_health-54ff16f97977712e",
+      "id": "site_health-320a29f65c7a151",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-17T15:12:47.819474+00:00"
+      "detected_at": "2026-12-17T17:34:37.015425+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -331,10 +331,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-17T03:56:41.590540"
+      "detected_at": "2026-12-17T03:56:41.590544"
     },
     {
-      "id": "site_health-3d09d00bb7a9195b",
+      "id": "site_health-6f19a4596e4facd7",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-17T15:12:47.819526+00:00"
+      "detected_at": "2026-12-17T17:34:37.015476+00:00"
     },
     {
       "id": "issue_bbb4d14ddcc6",

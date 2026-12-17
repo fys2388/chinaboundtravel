@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T03:56:39.690021+00:00",
+  "timestamp": "2026-12-17T17:34:32.719724+00:00",
   "source": "site_health_agent",
   "issues": [
     {
@@ -11,11 +11,11 @@
       "agent": "content",
       "assigned": false,
       "assigned_to": "content",
-      "assigned_at": "2026-12-17T03:56:41.591725",
+      "assigned_at": "2026-12-17T17:34:36.968352",
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: ai_forbidden_word",
-      "updated_at": "2026-12-17T15:12:48.035122"
+      "updated_at": "2026-12-17T17:34:37.233012"
     },
     {
       "type": "ai_forbidden_word",
@@ -26,19 +26,11 @@
       "agent": "content",
       "assigned": false,
       "assigned_to": "content",
-      "assigned_at": "2026-12-17T03:56:41.591727",
+      "assigned_at": "2026-12-17T17:34:36.968354",
       "status": "need_manual",
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: cheapest",
-      "updated_at": "2026-12-17T15:12:48.045076"
-    },
-    {
-      "type": "meta_description_too_long",
-      "severity": "low",
-      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-      "message": "Meta description过长(182字符)",
-      "auto_fixable": false,
-      "agent": "seo"
+      "updated_at": "2026-12-17T17:34:37.234055"
     },
     {
       "type": "meta_description_too_long",
@@ -53,6 +45,14 @@
       "severity": "low",
       "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
       "message": "Meta description过长(186字符)",
+      "auto_fixable": false,
+      "agent": "seo"
+    },
+    {
+      "type": "meta_description_too_long",
+      "severity": "low",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "message": "Meta description过长(182字符)",
       "auto_fixable": false,
       "agent": "seo"
     }
