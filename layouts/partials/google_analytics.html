@@ -60,7 +60,7 @@
       if (!/[?&]utm_source=/.test(window.location.search)) {
         var ref = document.referrer || '';
         var src = '';
-        if (/t\.co|(^|\.)x\.com|twitter\.com/i.test(ref)) src = 'x';
+        if (/t\.co|(^|[/.])x\.com|twitter\.com/i.test(ref)) src = 'x';
         else if (/instagram\.com/i.test(ref)) src = 'instagram';
         else if (/facebook\.com/i.test(ref)) src = 'facebook';
         else if (/pinterest\.com/i.test(ref)) src = 'pinterest';
