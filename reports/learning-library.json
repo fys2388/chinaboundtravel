@@ -2255,6 +2255,30 @@
         "position": 27.8
       },
       "metrics_after": {}
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
+      "action": "first_paragraph_intent_flagged",
+      "date": "2026-12-18T07:25:31.687274",
+      "result": "pending",
+      "metrics_before": {
+        "impressions": 461,
+        "clicks": 0,
+        "position": 7.6
+      },
+      "metrics_after": {}
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+      "action": "first_paragraph_intent_flagged",
+      "date": "2026-12-18T07:25:33.010088",
+      "result": "pending",
+      "metrics_before": {
+        "impressions": 175,
+        "clicks": 0,
+        "position": 27.1
+      },
+      "metrics_after": {}
     }
   ]
 }
