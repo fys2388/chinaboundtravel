@@ -162,3 +162,5 @@ Visit [chinaboundtravel.com/pricing](/pricing) to get the latest guide.
 - [China Transportation Guide: Trains, Subways](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/)
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)

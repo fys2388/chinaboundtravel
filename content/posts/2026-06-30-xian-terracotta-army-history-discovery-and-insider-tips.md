@@ -252,6 +252,8 @@ So, what are you waiting for? Book your trip to Xi'an today and experience the w
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### What should I know about xi an terracotta army?

@@ -189,6 +189,8 @@ So what are you waiting for? Start planning your China remote work adventure tod
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### What should I know about remote consultation before a chengdu visit?

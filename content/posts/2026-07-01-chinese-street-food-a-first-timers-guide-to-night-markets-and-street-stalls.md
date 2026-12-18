@@ -18,7 +18,7 @@ cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/food/night-market-chengdu.webp"
 categories: ["food"]
 tags: ["ChinaTravel", "TravelGuide", "China", "EuropeToChina", "Chengdu"]
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 
 ---
 ## Your First Night at a Chinese Night Market
@@ -181,3 +181,5 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 - [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)

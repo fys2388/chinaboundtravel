@@ -339,3 +339,5 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 - [Is China Safe For Solo Female Travelers: Honest 2026 Guide](/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/)
 
 - [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
+
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
