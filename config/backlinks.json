@@ -1,0 +1,9 @@
+{
+  "_note": "外链唯一事实源（手动维护）。Google Search Console 的外链报告只有 UI、没有 API，Ahrefs/Moz 需要付费订阅，因此这里人工登记已提交/已确认的外链，周报/日报从这里读真实数字，不再硬编码。",
+  "_how_to_add": "每铺设一条外链，往 live 数组追加一个对象。字段：url(外链地址) / target_page(本站被链接页) / platform / submitted_at(YYYY-MM-DD) / status(live|pending|removed) / note。status=live 才计入有效外链数。",
+  "_why": "2026-12-18 审计发现 feishu_weekly_report.py 的「有效外链总数」是硬编码的 0 条 / 0%，与事实脱钩：既不知道真实数量，也无法反映团队后续工作。外链是排名从 21 名进入 Page 1 的主要杠杆（当前 0 条），必须可观测。",
+  "updated_at": "2026-12-18",
+  "target_weekly": 5,
+  "live": [],
+  "pending": []
+}

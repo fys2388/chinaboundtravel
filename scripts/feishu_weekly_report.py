@@ -1367,6 +1367,33 @@ class FeishuWeeklyReporter:
         conclusion_text = "📌 本周结论：" + "，".join(conclusions) + "；" if conclusions else "📌 本周结论："
         conclusion_text += f"核心优先级为{', '.join(priority_actions)}。" if priority_actions else "核心优先级为持续优化内容质量。"
 
+        # 外链真实数据（config/backlinks.json 为唯一事实源）
+        # 2026-12-18：原实现把「有效外链总数」和「外链增长」写死成 0 条 / 0%，
+        # 与事实脱钩——既不知道真实数量，也无法反映团队后续工作。GSC 外链报告
+        # 只有 UI 无 API，故改为人工登记文件驱动，并把 social agent 的外链计划
+        # 队列（pending_review）一并显示，让「计划积压」可见。
+        _bl_live, _bl_pending, _bl_target = [], [], 5
+        try:
+            _blp = BLOG_ROOT / "config" / "backlinks.json"
+            if _blp.exists():
+                _bl = json.loads(_blp.read_text(encoding="utf-8"))
+                _bl_live = [b for b in (_bl.get("live") or [])
+                            if (b.get("status") or "live") == "live"]
+                _bl_pending = list(_bl.get("pending") or [])
+                _bl_target = int(_bl.get("target_weekly") or 5)
+        except Exception as _e:
+            print(f"   \u26a0\ufe0f backlinks.json 读取失败: {_e}")
+        try:
+            _q = json.loads((BLOG_ROOT / "config" / "social_external_link_queue.json")
+                            .read_text(encoding="utf-8"))
+            _bl_pending += [i for i in (_q.get("items") or [])
+                            if (i.get("status") or "") == "pending_review"]
+        except Exception:
+            pass
+        _bl_count = len(_bl_live)
+        _bl_prog = round(_bl_count / _bl_target * 100) if _bl_target else 0
+        _bl_status = "\u2705" if _bl_count >= _bl_target else ("\U0001f7e1" if _bl_count else "\U0001f534")
+
         core_kpi_table = f"""{conclusion_text}
 
 ## 🎯 核心指标看板
@@ -1384,7 +1411,7 @@ class FeishuWeeklyReporter:
 | 指标 | 当前值 | 周目标 | 进度 | 状态 |
 | :--- | :--- | :--- | :--- | :--- |
 | GSC 曝光页面 | {indexed_display} 页 | 10 页 | {indexed_progress} | {indexed_status} |
-| 有效外链总数 | 0 条 | 5 条 | 0% | 🔴 |
+| 有效外链总数 | {_bl_count} 条 | {_bl_target} 条 | {_bl_prog}% | {_bl_status} |
 | 联盟链接覆盖率 | {coverage_display} | 100% | {coverage}% | {coverage_status} |"""
 
         channel_table = f"""---
@@ -1419,7 +1446,7 @@ class FeishuWeeklyReporter:
   {og_status} 全站 OG / Twitter Card 社交标签
   {twitter_status} Twitter Card 配置
   {article_schema_status} 文章页 Article 结构化数据
-- **外链增长**：本周新增 0 条 / 累计 0 条
+- **外链增长**：已上线 {_bl_count} 条 / 待执行 {len(_bl_pending)} 条（登记于 config/backlinks.json）
 - **关键词排名**：🔌 待接入 Ahrefs / GSC 关键词数据"""
 
         # 分产品联盟转化统计（各品类 CTA 曝光面 + 点击率对比）

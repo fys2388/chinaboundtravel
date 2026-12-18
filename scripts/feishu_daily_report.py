@@ -2207,7 +2207,8 @@ class FeishuDailyReporter:
     
     def _assess_bot_traffic(self, top_channels, top_countries,
                             users, sessions, pageviews,
-                            bounce_rate, engagement_rate) -> dict:
+                            bounce_rate, engagement_rate,
+                            avg_duration=None, avg_duration_7d=None) -> dict:
         """判断当日流量是否主要由机器/自刷流量构成（无需 IP，基于维度+比率特征）。
 
         为什么不用 IP：GA4 隐私上不出 IP，IP 排除需精确段（配错会误杀真实访客，
@@ -2216,6 +2217,12 @@ class FeishuDailyReporter:
 
         返回 {suspect: bool, reasons: [..], detail: str}。流量极小（会话<5）时
         特征不具统计意义，标 low_confidence，避免拿 3 个会话下"全是机器"结论。
+
+        2026-12-18 补充特征 5-7：原 4 条只覆盖「浅层爬虫」（全 Direct、全跳出、
+        1:1:1、地区离散）。12-17 出现的是另一类——内部/团队深度访问：China 访客
+        从平时 1-2 人跳到 10 人（48%）、平均时长 121 秒（平时 7-27 秒）、Direct
+        95% 且每会话 1.42 页。这些特征一条都没命中，日报把「内部流量」当成
+        「日环比 +10.5%、周同比 +133.3% 的真实增长」报了出去。
         """
         reasons = []
 
@@ -2242,6 +2249,40 @@ class FeishuDailyReporter:
             one_person = [c for c in top_countries if int(c.get("users", 0) or 0) == 1]
             if len(one_person) >= 3:
                 reasons.append(f"{len(one_person)} 个国家各仅 1 人（离散，机器/代理流量特征）")
+
+        # 5. 同国聚集：主力国家占比过高（团队/办公室集中访问，非自然地理分布）
+        #    阈值 45%：正常英文站的头部国家通常 20-35%，跨 45% 说明流量源单一。
+        # 分母用 users（GA4 总访客），不能用 total_users——后者是渠道合计，
+        # 含 Unassigned 归因伪影会偏大（12-17: 渠道合计 23 vs 总访客 21），
+        # 会把 47.6% 稀释成 43.5% 从而漏判。
+        _uc = int(users or 0) or total_users
+        if top_countries and _uc > 0:
+            _top = max(top_countries, key=lambda c: int(c.get("users", 0) or 0))
+            _tu = int(_top.get("users", 0) or 0)
+            if _tu >= 8 and _tu / _uc >= 0.45:
+                reasons.append(
+                    f"{_top.get('country')} 单国 {_tu}/{_uc} 人"
+                    f"（{_tu/_uc*100:.0f}%，同国聚集，疑似团队/办公室出口 IP）")
+
+        # 6. 时长异常长：远高于自身 7 日滚动均值（内部人员逐页细读的特征）
+        if avg_duration and avg_duration_7d and avg_duration_7d > 0:
+            _ratio = float(avg_duration) / float(avg_duration_7d)
+            if _ratio >= 3.0 and float(avg_duration) >= 90:
+                reasons.append(
+                    f"平均时长 {avg_duration:.0f}s = 7日滚动 {avg_duration_7d:.0f}s 的 "
+                    f"{_ratio:.1f} 倍（深度浏览异常，非自然访客分布）")
+
+        # 7. 直连 + 多页：几乎全 Direct 却每会话 >1.3 页（内部巡检/自测特征；
+        #    偶发直连访客通常只看一页就跳出）
+        if top_channels and sessions:
+            _direct = sum(int(c.get("users", 0) or 0) for c in top_channels
+                          if c.get("channel", "").lower() == "direct")
+            _pps = (pageviews or 0) / sessions
+            if _uc > 0 and _direct / _uc >= 0.90 and _pps >= 1.3:
+                reasons.append(
+                    f"Direct {_direct}/{_uc} 人"
+                    f"（{_direct/_uc*100:.0f}%）且每会话 {_pps:.2f} 页"
+                    f"（直连却翻多页，内部巡检/自测特征）")
 
         low_confidence = (sessions or 0) < 5
         suspect = len(reasons) >= 2  # 命中 ≥2 个特征才判机器流量，避免单特征误判
@@ -2439,6 +2480,9 @@ class FeishuDailyReporter:
                 top_channels, top_countries,
                 yesterday_users, yesterday_sessions, yesterday_pageviews,
                 yesterday_bounce, yesterday_engagement,
+                avg_duration=yesterday_avg_duration,
+                avg_duration_7d=(float(roll_vals[4].get("value", "0"))
+                                 if roll_vals else None),
             )
 
             return {
