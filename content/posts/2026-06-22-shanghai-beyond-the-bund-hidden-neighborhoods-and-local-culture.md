@@ -180,6 +180,8 @@ Local fishermen sometimes cast lines from the bank with bamboo poles, catching s
 
 Venturing beyond the standard tourist route reveals a Shanghai that feels lived-in, authentic, and far more memorable than any postcard view. Travelers who take the time to explore these neighborhoods consistently report a deeper connection with the city.
 
+**Related:** [Free 7-Day China Itinerary Template (2026)](/free-itinerary/) — Most first-time visitors to China spend weeks researching, second-guessing every booking, and still miss the best…
+
 ## Related Reading
 
 - [Great Wall of China: History & Hidden Secrets](https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/)

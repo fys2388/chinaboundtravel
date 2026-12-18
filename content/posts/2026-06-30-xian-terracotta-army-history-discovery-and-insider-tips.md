@@ -160,6 +160,8 @@ So, what are you waiting for? Book your trip to Xi'an today and experience the w
 
 ![Panoramic view of the Terracotta Army with rows of warriors stretching into the distance](/img/china-dest/xian/terracotta-army-panoramic.webp)
 
+**Related:** [Free 7-Day China Itinerary Template (2026)](/free-itinerary/) — Most first-time visitors to China spend weeks researching, second-guessing every booking, and still miss the best…
+
 ## Related Links
 - [Zhangjiajie Avatar Mountains: Complete Guide](/posts/zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/)
 - [The Great Wall: Beyond the Tourist Trail](/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/)

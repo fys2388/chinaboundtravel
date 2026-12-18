@@ -70,6 +70,12 @@ ISSUE_ROUTES = {
         "description": "流量下降，需诊断原因并制定恢复策略",
         "action": "diagnose_and_plan",
     },
+    "internal_link_gap": {
+        "agent": "seo",
+        "severity": "medium",
+        "description": "高曝光页正文内链不足，需在相关页正文补上下文内链",
+        "action": "fix_internal_links",
+    },
     "zero_organic_search": {
         "agent": "seo",
         "severity": "high",
@@ -391,24 +397,51 @@ class DailyIssueRouter:
             except (json.JSONDecodeError, KeyError):
                 pass
 
-        # 2026-11-16 新增：外链零突破（#9）-> external_links_zero（认领给 social agent，自动铺 Reddit/Quora）
-        perf_hist = REPORTS_DIR / "content" / "content_performance_history.json"
-        if perf_hist.exists():
-            try:
-                ph = json.loads(perf_hist.read_text(encoding="utf-8"))
-                entries = ph if isinstance(ph, list) else (ph.get("history") or ph.get("entries") or [])
-                ext_total = 0
-                if entries:
-                    last = entries[-1] if isinstance(entries[-1], dict) else {}
-                    ext_total = int(last.get("external_links", 0) or 0)
-                if ext_total == 0:
-                    issues.append(self._create_issue(
-                        "external_links_zero",
-                        "有效外链 0 条（冷启动基建 0%），需铺设 Reddit/Quora 问答外链实现零突破",
-                        source_file="content_performance_history.json",
-                    ))
-            except (json.JSONDecodeError, KeyError):
-                pass
+        # 外链零突破（#9）-> external_links_zero
+        #
+        # 2026-12-18 修复：原实现读 reports/content/content_performance_history.json
+        # 的 entries[-1]["external_links"]，但该文件 entries 为空（0 条），于是
+        # ext_total 恒为 0、issue 天天触发，与实际外链情况完全脱钩——等于永远
+        # 在报一个它没能力测量的数字。
+        # 现改为读 config/backlinks.json（人工登记的唯一事实源，live 数组长度即
+        # 有效外链数）。数据源为空时仍报 0，但那是真实 0，且补链接后能变化。
+        bl_file = BASE_DIR / "config" / "backlinks.json"
+        try:
+            _bl = json.loads(bl_file.read_text(encoding="utf-8")) if bl_file.exists() else {}
+            _live = [b for b in (_bl.get("live") or [])
+                     if (b.get("status") or "live") == "live"]
+            ext_total = len(_live)
+            _target = int(_bl.get("target_weekly") or 5)
+        except (json.JSONDecodeError, OSError, ValueError):
+            ext_total, _target = 0, 5
+        if ext_total == 0:
+            issues.append(self._create_issue(
+                "external_links_zero",
+                f"有效外链 {ext_total} 条 / 目标 {_target} 条。"
+                "自动化只能起草问答文案；Reddit 无稳定投稿通道、Quora 无官方发帖 API，"
+                "自动发布会被封号甚至域名拉黑，故发布环节需人工执行。",
+                source_file="config/backlinks.json",
+            ))
+
+        # 内链缺口 -> internal_link_gap（seo agent 在相关页正文补上下文内链）
+        #
+        # 2026-12-18 新增。背景：三个低排名页入链总数 45-57 条看似饱和，但拆开
+        # 看 chinese-food-delivery 是「正文 6 条 / 页尾模板 60 条」——Google 对
+        # 模板尾部链接块折算很低，真正算数的是正文上下文链接。此前系统只在
+        # seo-audit.yml 里「检查」内链，没有任何 agent 会去「修」它。
+        try:
+            import internal_link_gap as _ilg
+            for _gap in _ilg.detect_gaps():
+                issues.append(self._create_issue(
+                    "internal_link_gap",
+                    f"正文内链不足：{_gap['slug']} 正文仅 {_gap['body_links']} 条"
+                    f"（阈值 {_ilg.MIN_BODY_LINKS}），曝光 {_gap['impressions']}、"
+                    f"排名 {_gap['position']}",
+                    source_file="reports/real_data/gsc_real_data.json",
+                    page=_gap["slug"],
+                ))
+        except Exception as _e:
+            print(f"  \u26a0\ufe0f 内链缺口检测失败: {_e}")
 
         # 检查社媒审计报告
         audit_file = social_dir / "social_audit_report.json"
@@ -652,7 +685,8 @@ class DailyIssueRouter:
         return issues
 
 
-    def _create_issue(self, issue_type: str, description: str, source_file: str = "") -> dict:
+    def _create_issue(self, issue_type: str, description: str, source_file: str = "",
+                      page: str = "") -> dict:
         """创建问题对象"""
         route = ISSUE_ROUTES.get(issue_type, ISSUE_ROUTES.get("workflow_failure"))
         seed = f"{issue_type}|{description}|{source_file}"
@@ -667,6 +701,9 @@ class DailyIssueRouter:
             "agent": route.get("agent", "ops"),
             "action": route.get("action", "analyze"),
             "source_file": source_file,
+            # page 供执行器定位到具体文章（内链类 issue 需要 slug）；
+            # 其余类型留空，不影响既有行为。
+            "page": page,
             "detected_at": datetime.now().isoformat(),
             "status": "new",
             "assigned": False,

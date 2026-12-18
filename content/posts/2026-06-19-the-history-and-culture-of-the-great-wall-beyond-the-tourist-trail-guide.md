@@ -144,6 +144,8 @@ And as often, if you have any questions or comments, feel free to reach out to o
 
 ---
 
+**Related:** [Free 7-Day China Itinerary Template (2026)](/free-itinerary/) — Most first-time visitors to China spend weeks researching, second-guessing every booking, and still miss the best…
+
 ## Related Reading
 
 - [Xi'an Terracotta Army: Tickets & History](https://www.chinaboundtravel.com/posts/xian-terracotta-army-history-discovery-and-insider-tips/)

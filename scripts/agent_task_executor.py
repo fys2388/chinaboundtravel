@@ -50,6 +50,7 @@ AUTO_FIXABLE_TYPES = frozenset({
     "title_too_long",               # execute_seo -> _fix_title_length
     "meta_description_too_short",   # execute_seo -> _fix_meta_description
     "workflow_missing_guard",       # execute_ops -> 条件解决（guard 已存在时）
+    "internal_link_gap",            # execute_seo -> 在主题相关页正文补上下文内链（页尾 Related Reading 权重低）
     # 2026-11-16 人工授权：以下运营/业务问题下放给部署 agent 自动认领并解决
     "affiliate_zero_conversion",    # execute_social -> 变现 agent 读 static/experiments.json cta_auto_adjust，自动调 CTA 文案/位置（禁止新增 partner/UTM/tracking；REV001 实验页除外）
     "blog_generation_failed",       # execute_content -> 内容 agent 读 generation_events.jsonl，自动诊断并重跑/放宽重试（quality gate 已修 q_fix 2->3）
@@ -430,6 +431,63 @@ def execute_seo(task: dict, dry_run: bool = False) -> dict:
         elif itype == "title_too_short":
             results["need_manual"] += 1
             results["details"].append(f"{itype}: title过短需人工优化")
+
+        elif itype == "internal_link_gap":
+            # 在主题相关的源页正文里补一条上下文内链。
+            # 为什么值得做：目标页入链总数看似饱和（45-57 条），但其中绝大多数
+            # 在页尾 Related Reading 模板块，Google 折算很低；正文上下文链接才是
+            # 真实信号。逻辑见 scripts/internal_link_gap.py。
+            slug = issue.get("page") or ""
+            if not slug:
+                results["need_manual"] += 1
+                results["details"].append(f"{itype}: 缺少 page/slug，无法定位目标页")
+                continue
+            try:
+                import internal_link_gap as _ilg
+                posts = _ilg.load_posts()
+                target = posts.get(slug)
+                if not target:
+                    results["need_manual"] += 1
+                    results["details"].append(f"{itype}: {slug} 未找到对应文章文件")
+                    continue
+                gaps = {g["slug"]: g for g in _ilg.detect_gaps()}
+                gap = gaps.get(slug)
+                if not gap:
+                    # 已达标（可能刚被补过）：如实记 resolved，不算假成功
+                    results["resolved"] += 1
+                    results["details"].append(f"{itype}: {slug} 正文内链已达标，无需处理")
+                    continue
+                sources = _ilg.find_sources(gap, posts)
+                if not sources:
+                    results["need_manual"] += 1
+                    results["details"].append(
+                        f"{itype}: {slug} 无主题相关且正文未链的源页，需人工选源")
+                    continue
+                inserted = []
+                for src_slug in sources:
+                    src_info = posts.get(src_slug)
+                    if not src_info:
+                        continue
+                    sent = _ilg.insert_link(src_info["path"], gap, dry_run=dry_run)
+                    if sent:
+                        inserted.append(src_slug)
+                if inserted:
+                    results["resolved"] += 1
+                    results["details"].append(
+                        f"{itype}: {slug} 正文补 {len(inserted)} 条内链 <- "
+                        + ", ".join(inserted))
+                    if not dry_run:
+                        _writeback_issue(
+                            task, issue, "resolved", "seo_agent",
+                            f"正文补内链 {len(inserted)} 条: {', '.join(inserted)}")
+                else:
+                    results["need_manual"] += 1
+                    results["details"].append(
+                        f"{itype}: {slug} 源页已含正文链接，本轮无改动")
+            except Exception as e:
+                results["failed"] += 1
+                results["details"].append(f"{itype}: {slug} 处理失败 {e}")
+
         else:
             results["details"].append(f"{itype}: 跳过")
 
@@ -456,7 +514,19 @@ def execute_social(task: dict, dry_run: bool = False) -> dict:
                     "社媒数据可能未接入，需检查Buffer API",
                 )
         elif itype == "external_links_zero":
-            # 社交 agent 自动认领：生成 Reddit/Quora 问答外链文案入队（CI 持密钥后自动发，零突破）
+            # 2026-12-18 修复：原实现写一条 status=pending_review 进队列就把 issue
+            # 标成 resolved，注释还写着「待 CI 持密钥自动发布」——但全仓 grep 确认
+            # 没有任何代码消费该队列，site-health-daily.yml:172 只是 git add 提交它。
+            # 结果是 2 条队列项从 2026-11-16 积压 32 天、issue 天天被标 resolved、
+            # 外链始终 0，形成「空转闭环」（与 AUDIT-OPS-002 同型）。
+            #
+            # 现实约束：Reddit 对推广链近乎必封，Quora 无官方发帖 API，浏览器自动化
+            # 违反 ToS 且有域名被全域拉黑的风险（一旦进黑名单，所有外链价值归零，
+            # 比 0 外链更糟）。因此发布环节不能自动化。
+            #
+            # 现在的边界：自动起草问答文案（这一步确实有价值），但状态标为
+            # external_blocked 且计入 need_manual，让任务如实显示 partial，
+            # 不再伪装成已解决。
             import json as _json
             ext_queue = BASE_DIR / "config" / "social_external_link_queue.json"
             try:
@@ -465,21 +535,34 @@ def execute_social(task: dict, dry_run: bool = False) -> dict:
                 existing = {"items": []}
             items = existing.get("items", [])
             page = issue.get("page") or issue.get("file") or ""
-            if not any(it.get("page") == page and it.get("status") != "sent" for it in items):
+            drafted = False
+            if not any(it.get("page") == page and it.get("status") not in ("sent", "published") for it in items):
                 items.append({
                     "page": page,
                     "platforms": ["reddit", "quora"],
                     "angle": "China travel Q&A (visa/transport/food/safety) with helpful, non-spam answers linking to chinaboundtravel.com",
-                    "status": "pending_review",
-                    "generated_at": "auto social agent claim 2026-11-16",
+                    "status": "drafted_awaiting_manual_publish",
+                    "blocked_reason": "Reddit 无稳定投稿通道、Quora 无官方发帖 API；自动发布违反 ToS 且可能致域名被拉黑",
+                    "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
                 })
+                drafted = True
             existing["items"] = items
+            existing["_boundary"] = ("自动化的终点是起草文案。发布必须人工：Reddit/Quora 均无可用发帖通道，"
+                                     "自动投递有封号与域名拉黑风险。发布后请在 config/backlinks.json "
+                                     "的 live 数组登记，周报与路由才会看到真实外链数。")
             ext_queue.parent.mkdir(parents=True, exist_ok=True)
             ext_queue.write_text(_json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
-            results["resolved"] += 1
-            results["details"].append(f"external_links_zero: {page} 已生成 Reddit/Quora 外链队列项 (status=pending_review, 待 CI 密钥自动发布)")
+            # 关键：不再计入 resolved。起草成功也算未解决，因为外链数没变。
+            results["need_manual"] += 1
+            results["details"].append(
+                f"external_links_zero: {page} "
+                f"{'已起草问答文案' if drafted else '文案已在队列中'}，"
+                "发布环节需人工（无可用自动化通道）")
             if not dry_run:
-                _writeback_issue(task, issue, "resolved", "social_agent", "外链文案已入队 social_external_link_queue.json，CI 持社媒密钥后自动发布")
+                _writeback_issue(
+                    task, issue, "external_blocked", "social_agent",
+                    "文案已入队 social_external_link_queue.json；发布需人工执行，"
+                    "发布后登记 config/backlinks.json。自动发布不可行（无 API / 封号风险）")
         else:
             results["details"].append(f"{itype}: 跳过")
 

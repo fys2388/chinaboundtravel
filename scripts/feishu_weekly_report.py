@@ -1386,8 +1386,11 @@ class FeishuWeeklyReporter:
         try:
             _q = json.loads((BLOG_ROOT / "config" / "social_external_link_queue.json")
                             .read_text(encoding="utf-8"))
+            # 2026-12-18：队列状态从 pending_review 改为 drafted_awaiting_manual_publish，
+            # 语义是「文案已起草、发布需人工」。两种都算待执行，一并统计。
             _bl_pending += [i for i in (_q.get("items") or [])
-                            if (i.get("status") or "") == "pending_review"]
+                            if (i.get("status") or "") in
+                            ("pending_review", "drafted_awaiting_manual_publish")]
         except Exception:
             pass
         _bl_count = len(_bl_live)

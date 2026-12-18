@@ -7,8 +7,9 @@
         "quora"
       ],
       "angle": "China travel Q&A (visa/transport/food/safety) with helpful, non-spam answers linking to chinaboundtravel.com",
-      "status": "pending_review",
-      "generated_at": "auto social agent claim 2026-11-16"
+      "status": "drafted_awaiting_manual_publish",
+      "generated_at": "auto social agent claim 2026-11-16",
+      "blocked_reason": "Reddit 无稳定投稿通道、Quora 无官方发帖 API；自动发布违反 ToS 且可能致域名被拉黑"
     },
     {
       "page": "/posts/food-recommendations-guide",
@@ -17,8 +18,10 @@
         "quora"
       ],
       "angle": "China travel Q&A (visa/transport/food/safety) with helpful, non-spam answers linking to chinaboundtravel.com",
-      "status": "pending_review",
-      "generated_at": "auto social agent claim 2026-11-16"
+      "status": "drafted_awaiting_manual_publish",
+      "generated_at": "auto social agent claim 2026-11-16",
+      "blocked_reason": "Reddit 无稳定投稿通道、Quora 无官方发帖 API；自动发布违反 ToS 且可能致域名被拉黑"
     }
-  ]
+  ],
+  "_boundary": "自动化的终点是起草文案。发布必须人工：Reddit/Quora 均无可用发帖通道，自动投递有封号与域名拉黑风险。发布后请在 config/backlinks.json 的 live 数组登记，周报与路由才会看到真实外链数。"
 }

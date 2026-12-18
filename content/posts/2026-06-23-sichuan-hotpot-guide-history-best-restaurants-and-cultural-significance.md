@@ -186,6 +186,8 @@ For more China travel tips and stories, explore our other guides: [Chengdu Panda
 
 ---
 
+**Related:** [How to Order Food Delivery in China: Meituan and Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/) — Order Chinese food delivery as a foreigner in 2026
+
 ## Related Reading
 
 - [Title: A Gastronomic Adventure in Chengdu: Food Recommendations for American Travelers](https://www.chinaboundtravel.com/posts/food-recommendations-guide/)
