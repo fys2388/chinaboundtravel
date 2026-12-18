@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-12-17T06:19:50.513080",
-  "data_date": "2026-12-14",
+  "pull_time": "2026-12-18T05:43:54.227842",
+  "data_date": "2026-12-15",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 3394,
+    "impressions": 3475,
     "clicks": 3,
     "ctr": 0.09,
-    "average_position": 35.2,
+    "average_position": 34.3,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-11-17",
-      "impressions": 207,
-      "clicks": 1,
-      "ctr": 0.0,
-      "position": 21.4
-    },
     {
       "date": "2026-11-18",
       "impressions": 244,
@@ -208,15 +201,22 @@
       "clicks": 0,
       "ctr": 0,
       "position": 15.3
+    },
+    {
+      "date": "2026-12-15",
+      "impressions": 241,
+      "clicks": 1,
+      "ctr": 0.0,
+      "position": 18.7
     }
   ],
   "top_queries": [
     {
       "query": "china visa itinerary template",
-      "impressions": 19,
+      "impressions": 18,
       "clicks": 1,
-      "ctr": 0.05,
-      "position": 6.6
+      "ctr": 0.06,
+      "position": 6.5
     },
     {
       "query": "contact person",
@@ -355,31 +355,31 @@
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 446,
-      "clicks": 19,
+      "impressions": 433,
+      "clicks": 18,
       "ctr": 0.04,
-      "position": 7.7
+      "position": 7.8
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 577,
-      "clicks": 5,
+      "impressions": 589,
+      "clicks": 6,
       "ctr": 0.01,
       "position": 13.6
     },
     {
       "page": "https://www.chinaboundtravel.com/free-itinerary/",
-      "impressions": 144,
+      "impressions": 134,
       "clicks": 4,
       "ctr": 0.03,
-      "position": 10.7
+      "position": 11.0
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 482,
+      "impressions": 483,
       "clicks": 3,
       "ctr": 0.01,
-      "position": 21.1
+      "position": 21.3
     },
     {
       "page": "https://www.chinaboundtravel.com/",
@@ -390,10 +390,10 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/ai-trip-planner/",
-      "impressions": 20,
+      "impressions": 23,
       "clicks": 1,
-      "ctr": 0.05,
-      "position": 19.1
+      "ctr": 0.04,
+      "position": 20.2
     },
     {
       "page": "https://www.chinaboundtravel.com/contact/",
@@ -404,17 +404,17 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/",
-      "impressions": 228,
+      "impressions": 223,
       "clicks": 1,
       "ctr": 0.0,
       "position": 35.9
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
-      "impressions": 85,
+      "impressions": 88,
       "clicks": 1,
       "ctr": 0.01,
-      "position": 9.1
+      "position": 9.0
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
@@ -425,24 +425,24 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
-      "impressions": 74,
+      "impressions": 72,
       "clicks": 1,
       "ctr": 0.01,
       "position": 11.9
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-language-survival-phrases-guide/",
-      "impressions": 18,
+      "impressions": 19,
       "clicks": 1,
-      "ctr": 0.06,
-      "position": 32.8
+      "ctr": 0.05,
+      "position": 31.6
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
-      "impressions": 30,
+      "impressions": 25,
       "clicks": 1,
-      "ctr": 0.03,
-      "position": 16.9
+      "ctr": 0.04,
+      "position": 19.3
     },
     {
       "page": "https://www.chinaboundtravel.com/subscribe/",
@@ -501,6 +501,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-12-14"
+    "data_date": "2026-12-15"
   }
 }
