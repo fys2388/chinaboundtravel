@@ -93,8 +93,16 @@ def test_business_intent():
 
 
 def test_low_ctr_action():
+    """2026-12-18 修正：排名 30 名时改标题无效。
+
+    原断言期望 TITLE_TEST，但它忽略了排名——position 30 是 Page 3，用户翻不到，
+    文案改得再好也没有曝光转点击的机会。真正约束是排名，故改为 RANK_BLOCKED。
+    同时补一条 pos 在 page 2 内的用例，确保 TITLE_TEST 仍在该触发的地方触发。
+    """
     row = _row(impressions_28d=150, ctr_28d=0.01, position_28d=30.0, business_value="MEDIUM")
-    assert primary_action(row) == "TITLE_TEST"
+    assert primary_action(row) == "RANK_BLOCKED"
+    visible = _row(impressions_28d=150, clicks_28d=0, ctr_28d=0.01, position_28d=12.0)
+    assert primary_action(visible) == "TITLE_TEST"
 
 
 def test_near_page_1_action():
@@ -108,8 +116,16 @@ def test_not_indexed_action():
 
 
 def test_high_impression_zero_click():
+    """2026-12-18 修正：pos 22（Page 3）不是标题问题，是排名问题。
+
+    站内实测：9 个「imp>=100 且 0 点击」的页排名落在 23-62，此前全部被这条
+    规则判成 TITLE_TEST，等于长期给运营发错误指令。
+    """
     row = _row(impressions_28d=120, clicks_28d=0, ctr_28d=0.0, position_28d=22.0)
-    assert primary_action(row) == "TITLE_TEST"
+    assert primary_action(row) == "RANK_BLOCKED"
+    # 同样指标但排名已进 Page 2 内，才是标题/文案问题
+    visible = _row(impressions_28d=120, clicks_28d=0, ctr_28d=0.0, position_28d=14.0)
+    assert primary_action(visible) == "TITLE_TEST"
 
 
 def test_demand_tiers():
@@ -153,7 +169,7 @@ def test_feed_schema_stable_and_parseable():
         assert item["action"] in (
             "INDEX_FIX", "TITLE_TEST", "META_TEST", "CONTENT_UPDATE",
             "CONTENT_EXPANSION", "INTERNAL_LINK", "FAQ_EXPANSION",
-            "COMMERCIAL_OPTIMIZATION", "MONITOR")
+            "COMMERCIAL_OPTIMIZATION", "MONITOR", "RANK_BLOCKED")
 
 
 def test_no_llm_dependency():

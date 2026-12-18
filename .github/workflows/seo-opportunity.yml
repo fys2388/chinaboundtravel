@@ -66,6 +66,17 @@ jobs:
           " 2>&1 || echo "::warning::GSC数据导出失败，将使用已有数据"
           fi
 
+      # 2026-12-18：reports/seo 下三个 CSV 停在 2026-08-24 且没有生成器，
+      # 导致 opportunity engine 一直用四个月前的数据打分（roadmap 里的
+      # 「790 曝光 0 点击」与当日真实数据不符）。这里先从每日更新的
+      # gsc_real_data.json 重新导出 page/query 两个 CSV；数据超过 7 天则
+      # 脚本会拒绝写盘，避免把陈旧数据当新鲜结果。
+      - name: Refresh opportunity engine inputs
+        run: |
+          echo "=== 刷新 opportunity engine 输入 CSV ==="
+          python scripts/seo_baseline_export.py \
+            || echo "::warning::GSC 数据不可用或已陈旧，保留上一版 CSV"
+
       - name: Run SEO Opportunity Detector
         env:
           MIN_IMPRESSIONS: ${{ github.event.inputs.min_impressions || '10' }}
@@ -87,6 +98,16 @@ jobs:
           echo ""
           echo "=== 生成的报告 ==="
           ls -la reports/seo/ 2>/dev/null || echo "无报告文件"
+
+      # 2026-12-18：content_opportunity_engine.py 此前没有任何 workflow 调用
+      # （全仓 grep 只有测试引用），所以 CONTENT_UPDATE_ROADMAP.md /
+      # TIER_A_CONTENT_OPPORTUNITIES.md 这些「内容加深建议」从未刷新过——
+      # 又一个「分析能力已建好但没人运行」的孤儿。这里接进每周的 opportunity 流程。
+      - name: Refresh content opportunity roadmap
+        run: |
+          echo "=== 刷新内容机会评分与加深路线图 ==="
+          python scripts/content_opportunity_engine.py \
+            || echo "::warning::内容机会引擎运行失败，保留上一版报告"
 
       - name: Generate optimization priority list
         run: |

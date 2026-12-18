@@ -189,18 +189,32 @@ def tier_of(score):
     return "D"
 
 
+RANK_BLOCKED_POS = 20.0  # 超过此排名，CTR 类动作无效，先解决排名
+
+
 def primary_action(row):
     """Deterministic single primary action per article (priority order)."""
     status = (row.get("indexed_status") or "").strip().lower()
     imp = int(row.get("impressions_28d") or 0)
     clicks = int(row.get("clicks_28d") or 0)
-    pos = _num(row.get("position_28d"), 0)
+    # 2026-12-18 关键修复：引擎构造的 row 字段名是 avg_position（见上方 row 字典），
+    # 这里原先读 position_28d（那是 inventory CSV 的列名），导致 pos 恒为 0，
+    # 于是所有基于排名的分支（含 4<=pos<=20 的 CONTENT_UPDATE）从未生效，
+    # 而「排名 30+ 也在建议改标题」正是这个 0 造成的。两个键都兼容以防改回。
+    pos = _num(row.get("avg_position") or row.get("position_28d"), 0)
     ctr = _num(row.get("ctr_28d"), 0)
     qcount = int(row.get("query_count") or 0)
     business = row.get("business_value") or "LOW"
 
     if status != "indexed":
         return "INDEX_FIX"
+    # 2026-12-18：排名门槛必须排在所有 CTR 类动作之前。
+    # 原实现 `imp>=100 and clicks==0 -> TITLE_TEST` 不看排名，把 9 个排在
+    # 23-62 名（Page 3-6）的页面全判成「改标题」。那个位置用户翻都翻不到，
+    # 改标题对 CTR 没有任何作用；真正的约束是权威度/排名，得靠外链与内链，
+    # 不是文案。这条规则此前一直在给运营方向发错误指令。
+    if pos > RANK_BLOCKED_POS and imp >= 50:
+        return "RANK_BLOCKED"
     if imp >= 100 and clicks == 0:
         return "TITLE_TEST"
     if 4 <= pos <= 20 and imp >= 50:
@@ -567,6 +581,7 @@ def main(argv=None):
 def action_what(action):
     return {
         "INDEX_FIX": "Investigate coverage state; fix noindex/redirect/canonical causes; request indexing",
+        "RANK_BLOCKED": "Rank is beyond page 2 — title/meta cannot fix CTR here. Build authority: internal links from high-rank pages, then external links",
         "TITLE_TEST": "Draft 2-3 title variants matching query intent; A/B test snippets",
         "META_TEST": "Rewrite meta description to improve CTR from SERP",
         "CONTENT_UPDATE": "Strengthen on-page relevance for the target query cluster",
@@ -581,6 +596,7 @@ def action_what(action):
 def action_goal(action):
     return {
         "INDEX_FIX": "Move page from not-indexed to indexed",
+        "RANK_BLOCKED": "Move position into page 2 (<=20) before optimizing CTR",
         "TITLE_TEST": "Increase CTR toward category benchmark",
         "META_TEST": "Increase CTR toward category benchmark",
         "CONTENT_UPDATE": "Improve position from page 2+ toward page 1",

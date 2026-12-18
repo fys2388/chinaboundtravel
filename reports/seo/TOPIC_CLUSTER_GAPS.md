@@ -4,13 +4,13 @@ Aggregated from QUERY_INTENT_DISTRIBUTION + article inventory. LOW_DATA_WARNING:
 
 | cluster | queries | query impressions | articles | article impressions | indexed articles |
 |---|---|---|---|---|---|
-| VISA | 22 | 56 | 5 | 194 | 4 |
-| PAYMENT | 19 | 29 | 6 | 85 | 4 |
-| INTERNET | 9 | 14 | 1 | 0 | 1 |
-| TRANSPORT | 27 | 59 | 9 | 322 | 4 |
-| CITY | 15 | 19 | 13 | 95 | 11 |
-| TRAVEL_GUIDE | 7 | 10 | 26 | 377 | 23 |
-| OTHER | 21 | 47 | 0 | 0 | 0 |
+| VISA | 15 | 40 | 6 | 769 | 5 |
+| PAYMENT | 1 | 2 | 9 | 493 | 6 |
+| INTERNET | 0 | 0 | 1 | 53 | 1 |
+| TRANSPORT | 2 | 4 | 10 | 994 | 9 |
+| CITY | 0 | 0 | 13 | 705 | 12 |
+| TRAVEL_GUIDE | 1 | 1 | 28 | 2638 | 21 |
+| OTHER | 1 | 1 | 0 | 0 | 0 |
 
 ## Strong topics
 - Topics with both demand and article coverage (see table above: query impressions and indexed article count).
