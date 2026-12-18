@@ -1,15 +1,25 @@
 {
-  "generated_at": "2026-12-17T22:09:21.858508+00:00",
+  "generated_at": "2026-12-18T12:52:58.777552+00:00",
   "base_url": "https://www.chinaboundtravel.com/",
   "sitemap": "https://www.chinaboundtravel.com/sitemap.xml",
   "summary": {
     "pages": 118,
     "images_checked": 574,
-    "links_checked": 3708,
-    "issues": 0,
+    "links_checked": 3727,
+    "issues": 1,
     "P0": 0,
-    "P1": 0,
+    "P1": 1,
     "P2": 0
   },
-  "issues": []
+  "issues": [
+    {
+      "id": "e6c75d3ba9f33252",
+      "severity": "P1",
+      "source": "site",
+      "type": "broken_internal_link",
+      "page": "/cities/xian/",
+      "evidence": "https://www.chinaboundtravel.com/tags/xian/: HTTP ERR HTTPSConnectionPool(host='www.chinaboundtravel.com', port=443): Read timed out. (read timeout=20)",
+      "recommended_action": "Update the link to a live route or add a redirect."
+    }
+  ]
 }
