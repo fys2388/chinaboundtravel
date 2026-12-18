@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-18_content",
   "created_at": "2026-12-18T03:15:46.366462+00:00",
-  "updated_at": "2026-12-18T03:15:46.894482",
+  "updated_at": "2026-12-18T17:17:34.689865",
   "target_date": "2026-12-18",
   "issue_count": 18,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-18T03:15:46.422928+00:00"
     },
     {
-      "id": "site_health-ae72e0f533809c",
+      "id": "site_health-25e4c5b041fdec64",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-18T03:15:46.422940+00:00"
+      "detected_at": "2026-12-18T17:17:34.091446+00:00"
     },
     {
-      "id": "site_health-38feaf0df8fe27d7",
+      "id": "site_health-326e9a3842518273",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-18T03:15:46.422935+00:00"
+      "detected_at": "2026-12-18T17:17:34.091437+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -331,10 +331,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-18T03:15:46.365098"
+      "detected_at": "2026-12-18T03:15:46.365105"
     },
     {
-      "id": "site_health-3695d2c1414a8c79",
+      "id": "site_health-6ab376914524b3fe",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-18T03:15:46.423031+00:00"
+      "detected_at": "2026-12-18T17:17:34.091526+00:00"
     },
     {
       "id": "issue_6b4f1dea339c",
