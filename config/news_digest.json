@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-18T14:10:57.130773+00:00",
+  "last_updated": "2026-12-18T19:55:24.900825+00:00",
   "last_updated_date": "2026-12-18",
   "total_items": 39,
   "digest": {
@@ -128,28 +128,6 @@
         "_hash": "68d1078a6858"
       },
       {
-        "title": "Making China easier to explore and experience - China Daily",
-        "summary": "Making China easier to explore and experience China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BU01IN2hJM084aDFaUzVqUlJOVHYyR1l1NzlqVGlsRVZYWHBkeEVMT19iT29WN0VrakJzNHNxdG5IWEVOTHRrVU1sSjh4djdYZ1RGMXMtME9vMWxLNHdROFZabzg4QlB0bFFQWmxEMks5SndyTW1sUlVBNkowZw?oc=5",
-        "date": "2026-12-18",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "3c7761b87f17"
-      },
-      {
-        "title": "China tourism shows off imperial banquets - VnExpress International",
-        "summary": "China tourism shows off imperial banquets VnExpress International",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzJQQWVPV05fcGJIbm0zRWZZR3RKOXBIbVI2X3IxV3FEWnFBbHkteDQ0ZTdTdWNjREpmY2Z2dEg1LVA2QUMyS0NyUVRYQXQwaFdiSEZ0cUoyYjdYNC0zNmtsMmxnTEhSV2xhNlA0NWp0dWRIS2tlSWI1cmJka0Z6Qnp2NHNzWFVSTEc2UlZxemllajdhV1E?oc=5",
-        "date": "2026-12-18",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "255f159a08c0"
-      },
-      {
         "title": "Broadening China's tourism appeal - chinadailyhk",
         "summary": "Broadening China's tourism appeal chinadailyhk",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhem9wZEkxSmVsR3d4alJDb0pjU0Jzbjl1WHpRek43MGlZRjdzV0VFZWdsRzJQbFhicW5tZWlzcDRDaWF3ZXJUckJQcFFCM1cya2E4ZEpTVXg3QQ?oc=5",
@@ -166,7 +144,7 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWpzZS0xSW9YMWxxY0VjbGNpaHRZZjJuUk5KQTZYNkJZWkN6eGJVdFdhVU1JaEs4NU92cFhnTzlvSmZEUTd2OGZYejlhWU5zMzFzWFBxWWcyVzFDejQtd1Zfdkx4bF9Jd2lpNDZWd3o5RTNTeldwenBFYTdKc2ZWaTUxdGZKa0w4X0pTLUJPMkJYUHNF?oc=5",
         "date": "2026-12-16",
         "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
+        "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
         "_hash": "fc27176d826a"
@@ -216,6 +194,17 @@
         "_hash": "18966a9cd38e"
       },
       {
+        "title": "How China turned inbound tourism into a growth engine - Hospitality Investor",
+        "summary": "How China turned inbound tourism into a growth engine Hospitality Investor",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUpDaHdkaHhxMGFpa1VNb1BaRGFEUDVzVUdjcmg0OVcycGFDN1diTWdxZXpsUU1jWTRkMFJ1bjRyd08zdEJPNi1vbDdVTTU2TmpyN0NrOHNrLU9nR2pzMkwzUF95d0Jsblc1azJHYWVFRlotY2hGQTRNN3k5eEc1ZUN1Sm9aSlA1aG9jMml1ZnN2eGNoSHVaWA?oc=5",
+        "date": "2026-10-21",
+        "source": "Google News RSS",
+        "source_query": "China+inbound+tourism",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "24e164f507d2"
+      },
+      {
         "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
         "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
@@ -225,6 +214,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "f9c470f71dbe"
+      },
+      {
+        "title": "China tightens travel restrictions for citizens - BBC",
+        "summary": "China tightens travel restrictions for citizens BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HN2R0OGJtZHhZNXdSNnZQNGtKcGgyTGpJY1JxWEZWckNfQ0NIX1J5Y0lFNkZnV3lncXEzZFhEY1Q2aGJpMEcyVVIwdENwTWwtcl9JRTIzQ2lGek0?oc=5",
+        "date": "2026-09-15",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "a670e57dd7ee"
       }
     ],
     "destination_news": [
@@ -249,17 +249,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "508d084b71c6"
-      },
-      {
-        "title": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News",
-        "summary": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNHh4T0R1QS1oNTNWX1M5Ul9fLTZOaTlLZGpxNE9ocmNQVWdFUUs3YVV0R3BPSVZFS0hxcUs2VkJFWVpVbnBqWnRjVkN2WWlnM3VXNVUtcjR2bEk?oc=5",
-        "date": "2026-12-14",
-        "source": "Google News RSS",
-        "source_query": "China+travel+destination+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "e60e15865db3"
       },
       {
         "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
@@ -297,7 +286,7 @@
       {
         "title": "Americans could be detained for years in popular travel destination, officials warn - Fox News",
         "summary": "Americans could be detained for years in popular travel destination, officials warn Fox News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNREkwZEZOV0xpUG9ubFphM3dsbFBYTU9ZcXFrTDAyMGxsbDI5MUhqU0o0TGNaWGlKTlA5dC1USlhYZWVBTTVCNDRGeXVfMjFyeW0xNmNaM0c0ZDk2bmR1RU1FNmhCUGJ1eFFxVV9rVm5kajlPSy16YUltX3p4eFhWNzFENF9pWjhfTmJQQjB6Zmx4UdIBlwFBVV95cUxPQktOT0hNOEh6YWRxcDVEa0ozQ0twZ1pqVUJCbkd1ODJwREIyb3RxTjlJYndLcXVlWU5sZWJGQmhNck5jeVlkMTl0OVY2eGZhVXlMaDZsWURUQlc1UzRPZXhPV1VrV3Etak9TVVJWYTNpaVE1RHFsNFdPOVZiRzhXSko4V2M1LXpGWkZlNkY3WUlIVWVVZE9N?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNREkwZEZOV0xpUG9ubFphM3dsbFBYTU9ZcXFrTDAyMGxsbDI5MUhqU0o0TGNaWGlKTlA5dC1USlhYZWVBTTVCNDRGeXVfMjFyeW0xNmNaM0c0ZDk2bmR1RU1FNmhCUGJ1eFFxVV9rVm5kajlPSy16YUltX3p4eFhWNzFENF9pWjhfTmJQQjB6Zmx4UQ?oc=5",
         "date": "2026-10-22",
         "source": "Google News RSS",
         "source_query": "China+travel+destination+news",
@@ -317,6 +306,28 @@
         "_hash": "5889336961d7"
       },
       {
+        "title": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil - Variety",
+        "summary": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil Variety",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHZVdTQ3U2hYUjNhZlRiMHVUU3VIY0xiOXVfNkpQZG92V1poRzk1N3U0VmZVMk50akdJQnhWUFpsNjdTa09fbDBtMVRWVkE0Zk1XcWZ6TnpDUDJ4bVpoYm1vV05NMWNwbWZQb051R0JjT0NGcXkyWFp6ZzBKM0NWZi13X1d5bEpxS2p4UWJoQ3JNc2lBZzdjY09qYw?oc=5",
+        "date": "2026-10-06",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "ddef6c0eb336"
+      },
+      {
+        "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - RESIDENT™ | A Luxury Lifestyle Magazine",
+        "summary": "China Travel News Highlights Emerging Destinations Attracting More Visitors RESIDENT™ | A Luxury Lifestyle Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2lXUElvTzlTQlR5Mmk4T1huV25XejlPZjFqWGUtRU1oVFU3SUd3WXY4Tm4zX2dpMXZ4SkVpbHFMQ2FGWE1FNU5aSmpjeVRoRV94Y0NuZHZvVWdFWHExQlZENnpWeXZPaFZ5VWJvLUdOYUE1RGZXRDNZeGh4eVBLODNjbXNUNUp2aTVqWjB1bHhPbWdLQm1kM254UGMtbC1kaFB3TUpMX0hwdkF5cXNfcGFsMnFvUzRIVlpMaTJjLWNwdw?oc=5",
+        "date": "2026-09-11",
+        "source": "Google News RSS",
+        "source_query": "China+travel+destination+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "69f48bf04a8c"
+      },
+      {
         "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
         "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
@@ -326,17 +337,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "a4a3bb151462"
-      },
-      {
-        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
-        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
-        "date": "2026-07-23",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "50db6fcb2739"
       }
     ],
     "safety_alerts": [
@@ -361,17 +361,6 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "afbb7daf5802"
-      },
-      {
-        "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post",
-        "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX29Td1lLdUtFNVhoODFQRExWamc0TTdWSTI4VTQ1aTlwY2tyVGtVOWZEVGxtb2N1dUpHWl9iOTN0MGtCRVo4RGVkakFFYW4xMy1UOTBSbTQ1RVZyOVNxYmVqMFFmVXZSUGJTRjEyd0lHOWg3VUZQSzJCNDhya0JHa3B6R2ZoellDaEhJQm9KSGZrcGpITDJWMVpwTDl0SS1LRWtDTUcyZ3VQLUxCUVcxWndjNUl6RVd5QkV0b0hSVlBNQ1p3aFRyX0Q0QkLSAcwBQVVfeXFMUHYydXdKa1h4NGxvTDI4elZaOHZud2kweTFxT010bzlrVW1HM1EzYW1pSS04V3lyMlVWc0FBMnFjSDZ6WUU5TVR3bllHb1Y0anE1LVVnV2lyNFNlQURLQXJCemtMTlpfbC1lblRIVUFERm92ZVpTcHJ0RmdlSktjQVl4bVh2X25QNU4tRk4ycEh3RmxPamNPaHJodjVCM3hVVml3cGk2aXY5Nm1nVFVXa21iVWJBdWNjbktiRl9ScFNNZS1EVkhaSkxqUTJC?oc=5",
-        "date": "2026-12-15",
-        "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "306e4e34e70b"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -438,14 +427,25 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "b81f67611792"
+      },
+      {
+        "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
+        "summary": "Weather Alert: Typhoon Dolphin U.S. Embassy & Consulates in China",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yV3hGMHA1WU54b3BGVEpYeGFhMVJueXlyMHV4blV1STJBb1dVeFY2NmZJWDlrVGFwdURYQ2hTMmN4V2tyMzl4Vko2S3Rmc21mUHBVX0lMWW9kQlZ0MHZnWXh4RGctZWp6WGJmSDAzMjBUQi1jVGc?oc=5",
+        "date": "2026-08-07",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "dc0c52f4626a"
       }
     ]
   },
   "llm_summary": {
     "visa_policy": "- [2026-12-18] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews\n- [2026-12-14] Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen",
-    "travel_industry": "- [2026-12-18] Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily\n  Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily\n- [2026-12-18] Making China easier to explore and experience - China Daily\n  Making China easier to explore and experience China Daily\n- [2026-12-18] China tourism shows off imperial banquets - VnExpress International\n  China tourism shows off imperial banquets VnExpress International",
-    "destination_news": "- [2026-12-18] Intangible cultural heritage bears honour for its reps - 香港電台\n  Intangible cultural heritage bears honour for its reps 香港電台\n- [2026-12-17] Mixue Opens Its First Overseas Intangible Cultural Heritage Themed Flagship Store in Richmond, Canada, Building a New Scene for China-Canada People-to-People Cultural Exchange Through Affordable Tea Beverages - The Tribune\n  Mixue Opens Its First Overseas Intangible Cultural Heritage Themed Flagship Store in Richmond, Canada, Building a New Scene for China-Canada People-to\n- [2026-12-14] Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News\n  Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News",
-    "safety_alerts": "- [2026-12-16] China to boost extreme weather warnings by 2027 amid rising climate threats - China Labour Bulletin\n  China to boost extreme weather warnings by 2027 amid rising climate threats China Labour Bulletin\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
+    "travel_industry": "- [2026-12-18] Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily\n  Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily\n- [2026-12-16] Broadening China's tourism appeal - chinadailyhk\n  Broadening China's tourism appeal chinadailyhk\n- [2026-12-16] Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo! Finance Canada\n  Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows Yahoo! Finance Canada",
+    "destination_news": "- [2026-12-18] Intangible cultural heritage bears honour for its reps - 香港電台\n  Intangible cultural heritage bears honour for its reps 香港電台\n- [2026-12-17] Mixue Opens Its First Overseas Intangible Cultural Heritage Themed Flagship Store in Richmond, Canada, Building a New Scene for China-Canada People-to-People Cultural Exchange Through Affordable Tea Beverages - The Tribune\n  Mixue Opens Its First Overseas Intangible Cultural Heritage Themed Flagship Store in Richmond, Canada, Building a New Scene for China-Canada People-to\n- [2026-12-02] Chinese cuisine gains Unesco cultural heritage status - BBC\n  Chinese cuisine gains Unesco cultural heritage status BBC",
+    "safety_alerts": "- [2026-12-16] China to boost extreme weather warnings by 2027 amid rising climate threats - China Labour Bulletin\n  China to boost extreme weather warnings by 2027 amid rising climate threats China Labour Bulletin\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
   },
   "sources": {
     "State Council 57-country notice": 1,
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-18T14:10:57.130986+00:00"
+  "official_state_checked_at": "2026-12-18T19:55:24.901048+00:00"
 }
