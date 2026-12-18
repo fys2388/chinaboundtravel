@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261216_162722",
-  "last_updated": "2026-12-16T16:27:22.039698",
+  "version": "2.0-20261218_114424",
+  "last_updated": "2026-12-18T11:44:24.359315",
   "content_rules": {
     "min_word_count": 1500,
     "target_word_count": 2000,
@@ -92,12 +92,5 @@
       ]
     }
   ],
-  "strategy_changes": [
-    {
-      "field": "high_priority_articles",
-      "old_count": 10,
-      "new_count": 10,
-      "reason": "基于质量分分析，更新高优先级优化文章列表"
-    }
-  ]
+  "strategy_changes": []
 }

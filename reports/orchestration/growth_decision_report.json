@@ -1,10 +1,10 @@
 {
   "orchestrator_version": "1.0",
-  "run_time": "2026-12-16T16:27:22.307247",
+  "run_time": "2026-12-18T11:44:24.677273",
   "strategies_loaded": {
     "seo": {
-      "version": "2.0-20261216_162722",
-      "last_updated": "2026-12-16T16:27:22.117721",
+      "version": "2.0-20261218_114424",
+      "last_updated": "2026-12-18T11:44:24.460363",
       "keyword_rules": {
         "target_difficulty": "low_medium",
         "min_search_volume": 100,
@@ -136,14 +136,14 @@
           "field": "best_keywords",
           "reason": "基于GSC数据分析，更新最佳关键词排名",
           "version": "2.1",
-          "timestamp": "2026-12-16T16:27:22.106074",
+          "timestamp": "2026-12-18T11:44:24.444010",
           "evidence": "based on performance data analysis"
         }
       ]
     },
     "revenue": {
-      "version": "2.0-20261216_162722",
-      "last_updated": "2026-12-16T16:27:22.201013",
+      "version": "2.0-20261218_114424",
+      "last_updated": "2026-12-18T11:44:24.559172",
       "product_rules": {
         "priority_products": [
           "hotels",
@@ -226,8 +226,8 @@
       "strategy_changes": []
     },
     "conversion": {
-      "version": "2.0-20261216_162722",
-      "last_updated": "2026-12-16T16:27:22.070482",
+      "version": "2.0-20261218_114424",
+      "last_updated": "2026-12-18T11:44:24.399487",
       "cta_rules": {
         "positions": [
           "article_middle",
@@ -311,8 +311,8 @@
       "strategy_changes": []
     },
     "content": {
-      "version": "2.0-20261216_162722",
-      "last_updated": "2026-12-16T16:27:22.039698",
+      "version": "2.0-20261218_114424",
+      "last_updated": "2026-12-18T11:44:24.359315",
       "content_rules": {
         "min_word_count": 1500,
         "target_word_count": 2000,
@@ -404,18 +404,11 @@
           ]
         }
       ],
-      "strategy_changes": [
-        {
-          "field": "high_priority_articles",
-          "old_count": 10,
-          "new_count": 10,
-          "reason": "基于质量分分析，更新高优先级优化文章列表"
-        }
-      ]
+      "strategy_changes": []
     },
     "social": {
-      "version": "2.1-20261216_162721_quality_gated",
-      "last_updated": "2026-12-16T16:27:21.992215",
+      "version": "2.1-20261218_114424_quality_gated",
+      "last_updated": "2026-12-18T11:44:24.297448",
       "platforms": {
         "pinterest": {
           "best_times": [
@@ -524,7 +517,7 @@
       "learning_insights": [
         {
           "pattern": "高CTR帖子特征",
-          "description": "Top 20%帖子平均CTR 16.18%，比Bottom 20%高 16.18个百分点",
+          "description": "Top 20%帖子平均CTR 15.96%，比Bottom 20%高 15.96个百分点",
           "common_hooks": [],
           "best_times": [
             "22:00",
@@ -536,8 +529,8 @@
       "strategy_changes": []
     },
     "user": {
-      "version": "2.0-20261216_162722",
-      "last_updated": "2026-12-16T16:27:22.150649",
+      "version": "2.0-20261218_114424",
+      "last_updated": "2026-12-18T11:44:24.502085",
       "segmentation_rules": {
         "new_user": "首次访问，无历史记录",
         "returning_user": "7天内再次访问",
@@ -674,77 +667,77 @@
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/', 'traffic_potential': 12.240000000000002, 'position': 7.6}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'china visa itinerary template', 'traffic_potential': 6.0, 'position': 7.0}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/free-itinerary/', 'traffic_potential': 5.5, 'position': 4.5}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/', 'traffic_potential': 5.360000000000005, 'position': 9.2}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "优先优化关键词/页面: {'keyword': 'sample itinerary for china visa application', 'traffic_potential': 3.28, 'position': 5.9}",
       "priority_score": 0.7200000000000001,
       "source": "seo_strategy.high_priority_keywords",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: positions = ['article_middle', 'article_bottom', 'sidebar']",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: types = ['text_link', 'button', 'banner', 'product_card']",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "conversion",
       "action": "CTA优化: best_practices = {'button_text': 'Check prices', 'min_ctas_per_article': 2, '",
       "priority_score": 0.7200000000000001,
       "source": "conversion_strategy.cta_rules",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "页面优化: title_length",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "页面优化: meta_description_length",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     },
     {
       "domain": "seo",
       "action": "页面优化: heading_structure",
       "priority_score": 0.5599999999999999,
       "source": "seo_strategy.on_page_rules",
-      "strategy_version": "2.0-20261216_162722"
+      "strategy_version": "2.0-20261218_114424"
     }
   ],
   "domain_summary": {
