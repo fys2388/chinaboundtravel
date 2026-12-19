@@ -880,8 +880,34 @@ class FeishuDailyReporter:
             country_lines = [f"{c['country']}: {c['users']} 人" for c in top_countries[:5]]
         country_str = "\n".join(country_lines)
 
+        # 访客数展示：存在零互动引荐域名时，直接把剔除后的真实值摆在同格，
+        # 避免「32 人」被读成成绩。2026-12-19：12-18 真实访客约 23，
+        # 差额来自 aocr.org 的 9 个爬虫会话。
+        _raw_visitors = data.get("visitors", 0) or 0
+        _clean_visitors = data.get("clean_visitors")
+        _crawler_users = data.get("crawler_users") or 0
+        if _single_day_missing:
+            _visitors_display = "未回填"
+        elif _crawler_users > 0 and _clean_visitors is not None:
+            _visitors_display = f"{_raw_visitors:,} 人（剔除爬虫后 {_clean_visitors:,}）"
+        else:
+            _visitors_display = f"{_raw_visitors:,} 人"
+
         # 机器/自刷流量标注：命中特征时，在渠道/地区旁直接标红，避免读者把机器流量当真增长
         _bot = data.get("bot_traffic_assessment") or {}
+        _crawlers = data.get("crawler_referrers") or []
+        # 2026-12-19：不再只在 suspect=True 时提示。12-18 的 aocr.org 9 个爬虫
+        # 会话因为 suspect 判 False（其余 7 特征都没命中），日报一个提示都没给，
+        # 于是 32 人被当成真实增长。只要识别出零互动引荐域名就如实披露。
+        if _crawlers:
+            _crawler_str = "、".join(
+                f"{c['source']}({c['sessions']}会话/0互动)" for c in _crawlers[:3])
+            country_str += (
+                f"\n🧹 已识别爬虫来源 {len(_crawlers)} 个：{_crawler_str}"
+                f"\n→ 已从「真实访客」中剔除 {data.get('crawler_users', 0)} 人"
+                f"/{data.get('crawler_sessions', 0)} 会话，"
+                f"真实访客 {data.get('clean_visitors', 'N/A')} 人。"
+                f"OKR 达标判断以剔除后口径为准；趋势对比仍用原始值（历史未剔除，口径需一致）。")
         if _bot.get("suspect"):
             _low_note = "（小样本，特征不具统计意义）" if _bot.get("low_confidence") else ""
             country_str += (f"\n🚩 机器流量特征命中{_low_note}：{_bot.get('detail','')}"
@@ -1114,7 +1140,7 @@ class FeishuDailyReporter:
 
 | 指标 | 数据 | 指标 | 数据 |
 | --- | --- | --- | --- |
-| 访客数 | {'未回填' if _single_day_missing else f"{data.get('visitors', 0):,} 人"} | 页面浏览 | {'未回填' if _single_day_missing else f"{data.get('requests', 0):,} 次"} |
+| 访客数 | {_visitors_display} | 页面浏览 | {'未回填' if _single_day_missing else f"{data.get('requests', 0):,} 次"} |
 | 会话数 | {'未回填' if _single_day_missing else f"{data.get('sessions', 0):,} 次"} | 跳出率 | {'数据不足' if _single_day_missing else f"{data.get('bounce_rate', 0):.1f}%"} |
 | 互动率 | {'数据不足' if _single_day_missing else f"{data.get('engagement_rate', 0):.1f}%"} | 平均时长 | {'数据不足' if _single_day_missing else dur_str} |
 
@@ -1816,7 +1842,15 @@ class FeishuDailyReporter:
         # 会无条件排在前面，把 🟠/🔴 的生产中断/业务差距压在后面（10-10 日报
         # "审核 1 篇草稿"排在 #1 即此 bug）。_todo_severity_rank 见 L381。
         base_todos = self._generate_todos(data)
-        okr_progress = okr_utils.build_okr_progress(data, "daily")
+        # 2026-12-19：OKR 的「日访问用户」必须用剔除爬虫后的口径。
+        # 12-18 报「32 人 / 目标 30 / 100% ✅」，实际 9 人是 aocr.org 爬虫，
+        # 真实 23 人未达标。用原始值会让 OKR 长期假达标，掩盖真实差距。
+        # 只覆盖 visitors 一个键，其余字段保持原样，避免影响其他 KR 的口径。
+        _okr_input = data
+        if (data.get("crawler_users") or 0) > 0 and data.get("clean_visitors") is not None:
+            _okr_input = dict(data)
+            _okr_input["visitors"] = data["clean_visitors"]
+        okr_progress = okr_utils.build_okr_progress(_okr_input, "daily")
         merged_todos = base_todos + generate_priority_tasks(okr_progress, advice_items)
         seen, todos = set(), []
         for t in merged_todos:
@@ -2208,7 +2242,9 @@ class FeishuDailyReporter:
     def _assess_bot_traffic(self, top_channels, top_countries,
                             users, sessions, pageviews,
                             bounce_rate, engagement_rate,
-                            avg_duration=None, avg_duration_7d=None) -> dict:
+                            avg_duration=None, avg_duration_7d=None,
+                            crawler_referrers=None,
+                            engaged_sessions=None) -> dict:
         """判断当日流量是否主要由机器/自刷流量构成（无需 IP，基于维度+比率特征）。
 
         为什么不用 IP：GA4 隐私上不出 IP，IP 排除需精确段（配错会误杀真实访客，
@@ -2283,6 +2319,36 @@ class FeishuDailyReporter:
                     f"Direct {_direct}/{_uc} 人"
                     f"（{_direct/_uc*100:.0f}%）且每会话 {_pps:.2f} 页"
                     f"（直连却翻多页，内部巡检/自测特征）")
+
+        # 8. 零互动引荐域名（爬虫指纹）：某个域名送来 >=3 个会话却 0 个
+        #    engagedSessions。真实来源即使转化差也几乎不会全零互动。
+        #    2026-12-19 新增：12-18 的 aocr.org（9 会话 / 0 互动 / 0 秒 /
+        #    每会话 1 页，分散 9 个页面）靠这条才能被抓到，前 7 条全部漏判。
+        # 防御性过滤：direct / (not set) / 空 无法归因，不能当作可剔除来源，
+        # 会话 <3 的样本太小（真实用户点开就走也是这个形态）。
+        # 调用方 _fetch_ga4 已过滤一遍，这里再挡一次——否则将来换调用方
+        # 或有人直接把 GA4 原始行传进来，就会误删真实访客。
+        _cr = [c for c in (crawler_referrers or [])
+               if (c.get("source") or "").lower()
+               not in ("(direct)", "(not set)", "direct", "none", "")
+               and int(c.get("sessions", 0) or 0) >= 3]
+        if _cr:
+            _cr = sorted(_cr, key=lambda x: -x["sessions"])
+            _top_cr = _cr[0]
+            _detail = "、".join(
+                f"{c['source']}({c['sessions']}会话)" for c in _cr[:3])
+            reasons.append(
+                f"{len(_cr)} 个引荐域名零互动共 {sum(c['sessions'] for c in _cr)} 会话："
+                f"{_detail}（有 referrer 却 0 互动，爬虫/抓取器特征）")
+
+        # 9. 整体互动率地板：engagedSessions/sessions 过低说明多数会话是空跑。
+        #    单列出来是因为它不依赖任何单一维度，是最后一层兜底。
+        if sessions and engaged_sessions is not None and sessions >= 20:
+            _eng_ratio = engaged_sessions / sessions
+            if _eng_ratio < 0.30:
+                reasons.append(
+                    f"仅 {engaged_sessions}/{sessions} 个会话有互动"
+                    f"（{_eng_ratio*100:.0f}%，<30% 地板，多数会话空跑）")
 
         low_confidence = (sessions or 0) < 5
         suspect = len(reasons) >= 2  # 命中 ≥2 个特征才判机器流量，避免单特征误判
@@ -2438,6 +2504,42 @@ class FeishuDailyReporter:
                     ch_sessions = int(row.get("metricValues", [{}])[1].get("value", "0"))
                     top_channels.append({"channel": ch_name, "users": ch_users, "sessions": ch_sessions})
             
+            # === 零互动引荐域名（爬虫指纹）===
+            # 2026-12-19：12-18 有 32 访客、OKR 报 100% 达标，实际 36 个会话里
+            # 只有 10 个 engagedSessions。元凶是 aocr.org 一家送来 9 个会话：
+            # 每会话 0 秒、0 互动、恰好 1 页，且分散在 9 个不同页面（9-01 至今
+            # 仅出现过这一天）。而 _assess_bot_traffic 原有 7 个特征一条都没命中，
+            # 于是爬虫被当成真实增长写进日报。
+            # 这里按 source 维度取 engagedSessions，找出「有明确 referrer、
+            # 会话>=3、但零互动」的域名——真实用户极少出现这种形态。
+            # 只剔除带明确 referrer 的会话；direct / (not set) 不参与剔除，
+            # 因为它们无法归因到具体来源，误删会伤到真实访客。
+            referrer_payload = {
+                "dateRanges": [{"startDate": yesterday, "endDate": yesterday}],
+                "metrics": [{"name": "sessions"}, {"name": "activeUsers"},
+                            {"name": "engagedSessions"}],
+                "dimensions": [{"name": "sessionSource"}],
+                "orderBys": [{"metric": {"metricName": "sessions"}, "desc": True}],
+                "limit": 50,
+            }
+            referrer_result = self._ga4_run_report(headers, referrer_payload)
+            crawler_referrers = []
+            if referrer_result and "rows" in referrer_result:
+                for row in referrer_result["rows"]:
+                    src = row.get("dimensionValues", [{}])[0].get("value", "")
+                    mv = row.get("metricValues", [])
+                    r_sess = int(mv[0].get("value", "0")) if len(mv) > 0 else 0
+                    r_users = int(mv[1].get("value", "0")) if len(mv) > 1 else 0
+                    r_eng = int(mv[2].get("value", "0")) if len(mv) > 2 else 0
+                    if not src or src.lower() in ("(direct)", "(not set)", "direct", ""):
+                        continue
+                    if r_sess >= 3 and r_eng == 0:
+                        crawler_referrers.append({
+                            "source": src, "sessions": r_sess, "users": r_users,
+                        })
+            crawler_sessions = sum(c["sessions"] for c in crawler_referrers)
+            crawler_users = sum(c["users"] for c in crawler_referrers)
+
             # === Top 国家/地区 Top5 ===
             country_payload = {
                 "dateRanges": [{"startDate": yesterday, "endDate": yesterday}],
@@ -2476,6 +2578,10 @@ class FeishuDailyReporter:
             top_pages = self._dedup_top_pages(top_pages)
 
             # === 机器/自刷流量特征判断（基于维度+比率，无需 IP；IP 排除仍是正解）===
+            # engagedSessions 总量：GA4 的 engagementRate 定义就是
+            # engagedSessions / sessions，故可直接推算，省一次 API 调用。
+            _engaged_total = int(round((yesterday_engagement or 0) / 100
+                                       * (yesterday_sessions or 0)))
             bot_assessment = self._assess_bot_traffic(
                 top_channels, top_countries,
                 yesterday_users, yesterday_sessions, yesterday_pageviews,
@@ -2483,7 +2589,14 @@ class FeishuDailyReporter:
                 avg_duration=yesterday_avg_duration,
                 avg_duration_7d=(float(roll_vals[4].get("value", "0"))
                                  if roll_vals else None),
+                crawler_referrers=crawler_referrers,
+                engaged_sessions=_engaged_total,
             )
+            # 剔除爬虫后的真实值。原始值保留不覆盖，否则会破坏与历史日报的
+            # 环比可比性（昨天的数字含爬虫，今天不含）。两个值同时输出，
+            # 由渲染层决定用哪个：OKR 达标用 clean，趋势对比用原始。
+            clean_users = max(0, (yesterday_users or 0) - crawler_users)
+            clean_sessions = max(0, (yesterday_sessions or 0) - crawler_sessions)
 
             return {
                 "report_date": yesterday,
@@ -2508,6 +2621,13 @@ class FeishuDailyReporter:
                 "top_countries": top_countries,
                 "top_pages": top_pages,
                 "bot_traffic_assessment": bot_assessment,
+                # 爬虫剔除结果（2026-12-19 新增）
+                "crawler_referrers": crawler_referrers,
+                "crawler_sessions": crawler_sessions,
+                "crawler_users": crawler_users,
+                "clean_visitors": clean_users,
+                "clean_sessions": clean_sessions,
+                "engaged_sessions": _engaged_total,
             }
                 
         except Exception as e:
