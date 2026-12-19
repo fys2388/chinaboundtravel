@@ -218,6 +218,8 @@ If you found this guide helpful, check out our other practical resources: [China
 
 ---
 
+**Related:** [Free 7-Day China Itinerary Template (2026)](/free-itinerary/) — Most first-time visitors to China spend weeks researching, second-guessing every booking, and still miss the best…
+
 ## Related Reading
 
 - [Is China Safe in 2026? Honest Guide](https://www.chinaboundtravel.com/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/)

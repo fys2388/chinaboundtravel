@@ -390,7 +390,11 @@ jobs:
           python scripts/agent_task_executor.py --date "$(date -u +%F)" || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add reports/content_audit/ reports/quality/quality_issues.json reports/quality/quality_history.json reports/daily_issues/ 2>/dev/null || true
+          # 2026-12-19：补 content/。agent_task_executor 的 internal_link_gap
+          # handler 会改 content/posts/*.md，但此前的 git add 只覆盖 reports/，
+          # 改动随 runner 销毁而丢失——实测 12-18 的内链补丁跑了却一行没落地。
+          # CI 里工作区是全新 checkout，add content/ 不会误伤其他会话的改动。
+          git add reports/content_audit/ reports/quality/quality_issues.json reports/quality/quality_history.json reports/daily_issues/ content/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "无内容质量报告变更"
           else

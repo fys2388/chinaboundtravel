@@ -142,6 +142,8 @@ For more China travel insights, check out our [Hangzhou West Lake Tea Culture Gu
 
 ---
 
+**Related:** [Free 7-Day China Itinerary Template (2026)](/free-itinerary/) — Most first-time visitors to China spend weeks researching, second-guessing every booking, and still miss the best…
+
 ## Related Reading
 
 - [Great Wall of China: History & Hidden Secrets](https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/)
