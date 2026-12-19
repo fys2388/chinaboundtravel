@@ -305,6 +305,8 @@ Set up Alipay or WeChat Pay first, get a Chinese number or eSIM, and you're read
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
+- [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

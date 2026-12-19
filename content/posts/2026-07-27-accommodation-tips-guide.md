@@ -254,6 +254,8 @@ Here are some related articles on chinaboundtravel.com that you might find inter
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

@@ -200,6 +200,8 @@ Account restrictions usually happen when Alipay's security system flags unusual 
 
 - [China Remote Work Guide 2026: Digital Nomad Tips](/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/)
 
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
 ## FAQ
 
 ### Can foreigners use how to use alipay?

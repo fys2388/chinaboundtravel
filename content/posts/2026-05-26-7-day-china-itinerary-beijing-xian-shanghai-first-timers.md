@@ -255,6 +255,8 @@ No — China is massive and 7 days only covers three cities. But this itinerary 
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
+- [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
 ## FAQ
 
 ### What should I know about china travel 7 day itinerary?

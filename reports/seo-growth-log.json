@@ -17297,6 +17297,192 @@
       "target": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-18T09:18:32.908397"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-19T08:58:47.484529"
+    },
+    {
+      "type": "internal_link",
+      "target": "how-to-use-wechat-pay-as-a-foreigner -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:48.890371"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-high-speed-rail-how-to-book-tickets -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:50.231037"
+    },
+    {
+      "type": "internal_link",
+      "target": "7-day-china-itinerary-beijing-xian-shanghai-first-timers -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:51.413086"
+    },
+    {
+      "type": "internal_link",
+      "target": "zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:52.576229"
+    },
+    {
+      "type": "internal_link",
+      "target": "food-recommendations-guide -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:53.871470"
+    },
+    {
+      "type": "internal_link",
+      "target": "accommodation-tips-guide -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:56.286403"
+    },
+    {
+      "type": "internal_link",
+      "target": "dude-wheres-my-panda-a-beijing-guys-guide-to-the-c -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:58.260247"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-food-delivery-meituan-eleme-guide -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:58:59.433085"
+    },
+    {
+      "type": "internal_link",
+      "target": "ultimate-guide-to-china-visa-for-tourists -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:00.592485"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-bargaining-and-shopping-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:01.755768"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-packing-list-2026-what-to-bring-and-what-to-leave-at-home -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:03.223698"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:04.482696"
+    },
+    {
+      "type": "internal_link",
+      "target": "wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:05.638550"
+    },
+    {
+      "type": "internal_link",
+      "target": "guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026 -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:06.790132"
+    },
+    {
+      "type": "internal_link",
+      "target": "yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:07.951543"
+    },
+    {
+      "type": "internal_link",
+      "target": "how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026 -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:09.370699"
+    },
+    {
+      "type": "internal_link",
+      "target": "wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:10.662667"
+    },
+    {
+      "type": "internal_link",
+      "target": "guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026 -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:11.824571"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-08-monthly-update -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:12.978086"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-family-travel-tips-a-californians-guide -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-19T08:59:14.128407"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:14.728798"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:15.076563"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:15.436440"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:15.763262"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/food-recommendations-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:16.098327"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:16.471732"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:16.777765"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:17.069880"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:17.343591"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-19T08:59:17.680592"
     }
   ]
 }

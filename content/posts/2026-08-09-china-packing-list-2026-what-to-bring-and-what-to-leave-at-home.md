@@ -191,6 +191,8 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

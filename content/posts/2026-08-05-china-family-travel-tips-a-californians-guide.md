@@ -176,6 +176,8 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [Tea Ceremony China: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### What should I know about chengdu parent-child travel foreign tourists favorite?
