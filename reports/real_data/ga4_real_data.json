@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-18T11:44:19.109827",
-  "data_date": "2026-12-17",
+  "pull_time": "2026-12-19T11:11:59.589528",
+  "data_date": "2026-12-18",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 545,
-    "sessions": 572,
-    "screenPageViews": 605,
-    "engagedSessions": 70,
-    "bounceRate": 0.8776223776223776,
-    "averageSessionDuration": 17.016626386363637,
-    "engagementRate": 0.12237762237762238,
-    "newUsers": 542
+    "activeUsers": 556,
+    "sessions": 588,
+    "screenPageViews": 636,
+    "engagedSessions": 79,
+    "bounceRate": 0.8656462585034014,
+    "averageSessionDuration": 18.697062525510205,
+    "engagementRate": 0.13435374149659865,
+    "newUsers": 553
   },
   "daily": [
-    {
-      "date": "2026-11-21",
-      "sessions": 38,
-      "activeUsers": 38,
-      "pageviews": 38
-    },
     {
       "date": "2026-11-22",
       "sessions": 19,
@@ -179,9 +173,15 @@
     },
     {
       "date": "2026-12-18",
-      "sessions": 34,
-      "activeUsers": 30,
-      "pageviews": 50
+      "sessions": 36,
+      "activeUsers": 32,
+      "pageviews": 52
+    },
+    {
+      "date": "2026-12-19",
+      "sessions": 5,
+      "activeUsers": 5,
+      "pageviews": 5
     }
   ],
   "top_pages": [
@@ -194,20 +194,26 @@
     {
       "path": "/contact/",
       "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 24,
+      "pageviews": 25,
       "sessions": 23
     },
     {
       "path": "/posts/7-day-china-itinerary/",
       "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
-      "pageviews": 23,
-      "sessions": 20
+      "pageviews": 24,
+      "sessions": 21
+    },
+    {
+      "path": "/about/",
+      "title": "About Joran & ChinaBound Travel | ChinaBound Travel",
+      "pageviews": 22,
+      "sessions": 18
     },
     {
       "path": "/posts/food-recommendations-guide/",
       "title": "China Food Guide 2026: What to Eat & Where",
-      "pageviews": 22,
-      "sessions": 21
+      "pageviews": 21,
+      "sessions": 20
     },
     {
       "path": "/posts/144-hour-visa-free-transit-guide/",
@@ -222,22 +228,16 @@
       "sessions": 17
     },
     {
-      "path": "/about/",
-      "title": "About Joran & ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 16,
-      "sessions": 15
-    },
-    {
       "path": "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
       "title": "Is China Safe for Tourists in 2026? | ChinaBound Travel",
-      "pageviews": 15,
-      "sessions": 15
+      "pageviews": 17,
+      "sessions": 16
     },
     {
-      "path": "/pricing/",
-      "title": "Choose Your China Travel Pass | ChinaBound Travel",
+      "path": "/posts/cultural-etiquette-guide/",
+      "title": "China Cultural Etiquette 2026: Dos and Don'ts",
       "pageviews": 15,
-      "sessions": 14
+      "sessions": 8
     },
     {
       "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
@@ -248,8 +248,14 @@
     {
       "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
       "title": "WeChat Pay Setup Guide for Foreigners (2026)",
-      "pageviews": 12,
-      "sessions": 12
+      "pageviews": 14,
+      "sessions": 14
+    },
+    {
+      "path": "/pricing/",
+      "title": "Choose Your China Travel Pass | ChinaBound Travel",
+      "pageviews": 14,
+      "sessions": 13
     },
     {
       "path": "/posts/accommodation-tips-guide/",
@@ -268,43 +274,37 @@
       "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
       "pageviews": 11,
       "sessions": 11
-    },
-    {
-      "path": "/posts/paypal-alipay-wechat-pay-qr-code-support/",
-      "title": "PayPal Supports Alipay & WeChat Pay QR | ChinaBound Travel",
-      "pageviews": 11,
-      "sessions": 11
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 439,
-      "activeUsers": 434,
-      "engagementRate": 0.0114
+      "sessions": 437,
+      "activeUsers": 431,
+      "engagementRate": 0.016
     },
     {
       "channel": "Organic Search",
-      "sessions": 77,
+      "sessions": 81,
       "activeUsers": 63,
-      "engagementRate": 0.2468
+      "engagementRate": 0.2716
     },
     {
       "channel": "Organic Social",
-      "sessions": 50,
-      "activeUsers": 43,
-      "engagementRate": 0.88
+      "sessions": 54,
+      "activeUsers": 47,
+      "engagementRate": 0.8889
     },
     {
       "channel": "Referral",
-      "sessions": 5,
-      "activeUsers": 4,
-      "engagementRate": 0.4
+      "sessions": 14,
+      "activeUsers": 13,
+      "engagementRate": 0.1429
     },
     {
       "channel": "Unassigned",
-      "sessions": 2,
-      "activeUsers": 2,
+      "sessions": 3,
+      "activeUsers": 3,
       "engagementRate": 0.0
     }
   ],
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-17"
+    "data_date": "2026-12-18"
   }
 }
