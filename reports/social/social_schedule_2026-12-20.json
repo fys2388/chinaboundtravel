@@ -4,39 +4,39 @@
       "date": "2026-12-20",
       "slots": [
         {
-          "item_id": "soc-000190",
+          "item_id": "soc-000325",
           "platform": "ig",
           "type": "conversion",
           "utc": "2026-12-20T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000248",
+          "item_id": "soc-000104",
           "platform": "fb",
-          "type": "story",
+          "type": "visual",
           "utc": "2026-12-20T12:30:00+00:00",
           "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000252",
-          "platform": "pinterest",
-          "type": "tip",
-          "utc": "2026-12-20T12:00:00+00:00",
-          "slot_et": "08:00"
+          "item_id": "soc-000155",
+          "platform": "x",
+          "type": "conversion",
+          "utc": "2026-12-20T13:00:00+00:00",
+          "slot_et": "09:00"
         },
         {
-          "item_id": "soc-000321",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-20T16:00:00+00:00",
-          "slot_et": "12:00"
-        },
-        {
-          "item_id": "soc-000239",
+          "item_id": "soc-000144",
           "platform": "fb",
           "type": "visual",
           "utc": "2026-12-20T16:30:00+00:00",
           "slot_et": "12:30"
+        },
+        {
+          "item_id": "soc-000234",
+          "platform": "fb",
+          "type": "visual",
+          "utc": "2026-12-20T21:30:00+00:00",
+          "slot_et": "17:30"
         }
       ]
     },
@@ -44,39 +44,39 @@
       "date": "2026-12-21",
       "slots": [
         {
-          "item_id": "soc-000104",
+          "item_id": "soc-000340",
+          "platform": "pinterest",
+          "type": "conversion",
+          "utc": "2026-12-21T12:00:00+00:00",
+          "slot_et": "08:00"
+        },
+        {
+          "item_id": "soc-000311",
+          "platform": "ig",
+          "type": "knowledge",
+          "utc": "2026-12-21T12:00:00+00:00",
+          "slot_et": "08:00"
+        },
+        {
+          "item_id": "soc-000156",
           "platform": "fb",
-          "type": "visual",
+          "type": "knowledge",
           "utc": "2026-12-21T12:30:00+00:00",
           "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000155",
-          "platform": "x",
-          "type": "conversion",
-          "utc": "2026-12-21T13:00:00+00:00",
-          "slot_et": "09:00"
-        },
-        {
-          "item_id": "soc-000144",
-          "platform": "fb",
-          "type": "visual",
-          "utc": "2026-12-21T16:30:00+00:00",
-          "slot_et": "12:30"
-        },
-        {
-          "item_id": "soc-000235",
-          "platform": "ig",
-          "type": "conversion",
-          "utc": "2026-12-21T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000336",
+          "item_id": "soc-000006",
           "platform": "pinterest",
           "type": "knowledge",
-          "utc": "2026-12-21T12:00:00+00:00",
-          "slot_et": "08:00"
+          "utc": "2026-12-21T16:00:00+00:00",
+          "slot_et": "12:00"
+        },
+        {
+          "item_id": "soc-000226",
+          "platform": "ig",
+          "type": "knowledge",
+          "utc": "2026-12-21T16:00:00+00:00",
+          "slot_et": "12:00"
         }
       ]
     },
@@ -84,39 +84,39 @@
       "date": "2026-12-22",
       "slots": [
         {
-          "item_id": "soc-000311",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-22T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000156",
-          "platform": "fb",
-          "type": "knowledge",
-          "utc": "2026-12-22T12:30:00+00:00",
-          "slot_et": "08:30"
-        },
-        {
-          "item_id": "soc-000006",
-          "platform": "pinterest",
-          "type": "knowledge",
-          "utc": "2026-12-22T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000230",
+          "item_id": "soc-000165",
           "platform": "ig",
           "type": "conversion",
+          "utc": "2026-12-22T12:00:00+00:00",
+          "slot_et": "08:00"
+        },
+        {
+          "item_id": "soc-000121",
+          "platform": "ig",
+          "type": "knowledge",
           "utc": "2026-12-22T16:00:00+00:00",
           "slot_et": "12:00"
         },
         {
-          "item_id": "soc-000161",
+          "item_id": "soc-000196",
+          "platform": "x",
+          "type": "knowledge",
+          "utc": "2026-12-22T13:00:00+00:00",
+          "slot_et": "09:00"
+        },
+        {
+          "item_id": "soc-000331",
           "platform": "ig",
           "type": "knowledge",
           "utc": "2026-12-22T21:00:00+00:00",
           "slot_et": "17:00"
+        },
+        {
+          "item_id": "soc-000211",
+          "platform": "pinterest",
+          "type": "knowledge",
+          "utc": "2026-12-22T12:00:00+00:00",
+          "slot_et": "08:00"
         }
       ]
     },
@@ -124,39 +124,39 @@
       "date": "2026-12-23",
       "slots": [
         {
-          "item_id": "soc-000121",
+          "item_id": "soc-000135",
+          "platform": "x",
+          "type": "conversion",
+          "utc": "2026-12-23T13:00:00+00:00",
+          "slot_et": "09:00"
+        },
+        {
+          "item_id": "soc-000281",
           "platform": "ig",
           "type": "knowledge",
           "utc": "2026-12-23T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000196",
+          "item_id": "soc-000011",
           "platform": "x",
           "type": "knowledge",
-          "utc": "2026-12-23T13:00:00+00:00",
-          "slot_et": "09:00"
+          "utc": "2026-12-23T17:00:00+00:00",
+          "slot_et": "13:00"
         },
         {
-          "item_id": "soc-000331",
+          "item_id": "soc-000001",
           "platform": "ig",
           "type": "knowledge",
           "utc": "2026-12-23T16:00:00+00:00",
           "slot_et": "12:00"
         },
         {
-          "item_id": "soc-000215",
+          "item_id": "soc-000106",
           "platform": "pinterest",
-          "type": "conversion",
+          "type": "knowledge",
           "utc": "2026-12-23T12:00:00+00:00",
           "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000131",
-          "platform": "x",
-          "type": "knowledge",
-          "utc": "2026-12-23T17:00:00+00:00",
-          "slot_et": "13:00"
         }
       ]
     },
@@ -164,39 +164,39 @@
       "date": "2026-12-24",
       "slots": [
         {
-          "item_id": "soc-000281",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-24T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000011",
-          "platform": "x",
-          "type": "knowledge",
-          "utc": "2026-12-24T13:00:00+00:00",
-          "slot_et": "09:00"
-        },
-        {
-          "item_id": "soc-000001",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-24T16:00:00+00:00",
-          "slot_et": "12:00"
-        },
-        {
-          "item_id": "soc-000110",
+          "item_id": "soc-000320",
           "platform": "pinterest",
           "type": "conversion",
           "utc": "2026-12-24T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000316",
+          "item_id": "soc-000166",
           "platform": "pinterest",
           "type": "knowledge",
           "utc": "2026-12-24T16:00:00+00:00",
           "slot_et": "12:00"
+        },
+        {
+          "item_id": "soc-000136",
+          "platform": "fb",
+          "type": "knowledge",
+          "utc": "2026-12-24T12:30:00+00:00",
+          "slot_et": "08:30"
+        },
+        {
+          "item_id": "soc-000146",
+          "platform": "pinterest",
+          "type": "knowledge",
+          "utc": "2026-12-24T22:00:00+00:00",
+          "slot_et": "18:00"
+        },
+        {
+          "item_id": "soc-000326",
+          "platform": "ig",
+          "type": "knowledge",
+          "utc": "2026-12-24T12:00:00+00:00",
+          "slot_et": "08:00"
         }
       ]
     },
@@ -204,39 +204,39 @@
       "date": "2026-12-25",
       "slots": [
         {
-          "item_id": "soc-000166",
-          "platform": "pinterest",
-          "type": "knowledge",
-          "utc": "2026-12-25T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000136",
+          "item_id": "soc-000040",
           "platform": "fb",
-          "type": "knowledge",
+          "type": "conversion",
           "utc": "2026-12-25T12:30:00+00:00",
           "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000146",
-          "platform": "pinterest",
+          "item_id": "soc-000111",
+          "platform": "x",
           "type": "knowledge",
-          "utc": "2026-12-25T16:00:00+00:00",
-          "slot_et": "12:00"
+          "utc": "2026-12-25T13:00:00+00:00",
+          "slot_et": "09:00"
         },
         {
-          "item_id": "soc-000330",
+          "item_id": "soc-000301",
           "platform": "ig",
-          "type": "conversion",
+          "type": "knowledge",
           "utc": "2026-12-25T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000036",
+          "item_id": "soc-000016",
           "platform": "fb",
           "type": "knowledge",
           "utc": "2026-12-25T16:30:00+00:00",
           "slot_et": "12:30"
+        },
+        {
+          "item_id": "soc-000256",
+          "platform": "pinterest",
+          "type": "knowledge",
+          "utc": "2026-12-25T12:00:00+00:00",
+          "slot_et": "08:00"
         }
       ]
     },
@@ -244,39 +244,39 @@
       "date": "2026-12-26",
       "slots": [
         {
-          "item_id": "soc-000111",
-          "platform": "x",
-          "type": "knowledge",
-          "utc": "2026-12-26T13:00:00+00:00",
-          "slot_et": "09:00"
+          "item_id": "soc-000120",
+          "platform": "fb",
+          "type": "conversion",
+          "utc": "2026-12-26T12:30:00+00:00",
+          "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000301",
+          "item_id": "soc-000041",
           "platform": "ig",
           "type": "knowledge",
           "utc": "2026-12-26T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000016",
-          "platform": "fb",
-          "type": "knowledge",
-          "utc": "2026-12-26T12:30:00+00:00",
-          "slot_et": "08:30"
-        },
-        {
-          "item_id": "soc-000260",
+          "item_id": "soc-000276",
           "platform": "pinterest",
-          "type": "conversion",
+          "type": "knowledge",
           "utc": "2026-12-26T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000116",
-          "platform": "fb",
+          "item_id": "soc-000021",
+          "platform": "ig",
           "type": "knowledge",
-          "utc": "2026-12-26T16:30:00+00:00",
-          "slot_et": "12:30"
+          "utc": "2026-12-26T16:00:00+00:00",
+          "slot_et": "12:00"
+        },
+        {
+          "item_id": "soc-000086",
+          "platform": "pinterest",
+          "type": "knowledge",
+          "utc": "2026-12-26T16:00:00+00:00",
+          "slot_et": "12:00"
         }
       ]
     },
@@ -284,39 +284,39 @@
       "date": "2026-12-27",
       "slots": [
         {
-          "item_id": "soc-000041",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-27T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000276",
-          "platform": "pinterest",
-          "type": "knowledge",
-          "utc": "2026-12-27T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000021",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-27T16:00:00+00:00",
-          "slot_et": "12:00"
-        },
-        {
-          "item_id": "soc-000090",
-          "platform": "pinterest",
-          "type": "conversion",
-          "utc": "2026-12-27T16:00:00+00:00",
-          "slot_et": "12:00"
-        },
-        {
-          "item_id": "soc-000091",
+          "item_id": "soc-000095",
           "platform": "x",
-          "type": "knowledge",
+          "type": "conversion",
           "utc": "2026-12-27T13:00:00+00:00",
           "slot_et": "09:00"
+        },
+        {
+          "item_id": "soc-000026",
+          "platform": "pinterest",
+          "type": "knowledge",
+          "utc": "2026-12-27T12:00:00+00:00",
+          "slot_et": "08:00"
+        },
+        {
+          "item_id": "soc-000221",
+          "platform": "fb",
+          "type": "knowledge",
+          "utc": "2026-12-27T12:30:00+00:00",
+          "slot_et": "08:30"
+        },
+        {
+          "item_id": "soc-000096",
+          "platform": "fb",
+          "type": "knowledge",
+          "utc": "2026-12-27T16:30:00+00:00",
+          "slot_et": "12:30"
+        },
+        {
+          "item_id": "soc-000046",
+          "platform": "pinterest",
+          "type": "knowledge",
+          "utc": "2026-12-27T16:00:00+00:00",
+          "slot_et": "12:00"
         }
       ]
     },
@@ -324,39 +324,39 @@
       "date": "2026-12-28",
       "slots": [
         {
-          "item_id": "soc-000026",
-          "platform": "pinterest",
-          "type": "knowledge",
+          "item_id": "soc-000245",
+          "platform": "ig",
+          "type": "conversion",
           "utc": "2026-12-28T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000221",
+          "item_id": "soc-000201",
           "platform": "fb",
           "type": "knowledge",
           "utc": "2026-12-28T12:30:00+00:00",
           "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000096",
-          "platform": "fb",
-          "type": "knowledge",
-          "utc": "2026-12-28T16:30:00+00:00",
-          "slot_et": "12:30"
-        },
-        {
-          "item_id": "soc-000050",
+          "item_id": "soc-000191",
           "platform": "pinterest",
-          "type": "conversion",
-          "utc": "2026-12-28T16:00:00+00:00",
-          "slot_et": "12:00"
-        },
-        {
-          "item_id": "soc-000241",
-          "platform": "ig",
           "type": "knowledge",
           "utc": "2026-12-28T12:00:00+00:00",
           "slot_et": "08:00"
+        },
+        {
+          "item_id": "soc-000171",
+          "platform": "x",
+          "type": "knowledge",
+          "utc": "2026-12-28T13:00:00+00:00",
+          "slot_et": "09:00"
+        },
+        {
+          "item_id": "soc-000306",
+          "platform": "ig",
+          "type": "knowledge",
+          "utc": "2026-12-28T16:00:00+00:00",
+          "slot_et": "12:00"
         }
       ]
     },
@@ -364,39 +364,39 @@
       "date": "2026-12-29",
       "slots": [
         {
-          "item_id": "soc-000201",
+          "item_id": "soc-000075",
+          "platform": "x",
+          "type": "conversion",
+          "utc": "2026-12-29T13:00:00+00:00",
+          "slot_et": "09:00"
+        },
+        {
+          "item_id": "soc-000056",
           "platform": "fb",
           "type": "knowledge",
           "utc": "2026-12-29T12:30:00+00:00",
           "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000191",
+          "item_id": "soc-000066",
           "platform": "pinterest",
           "type": "knowledge",
           "utc": "2026-12-29T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000171",
-          "platform": "x",
-          "type": "knowledge",
-          "utc": "2026-12-29T13:00:00+00:00",
-          "slot_et": "09:00"
-        },
-        {
-          "item_id": "soc-000310",
+          "item_id": "soc-000261",
           "platform": "ig",
-          "type": "conversion",
+          "type": "knowledge",
           "utc": "2026-12-29T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000071",
-          "platform": "x",
+          "item_id": "soc-000286",
+          "platform": "ig",
           "type": "knowledge",
-          "utc": "2026-12-29T17:00:00+00:00",
-          "slot_et": "13:00"
+          "utc": "2026-12-29T16:00:00+00:00",
+          "slot_et": "12:00"
         }
       ]
     },
@@ -404,39 +404,39 @@
       "date": "2026-12-30",
       "slots": [
         {
-          "item_id": "soc-000056",
-          "platform": "fb",
-          "type": "knowledge",
-          "utc": "2026-12-30T12:30:00+00:00",
-          "slot_et": "08:30"
+          "item_id": "soc-000185",
+          "platform": "ig",
+          "type": "conversion",
+          "utc": "2026-12-30T12:00:00+00:00",
+          "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000066",
+          "item_id": "soc-000126",
           "platform": "pinterest",
           "type": "knowledge",
           "utc": "2026-12-30T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000261",
-          "platform": "ig",
+          "item_id": "soc-000291",
+          "platform": "pinterest",
           "type": "knowledge",
-          "utc": "2026-12-30T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000290",
-          "platform": "ig",
-          "type": "conversion",
           "utc": "2026-12-30T16:00:00+00:00",
           "slot_et": "12:00"
         },
         {
-          "item_id": "soc-000181",
+          "item_id": "soc-000271",
           "platform": "ig",
           "type": "knowledge",
-          "utc": "2026-12-30T21:00:00+00:00",
-          "slot_et": "17:00"
+          "utc": "2026-12-30T16:00:00+00:00",
+          "slot_et": "12:00"
+        },
+        {
+          "item_id": "soc-000076",
+          "platform": "fb",
+          "type": "knowledge",
+          "utc": "2026-12-30T12:30:00+00:00",
+          "slot_et": "08:30"
         }
       ]
     },
@@ -444,39 +444,39 @@
       "date": "2026-12-31",
       "slots": [
         {
-          "item_id": "soc-000126",
+          "item_id": "soc-000085",
+          "platform": "ig",
+          "type": "conversion",
+          "utc": "2026-12-31T12:00:00+00:00",
+          "slot_et": "08:00"
+        },
+        {
+          "item_id": "soc-000266",
           "platform": "pinterest",
           "type": "knowledge",
           "utc": "2026-12-31T12:00:00+00:00",
           "slot_et": "08:00"
         },
         {
-          "item_id": "soc-000291",
-          "platform": "pinterest",
+          "item_id": "soc-000206",
+          "platform": "ig",
           "type": "knowledge",
           "utc": "2026-12-31T16:00:00+00:00",
           "slot_et": "12:00"
         },
         {
-          "item_id": "soc-000271",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2026-12-31T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000080",
+          "item_id": "soc-000176",
           "platform": "fb",
-          "type": "conversion",
+          "type": "knowledge",
           "utc": "2026-12-31T12:30:00+00:00",
           "slot_et": "08:30"
         },
         {
-          "item_id": "soc-000081",
+          "item_id": "soc-000296",
           "platform": "ig",
           "type": "knowledge",
-          "utc": "2026-12-31T16:00:00+00:00",
-          "slot_et": "12:00"
+          "utc": "2026-12-31T21:00:00+00:00",
+          "slot_et": "17:00"
         }
       ]
     },
@@ -484,54 +484,21 @@
       "date": "2027-01-01",
       "slots": [
         {
-          "item_id": "soc-000266",
-          "platform": "pinterest",
-          "type": "knowledge",
-          "utc": "2027-01-01T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000206",
-          "platform": "ig",
-          "type": "knowledge",
-          "utc": "2027-01-01T12:00:00+00:00",
-          "slot_et": "08:00"
-        },
-        {
-          "item_id": "soc-000176",
-          "platform": "fb",
-          "type": "knowledge",
-          "utc": "2027-01-01T12:30:00+00:00",
-          "slot_et": "08:30"
-        },
-        {
-          "item_id": "soc-000300",
-          "platform": "ig",
-          "type": "conversion",
-          "utc": "2027-01-01T16:00:00+00:00",
-          "slot_et": "12:00"
-        },
-        {
-          "item_id": "soc-000051",
+          "item_id": "soc-000055",
           "platform": "x",
-          "type": "knowledge",
+          "type": "conversion",
           "utc": "2027-01-01T13:00:00+00:00",
           "slot_et": "09:00"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "slots": [
+        },
         {
           "item_id": "soc-000031",
           "platform": "x",
           "type": "knowledge",
-          "utc": "2027-01-02T13:00:00+00:00",
-          "slot_et": "09:00"
+          "utc": "2027-01-01T17:00:00+00:00",
+          "slot_et": "13:00"
         }
       ]
     }
   ],
-  "generated_at": "2026-12-20T05:59:58.861797"
+  "generated_at": "2026-12-20T17:39:33.040015"
 }
