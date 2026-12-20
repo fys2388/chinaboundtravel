@@ -1,6 +1,6 @@
 # ChinaBound Travel 跨Agent协同学习报告
 
-**生成时间**: 2026-12-19 11:12:05
+**生成时间**: 2026-12-20 11:20:29
 **编排器版本**: 1.0
 **运行Agent数**: 6
 
@@ -10,12 +10,12 @@
 
 | Agent | 状态 | 策略版本 | 策略变更 | 学习洞察 |
 |-------|------|----------|----------|----------|
-| Social Learning | ✅ success | 2.1-20261219_111204_quality_gated | 0 | 1 |
-| Content Learning | ✅ success | 2.0-20261219_111204 | 0 | 1 |
-| Conversion Learning | ✅ success | 2.0-20261219_111204 | 0 | 2 |
-| SEO Learning | ✅ success | 2.0-20261219_111204 | 1 | 2 |
-| User Learning | ✅ success | 2.0-20261219_111205 | 0 | 2 |
-| Revenue Learning | ✅ success | 2.0-20261219_111205 | 0 | 2 |
+| Social Learning | ✅ success | 2.1-20261220_112029_quality_gated | 0 | 1 |
+| Content Learning | ✅ success | 2.0-20261220_112029 | 0 | 1 |
+| Conversion Learning | ✅ success | 2.0-20261220_112029 | 0 | 2 |
+| SEO Learning | ✅ success | 2.0-20261220_112029 | 1 | 2 |
+| User Learning | ✅ success | 2.0-20261220_112029 | 0 | 2 |
+| Revenue Learning | ✅ success | 2.0-20261220_112029 | 0 | 2 |
 
 ---
 
@@ -111,4 +111,4 @@ User Learning识别的高价值用户分层和行为模式，可以指导所有A
 ---
 
 *报告由跨Agent协同学习编排器自动生成*
-*生成时间: 2026-12-19 11:12:05*
+*生成时间: 2026-12-20 11:20:29*

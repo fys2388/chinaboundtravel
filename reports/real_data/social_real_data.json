@@ -1,12 +1,12 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-19T11:12:03.439421",
-  "data_date": "2026-12-19",
+  "pull_time": "2026-12-20T11:20:25.022201",
+  "data_date": "2026-12-20",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 4,
+    "total_impressions": 0,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -14,11 +14,43 @@
   },
   "posts": [
     {
-      "id": "6b261dbbd0c4ec9f2a3da541",
-      "text": "Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&utm_campaign=cbt_soci",
+      "id": "6b276eebba690c34a1230359",
+      "text": "Is China Safe for Tourists in 2026? Honest\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-20T08:03:05.720Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b276ee58853afb10b0e7d43",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shan",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-20T08:03:09.404Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b276ee1ba690c34a122ed2e",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\n· China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_me",
       "platform": "instagram",
       "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-19T08:05:05.621Z",
+      "published_at": "2026-12-20T08:04:53.391Z",
       "status": "sent",
       "metrics_available": false,
       "has_impression_metric": false,
@@ -30,11 +62,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b261db7d0c4ec9f2a3da497",
-      "text": "Is China Safe for Tourists in 2026? Honest → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=x&utm_medium=social&utm_campaign=cb",
+      "id": "6b276e828853afb10b0e512a",
+      "text": "🗺️ DESTINATION UPDATE\n\nRabat event celebrates Chinese cuisine's UNESCO recognition - China Daily\n\nRabat event celebrates Chinese cuisine's UNESCO recognition China Daily\n\nSource: Google News RSS\n\n\n\n#C",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-19T08:03:15.637Z",
+      "published_at": "2026-12-20T07:58:31.167Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -46,11 +78,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b261db4b69b913abba5e157",
-      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026 → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=x&utm_medium=social&utm_camp",
+      "id": "6b276e81ba690c34a122ca81",
+      "text": "📊 INDUSTRY NEWS\n\nShop until you drop, what foreign tourists really buy amid \"China Haul\" - Macau Business\n\nShop until you drop, what foreign tourists really buy amid \"China Haul\" Macau Business\n\nSourc",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-19T08:03:16.385Z",
+      "published_at": "2026-12-20T07:58:31.257Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -62,11 +94,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b261d61b69b913abba5786f",
-      "text": "🗺️ DESTINATION UPDATE\n\nJapan Stays Popular as China Surges, South Korean Searches for 'This Destination' Jump 180% - 뉴스1\n\nJapan Stays Popular as China Surges, South Korean Searches for 'This Destinati",
+      "id": "6b276e7c544619e160e70d0f",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: China extends visa-free access to 20 countries across Europe, America and 3 African nations,...\n\nChina extends visa-free access to 20 countries across Europe, America and 3 ",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-19T08:03:16.380Z",
+      "published_at": "2026-12-20T07:58:31.085Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -78,11 +110,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b261d5cd0c4ec9f2a3d22e8",
-      "text": "📊 INDUSTRY NEWS\n\nMoroccan travel agents seek tourism cooperation at 2026 CITM - China Daily\n\nMoroccan travel agents seek tourism cooperation at 2026 CITM China Daily\n\nSource: Google News RSS\n\n\n\n#China",
+      "id": "6b276e7b8853afb10b0e504e",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures - Milwaukee Journal Sentinel\n\nHainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures Milwa",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-19T08:00:13.831Z",
+      "published_at": "2026-12-20T07:58:31.088Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -94,11 +126,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b261d5a26775268ff2d473b",
-      "text": "📊 INDUSTRY NEWS\n\nLife Power List 2026: China’s draw grows on affordable eats, stays and new experiences - The...\n\nLife Power List 2026: China’s draw grows on affordable eats, stays and new experiences",
+      "id": "6b26bf2dc7a6e541bdda3185",
+      "text": "They've been living in their home country their whole life, and suddenly they're standing in a…",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-19T08:00:13.720Z",
+      "published_at": "2026-12-19T19:32:00.465Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -110,11 +142,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b261d584d1fecd24a8c26fa",
-      "text": "📋 VISAS UPDATE\n\nIMPORTANT: China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n\nChina: Hainan Island expands visa-free entry to 20 more countries VisasNews\n\nSource: Google Ne",
+      "id": "6b26bf24425e7504c44ab8f3",
+      "text": "You pull out your credit card.",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-19T08:00:13.934Z",
+      "published_at": "2026-12-19T19:32:00.107Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -126,11 +158,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2574fc6fd6c774bcbd97d2",
-      "text": "Based on current official information and traveler guidance, ChinaBound Travel walks through whether Alipay works for international visitors, what you…\n\nRead the full guide: https://www.chinaboundtrav",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-18T20:10:27.451Z",
+      "id": "6b26bf1e8853afb10bd6efca",
+      "text": "Based on extensive research and aggregated traveler feedback, this guide shares practical tips to…",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-19T19:32:00.407Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -142,11 +174,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b24d19753ff05cb2907af83",
-      "text": "Chinese Train Stations: Survival Guide for\n\n· Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_sou",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-18T08:24:39.714Z",
+      "id": "6b26bf298853afb10bd6fb24",
+      "text": "Alipay in China: Setup & Payment Tips (2026) — Keeping your phone connected in China is easier with an eSIM, which avoids a physical SIM swap at the airport.\n\nAlipay in China: Setup & Payment Tips (20",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-20T06:30:43.433Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -158,11 +190,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b24d18cb91efb23171a0c70",
-      "text": "China Food Guide: Must-Try Dishes &\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=ig&utm_medium=s",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-18T08:24:24.846Z",
+      "id": "6b261db04d1fecd24a8c774d",
+      "text": "China Food Guide: Must-Try Dishes &\n\nChina Food Guide: Must-Try Dishes &\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-19T19:05:42.797Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -300,56 +332,30 @@
       "clicks": 0,
       "impressions": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1e28464e5641fbcca0dc75",
-      "text": "Chinese Train Stations: Survival Guide for | Essential Train tips most first-time visitors miss.\n\nChinese Train Stations: Survival Guide for\n\n📌 Save this for your China trip planning.\n\nFull guide: htt",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-13T18:08:31.287Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 2,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b1ce92fe4127730e1457d5b",
-      "text": "China Food Guide: Must-Try Dishes & | Essential Food tips most first-time visitors miss.\n\nChina Food Guide: Must-Try Dishes &\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinab",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-12T19:27:02.647Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 2,
-      "engagement_rate": 0.0
     }
   ],
   "by_platform": {
+    "facebook": {
+      "posts": 2,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0
+    },
     "instagram": {
-      "posts": 4,
+      "posts": 1,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
     "twitter": {
-      "posts": 6,
+      "posts": 7,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
     "pinterest": {
       "posts": 10,
-      "impressions": 4,
+      "impressions": 0,
       "clicks": 0,
       "likes": 0
     }
@@ -363,6 +369,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-19"
+    "data_date": "2026-12-20"
   }
 }
