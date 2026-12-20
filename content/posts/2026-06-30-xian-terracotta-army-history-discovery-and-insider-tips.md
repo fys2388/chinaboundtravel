@@ -256,6 +256,8 @@ So, what are you waiting for? Book your trip to Xi'an today and experience the w
 
 - [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 
+- [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
+
 ## FAQ
 
 ### What should I know about xi an terracotta army?

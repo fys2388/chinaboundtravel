@@ -17483,6 +17483,192 @@
       "target": "https://www.chinaboundtravel.com/posts/dude-wheres-my-panda-a-beijing-guys-guide-to-the-c/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-19T08:59:17.680592"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-20T09:08:11.844123"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-food-delivery-meituan-eleme-guide -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:14.070752"
+    },
+    {
+      "type": "internal_link",
+      "target": "paypal-alipay-wechat-pay-qr-code-support -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:15.546046"
+    },
+    {
+      "type": "internal_link",
+      "target": "ultimate-guide-to-china-visa-for-tourists -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:17.019457"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-remote-work-guide-a-californians-5-year-chengdu-experience -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:18.586136"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-photography-guide-capturing-the-wonders-of-the-middle-kingdom -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:20.429062"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-language-survival-phrases-guide -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:21.888464"
+    },
+    {
+      "type": "internal_link",
+      "target": "the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:23.335660"
+    },
+    {
+      "type": "internal_link",
+      "target": "sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:24.794734"
+    },
+    {
+      "type": "internal_link",
+      "target": "xian-terracotta-army-history-discovery-and-insider-tips -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:26.251461"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:27.690539"
+    },
+    {
+      "type": "internal_link",
+      "target": "best-china-itineraries-for-10-days-three-routes-compared-au -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:29.164856"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:30.685045"
+    },
+    {
+      "type": "internal_link",
+      "target": "wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:32.160895"
+    },
+    {
+      "type": "internal_link",
+      "target": "guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026 -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:33.628602"
+    },
+    {
+      "type": "internal_link",
+      "target": "food-recommendations-guide -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:35.105350"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-high-speed-train-survival-guide-booking-classes-and-insider-tips -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:36.579525"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-photography-guide-capturing-the-wonders-of-the-middle-kingdom -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:38.039026"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-language-survival-phrases-guide -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:39.504673"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-bargaining-and-shopping-guide -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:41.523832"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-packing-list-2026-what-to-bring-and-what-to-leave-at-home -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-20T09:08:43.113695"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:43.770834"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:44.101874"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/food-recommendations-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:44.436902"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:44.755040"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/paypal-alipay-wechat-pay-qr-code-support/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:45.084609"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/xian-terracotta-army-history-discovery-and-insider-tips/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:45.395552"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:45.704930"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:46.019159"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:46.319236"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-bargaining-and-shopping-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-20T09:08:46.579889"
     }
   ]
 }

@@ -193,6 +193,8 @@ International credit cards are accepted at major hotels, high-end restaurants, a
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
+
 ## FAQ
 
 ### What should I know about traveling to china for business?

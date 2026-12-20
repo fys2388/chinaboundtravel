@@ -18,7 +18,7 @@ cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/food/night-market-chengdu.webp"
 categories: ["food"]
 tags: ["ChinaTravel", "TravelGuide", "China", "EuropeToChina", "Chengdu"]
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 
 ---
 ## Your First Night at a Chinese Night Market

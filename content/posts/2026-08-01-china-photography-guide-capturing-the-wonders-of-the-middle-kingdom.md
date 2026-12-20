@@ -378,6 +378,8 @@ And if you're interested in learning more about China travel, be sure to check o
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
+- [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
 ## FAQ
 
 ### What should I know about recommended photography check-in points for chengdu tourism?
