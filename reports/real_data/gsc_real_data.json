@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-12-19T11:12:01.635785",
-  "data_date": "2026-12-16",
+  "pull_time": "2026-12-20T05:28:10.724426",
+  "data_date": "2026-12-17",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 3614,
+    "impressions": 3847,
     "clicks": 3,
     "ctr": 0.08,
-    "average_position": 31.9,
+    "average_position": 30.2,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-11-19",
-      "impressions": 161,
-      "clicks": 2,
-      "ctr": 0.01,
-      "position": 18.8
-    },
     {
       "date": "2026-11-20",
       "impressions": 240,
@@ -208,6 +201,13 @@
       "clicks": 1,
       "ctr": 0.0,
       "position": 9.1
+    },
+    {
+      "date": "2026-12-17",
+      "impressions": 315,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.3
     }
   ],
   "top_queries": [
@@ -311,10 +311,10 @@
     },
     {
       "query": "24-hour visa-free transit china",
-      "impressions": 1,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 10
+      "position": 7
     },
     {
       "query": "240 hour visa free china",
@@ -355,45 +355,45 @@
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 423,
-      "clicks": 19,
+      "impressions": 416,
+      "clicks": 18,
       "ctr": 0.04,
       "position": 7.9
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 595,
+      "impressions": 602,
       "clicks": 5,
       "ctr": 0.01,
-      "position": 13.7
-    },
-    {
-      "page": "https://www.chinaboundtravel.com/free-itinerary/",
-      "impressions": 129,
-      "clicks": 3,
-      "ctr": 0.02,
-      "position": 11.5
+      "position": 13.8
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 474,
+      "impressions": 461,
       "clicks": 3,
       "ctr": 0.01,
-      "position": 21.3
+      "position": 21.8
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/free-itinerary/",
+      "impressions": 122,
+      "clicks": 2,
+      "ctr": 0.02,
+      "position": 12.1
     },
     {
       "page": "https://www.chinaboundtravel.com/",
-      "impressions": 40,
+      "impressions": 39,
       "clicks": 1,
       "ctr": 0.03,
-      "position": 16.8
+      "position": 17.2
     },
     {
       "page": "https://www.chinaboundtravel.com/ai-trip-planner/",
-      "impressions": 22,
+      "impressions": 21,
       "clicks": 1,
       "ctr": 0.05,
-      "position": 20.4
+      "position": 21.1
     },
     {
       "page": "https://www.chinaboundtravel.com/contact/",
@@ -404,14 +404,14 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/",
-      "impressions": 219,
+      "impressions": 202,
       "clicks": 1,
       "ctr": 0.0,
-      "position": 36.0
+      "position": 38.2
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
-      "impressions": 89,
+      "impressions": 90,
       "clicks": 1,
       "ctr": 0.01,
       "position": 9.0
@@ -425,10 +425,10 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-language-survival-phrases-guide/",
-      "impressions": 23,
+      "impressions": 24,
       "clicks": 1,
       "ctr": 0.04,
-      "position": 27.0
+      "position": 28.3
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
@@ -501,6 +501,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-12-16"
+    "data_date": "2026-12-17"
   }
 }
