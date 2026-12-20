@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-19T19:12:52.122673+00:00",
-  "last_updated_date": "2026-12-19",
+  "last_updated": "2026-12-20T02:03:55.273214+00:00",
+  "last_updated_date": "2026-12-20",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,11 +9,22 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
         "_hash": "d35a146c4b77"
+      },
+      {
+        "title": "Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures - Milwaukee Journal Sentinel",
+        "summary": "Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures Milwaukee Journal Sentinel",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM3hQdXg0NTU0T1RXR1luUVlrWC1pOFpFTE9xMkF6cUg3RXZRbXFhX21iVnZxZFM0QlZOZjRtQXpOZXNGcTYtZFpEbmJZbG96WXdSRTV6ZW51RzIxcGc5Z2RDd29UMlljeGJQdnlSV2Y2TlhzQVYzbDRjV2tMalVaQXNGZEZXTEdpSGdmdm5ZUUdSc3NMNnk3MFY4Mk5VV001ZE1jdlJscWVhcHRQbHRadkFOVWxTTmU5WU56Sg?oc=5",
+        "date": "2026-12-19",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "3d7f37f8810d"
       },
       {
         "title": "China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors - Business Insider Africa",
@@ -27,26 +38,15 @@
         "_hash": "874b5bca1730"
       },
       {
-        "title": "Hainan eases entry for international tourists - CGTN",
-        "summary": "Hainan eases entry for international tourists CGTN",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb21UWHp0T2NuWEtIT1RrdlMtRGZ4Z0R4UWs0Wmk0MkFrc2pvUFozbDFZVUJPZjlRTHRZOE1CWEZXcjVrclVmbzhmajJ1cU9jWWtjVEdmNG9YZjM0TmE5MzdWUUlKS3pDaXA1eGVYNVNRYXc4SFkxWU1EeHZGRWJ1d19ETk1TWnRtd2NXUlVwN29xV1MwWEdDZWNVVTA0eV9BNDJtVA?oc=5",
-        "date": "2026-12-18",
-        "source": "Google News RSS",
-        "source_query": "China+entry+policy+foreign+travelers",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "d16ec9e603b3"
-      },
-      {
-        "title": "China: Hainan Island expands visa-free entry to 20 more countries - VisasNews",
-        "summary": "China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDNQRHRxRzdUc3RfNk5zLTBENGRDVlRHYzBEZXVHd0FldUVqallOX2ZQZGdFcGdzc2ZPSGdoLXhBY3ViYTA3VFFzbnB2OEdmbk1wZjFUMGlXX3Z2T1g5bG9iWG1rMDBGd3JDN09SaURCZlpTRnVrWV9EVU5icUlZd2tnZW5JaDA4M1lpMTNQWmdWdWxq?oc=5",
+        "title": "China: Travel to and Stay in Hainan to be Eased With Several New Policies - Fragomen",
+        "summary": "China: Travel to and Stay in Hainan to be Eased With Several New Policies Fragomen",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenFUSHFrdHdWY3ZIZVBUY2cyanF3WVB3ckh6dWJWR1BBWFZieHRaVTFOdDFnUGFQY2psRGd4cktjcGZ6RGEtcWZBWms0V3RjVktnNGtER2xWN292a3l6RjZKWEdCX3cwRmdBcGV1RmFwejg2ZEFZV2NlTlB6X2VWczFldkt3R09MbUkxcmJacV9oMW1lUmhBTmh5OTl0Y25aNnZ1WG9GRTRyM21EX1dVag?oc=5",
         "date": "2026-12-17",
         "source": "Google News RSS",
         "source_query": "China+entry+policy+foreign+travelers",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "4b8c08f3747d"
+        "_hash": "f7e6328d43a2"
       },
       {
         "title": "Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen",
@@ -117,6 +117,17 @@
     ],
     "travel_industry": [
       {
+        "title": "Shop until you drop, what foreign tourists really buy amid \"China Haul\" - Macau Business",
+        "summary": "Shop until you drop, what foreign tourists really buy amid \"China Haul\" Macau Business",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVR1TlF3V201QjhHd3VXMUdJU3AxaDlxcnUwckdQbEpHQ2FRYmZ3cmV4aFBLOExuenlXclpndGZLUkhTQU1YcHg2M21CeS1sNzZpbXlCMFdvekZDUGU3RnlqZ1RKM3hkR2dUc1NTQWh1T21UZmdwa1lWT0dkSloycUswTUVrZktyVm9PcFBHbWg1czVLYnNtX3N3OA?oc=5",
+        "date": "2026-12-19",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "ae8628973f3e"
+      },
+      {
         "title": "Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily",
         "summary": "Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMkt4MnFEWVBXWHZtaHBkQm1NZDEwbjZGdzBrbFBDa25kSzViazhCYUhsa1doZmdsRXUwZ2xWYl9oS0VLXzJWcEFSeUpvUHdLVjhUQmhxbFd4eW5hZVF0UGY0cDhQNkFmN0NtaTZhQ0lkdXdJa0M2Z1ZVSk84QQ?oc=5",
@@ -137,17 +148,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "a26aba327da4"
-      },
-      {
-        "title": "Belarus Plans to Introduce Standards for Welcoming Tourists From China and Muslim Countries - REFORM.news",
-        "summary": "Belarus Plans to Introduce Standards for Welcoming Tourists From China and Muslim Countries REFORM.news",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnUtZGtkXzBVM3hRMkV3THFXTlF6QnhENk94dUpuSU02RFNrUWJsLXVoZWhVLWVQSWQ3eVhFaWJQVmI1VTBXbDNQZEZQaUFUaWZQOFgyd1JSTEozbUJtMjNVMFlmcnQtQ3pfV2xWMVQ5SmpIcW1uWEtHZDVsczJFMUtpejlXVGpEcXEtODR6di1nVzVBNk15N1ItQ3VLNTFfZHpPbkJGQmx4dWhSTm5FNDN1OFJPd9IBuwFBVV95cUxQd3JUVmZKQ2prV2ZYOU1IVXdndWprWkFtcWhxLWI5MEJ5eFN3LWtzYS12QzJLQVVnZ3Y3cXRVNmZ5STY4MWw2cWRsaXRiWkltajdFeHNKN3BGTkdhY1RldUNOaHhiMk93S2xLOVZGLXlEYXhLNjAtOC16REhhY3VJRXJScWczckNSckJMUG0taXdfV01UcEZMZlNoclFRbmpPMTZCMGtfUi15OW1KZWRxcm13dV9UallqSkpF?oc=5",
-        "date": "2026-12-17",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "c0e1aa5cb9a1"
       },
       {
         "title": "Broadening China's tourism appeal - chinadailyhk",
@@ -183,6 +183,17 @@
         "_hash": "e60e15865db3"
       },
       {
+        "title": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY - Global Guardian",
+        "summary": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY Global Guardian",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5raFhWS0ZIZFYtM1BlQnQ1VFpVdlZYSEJQcXZKR19uMW90X05ockZJcXBOYUJWdC11c3JYZVNmcTRJT21HQmVUS1pMVHpuQzZtVnlBb1BRN2RYczg4V2xyZWFyMDVRbkFIMnNudDVjV0xsbjVrS1Qw?oc=5",
+        "date": "2026-12-14",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "808aeb375cc8"
+      },
+      {
         "title": "When Shanghai Welcomes Its 10 Millionth Inbound Tourist: Key Insights & Impacts - 36Kr",
         "summary": "When Shanghai Welcomes Its 10 Millionth Inbound Tourist: Key Insights & Impacts 36Kr",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GWUthRF82N3BSMWduR3o5N1FvSjlseEgxdGRPMFlfLTRKRks0bWVOYmhjaHI5QVRURU5zS01PQzZTQ09UUFF6alcycDJHSUlzdjU0?oc=5",
@@ -214,17 +225,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "18966a9cd38e"
-      },
-      {
-        "title": "How China turned inbound tourism into a growth engine - Hospitality Investor",
-        "summary": "How China turned inbound tourism into a growth engine Hospitality Investor",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUpDaHdkaHhxMGFpa1VNb1BaRGFEUDVzVUdjcmg0OVcycGFDN1diTWdxZXpsUU1jWTRkMFJ1bjRyd08zdEJPNi1vbDdVTTU2TmpyN0NrOHNrLU9nR2pzMkwzUF95d0Jsblc1azJHYWVFRlotY2hGQTRNN3k5eEc1ZUN1Sm9aSlA1aG9jMml1ZnN2eGNoSHVaWA?oc=5",
-        "date": "2026-10-21",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "24e164f507d2"
       }
     ],
     "destination_news": [
@@ -328,15 +328,15 @@
         "_hash": "ddef6c0eb336"
       },
       {
-        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
-        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
-        "date": "2026-07-23",
+        "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
+        "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
+        "date": "2026-09-04",
         "source": "Google News RSS",
         "source_query": "China+new+attractions+open",
         "category": "destination_news",
         "type": "news",
-        "_hash": "50db6fcb2739"
+        "_hash": "a4a3bb151462"
       }
     ],
     "safety_alerts": [
@@ -442,8 +442,8 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-19] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-18] China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors - Business Insider Africa\n  China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international vis\n- [2026-12-18] Hainan eases entry for international tourists - CGTN\n  Hainan eases entry for international tourists CGTN",
-    "travel_industry": "- [2026-12-18] Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily\n  Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily\n- [2026-12-18] Life Power List 2026: China’s draw grows on affordable eats, stays and new experiences - The Straits Times\n  Life Power List 2026: China’s draw grows on affordable eats, stays and new experiences The Straits Times\n- [2026-12-17] Belarus Plans to Introduce Standards for Welcoming Tourists From China and Muslim Countries - REFORM.news\n  Belarus Plans to Introduce Standards for Welcoming Tourists From China and Muslim Countries REFORM.news",
+    "visa_policy": "- [2026-12-20] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-19] Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures - Milwaukee Journal Sentinel\n  Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures Milwaukee Journal Sentinel\n- [2026-12-18] China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors - Business Insider Africa\n  China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international vis",
+    "travel_industry": "- [2026-12-19] Shop until you drop, what foreign tourists really buy amid \"China Haul\" - Macau Business\n  Shop until you drop, what foreign tourists really buy amid \"China Haul\" Macau Business\n- [2026-12-18] Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily\n  Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily\n- [2026-12-18] Life Power List 2026: China’s draw grows on affordable eats, stays and new experiences - The Straits Times\n  Life Power List 2026: China’s draw grows on affordable eats, stays and new experiences The Straits Times",
     "destination_news": "- [2026-12-19] Rabat event celebrates Chinese cuisine's UNESCO recognition - China Daily\n  Rabat event celebrates Chinese cuisine's UNESCO recognition China Daily\n- [2026-12-18] Japan Stays Popular as China Surges, South Korean Searches for 'This Destination' Jump 180% - 뉴스1\n  Japan Stays Popular as China Surges, South Korean Searches for 'This Destination' Jump 180% 뉴스1\n- [2026-12-17] Mixue Opens Its First Overseas Intangible Cultural Heritage Themed Flagship Store in Richmond, Canada, Building a New Scene for China-Canada People-to-People Cultural Exchange Through Affordable Tea Beverages - The Tribune\n  Mixue Opens Its First Overseas Intangible Cultural Heritage Themed Flagship Store in Richmond, Canada, Building a New Scene for China-Canada People-to",
     "safety_alerts": "- [2026-12-16] China to boost extreme weather warnings by 2027 amid rising climate threats - clb.org.hk\n  China to boost extreme weather warnings by 2027 amid rising climate threats clb.org.hk\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-16] China to strengthen warnings for extreme weather in 2027 - AOL.com\n  China to strengthen warnings for extreme weather in 2027 AOL.com"
   },
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-19T19:12:52.122866+00:00"
+  "official_state_checked_at": "2026-12-20T02:03:55.273401+00:00"
 }
