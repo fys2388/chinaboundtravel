@@ -24,14 +24,6 @@
       ],
       "success": true
     },
-    "f194ce6dfb7d": {
-      "title": "India-China visa update: What changes for Indian passport ho",
-      "posted_at": "2026-11-19T08:32:32.074374+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
     "e848ebb2cc94": {
       "title": "Mercedes readies 2030 strategy update with China at its core",
       "posted_at": "2026-12-09T12:29:03.362643+00:00",
@@ -122,30 +114,6 @@
         "x"
       ],
       "success": false
-    },
-    "ab6b647286b4": {
-      "title": "South Korea says China trade agreement to boost tourism, ent",
-      "posted_at": "2026-11-19T08:32:35.188894+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "a32b00849bad": {
-      "title": "United Airlines ranks No. 1 globally for destinations served",
-      "posted_at": "2026-11-19T08:32:36.590007+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "71b0947ad692": {
-      "title": "Inside APEC Media Center: Chinese intangible cultural herita",
-      "posted_at": "2026-11-19T08:32:38.461841+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "d5bb78f10bff": {
       "title": "China’s Inbound Tourism Has Room to Grow, Trip.com CEO Says ",
@@ -1310,9 +1278,57 @@
         "x"
       ],
       "success": true
+    },
+    "3d7f37f8810d": {
+      "title": "Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation ",
+      "posted_at": "2026-12-20T05:58:20.039192+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "874b5bca1730": {
+      "title": "China extends visa-free access to 20 countries across Europe",
+      "posted_at": "2026-12-20T05:58:21.827943+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "4cbca2af0692": {
+      "title": "China to boost extreme weather warnings by 2027 amid rising ",
+      "posted_at": "2026-12-20T05:58:22.951700+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
+    },
+    "f9c81808016f": {
+      "title": "China to strengthen warnings for extreme weather in 2027 - A",
+      "posted_at": "2026-12-20T05:58:24.045141+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
+    },
+    "ae8628973f3e": {
+      "title": "Shop until you drop, what foreign tourists really buy amid \"",
+      "posted_at": "2026-12-20T05:58:25.982807+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "d11e8a32a31a": {
+      "title": "Rabat event celebrates Chinese cuisine's UNESCO recognition ",
+      "posted_at": "2026-12-20T05:58:27.560442+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-19T06:00:02.801076+00:00",
-  "total_posts": 157,
-  "total_failures": 145
+  "last_run": "2026-12-20T05:58:27.560461+00:00",
+  "total_posts": 159,
+  "total_failures": 147
 }
