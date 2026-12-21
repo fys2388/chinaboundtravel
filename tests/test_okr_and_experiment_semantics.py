@@ -256,19 +256,51 @@ class TestExperimentPhantom:
         e2 = {"experiment_id": "REV002", "status": "INSUFFICIENT_SAMPLE"}
         assert fdr._effective_running(e2, cfg) == "RETIRED"
 
-    def test_registry_age_days_detects_stale(self):
+    def test_registry_age_days_detects_stale(self, monkeypatch, tmp_path):
         # AUDIT-RV-001 fix 2026-09-22: experiments.json updated_at 2026-09-06 ->
         # 2026-09-22（15 天陈旧）导致 DRIVE-001 幻影。>7 天触发陈旧告警。
-        cfg = fdr.load_experiment_config()
-        # 当前 updated_at=2026-09-22，age_days 应 ≤ 3（当天/次日运行都成立）
-        age = fdr.experiment_registry_age_days(cfg)
-        assert age is not None and age <= 3
-        # 模拟陈旧：把 updated_at 改成 2026-09-01 -> age ≥ 20
-        cfg_stale = dict(cfg, __updated_at__="2026-09-01")
-        assert fdr.experiment_registry_age_days(cfg_stale) >= 20
-        # 无 updated_at 字段 -> 不告警
-        cfg_noattr = {e: v for e, v in cfg.items() if e != "__updated_at__"}
-        assert fdr.experiment_registry_age_days(cfg_noattr) is None
+        # 2026-12-21 修复: 原断言写死「updated_at≈2026-09-22 且当天/次日运行 -> age <= 3」，
+        # 但 quality-monitor 会定期刷新 updated_at（例如 2026-12-15），导致该假设变成时间炸弹。
+        # 现改为自包含 fixture（动态日期 + 隔离 config 文件），只验证
+        # 「age_days = 今天 - updated_at」这一直径本身，不再耦合真实登记表状态。
+        today = date.today()
+
+        # 新鲜：updated_at = 今天 -> age == 0
+        cfg_fresh = {"__updated_at__": today.isoformat()}
+        assert fdr.experiment_registry_age_days(cfg_fresh) == 0
+
+        # 边界：updated_at = 今天-3 -> age == 3；今天-8 -> age == 8（>7 阈值应告警）
+        assert fdr.experiment_registry_age_days(
+            {"__updated_at__": (today - timedelta(days=3)).isoformat()}
+        ) == 3
+        assert fdr.experiment_registry_age_days(
+            {"__updated_at__": (today - timedelta(days=8)).isoformat()}
+        ) == 8
+
+        # 模拟陈旧：updated_at = 今天-40 -> age >= 40
+        assert fdr.experiment_registry_age_days(
+            {"__updated_at__": (today - timedelta(days=40)).isoformat()}
+        ) >= 40
+
+        # 带时间的戳只取日期部分 -> 今天刚更新不会多算 1 天
+        assert fdr.experiment_registry_age_days(
+            {"__updated_at__": f"{today.isoformat()}T09:04:00"}
+        ) == 0
+
+        # 无法解析的 updated_at -> None（不告警）
+        assert fdr.experiment_registry_age_days({"__updated_at__": "not-a-date"}) is None
+
+        # 无 updated_at 字段 -> None（不告警）
+        assert fdr.experiment_registry_age_days({}) is None
+
+        # 真实 config 文件（经 load_experiment_config 读取路径）的端到端行为
+        cfg_file = tmp_path / "experiments.json"
+        cfg_file.write_text(
+            json.dumps({"updated_at": today.isoformat(), "experiments": []}),
+            encoding="utf-8",
+        )
+        monkeypatch.setattr(fdr, "EXPERIMENT_CONFIG_FILE", cfg_file)
+        assert fdr.experiment_registry_age_days(fdr.load_experiment_config()) == 0
 
     def test_waiting_recrawl_is_not_treated_as_phantom(self):
         cfg = fdr.load_experiment_config()
