@@ -4,12 +4,12 @@ Aggregated from QUERY_INTENT_DISTRIBUTION + article inventory. LOW_DATA_WARNING:
 
 | cluster | queries | query impressions | articles | article impressions | indexed articles |
 |---|---|---|---|---|---|
-| VISA | 15 | 40 | 6 | 769 | 5 |
-| PAYMENT | 1 | 2 | 9 | 493 | 6 |
-| INTERNET | 0 | 0 | 1 | 53 | 1 |
-| TRANSPORT | 2 | 4 | 10 | 994 | 9 |
-| CITY | 0 | 0 | 13 | 705 | 12 |
-| TRAVEL_GUIDE | 1 | 1 | 28 | 2638 | 21 |
+| VISA | 16 | 44 | 6 | 726 | 5 |
+| PAYMENT | 1 | 2 | 9 | 492 | 6 |
+| INTERNET | 0 | 0 | 1 | 55 | 1 |
+| TRANSPORT | 2 | 4 | 10 | 934 | 9 |
+| CITY | 0 | 0 | 13 | 710 | 13 |
+| TRAVEL_GUIDE | 0 | 0 | 28 | 2409 | 22 |
 | OTHER | 1 | 1 | 0 | 0 | 0 |
 
 ## Strong topics

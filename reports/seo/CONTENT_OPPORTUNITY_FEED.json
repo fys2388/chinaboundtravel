@@ -6,10 +6,10 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 183,
+      "impressions_28d": 184,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 30.05,
+      "avg_position": 28.91,
       "query_count": 19,
       "indexed_status": "INDEXED"
     },
@@ -44,10 +44,10 @@
     "tier": "B",
     "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 433,
-      "clicks_28d": 18,
-      "ctr_28d": 0.04157,
-      "avg_position": 7.75,
+      "impressions_28d": 408,
+      "clicks_28d": 16,
+      "ctr_28d": 0.039216,
+      "avg_position": 7.94,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -62,10 +62,10 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 223,
+      "impressions_28d": 197,
       "clicks_28d": 1,
-      "ctr_28d": 0.004484,
-      "avg_position": 35.93,
+      "ctr_28d": 0.005076,
+      "avg_position": 38.64,
       "query_count": 16,
       "indexed_status": "INDEXED"
     },
@@ -97,10 +97,10 @@
     "tier": "B",
     "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 589,
-      "clicks_28d": 6,
-      "ctr_28d": 0.010187,
-      "avg_position": 13.57,
+      "impressions_28d": 601,
+      "clicks_28d": 5,
+      "ctr_28d": 0.008319,
+      "avg_position": 13.78,
       "query_count": 4,
       "indexed_status": "INDEXED"
     },
@@ -120,28 +120,10 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 483,
+      "impressions_28d": 439,
       "clicks_28d": 3,
-      "ctr_28d": 0.006211,
-      "avg_position": 21.33,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "TRANSPORT",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-02a3e0d6ed4f",
-    "url": "https://www.chinaboundtravel.com/posts/china-airport-transfer-guide/",
-    "opportunity_score": 73,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 103,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 33.5,
+      "ctr_28d": 0.006834,
+      "avg_position": 22.03,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -156,15 +138,33 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 102,
+      "impressions_28d": 106,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 29.14,
+      "avg_position": 30.39,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
     "queries": [],
     "business_intent": "PAYMENT",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-02a3e0d6ed4f",
+    "url": "https://www.chinaboundtravel.com/posts/china-airport-transfer-guide/",
+    "opportunity_score": 73,
+    "tier": "B",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 100,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 32.68,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "TRANSPORT",
     "index_status": "INDEXED"
   },
   {
@@ -174,10 +174,10 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 137,
+      "impressions_28d": 138,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 66.5,
+      "avg_position": 67.65,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -192,10 +192,10 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 777,
+      "impressions_28d": 668,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 47.91,
+      "avg_position": 47.38,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -210,10 +210,10 @@
     "tier": "B",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 144,
+      "impressions_28d": 141,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 61.75,
+      "avg_position": 62.43,
       "query_count": 8,
       "indexed_status": "INDEXED"
     },
@@ -231,184 +231,16 @@
     "index_status": "INDEXED"
   },
   {
-    "content_id": "cbt-5fb03fd3414a",
-    "url": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
-    "opportunity_score": 68,
-    "tier": "B",
-    "action": "CONTENT_UPDATE",
-    "evidence": {
-      "impressions_28d": 88,
-      "clicks_28d": 1,
-      "ctr_28d": 0.011364,
-      "avg_position": 9.03,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "TRANSPORT",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-92448be1e0ca",
-    "url": "https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/",
-    "opportunity_score": 65,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 393,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 32.02,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "CITY",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-0953b5433c00",
-    "url": "https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/",
-    "opportunity_score": 65,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 240,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 23.42,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "TRAVEL_GUIDE",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-698862ce2129",
-    "url": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
-    "opportunity_score": 65,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 157,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 28.63,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "TRAVEL_GUIDE",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-a349eee78670",
-    "url": "https://www.chinaboundtravel.com/posts/internet-connection-china-esim-vpn-guide/",
-    "opportunity_score": 63,
-    "tier": "B",
-    "action": "CONTENT_UPDATE",
-    "evidence": {
-      "impressions_28d": 53,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 18.62,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "INTERNET",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-a1b2c3d4e5f6",
-    "url": "https://www.chinaboundtravel.com/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/",
-    "opportunity_score": 61,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 90,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 45.62,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "PAYMENT",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-ae69cb9f84b0",
-    "url": "https://www.chinaboundtravel.com/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/",
-    "opportunity_score": 61,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 82,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 41.79,
-      "query_count": 1,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [
-      "alipay for foreigners china 2026"
-    ],
-    "business_intent": "PAYMENT",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-bfeaa5ca9007",
-    "url": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
-    "opportunity_score": 60,
-    "tier": "B",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 85,
-      "clicks_28d": 1,
-      "ctr_28d": 0.011765,
-      "avg_position": 47.21,
-      "query_count": 3,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [
-      "photography in china",
-      "sichuan photography tourism culture recommendation",
-      "top places for photography in china"
-    ],
-    "business_intent": "TRAVEL_GUIDE",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-80ac63165adb",
-    "url": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-08-monthly-update/",
-    "opportunity_score": 60,
-    "tier": "B",
-    "action": "COMMERCIAL_OPTIMIZATION",
-    "evidence": {
-      "impressions_28d": 47,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 6.04,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "VISA",
-    "index_status": "INDEXED"
-  },
-  {
     "content_id": "cbt-244822dc113b",
     "url": "https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/",
-    "opportunity_score": 60,
+    "opportunity_score": 69,
     "tier": "B",
-    "action": "COMMERCIAL_OPTIMIZATION",
+    "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 47,
+      "impressions_28d": 59,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 22.4,
+      "avg_position": 16.93,
       "query_count": 11,
       "indexed_status": "INDEXED"
     },
@@ -429,16 +261,52 @@
     "index_status": "INDEXED"
   },
   {
-    "content_id": "cbt-cc1f8241fb76",
-    "url": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
-    "opportunity_score": 59,
-    "tier": "C",
+    "content_id": "cbt-5fb03fd3414a",
+    "url": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
+    "opportunity_score": 68,
+    "tier": "B",
     "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 72,
+      "impressions_28d": 91,
       "clicks_28d": 1,
-      "ctr_28d": 0.013889,
-      "avg_position": 11.93,
+      "ctr_28d": 0.010989,
+      "avg_position": 8.95,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "TRANSPORT",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-92448be1e0ca",
+    "url": "https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/",
+    "opportunity_score": 65,
+    "tier": "B",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 394,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 29.67,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "CITY",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-0953b5433c00",
+    "url": "https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/",
+    "opportunity_score": 65,
+    "tier": "B",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 190,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 27.81,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -447,21 +315,113 @@
     "index_status": "INDEXED"
   },
   {
-    "content_id": "cbt-558f85f45e9a",
-    "url": "https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/",
-    "opportunity_score": 58,
-    "tier": "C",
-    "action": "COMMERCIAL_OPTIMIZATION",
+    "content_id": "cbt-698862ce2129",
+    "url": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+    "opportunity_score": 65,
+    "tier": "B",
+    "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 48,
+      "impressions_28d": 135,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 16.75,
+      "avg_position": 33.53,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
     "queries": [],
-    "business_intent": "TRANSPORT",
+    "business_intent": "TRAVEL_GUIDE",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-a349eee78670",
+    "url": "https://www.chinaboundtravel.com/posts/internet-connection-china-esim-vpn-guide/",
+    "opportunity_score": 63,
+    "tier": "B",
+    "action": "CONTENT_UPDATE",
+    "evidence": {
+      "impressions_28d": 55,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 18.24,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "INTERNET",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-a1b2c3d4e5f6",
+    "url": "https://www.chinaboundtravel.com/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/",
+    "opportunity_score": 61,
+    "tier": "B",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 86,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 44.27,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "PAYMENT",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-ae69cb9f84b0",
+    "url": "https://www.chinaboundtravel.com/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/",
+    "opportunity_score": 61,
+    "tier": "B",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 79,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 42.01,
+      "query_count": 1,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [
+      "alipay for foreigners china 2026"
+    ],
+    "business_intent": "PAYMENT",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-80ac63165adb",
+    "url": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-08-monthly-update/",
+    "opportunity_score": 60,
+    "tier": "B",
+    "action": "COMMERCIAL_OPTIMIZATION",
+    "evidence": {
+      "impressions_28d": 43,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 6.05,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "VISA",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-cc1f8241fb76",
+    "url": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
+    "opportunity_score": 59,
+    "tier": "C",
+    "action": "CONTENT_UPDATE",
+    "evidence": {
+      "impressions_28d": 65,
+      "clicks_28d": 1,
+      "ctr_28d": 0.015385,
+      "avg_position": 11.22,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "TRAVEL_GUIDE",
     "index_status": "INDEXED"
   },
   {
@@ -471,10 +431,28 @@
     "tier": "C",
     "action": "COMMERCIAL_OPTIMIZATION",
     "evidence": {
-      "impressions_28d": 36,
+      "impressions_28d": 38,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 17.61,
+      "avg_position": 17.26,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "TRANSPORT",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-558f85f45e9a",
+    "url": "https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/",
+    "opportunity_score": 58,
+    "tier": "C",
+    "action": "COMMERCIAL_OPTIMIZATION",
+    "evidence": {
+      "impressions_28d": 35,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 17.06,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -489,10 +467,10 @@
     "tier": "C",
     "action": "COMMERCIAL_OPTIMIZATION",
     "evidence": {
-      "impressions_28d": 31,
+      "impressions_28d": 28,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 16.1,
+      "avg_position": 16.96,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -507,10 +485,10 @@
     "tier": "C",
     "action": "FAQ_EXPANSION",
     "evidence": {
-      "impressions_28d": 25,
+      "impressions_28d": 26,
       "clicks_28d": 1,
-      "ctr_28d": 0.04,
-      "avg_position": 19.28,
+      "ctr_28d": 0.038462,
+      "avg_position": 18.58,
       "query_count": 2,
       "indexed_status": "INDEXED"
     },
@@ -522,16 +500,38 @@
     "index_status": "INDEXED"
   },
   {
+    "content_id": "cbt-bfeaa5ca9007",
+    "url": "https://www.chinaboundtravel.com/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/",
+    "opportunity_score": 57,
+    "tier": "C",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 79,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 47.03,
+      "query_count": 3,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [
+      "photography in china",
+      "sichuan photography tourism culture recommendation",
+      "top places for photography in china"
+    ],
+    "business_intent": "TRAVEL_GUIDE",
+    "index_status": "INDEXED"
+  },
+  {
     "content_id": "cbt-17c6738ffb32",
     "url": "https://www.chinaboundtravel.com/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
     "opportunity_score": 56,
     "tier": "C",
     "action": "COMMERCIAL_OPTIMIZATION",
     "evidence": {
-      "impressions_28d": 44,
+      "impressions_28d": 43,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 21.98,
+      "avg_position": 22.4,
       "query_count": 2,
       "indexed_status": "INDEXED"
     },
@@ -543,34 +543,16 @@
     "index_status": "INDEXED"
   },
   {
-    "content_id": "cbt-932a277b1899",
-    "url": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
-    "opportunity_score": 55,
-    "tier": "C",
-    "action": "CONTENT_UPDATE",
-    "evidence": {
-      "impressions_28d": 83,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 11.22,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "TRAVEL_GUIDE",
-    "index_status": "INDEXED"
-  },
-  {
     "content_id": "cbt-23c31fe5b281",
     "url": "https://www.chinaboundtravel.com/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/",
     "opportunity_score": 55,
     "tier": "C",
     "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 73,
+      "impressions_28d": 70,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 17.75,
+      "avg_position": 18.2,
       "query_count": 1,
       "indexed_status": "INDEXED"
     },
@@ -581,16 +563,34 @@
     "index_status": "INDEXED"
   },
   {
+    "content_id": "cbt-277de627eb2d",
+    "url": "https://www.chinaboundtravel.com/posts/hangzhou-west-lake-tea-culture-g20-guide/",
+    "opportunity_score": 55,
+    "tier": "C",
+    "action": "CONTENT_UPDATE",
+    "evidence": {
+      "impressions_28d": 56,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 18.88,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "CITY",
+    "index_status": "INDEXED"
+  },
+  {
     "content_id": "cbt-c59607760fee",
     "url": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
     "opportunity_score": 55,
     "tier": "C",
     "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 55,
+      "impressions_28d": 56,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 18.87,
+      "avg_position": 19.84,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -599,21 +599,21 @@
     "index_status": "INDEXED"
   },
   {
-    "content_id": "cbt-277de627eb2d",
-    "url": "https://www.chinaboundtravel.com/posts/hangzhou-west-lake-tea-culture-g20-guide/",
+    "content_id": "cbt-932a277b1899",
+    "url": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
     "opportunity_score": 55,
     "tier": "C",
     "action": "CONTENT_UPDATE",
     "evidence": {
-      "impressions_28d": 54,
+      "impressions_28d": 51,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 18.89,
+      "avg_position": 14.75,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
     "queries": [],
-    "business_intent": "CITY",
+    "business_intent": "TRAVEL_GUIDE",
     "index_status": "INDEXED"
   },
   {
@@ -623,10 +623,10 @@
     "tier": "C",
     "action": "COMMERCIAL_OPTIMIZATION",
     "evidence": {
-      "impressions_28d": 22,
+      "impressions_28d": 23,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 38.41,
+      "avg_position": 37.04,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -644,7 +644,7 @@
       "impressions_28d": 19,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 20.63,
+      "avg_position": 20.05,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -677,10 +677,10 @@
     "tier": "C",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 95,
+      "impressions_28d": 98,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 25.68,
+      "avg_position": 27.62,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -695,10 +695,10 @@
     "tier": "C",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 64,
+      "impressions_28d": 59,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 34.38,
+      "avg_position": 35.83,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -713,33 +713,15 @@
     "tier": "C",
     "action": "RANK_BLOCKED",
     "evidence": {
-      "impressions_28d": 60,
+      "impressions_28d": 59,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 37.62,
+      "avg_position": 37.81,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
     "queries": [],
     "business_intent": "TRAVEL_GUIDE",
-    "index_status": "INDEXED"
-  },
-  {
-    "content_id": "cbt-c885da2cf5d9",
-    "url": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
-    "opportunity_score": 53,
-    "tier": "C",
-    "action": "RANK_BLOCKED",
-    "evidence": {
-      "impressions_28d": 60,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 48.85,
-      "query_count": 0,
-      "indexed_status": "INDEXED"
-    },
-    "queries": [],
-    "business_intent": "CITY",
     "index_status": "INDEXED"
   },
   {
@@ -749,10 +731,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 45,
+      "impressions_28d": 30,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 7.4,
+      "avg_position": 8.1,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -779,16 +761,34 @@
     "index_status": "INDEXED"
   },
   {
+    "content_id": "cbt-cfd5d7b39f09",
+    "url": "https://www.chinaboundtravel.com/posts/chinese-language-survival-phrases-guide/",
+    "opportunity_score": 52,
+    "tier": "C",
+    "action": "CONTENT_EXPANSION",
+    "evidence": {
+      "impressions_28d": 25,
+      "clicks_28d": 1,
+      "ctr_28d": 0.04,
+      "avg_position": 27.64,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "TRAVEL_GUIDE",
+    "index_status": "INDEXED"
+  },
+  {
     "content_id": "cbt-d7747b73c978",
     "url": "https://www.chinaboundtravel.com/posts/xian-terracotta-army-history-discovery-and-insider-tips/",
     "opportunity_score": 52,
     "tier": "C",
     "action": "COMMERCIAL_OPTIMIZATION",
     "evidence": {
-      "impressions_28d": 24,
+      "impressions_28d": 22,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 62.17,
+      "avg_position": 66.91,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -797,16 +797,16 @@
     "index_status": "INDEXED"
   },
   {
-    "content_id": "cbt-cfd5d7b39f09",
-    "url": "https://www.chinaboundtravel.com/posts/chinese-language-survival-phrases-guide/",
+    "content_id": "cbt-d139db8bce82",
+    "url": "https://www.chinaboundtravel.com/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/",
     "opportunity_score": 52,
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 19,
-      "clicks_28d": 1,
-      "ctr_28d": 0.052632,
-      "avg_position": 31.63,
+      "impressions_28d": 3,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 7.0,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -833,16 +833,34 @@
     "index_status": "INDEXED"
   },
   {
+    "content_id": "cbt-c885da2cf5d9",
+    "url": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
+    "opportunity_score": 51,
+    "tier": "C",
+    "action": "RANK_BLOCKED",
+    "evidence": {
+      "impressions_28d": 60,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 51.87,
+      "query_count": 0,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [],
+    "business_intent": "CITY",
+    "index_status": "INDEXED"
+  },
+  {
     "content_id": "cbt-302467d853db",
     "url": "https://www.chinaboundtravel.com/posts/shanghai-bund-french-concession-2-day-guide/",
     "opportunity_score": 50,
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 40,
+      "impressions_28d": 39,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 13.22,
+      "avg_position": 12.85,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -857,10 +875,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 24,
+      "impressions_28d": 27,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 10.12,
+      "avg_position": 10.04,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -875,10 +893,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 3,
+      "impressions_28d": 5,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 15.33,
+      "avg_position": 11.4,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -893,10 +911,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 32,
+      "impressions_28d": 29,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 21.16,
+      "avg_position": 21.72,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -911,10 +929,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 25,
+      "impressions_28d": 21,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 25.88,
+      "avg_position": 29.38,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -929,10 +947,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 19,
+      "impressions_28d": 17,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 27.89,
+      "avg_position": 26.53,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -947,10 +965,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 14,
+      "impressions_28d": 13,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 27.43,
+      "avg_position": 29.23,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -1019,10 +1037,10 @@
     "tier": "C",
     "action": "CONTENT_EXPANSION",
     "evidence": {
-      "impressions_28d": 19,
+      "impressions_28d": 24,
       "clicks_28d": 0,
       "ctr_28d": 0.0,
-      "avg_position": 55.42,
+      "avg_position": 53.33,
       "query_count": 0,
       "indexed_status": "INDEXED"
     },
@@ -1046,6 +1064,26 @@
     },
     "queries": [],
     "business_intent": "TRAVEL_GUIDE",
+    "index_status": "INDEXED"
+  },
+  {
+    "content_id": "cbt-34777b6c17c1",
+    "url": "https://www.chinaboundtravel.com/posts/zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/",
+    "opportunity_score": 44,
+    "tier": "C",
+    "action": "CONTENT_EXPANSION",
+    "evidence": {
+      "impressions_28d": 1,
+      "clicks_28d": 0,
+      "ctr_28d": 0.0,
+      "avg_position": 74.0,
+      "query_count": 1,
+      "indexed_status": "INDEXED"
+    },
+    "queries": [
+      "zhangjiajie visitor guide"
+    ],
+    "business_intent": "CITY",
     "index_status": "INDEXED"
   },
   {
@@ -1244,44 +1282,6 @@
     },
     "queries": [],
     "business_intent": "TRAVEL_GUIDE",
-    "index_status": "UNKNOWN"
-  },
-  {
-    "content_id": "cbt-d139db8bce82",
-    "url": "https://www.chinaboundtravel.com/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/",
-    "opportunity_score": 22,
-    "tier": "D",
-    "action": "INDEX_FIX",
-    "evidence": {
-      "impressions_28d": 0,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 0.0,
-      "query_count": 0,
-      "indexed_status": "UNKNOWN"
-    },
-    "queries": [],
-    "business_intent": "TRAVEL_GUIDE",
-    "index_status": "UNKNOWN"
-  },
-  {
-    "content_id": "cbt-34777b6c17c1",
-    "url": "https://www.chinaboundtravel.com/posts/zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/",
-    "opportunity_score": 22,
-    "tier": "D",
-    "action": "INDEX_FIX",
-    "evidence": {
-      "impressions_28d": 0,
-      "clicks_28d": 0,
-      "ctr_28d": 0.0,
-      "avg_position": 0.0,
-      "query_count": 1,
-      "indexed_status": "UNKNOWN"
-    },
-    "queries": [
-      "zhangjiajie visitor guide"
-    ],
-    "business_intent": "CITY",
     "index_status": "UNKNOWN"
   }
 ]
