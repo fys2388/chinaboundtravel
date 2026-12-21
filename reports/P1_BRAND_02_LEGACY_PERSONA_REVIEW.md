@@ -1,8 +1,8 @@
 # P1-BRAND-02 — Legacy Persona Content Review
 
-- Generated: 2026-12-14
+- Generated: 2026-12-21
 
-统计：content/posts 共 77 篇，命中 legacy persona 短语 0 篇。
+统计：content/posts 共 67 篇，命中 legacy persona 短语 0 篇。
 
 本轮**不修改** legacy 文章；统一标记 LEGACY_PERSONA_CONTENT，后续单独处理。
 
@@ -15,8 +15,6 @@
 | 2026-05-25-shanghai-bund-french-concession-2-day-guide.md | 0 | - |
 | 2026-05-26-7-day-china-itinerary-beijing-xian-shanghai-first-timers.md | 0 | - |
 | 2026-05-26-hangzhou-west-lake-tea-culture-g20-guide.md | 0 | - |
-| 2026-05-26-is-china-safe-for-tourists-2026-honest-assessment.md | 0 | - |
-| 2026-05-27-how-to-survive-chinese-train-station.md | 0 | - |
 | 2026-05-28-chinese-food-delivery-meituan-eleme-guide.md | 0 | - |
 | 2026-05-29-paypal-alipay-wechat-pay-qr-code-support.md | 0 | - |
 | 2026-06-02-ultimate-guide-to-china-visa-for-tourists.md | 0 | - |
@@ -33,18 +31,10 @@
 | 2026-07-03-guilin-and-yangshuo-the-ultimate-karst-landscape-guide-for-2026-guide.md | 0 | - |
 | 2026-07-04-china-high-speed-train-survival-guide-booking-classes-and-insider-tips.md | 0 | - |
 | 2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md | 0 | - |
-| 2026-07-06-a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers.md | 0 | - |
-| 2026-07-07-navigating-chinas-accommodation-maze-a-californians-guide-for-aussie-and-kiwi-travelers.md | 0 | - |
-| 2026-07-10-a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers.md | 0 | - |
-| 2026-07-12-navigating-chinas-transportation-a-californians-guide-for-european-travelers.md | 0 | - |
-| 2026-07-13-navigating-china-with-confidence-a-californians-guide-to-travel-safety.md | 0 | - |
-| 2026-07-14-transportation-guide-guide.md | 0 | - |
 | 2026-07-16-china-transportation-complete-guide-trains-subways-taxis-and-more.md | 0 | - |
 | 2026-07-16-food-recommendations-guide.md | 0 | - |
 | 2026-07-16-is-china-safe-for-tourists-2026-honest-safety-assessment.md | 0 | - |
-| 2026-07-20-travel-safety-guide.md | 0 | - |
 | 2026-07-21-cultural-etiquette-guide.md | 0 | - |
-| 2026-07-23-foodies-guide-to-china-a-gastronomic-adventure.md | 0 | - |
 | 2026-07-27-accommodation-tips-guide.md | 0 | - |
 | 2026-07-31-china-remote-work-guide-a-californians-5-year-chengdu-experience.md | 0 | - |
 | 2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md | 0 | - |
