@@ -6,9 +6,9 @@
     "current_title": "",
     "current_meta": "",
     "priority": "medium",
-    "priority_score": 12.94,
+    "priority_score": 13.78,
     "suggestion": "Title过短（0字符），建议扩充至50-60字符，包含核心关键词; 建议在Title中加入数字或年份（如'2026'、'10 Tips'），可提升CTR约10%; 缺少Meta描述，建议添加150-160字符的描述，包含核心关键词和行动号召",
-    "estimated_impact": "预计可提升CTR至 2.0%，增加约 12 次点击",
+    "estimated_impact": "预计可提升CTR至 2.0%，增加约 13 次点击",
     "status": "pending"
   },
   {
@@ -18,33 +18,21 @@
     "current_title": "",
     "current_meta": "",
     "priority": "medium",
-    "priority_score": 12.94,
+    "priority_score": 13.78,
     "suggestion": "Title过短（0字符），建议扩充至50-60字符，包含核心关键词; 建议在Title中加入数字或年份（如'2026'、'10 Tips'），可提升CTR约10%; 缺少Meta描述，建议添加150-160字符的描述，包含核心关键词和行动号召",
-    "estimated_impact": "优化CTR至2%可增加约 12 次点击",
+    "estimated_impact": "优化CTR至2%可增加约 13 次点击",
     "status": "pending"
   },
   {
     "type": "title_meta_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
+    "target": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
     "file": "",
     "current_title": "",
     "current_meta": "",
     "priority": "medium",
-    "priority_score": 6.12,
+    "priority_score": 11.99,
     "suggestion": "Title过短（0字符），建议扩充至50-60字符，包含核心关键词; 建议在Title中加入数字或年份（如'2026'、'10 Tips'），可提升CTR约10%; 缺少Meta描述，建议添加150-160字符的描述，包含核心关键词和行动号召",
-    "estimated_impact": "预计可提升CTR至 2.0%，增加约 6 次点击",
-    "status": "pending"
-  },
-  {
-    "type": "title_meta_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
-    "file": "",
-    "current_title": "",
-    "current_meta": "",
-    "priority": "medium",
-    "priority_score": 6.12,
-    "suggestion": "Title过短（0字符），建议扩充至50-60字符，包含核心关键词; 建议在Title中加入数字或年份（如'2026'、'10 Tips'），可提升CTR约10%; 缺少Meta描述，建议添加150-160字符的描述，包含核心关键词和行动号召",
-    "estimated_impact": "优化CTR至2%可增加约 6 次点击",
+    "estimated_impact": "预计可提升CTR至 2.008306%，增加约 12 次点击",
     "status": "pending"
   },
   {
@@ -54,9 +42,21 @@
     "current_title": "",
     "current_meta": "",
     "priority": "medium",
-    "priority_score": 5.56,
+    "priority_score": 9.19,
     "suggestion": "Title过短（0字符），建议扩充至50-60字符，包含核心关键词; 建议在Title中加入数字或年份（如'2026'、'10 Tips'），可提升CTR约10%; 缺少Meta描述，建议添加150-160字符的描述，包含核心关键词和行动号召",
-    "estimated_impact": "预计可提升CTR至 2.007168%，增加约 5 次点击",
+    "estimated_impact": "预计可提升CTR至 2.006508%，增加约 9 次点击",
+    "status": "pending"
+  },
+  {
+    "type": "title_meta_optimization",
+    "target": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
+    "file": "7-day-china-itinerary.md",
+    "current_title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-Download",
+    "current_meta": "See a free 7-day China itinerary (Beijing → Xi'an → Shanghai) you can read right here — with a visa-application itinerary format, payment setup, and budgets. No sign-up needed to view.",
+    "priority": "medium",
+    "priority_score": 8.14,
+    "suggestion": "Title过长（68字符），建议精简至50-60字符; Meta描述过长（184字符），建议精简至150-160字符",
+    "estimated_impact": "预计可提升CTR至 2.043269%，增加约 8 次点击",
     "status": "pending"
   },
   {
@@ -64,23 +64,10 @@
     "target": "2026-09-01-chinabound-travel-guide-2026-09-monthly-update.md",
     "title": "ChinaBound Travel Guide 2026.09 Update",
     "issues": [
-      "内容不足（795词）"
+      "内容不足（852词）"
     ],
     "priority": "medium",
-    "priority_score": 12.05,
-    "suggestion": "扩充内容至1000+词，增加FAQ、案例、详细步骤等",
-    "estimated_impact": "优化后可提升排名和用户停留时长",
-    "status": "pending"
-  },
-  {
-    "type": "content_optimization",
-    "target": "2026-07-01-chinabound-travel-guide-2026-07-monthly-update.md",
-    "title": "China Travel Guide: July 2026 Updates",
-    "issues": [
-      "内容不足（906词）"
-    ],
-    "priority": "medium",
-    "priority_score": 10.94,
+    "priority_score": 11.48,
     "suggestion": "扩充内容至1000+词，增加FAQ、案例、详细步骤等",
     "estimated_impact": "优化后可提升排名和用户停留时长",
     "status": "pending"
@@ -90,31 +77,44 @@
     "target": "7-day-china-itinerary.md",
     "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-Download",
     "issues": [
-      "内容不足（954词）"
+      "内容不足（995词）"
     ],
     "priority": "medium",
-    "priority_score": 10.46,
+    "priority_score": 10.05,
     "suggestion": "扩充内容至1000+词，增加FAQ、案例、详细步骤等",
     "estimated_impact": "优化后可提升排名和用户停留时长",
     "status": "pending"
   },
   {
     "type": "content_optimization",
-    "target": "apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
-    "title": "APEC 2026 in Shenzhen: What the Summit's Outcomes Mean for Travelers",
+    "target": "2026-07-01-chinabound-travel-guide-2026-07-monthly-update.md",
+    "title": "China Travel Guide: July 2026 Updates",
     "issues": [
-      "内容不足（987词）"
+      "内容不足（996词）"
     ],
     "priority": "medium",
-    "priority_score": 10.13,
+    "priority_score": 10.04,
     "suggestion": "扩充内容至1000+词，增加FAQ、案例、详细步骤等",
     "estimated_impact": "优化后可提升排名和用户停留时长",
     "status": "pending"
   },
   {
     "type": "content_optimization",
-    "target": "2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-    "title": "China Travel Insurance: Do You Really Need It and How to Choose",
+    "target": "best-travel-insurance-china.md",
+    "title": "",
+    "issues": [
+      "缺少Meta描述"
+    ],
+    "priority": "medium",
+    "priority_score": 10.0,
+    "suggestion": "添加Meta描述（150-160字符），包含核心关键词",
+    "estimated_impact": "优化后可提升排名和用户停留时长",
+    "status": "pending"
+  },
+  {
+    "type": "content_optimization",
+    "target": "2026-08-10-shanghai-vs-beijing-which-chinese-city-should-you-visit-first-guide.md",
+    "title": "Shanghai vs Beijing: Which to Visit First",
     "issues": [
       "内链不足（1条）"
     ],
@@ -126,7 +126,17 @@
   },
   {
     "type": "internal_link_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/",
+    "target": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
+    "related_posts": [],
+    "priority": "medium",
+    "priority_score": 21.64,
+    "suggestion": "在文章中增加指向以下相关文章的内链: ",
+    "estimated_impact": "增加内链可提升页面权重和用户停留时长",
+    "status": "pending"
+  },
+  {
+    "type": "internal_link_optimization",
+    "target": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
     "related_posts": [],
     "priority": "low",
     "priority_score": 3.19,
@@ -136,40 +146,30 @@
   },
   {
     "type": "internal_link_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
+    "target": "https://www.chinaboundtravel.com/posts/shanghai-bund-french-concession-2-day-guide/",
     "related_posts": [],
     "priority": "low",
-    "priority_score": 2.9,
+    "priority_score": 1.71,
     "suggestion": "在文章中增加指向以下相关文章的内链: ",
     "estimated_impact": "增加内链可提升页面权重和用户停留时长",
     "status": "pending"
   },
   {
     "type": "internal_link_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
+    "target": "https://www.chinaboundtravel.com/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/",
     "related_posts": [],
     "priority": "low",
-    "priority_score": 1.45,
+    "priority_score": 1.1,
     "suggestion": "在文章中增加指向以下相关文章的内链: ",
     "estimated_impact": "增加内链可提升页面权重和用户停留时长",
     "status": "pending"
   },
   {
     "type": "internal_link_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/china-bargaining-and-shopping-guide/",
+    "target": "https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/",
     "related_posts": [],
     "priority": "low",
-    "priority_score": 0.77,
-    "suggestion": "在文章中增加指向以下相关文章的内链: ",
-    "estimated_impact": "增加内链可提升页面权重和用户停留时长",
-    "status": "pending"
-  },
-  {
-    "type": "internal_link_optimization",
-    "target": "https://www.chinaboundtravel.com/posts/china-high-speed-train-survival-guide-booking-classes-and-insider-tips/",
-    "related_posts": [],
-    "priority": "low",
-    "priority_score": 0.54,
+    "priority_score": 1.06,
     "suggestion": "在文章中增加指向以下相关文章的内链: ",
     "estimated_impact": "增加内链可提升页面权重和用户停留时长",
     "status": "pending"
