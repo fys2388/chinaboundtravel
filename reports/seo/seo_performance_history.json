@@ -3132,8 +3132,69 @@
         "is_optimization_candidate": true
       },
       "search_type": "web"
+    },
+    {
+      "type": "query",
+      "keyword": "24 hour transit visa china",
+      "date": "2026-12-18",
+      "metrics": {
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4
+      },
+      "metadata": {
+        "search_type": "web"
+      },
+      "calculated": {
+        "traffic_potential": 1.7999999999999998,
+        "is_opportunity": false,
+        "is_optimization_candidate": 0
+      },
+      "page": "",
+      "search_type": "web"
+    },
+    {
+      "type": "query",
+      "keyword": "240 visa china",
+      "date": "2026-12-18",
+      "metrics": {
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5
+      },
+      "metadata": {
+        "search_type": "web"
+      },
+      "calculated": {
+        "traffic_potential": 0.5,
+        "is_opportunity": true,
+        "is_optimization_candidate": 0
+      },
+      "page": "",
+      "search_type": "web"
+    },
+    {
+      "type": "page",
+      "keyword": "https://www.chinaboundtravel.com/subscribe/",
+      "page": "https://www.chinaboundtravel.com/subscribe/",
+      "date": "2026-12-18",
+      "metrics": {
+        "impressions": 3,
+        "clicks": 1,
+        "ctr": 0.33,
+        "position": 3.3
+      },
+      "metadata": {},
+      "calculated": {
+        "traffic_potential": 2.0100000000000002,
+        "is_opportunity": false,
+        "is_optimization_candidate": false
+      },
+      "search_type": "web"
     }
   ],
   "version": "1.0",
-  "last_updated": "2026-12-14T13:07:18.248874"
+  "last_updated": "2026-12-21T04:41:35.786920"
 }

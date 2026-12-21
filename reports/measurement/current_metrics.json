@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-14T13:07:18.532687",
-  "date": "2026-12-14",
+  "timestamp": "2026-12-21T04:41:35.996954",
+  "date": "2026-12-21",
   "traffic": {
-    "activeUsers": 516,
-    "sessions": 545,
-    "screenPageViews": 563,
-    "engagedSessions": 84,
-    "bounceRate": 0.8458715596330275,
-    "averageSessionDuration": 12.47386143853211,
-    "engagementRate": 0.15412844036697249,
-    "newUsers": 514
+    "activeUsers": 526,
+    "sessions": 560,
+    "screenPageViews": 611,
+    "engagedSessions": 85,
+    "bounceRate": 0.8482142857142857,
+    "averageSessionDuration": 24.44127565892857,
+    "engagementRate": 0.15178571428571427,
+    "newUsers": 523
   },
   "content": {
-    "total_articles": 77,
+    "total_articles": 67,
     "articles_this_week": 0,
-    "avg_word_count": 2290,
-    "articles_with_affiliate_links": 39,
-    "articles_with_internal_links": 76
+    "avg_word_count": 2326,
+    "articles_with_affiliate_links": 35,
+    "articles_with_internal_links": 67
   },
   "social": {
     "total_posts": 20,
-    "total_impressions": 9,
+    "total_impressions": 7,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -29,10 +29,10 @@
   "conversion": {},
   "revenue": {},
   "seo": {
-    "impressions": 3032,
+    "impressions": 4033,
     "clicks": 3,
-    "ctr": 0.1,
-    "average_position": 38.8,
+    "ctr": 0.07,
+    "average_position": 28.5,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   }

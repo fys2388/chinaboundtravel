@@ -1,7 +1,7 @@
 # ChinaBound Travel SEO Learning 闭环报告
 
-**生成时间**: 2026-12-14 13:07:18
-**策略版本**: 2.0-20261214_130718
+**生成时间**: 2026-12-21 04:41:35
+**策略版本**: 2.0-20261221_044135
 
 ---
 
@@ -18,6 +18,7 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 |--------|-----|------|--------|
 | contact person | 100.0% | 6.0 | 1 |
 | https://www.chinaboundtravel.com/posts/s | 33.0% | 13.7 | 3 |
+| https://www.chinaboundtravel.com/subscri | 33.0% | 3.3 | 3 |
 | https://www.chinaboundtravel.com/free-it | 20.0% | 4.5 | 10 |
 | https://www.chinaboundtravel.com/posts/w | 12.0% | 9.2 | 8 |
 | sample itinerary for china visa applicat | 12.0% | 5.9 | 8 |
@@ -25,7 +26,6 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 | chinese visa itinerary template | 7.0% | 7.9 | 14 |
 | https://www.chinaboundtravel.com/posts/c | 6.0% | 32.8 | 18 |
 | https://www.chinaboundtravel.com/7-day-c | 5.0% | 21.1 | 20 |
-| https://www.chinaboundtravel.com/posts/2 | 5.0% | 10.6 | 20 |
 
 ---
 
@@ -71,7 +71,7 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 **建议:** 分析该关键词的标题和描述模式，复制到其他关键词
 
 ### 2. 快速提升机会关键词
-发现 34 个排名在4-10之间的关键词，小幅优化即可进入Top 3
+发现 36 个排名在4-10之间的关键词，小幅优化即可进入Top 3
 
 **建议:** 优先优化这些关键词的页面，提升内链和内容质量
 
@@ -86,7 +86,7 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 - 行动: 扩充内容、增加内链、优化标题和描述
 
 🔴 **快速提升排名4-10的关键词**
-- 发现 34 个快速提升机会关键词
+- 发现 36 个快速提升机会关键词
 - 行动: 小幅优化即可进入Top 3，优先处理
 
 🟡 **拓展低难度关键词**

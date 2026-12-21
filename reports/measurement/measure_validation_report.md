@@ -1,8 +1,8 @@
 # Measure验证报告（前后对照）
 
-**验证时间**: 2026-12-14 13:07:18
+**验证时间**: 2026-12-21 04:41:35
 **基线日期**: 2026-08-31
-**当前日期**: 2026-12-14
+**当前日期**: 2026-12-21
 **整体评分**: 67.9/100
 **学习有效**: ✅ 是
 
@@ -27,49 +27,49 @@
 
 | 指标 | 基线(Before) | 当前(After) | 变化 | 变化率 | 趋势 |
 |------|-------------|------------|------|--------|------|
-| screenPageViews | 0 | 563 | +563.00 | +0.0% | 📈 improved |
-| engagedSessions | 0 | 84 | +84.00 | +0.0% | 📈 improved |
-| sessions | 0 | 545 | +545.00 | +0.0% | 📈 improved |
-| bounceRate | 0 | 0.8458715596330275 | +0.85 | +0.0% | 📈 improved |
-| newUsers | 0 | 514 | +514.00 | +0.0% | 📈 improved |
-| activeUsers | 0 | 516 | +516.00 | +0.0% | 📈 improved |
-| averageSessionDuration | 0 | 12.47386143853211 | +12.47 | +0.0% | 📈 improved |
-| engagementRate | 0 | 0.15412844036697249 | +0.15 | +0.0% | 📈 improved |
+| newUsers | 0 | 523 | +523.00 | +0.0% | 📈 improved |
+| engagedSessions | 0 | 85 | +85.00 | +0.0% | 📈 improved |
+| bounceRate | 0 | 0.8482142857142857 | +0.85 | +0.0% | 📈 improved |
+| screenPageViews | 0 | 611 | +611.00 | +0.0% | 📈 improved |
+| activeUsers | 0 | 526 | +526.00 | +0.0% | 📈 improved |
+| sessions | 0 | 560 | +560.00 | +0.0% | 📈 improved |
+| averageSessionDuration | 0 | 24.44127565892857 | +24.44 | +0.0% | 📈 improved |
+| engagementRate | 0 | 0.15178571428571427 | +0.15 | +0.0% | 📈 improved |
 
 ### CONTENT
 
 | 指标 | 基线(Before) | 当前(After) | 变化 | 变化率 | 趋势 |
 |------|-------------|------------|------|--------|------|
-| avg_word_count | 1928 | 2290 | +362.00 | +18.8% | 📈 improved |
+| articles_with_internal_links | 10 | 67 | +57.00 | +570.0% | 📈 improved |
 | articles_this_week | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
-| total_articles | 59 | 77 | +18.00 | +30.5% | 📈 improved |
-| articles_with_affiliate_links | 4 | 39 | +35.00 | +875.0% | 📈 improved |
-| articles_with_internal_links | 10 | 76 | +66.00 | +660.0% | 📈 improved |
+| total_articles | 59 | 67 | +8.00 | +13.6% | 📈 improved |
+| avg_word_count | 1928 | 2326 | +398.00 | +20.6% | 📈 improved |
+| articles_with_affiliate_links | 4 | 35 | +31.00 | +775.0% | 📈 improved |
 
 ### SOCIAL
 
 | 指标 | 基线(Before) | 当前(After) | 变化 | 变化率 | 趋势 |
 |------|-------------|------------|------|--------|------|
+| avg_engagement_rate | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
 | total_posts | 0 | 20 | +20.00 | +0.0% | 📈 improved |
 | total_likes | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
 | total_shares | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
-| total_impressions | 0 | 9 | +9.00 | +0.0% | 📈 improved |
-| total_clicks | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
+| total_impressions | 0 | 7 | +7.00 | +0.0% | 📈 improved |
 | total_comments | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
-| avg_engagement_rate | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
+| total_clicks | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
 
 ### SEO
 
 | 指标 | 基线(Before) | 当前(After) | 变化 | 变化率 | 趋势 |
 |------|-------------|------------|------|--------|------|
-| indexed_pages | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
 | clicks | 0 | 3 | +3.00 | +0.0% | 📈 improved |
-| sitemap_pages | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
+| impressions | 0 | 4033 | +4033.00 | +0.0% | 📈 improved |
+| average_position | 0 | 28.5 | +28.50 | +0.0% | 📈 improved |
 | index_errors | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
-| impressions | 0 | 3032 | +3032.00 | +0.0% | 📈 improved |
-| ctr | 0 | 0.1 | +0.10 | +0.0% | 📈 improved |
+| ctr | 0 | 0.07 | +0.07 | +0.0% | 📈 improved |
+| indexed_pages | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
+| sitemap_pages | 0 | 0 | +0.00 | +0.0% | ➖ unchanged |
 | sitemap_count | 0 | 1 | +1.00 | +0.0% | 📈 improved |
-| average_position | 0 | 38.8 | +38.80 | +0.0% | 📈 improved |
 
 
 ---
@@ -113,4 +113,4 @@
 ---
 
 *报告由Measure验证引擎自动生成*
-*生成时间: 2026-12-14 13:07:18*
+*生成时间: 2026-12-21 04:41:35*

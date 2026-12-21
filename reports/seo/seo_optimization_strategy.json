@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261214_130718",
-  "last_updated": "2026-12-14T13:07:18.264902",
+  "version": "2.0-20261221_044135",
+  "last_updated": "2026-12-21T04:41:35.800851",
   "keyword_rules": {
     "target_difficulty": "low_medium",
     "min_search_volume": 100,
@@ -29,6 +29,12 @@
       "keyword": "https://www.chinaboundtravel.com/posts/shanghai-beyond-the-bund-hidden-neighborhoods-and-local-culture/",
       "ctr": 0.33,
       "position": 13.7,
+      "impressions": 3
+    },
+    {
+      "keyword": "https://www.chinaboundtravel.com/subscribe/",
+      "ctr": 0.33,
+      "position": 3.3,
       "impressions": 3
     },
     {
@@ -72,12 +78,6 @@
       "ctr": 0.05,
       "position": 21.1,
       "impressions": 20
-    },
-    {
-      "keyword": "https://www.chinaboundtravel.com/posts/2026-05-28-chinese-food-delivery-meituan-eleme-guide/",
-      "ctr": 0.05,
-      "position": 10.6,
-      "impressions": 20
     }
   ],
   "best_pages": [],
@@ -116,7 +116,7 @@
     },
     {
       "pattern": "快速提升机会关键词",
-      "description": "发现 34 个排名在4-10之间的关键词，小幅优化即可进入Top 3",
+      "description": "发现 36 个排名在4-10之间的关键词，小幅优化即可进入Top 3",
       "recommendation": "优先优化这些关键词的页面，提升内链和内容质量",
       "keywords": [
         "https://www.chinaboundtravel.com/cancel/",
@@ -132,14 +132,7 @@
       "field": "best_keywords",
       "reason": "基于GSC数据分析，更新最佳关键词排名",
       "version": "2.1",
-      "timestamp": "2026-12-14T13:07:18.251490",
-      "evidence": "based on performance data analysis"
-    },
-    {
-      "field": "high_priority_keywords",
-      "reason": "基于流量潜力分析，更新高优先级关键词",
-      "version": "2.1",
-      "timestamp": "2026-12-14T13:07:18.251490",
+      "timestamp": "2026-12-21T04:41:35.789218",
       "evidence": "based on performance data analysis"
     }
   ]

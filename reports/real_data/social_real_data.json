@@ -1,18 +1,82 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-20T11:20:25.022201",
-  "data_date": "2026-12-20",
+  "pull_time": "2026-12-21T04:41:34.017109",
+  "data_date": "2026-12-21",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 0,
+    "total_impressions": 7,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
     "total_shares": 0
   },
   "posts": [
+    {
+      "id": "6b2812e178d95f3ab204dc69",
+      "text": "How to Use Alipay & WeChat Pay in China 2026\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=f",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-20T19:40:10.418Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b2812dec7a6e541bd51793f",
+      "text": "Many travelers set it up before departure.",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-20T19:39:46.165Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b2812dacdca2b4c2a9f345d",
+      "text": "Alipay vs WeChat Pay: Which Payment App\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-20T19:39:50.921Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b2812d7cdca2b4c2a9f345a",
+      "text": "Where to Stay in China: Complete 2026 Guide\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=fb&utm_mediu",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-20T19:39:50.938Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
     {
       "id": "6b276eebba690c34a1230359",
       "text": "Is China Safe for Tourists in 2026? Honest\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-",
@@ -52,8 +116,8 @@
       "channel_name": "chinaboundtravel",
       "published_at": "2026-12-20T08:04:53.391Z",
       "status": "sent",
-      "metrics_available": false,
-      "has_impression_metric": false,
+      "metrics_available": true,
+      "has_impression_metric": true,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -74,7 +138,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 2,
       "engagement_rate": 0.0
     },
     {
@@ -90,7 +154,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 3,
       "engagement_rate": 0.0
     },
     {
@@ -106,63 +170,15 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 0,
+      "impressions": 2,
       "engagement_rate": 0.0
     },
     {
-      "id": "6b276e7b8853afb10b0e504e",
-      "text": "📋 VISAS UPDATE\n\nIMPORTANT: Hainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures - Milwaukee Journal Sentinel\n\nHainan Expands Visa-Free Access, Adds 6 Travel Facilitation Measures Milwa",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-20T07:58:31.088Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b26bf2dc7a6e541bdda3185",
-      "text": "They've been living in their home country their whole life, and suddenly they're standing in a…",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-19T19:32:00.465Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b26bf24425e7504c44ab8f3",
-      "text": "You pull out your credit card.",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-19T19:32:00.107Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b26bf1e8853afb10bd6efca",
-      "text": "Based on extensive research and aggregated traveler feedback, this guide shares practical tips to…",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-19T19:32:00.407Z",
+      "id": "6b276ef3425e7504c48426fe",
+      "text": "Chinese Train Stations: Survival Guide for\n\nChinese Train Stations: Survival Guide for\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-surviv",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-20T19:05:32.592Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -316,39 +332,23 @@
       "clicks": 0,
       "impressions": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "id": "6b211982d886d15729b85b9d",
-      "text": "China 144 Hour Transit Visa: Complete Guide | Essential Visa tips most first-time visitors miss.\n\nChina 144 Hour Transit Visa: Complete Guide\n\n📌 Save this for your China trip planning.\n\nFull guide: ht",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-15T23:42:16.559Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
     }
   ],
   "by_platform": {
     "facebook": {
-      "posts": 2,
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0
-    },
-    "instagram": {
-      "posts": 1,
+      "posts": 5,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
     "twitter": {
-      "posts": 7,
+      "posts": 4,
+      "impressions": 7,
+      "clicks": 0,
+      "likes": 0
+    },
+    "instagram": {
+      "posts": 1,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
@@ -363,12 +363,12 @@
   "raw_source": "Buffer GraphQL API",
   "status": "OK",
   "error": null,
-  "metrics_available_count": 19,
-  "impression_metric_count": 19,
+  "metrics_available_count": 20,
+  "impression_metric_count": 20,
   "freshness_info": {
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-20"
+    "data_date": "2026-12-21"
   }
 }

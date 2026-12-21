@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-14T13:07:18.484897",
+  "last_updated": "2026-12-21T04:41:35.958924",
   "synergy_id": "SYN-003",
   "high_commission_products": [
     {
@@ -47,7 +47,7 @@
       "expected_ctr_boost": 0.1,
       "expected_revenue_boost": 0.15,
       "status": "ready",
-      "created_at": "2026-12-14T13:07:18.484875",
+      "created_at": "2026-12-21T04:41:35.958903",
       "synergy_id": "SYN-003"
     },
     {
@@ -67,7 +67,7 @@
       "expected_ctr_boost": 0.1,
       "expected_revenue_boost": 0.15,
       "status": "ready",
-      "created_at": "2026-12-14T13:07:18.484880",
+      "created_at": "2026-12-21T04:41:35.958908",
       "synergy_id": "SYN-003"
     }
   ],

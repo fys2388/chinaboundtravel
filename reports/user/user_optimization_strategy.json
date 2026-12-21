@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261214_130718",
-  "last_updated": "2026-12-14T13:07:18.305110",
+  "version": "2.0-20261221_044135",
+  "last_updated": "2026-12-21T04:41:35.830298",
   "segmentation_rules": {
     "new_user": "首次访问，无历史记录",
     "returning_user": "7天内再次访问",
@@ -69,12 +69,7 @@
       }
     }
   ],
-  "strategy_changes": [
-    {
-      "field": "high_value_segments",
-      "reason": "基于收入分析，更新高价值用户分层"
-    }
-  ],
+  "strategy_changes": [],
   "high_value_segments": [
     {
       "segment": "",
