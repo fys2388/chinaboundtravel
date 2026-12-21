@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-20T19:26:37.929302+00:00",
-  "last_updated_date": "2026-12-20",
+  "last_updated": "2026-12-21T02:25:34.124111+00:00",
+  "last_updated_date": "2026-12-21",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,7 +9,7 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -36,17 +36,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "1a03f71eba38"
-      },
-      {
-        "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 - deeparrival.com",
-        "summary": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 deeparrival.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzRyVlludUlWQngwamdNNGRJcHdqQXI5Y1lqVjQ5VzZkeXN4WFMzR1ROR1NvLU8zOXd5Xy1mUGREN3R1UUV5dkJSWk5tSGJKVFNrNFQtUC1qLW5md3B2YzFpZWVBM2FLUmRQSUZmd2otNnczbmNtOFJMZ0JvUmJtajJoU3h6SEFiYWFnZENsVFNTY016d3lMdmtn?oc=5",
-        "date": "2026-12-05",
-        "source": "Google News RSS",
-        "source_query": "China+passport+policy+update",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "2993ccf951fc"
       },
       {
         "title": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase",
@@ -113,9 +102,31 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "81b1713aa20a"
+      },
+      {
+        "title": "China extends visa-free policy to end-2028 - The Straits Times",
+        "summary": "China extends visa-free policy to end-2028 The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTVlQ1ZyM0kxZnZqRHlNUTBzeUZmM3pFQ0xUb2hQU1dlVTlnOFJkVXJrVGxuODh6LTBzT3FzVkFxRmFSTk1rdmtxQlctWjZNWFpZM1lpVms3eHYyQV9TYXV5MXFVM0NrRmVndU1wWWZLZWgzZURXT1ZMZFJNb3Z1SENOeGtxNGgtYmlJU2R3MA?oc=5",
+        "date": "2026-12-01",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "e2c5b987d6df"
       }
     ],
     "travel_industry": [
+      {
+        "title": "Key tech staff face China travel curbs - Taipei Times",
+        "summary": "Key tech staff face China travel curbs Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qWlJtWDlhVG1wdm1nSWRqOEQ3d0E3cjRyaE1uZWZYNi1rZUs5N0lxcGxiS2lRUlo5T21DUjFHOVMydTg4X05XaVpDd3NOWnl1dENZMFUxLVV6TUZ4MTA2MHhSQk5wQTBtVGlETDNJOEFmYTRzR29wMw?oc=5",
+        "date": "2026-12-20",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "fffb0960eb86"
+      },
       {
         "title": "A new wildlife tourism attraction in China's Jiangxi Province is allowing visitors to watch flocks of geese fly alongside speeding boats. Guides use whistles and hand signals to encourage nearly 400 trained waterfowl, including... - NewsBreak: Local News & Alerts",
         "summary": "A new wildlife tourism attraction in China's Jiangxi Province is allowing visitors to watch flocks of geese fly alongside speeding boats. Guides use whistles and hand signals to encourage nearly 400 trained waterfowl, including... NewsBreak: Local News & Alerts",
@@ -161,26 +172,15 @@
         "_hash": "68d1078a6858"
       },
       {
-        "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo! Finance Canada",
-        "summary": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWpzZS0xSW9YMWxxY0VjbGNpaHRZZjJuUk5KQTZYNkJZWkN6eGJVdFdhVU1JaEs4NU92cFhnTzlvSmZEUTd2OGZYejlhWU5zMzFzWFBxWWcyVzFDejQtd1Zfdkx4bF9Jd2lpNDZWd3o5RTNTeldwenBFYTdKc2ZWaTUxdGZKa0w4X0pTLUJPMkJYUHNF?oc=5",
+        "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo Finance",
+        "summary": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGN1VFlVQVJSOEN3cUV2N0lKZ3hfUFFDc1Y3akxRMktZZjFBbFFaeHdVSVJnQ0hwWU1CWExuN3ROTHpnWmVVWnFTZjJ5SDlLWEJRNGpFNEE2cm51VDQ1N2E4a1NfMzliaVZIc19Mb01XRTdkekVjTWxuMC1iOXJtTHRGRGluZVctS3pOdGVxb3NZYzZwY1R1akdONVowTHR0Tm51Rl9oX0lYdw?oc=5",
         "date": "2026-12-16",
         "source": "Google News RSS",
         "source_query": "China+inbound+tourism",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "fc27176d826a"
-      },
-      {
-        "title": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - China Travel News",
-        "summary": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 China Travel News",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNHh4T0R1QS1oNTNWX1M5Ul9fLTZOaTlLZGpxNE9ocmNQVWdFUUs3YVV0R3BPSVZFS0hxcUs2VkJFWVpVbnBqWnRjVkN2WWlnM3VXNVUtcjR2bEk?oc=5",
-        "date": "2026-12-14",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "e60e15865db3"
+        "_hash": "264fd99ad2c2"
       },
       {
         "title": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY - Global Guardian",
@@ -205,6 +205,17 @@
         "_hash": "98bb2ff433bf"
       },
       {
+        "title": "US adds wrongful detention warning to China travel advisory - VOA - Voice of America English News",
+        "summary": "US adds wrongful detention warning to China travel advisory VOA - Voice of America English News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHlfWEZDUFNEd0pRVkVRMHNfbHVfZ1lGeDJOeXhsbDVPcjBlN2JadTE3NjJPZHd0dUkxQUJZR2xRY0VXVWVpRkFobDJmT2owUm1EVWNtZWp0dTRZOHpwX05seXJtSmVCUVBMRUg3Q1VvT1FqcVozNUMyTkY4UXItNnpuLUd4QWV2MHZoLTAtN0NINHZTMWlJZHlyb2h2MUnSAaIBQVVfeXFMUHBoSWxKTmUxYkNaM202S3ctSFpsdEduVU5jNUYwdGpTOVhBUXNiazI4ZkhLOVJNdjlWRkVHWWlzLWM4b0VpRE5rTkJVQnNUMHpzMlY4VTZZOU9ULUplWDhKSVJYbmV2Qmc3Q2o4RS0yUUphZWpZcElaRnVPQ2prRV9WbkF6ZlZtT3h3bTlRakNCd1IxbERKSmo1TGJESi15dzZR?oc=5",
+        "date": "2026-10-21",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "18966a9cd38e"
+      },
+      {
         "title": "How China turned inbound tourism into a growth engine - Hospitality Investor",
         "summary": "How China turned inbound tourism into a growth engine Hospitality Investor",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUpDaHdkaHhxMGFpa1VNb1BaRGFEUDVzVUdjcmg0OVcycGFDN1diTWdxZXpsUU1jWTRkMFJ1bjRyd08zdEJPNi1vbDdVTTU2TmpyN0NrOHNrLU9nR2pzMkwzUF95d0Jsblc1azJHYWVFRlotY2hGQTRNN3k5eEc1ZUN1Sm9aSlA1aG9jMml1ZnN2eGNoSHVaWA?oc=5",
@@ -214,17 +225,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "24e164f507d2"
-      },
-      {
-        "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
-        "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
-        "date": "2026-10-02",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "f9c470f71dbe"
       }
     ],
     "destination_news": [
@@ -341,15 +341,15 @@
     ],
     "safety_alerts": [
       {
-        "title": "China to boost extreme weather warnings by 2027 amid rising climate threats - clb.org.hk",
-        "summary": "China to boost extreme weather warnings by 2027 amid rising climate threats clb.org.hk",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkFCbEpuRG92cm4yS1FNZlJQZ3dQeGpKNlo4VnJHOEJaeUVlY09JT19TRkxQTkY5R0tfUG42djVFR0lrUlh6Yi1sV2dXN0s5WFhwdmhaVGI0VGJET2NGd3FJNnlpOF93YnJmSTN4bGRjUlczVDBnMG5sOVpUZ3FESWJtSE4xNzJCb2dWUG9xdUdEMnV0VU1tUHBR?oc=5",
-        "date": "2026-12-16",
+        "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye",
+        "summary": "China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVRha1pYMzBzcnE1SW1wNTBjTm5jRDdEdEpMVkFsc2EwdTg2X19nWU0yazR0RFJMZkRpRWNoOEU3Mk1CeU8yR2lqOElkck1xVDcyVHY2dW8xaVFUYkFFLWtaY3VaX0ZaN1lZbF9HemFzQmRJR3dnNi1GOVhtRjIzZlBiTnk2X1FoaEl0cF9DcERsMTI0dnNNUXZISmV4MXByMkNCcy1vS0pFNFkxZ1E4eXplLWZGSXl0dkxv?oc=5",
+        "date": "2026-12-17",
         "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
+        "source_query": "China+transportation+update",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "4cbca2af0692"
+        "_hash": "684c40f0a3ee"
       },
       {
         "title": "China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media",
@@ -361,6 +361,17 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "afbb7daf5802"
+      },
+      {
+        "title": "China to strengthen warnings for extreme weather in 2027 - AOL.com",
+        "summary": "China to strengthen warnings for extreme weather in 2027 AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVZ2cGVZcjEtV3pBVk1jTGxTeHNQaGNXNTVVODUySmVqcGIzcGRrYTRNamtZWnBfQUN1S3QzSW5lOFhJSHh2UlpaZ2NjM05DellzVG5pU1lrWi1Cd3hrYzQ4eG1yWV90Q0tjcjVncWxKb0Z2OVpvSXlZUjdCTEl0c1VYX2xzR19NVXByVGtR?oc=5",
+        "date": "2026-12-16",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "f9c81808016f"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -394,17 +405,6 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "98bb2ff433bf"
-      },
-      {
-        "title": "Mercedes readies 2030 strategy update with China at its core - Reuters",
-        "summary": "Mercedes readies 2030 strategy update with China at its core Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3RXanRCZVNUand6bVBsaVdRS29UeGlGQ240NnhocVYyQ0pBdUdCZkhWM2F3RDhiZlIwdXNRb0tJbVpmQ1oxTy1Gel9EMFhzWU8xWXc1dnBXSzdkTjdDcjZ3YVFVSnR4TWROYXpUVlpjWEVUVWVHay1wcUhwNHgzOFNXcV8wUFZxczZXT0cwZTl2TUJ5SmlhUWQ2ZzNnMldGaVNaX2ZOUTFlajdoRkxoMkM4WWpPRmh3Wk51Y0hIZV8?oc=5",
-        "date": "2026-10-28",
-        "source": "Google News RSS",
-        "source_query": "China+transportation+update",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "e848ebb2cc94"
       },
       {
         "title": "US adds wrongful detention warning to China travel advisory - VOA - Voice of America English News",
@@ -442,10 +442,10 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-20] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews\n- [2026-12-14] Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen",
-    "travel_industry": "- [2026-12-20] A new wildlife tourism attraction in China's Jiangxi Province is allowing visitors to watch flocks of geese fly alongside speeding boats. Guides use whistles and hand signals to encourage nearly 400 trained waterfowl, including... - NewsBreak: Local News & Alerts\n  A new wildlife tourism attraction in China's Jiangxi Province is allowing visitors to watch flocks of geese fly alongside speeding boats. Guides use w\n- [2026-12-20] Exploring China on themed tourist trains - CGTN\n  Exploring China on themed tourist trains CGTN\n- [2026-12-19] Making China easier to explore and experience - chinadailyhk\n  Making China easier to explore and experience chinadailyhk",
+    "visa_policy": "- [2026-12-21] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews\n- [2026-12-14] Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen",
+    "travel_industry": "- [2026-12-20] Key tech staff face China travel curbs - Taipei Times\n  Key tech staff face China travel curbs Taipei Times\n- [2026-12-20] A new wildlife tourism attraction in China's Jiangxi Province is allowing visitors to watch flocks of geese fly alongside speeding boats. Guides use whistles and hand signals to encourage nearly 400 trained waterfowl, including... - NewsBreak: Local News & Alerts\n  A new wildlife tourism attraction in China's Jiangxi Province is allowing visitors to watch flocks of geese fly alongside speeding boats. Guides use w\n- [2026-12-20] Exploring China on themed tourist trains - CGTN\n  Exploring China on themed tourist trains CGTN",
     "destination_news": "- [2026-12-20] China’s cultural heritage authority calls for tighter checks on power as former deputy head Hu Bing comes under investigation - 联合早报\n  China’s cultural heritage authority calls for tighter checks on power as former deputy head Hu Bing comes under investigation 联合早报\n- [2026-12-19] Rabat event celebrates Chinese cuisine's UNESCO recognition - China Daily\n  Rabat event celebrates Chinese cuisine's UNESCO recognition China Daily\n- [2026-12-04] Unlock an Unexpected Upgrade lauches in China - Hospitality Net\n  Unlock an Unexpected Upgrade lauches in China Hospitality Net",
-    "safety_alerts": "- [2026-12-16] China to boost extreme weather warnings by 2027 amid rising climate threats - clb.org.hk\n  China to boost extreme weather warnings by 2027 amid rising climate threats clb.org.hk\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
+    "safety_alerts": "- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-16] China to strengthen warnings for extreme weather in 2027 - AOL.com\n  China to strengthen warnings for extreme weather in 2027 AOL.com"
   },
   "sources": {
     "State Council 57-country notice": 1,
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-20T19:26:37.929475+00:00"
+  "official_state_checked_at": "2026-12-21T02:25:34.124283+00:00"
 }
