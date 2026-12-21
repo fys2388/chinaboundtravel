@@ -1,27 +1,16 @@
 {
-  "generated_at": "2026-12-20T12:45:21+00:00",
+  "generated_at": "2026-12-21T02:38:46+00:00",
   "counts": {
     "collected": 1353,
-    "failed": 1,
-    "passed": 1352,
+    "failed": 0,
+    "passed": 1353,
     "skipped": 0,
     "baseline": 0,
-    "new_failures": 1,
+    "new_failures": 0,
     "fixed_failures": 0
   },
-  "new_failures": [
-    {
-      "node_id": "tests.test_okr_and_experiment_semantics.TestExperimentPhantom::test_registry_age_days_detects_stale",
-      "likely_stale_test": false,
-      "file": "",
-      "commit": "",
-      "author": "",
-      "subject": ""
-    }
-  ],
+  "new_failures": [],
   "fixed_baseline_failures": [],
-  "all_current_failures": [
-    "tests.test_okr_and_experiment_semantics.TestExperimentPhantom::test_registry_age_days_detects_stale"
-  ],
-  "blocking": true
+  "all_current_failures": [],
+  "blocking": false
 }
