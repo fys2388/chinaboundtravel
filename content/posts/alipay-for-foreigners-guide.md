@@ -259,3 +259,5 @@ For international travelers comparing options, flight search platforms help you 
 - [China 144 Hour Transit Visa: Complete Guide](/posts/144-hour-visa-free-transit-guide/)
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
+- [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)

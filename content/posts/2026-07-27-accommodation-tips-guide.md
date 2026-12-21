@@ -256,6 +256,8 @@ Here are some related articles on chinaboundtravel.com that you might find inter
 
 - [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

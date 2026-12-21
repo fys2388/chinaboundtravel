@@ -258,6 +258,8 @@ So, what are you waiting for? Book your trip to Xi'an today and experience the w
 
 - [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
 
+- [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
 ## FAQ
 
 ### What should I know about xi an terracotta army?
