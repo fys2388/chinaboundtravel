@@ -50,7 +50,7 @@
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
-      "posted_at": "2026-12-19T05:59:51.715409+00:00",
+      "posted_at": "2026-12-21T07:00:20.720646+00:00",
       "platforms": [
         "x"
       ],
@@ -122,38 +122,6 @@
         "x"
       ],
       "success": false
-    },
-    "6f4c24b192f0": {
-      "title": "Upgraded FTA expected to boost Korea-China tourism ties, exp",
-      "posted_at": "2026-11-20T08:14:33.731919+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "f2404d973fed": {
-      "title": "2026 World's Travel & Hotel Awards Gloriously Released in Ho",
-      "posted_at": "2026-11-20T08:14:35.206043+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "3db7c7ce2a7e": {
-      "title": "Inside APEC leaders' lounge: Advanced AI, intangible cultura",
-      "posted_at": "2026-11-20T08:14:36.668634+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "49102f6bbd07": {
-      "title": "China's advanced AI, intangible cultural heritage featured i",
-      "posted_at": "2026-11-20T08:14:38.427901+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "65d385844fb9": {
       "title": "China, Mongolia, South Korea,…: Visa exemptions set to expir",
@@ -757,11 +725,11 @@
     },
     "215ac4bf6d29": {
       "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality ",
-      "posted_at": "2026-12-05T08:53:21.446536+00:00",
+      "posted_at": "2026-12-21T07:00:50.093767+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "35f450b6871f": {
       "title": "Chinese Cuisine Officially Granted UNESCO Cultural Heritage ",
@@ -1305,7 +1273,7 @@
     },
     "f9c81808016f": {
       "title": "China to strengthen warnings for extreme weather in 2027 - A",
-      "posted_at": "2026-12-20T05:58:24.045141+00:00",
+      "posted_at": "2026-12-21T07:00:37.186097+00:00",
       "platforms": [
         "x"
       ],
@@ -1326,9 +1294,49 @@
         "x"
       ],
       "success": true
+    },
+    "684c40f0a3ee": {
+      "title": "China sought safe transit from Houthis for Red Sea oil shipm",
+      "posted_at": "2026-12-21T07:00:35.029435+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "fffb0960eb86": {
+      "title": "Key tech staff face China travel curbs - Taipei Times",
+      "posted_at": "2026-12-21T07:00:40.140742+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "e815ff5db099": {
+      "title": "A new wildlife tourism attraction in China's Jiangxi Provinc",
+      "posted_at": "2026-12-21T07:00:43.293606+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "ef484ac93802": {
+      "title": "Exploring China on themed tourist trains - CGTN",
+      "posted_at": "2026-12-21T07:00:46.312530+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "450867cee877": {
+      "title": "China’s cultural heritage authority calls for tighter checks",
+      "posted_at": "2026-12-21T07:00:49.670693+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-20T05:58:27.560461+00:00",
-  "total_posts": 159,
-  "total_failures": 147
+  "last_run": "2026-12-21T07:00:50.093789+00:00",
+  "total_posts": 162,
+  "total_failures": 150
 }
