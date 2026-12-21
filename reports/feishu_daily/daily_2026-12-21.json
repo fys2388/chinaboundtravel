@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-21",
+  "site_up": true,
+  "response_time": 178.667,
+  "visitors": 21,
+  "sessions": 21,
+  "requests": 23,
+  "visitors_trend": "+162.5%",
+  "week_trend": "+61.5%",
+  "month_trend": "+5.0%",
+  "bounce_rate": 81.0,
+  "avg_session_duration": 13,
+  "engagement_rate": 19.0,
+  "bounce_rate_7d": 83.2,
+  "engagement_rate_7d": 16.8,
+  "avg_session_duration_7d": 43.98967147651007,
+  "sessions_7d": 149,
+  "visitors_7d": 135,
+  "top_pages": [
+    {
+      "path": "/",
+      "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
+      "views": 5
+    },
+    {
+      "path": "/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
+      "title": "404 Page not found | ChinaBound Travel",
+      "views": 3
+    },
+    {
+      "path": "/about/",
+      "title": "About Joran & ChinaBound Travel | ChinaBound Travel",
+      "views": 2
+    },
+    {
+      "path": "/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers/",
+      "title": "APEC 2026 in Shenzhen: What the Summit's Outcomes Mean for T",
+      "views": 2
+    },
+    {
+      "path": "/posts/china-visa-free-entry-2026-complete-guide-countries-rules-tips/",
+      "title": "China Visa-Free Entry 2026: Complete Guide",
+      "views": 2
+    },
+    {
+      "path": "/posts/cultural-etiquette-guide/",
+      "title": "China Cultural Etiquette 2026: Dos and Don'ts",
+      "views": 2
+    },
+    {
+      "path": "/cities/",
+      "title": "China City Travel Guides | ChinaBound Travel",
+      "views": 1
+    },
+    {
+      "path": "/cities/guilin/",
+      "title": "Guilin 2026: Li River & Yangshuo | ChinaBound Travel",
+      "views": 1
+    },
+    {
+      "path": "/posts/alipay-for-foreigners-guide/",
+      "title": "Alipay in China: Setup & Payment Tips (2026)",
+      "views": 1
+    },
+    {
+      "path": "/posts/alipay-wechat-pay-foreigners-guide/",
+      "title": "How to Use Alipay & WeChat Pay in China 2026",
+      "views": 1
+    }
+  ],
+  "top_channels": [
+    {
+      "channel": "Direct",
+      "users": 16,
+      "sessions": 16
+    },
+    {
+      "channel": "Organic Social",
+      "users": 3,
+      "sessions": 3
+    },
+    {
+      "channel": "Unassigned",
+      "users": 2,
+      "sessions": 2
+    },
+    {
+      "channel": "Organic Search",
+      "users": 1,
+      "sessions": 1
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "Singapore",
+      "users": 7
+    },
+    {
+      "country": "United States",
+      "users": 3
+    },
+    {
+      "country": "China",
+      "users": 2
+    },
+    {
+      "country": "Colombia",
+      "users": 2
+    },
+    {
+      "country": "Argentina",
+      "users": 1
+    }
+  ],
+  "sitemap_count": 1,
+  "gsc_data_available": true,
+  "gsc_impressions": 1987,
+  "gsc_clicks": 6,
+  "gsc_ctr": 0.3,
+  "gsc_errors": 0,
+  "gsc_week_trend": "-8.3%",
+  "gsc_month_trend": "+39.3%",
+  "top_keywords": [
+    {
+      "keyword": "12306 china railway",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 14.0
+    },
+    {
+      "keyword": "24 hour transit visa china",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 4.0
+    },
+    {
+      "keyword": "24-hour visa-free transit china",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 4.0
+    },
+    {
+      "keyword": "240 visa china",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 5.0
+    },
+    {
+      "keyword": "7 days in china",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0.0,
+      "position": 33.2
+    },
+    {
+      "keyword": "72 hour visa free china",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 11.0
+    },
+    {
+      "keyword": "accommodation china",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0.0,
+      "position": 51.0
+    },
+    {
+      "keyword": "airport transfer china",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 56.0
+    },
+    {
+      "keyword": "alipay",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 11.0
+    },
+    {
+      "keyword": "alipay and wechat pay",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 16.0
+    },
+    {
+      "keyword": "alipay china",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 6.2
+    },
+    {
+      "keyword": "alipay international collection",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 47.5
+    },
+    {
+      "keyword": "alipay review",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 49.0
+    },
+    {
+      "keyword": "alipay tutorial",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0.0,
+      "position": 58.4
+    },
+    {
+      "keyword": "alipay vs wechat pay",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0.0,
+      "position": 47.9
+    },
+    {
+      "keyword": "alipay vs wechat pay in china",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 51.0
+    },
+    {
+      "keyword": "alipay/wechat",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 5.0
+    },
+    {
+      "keyword": "bargaining in china",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 66.0
+    },
+    {
+      "keyword": "beijing 7 days itinerary",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 5.5
+    },
+    {
+      "keyword": "beijing and shanghai",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 84.0
+    },
+    {
+      "keyword": "beijing itinerary 7 days",
+      "clicks": 0,
+      "impressions": 1027,
+      "ctr": 0.0,
+      "position": 3.7
+    },
+    {
+      "keyword": "beijing or shanghai",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 50.0
+    },
+    {
+      "keyword": "beijing v shanghai",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 44.0
+    },
+    {
+      "keyword": "beijing vs shanghai",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 57.5
+    },
+    {
+      "keyword": "book china high speed rail",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 28.0
+    }
+  ],
+  "total_posts": 67,
+  "new_posts": 0,
+  "pending_posts": 2,
+  "placeholder_articles": 0,
+  "empty_links": 0,
+  "missing_alt": 0,
+  "total_content_issues": 0,
+  "tp_clicks": 5,
+  "tp_bookings": 0,
+  "tp_revenue": 0.0,
+  "tp_available": true,
+  "tp_inits": 0,
+  "tp_searches": 0,
+  "tp_inits_unreported": true,
+  "nord_available": false,
+  "nord_clicks": 0,
+  "nord_conversions": 0,
+  "nord_revenue": 0.0,
+  "top_converting_article": "N/A",
+  "affiliate_revenue": 0.0,
+  "ml_total_subscribers": 34,
+  "ml_new_subscribers": 2,
+  "ml_available": true,
+  "gh_blog_success": true,
+  "gh_report_success": true,
+  "gh_social_success": true,
+  "gh_api_ok": true,
+  "gh_api_error": null,
+  "gh_runs_total": 1000,
+  "gh_query_window_days": 8,
+  "gh_blog_paths_total": 1,
+  "gh_report_paths_total": 16,
+  "high_priority_todos": [
+    "🟠 自然搜索仅 1/21 人（5%）：搜索基本盘未起量：已收录页排名靠后，优先补内链与内容密度、持续提交新页 sitemap，观察排名波动（不自动改标题）",
+    "🟡 日访问用户：当前 21人 / 目标 30人（70%），保持推进",
+    "🟡 邮件订阅（昨日新增）：当前 2人 / 目标 3人（67%），保持推进",
+    "🟡 跳出率（7日滚动） 83% 偏高：首屏未抓住用户：检查页面加载速度、首屏内容与访客预期匹配度",
+    "🟡 联盟 5 次点击 / 0 转化：链路已被触达：CTA 破零已解冻并入队 affiliate_cta_adjust_queue.json（2 个 CTA slot，pending_review），由 CI 社媒密钥执行；仅 REV001、DRIVE-001 实验页保持冻结（REV002 已 RETIRED 不在范围），禁新增 partner/UTM/tracking",
+    "审核并发布 2 篇草稿文章"
+  ],
+  "data_status": [
+    "NordVPN/AffiliatesCN: 未接入自动化（Impact.com 无实时数据 API），该渠道的点击与佣金不进日报——合计佣金为已接入渠道的下限，不是全量"
+  ],
+  "report_date": "2026-12-20",
+  "bot_traffic_assessment": {
+    "suspect": false,
+    "low_confidence": false,
+    "reasons": [
+      "仅 4/21 个会话有互动（19%，<30% 地板，多数会话空跑）"
+    ],
+    "detail": "仅 4/21 个会话有互动（19%，<30% 地板，多数会话空跑）",
+    "note": "基于维度特征推断，非 IP 级确认。内部自动化源已根治（站内工具不再上报 GA4）；剩余多为外部爬虫（IP 不固定，GA4 IP 过滤治不了），无法根除，属互联网常态。"
+  },
+  "crawler_referrers": [],
+  "crawler_sessions": 0,
+  "crawler_users": 0,
+  "clean_visitors": 21,
+  "clean_sessions": 21,
+  "engaged_sessions": 4,
+  "gsc_avg_position": 14.33,
+  "gsc_window_start": "2026-12-12",
+  "gsc_window_end": "2026-12-18",
+  "gsc_window_days": 7,
+  "content_pages_scanned": 79,
+  "root_pages_scanned": 12,
+  "drafts_in_posts_dir": 0,
+  "ml_zero_growth_alert": false,
+  "gh_blog_window_days": 8,
+  "gh_blog_window_runs": 1,
+  "gh_blog_failure_count": 0,
+  "gh_blog_latest_failure_time": null,
+  "gh_blog_state": "success",
+  "gh_blog_conclusion": "success",
+  "gh_blog_run_time": "2026-12-14T11:57:19Z",
+  "gh_blog_display_title": "Joran博文生成+双AI自动审核发布",
+  "gh_report_window_days": 2,
+  "gh_report_window_runs": 4,
+  "gh_report_failure_count": 0,
+  "gh_report_latest_failure_time": null,
+  "gh_report_state": "success",
+  "gh_report_conclusion": "success",
+  "gh_report_run_time": "2026-12-20T05:28:18Z",
+  "gh_report_display_title": "Feishu Daily Report",
+  "gh_report_running": true,
+  "gh_social_window_days": 2,
+  "gh_social_paths_total": 22,
+  "gh_social_window_runs": 6,
+  "gh_social_failure_count": 0,
+  "gh_social_latest_failure_time": null,
+  "gh_social_state": "success",
+  "gh_social_conclusion": "success",
+  "gh_social_run_time": "2026-12-20T20:30:36Z",
+  "gh_social_display_title": "Social Media Distributor",
+  "agent_health": {
+    "checked_at": "2026-12-21 00:30",
+    "overall": "⚠️ 注意",
+    "kill_switch": "✅ 未激活",
+    "unified_report": {
+      "generated_at": "2026-11-30 06:45:12",
+      "success": 6,
+      "failed": 0,
+      "fresh": "⚠️"
+    },
+    "agents": [
+      {
+        "name": "SEO智能优化",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 8
+      },
+      {
+        "name": "自我学习引擎",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 8
+      },
+      {
+        "name": "收入分析引擎",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 8
+      },
+      {
+        "name": "转化优化Agent",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 8
+      },
+      {
+        "name": "内容智能优化",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 2
+      },
+      {
+        "name": "社媒智能优化",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 2
+      },
+      {
+        "name": "用户智能运营",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 8
+      },
+      {
+        "name": "网站健康巡检",
+        "status": "✅ 正常",
+        "last_run": "2026-12-21",
+        "max_age_days": 1
+      }
+    ],
+    "healthy_count": 8,
+    "stale_count": 0,
+    "cross_agent_learning": "✅ 正常"
+  },
+  "site_health": {
+    "total_issues": 6,
+    "critical": 0,
+    "high": 0,
+    "medium": 3,
+    "low": 3,
+    "auto_fixed": 8,
+    "need_manual": 6,
+    "resolved": 27,
+    "inherited_resolved": 28,
+    "in_progress": 0,
+    "last_updated": "2026-12-20T16:43:14.152231"
+  },
+  "reporting_snapshot": {
+    "as_of": "2026-12-20",
+    "generated_at": "2026-12-20",
+    "low_data_warning": true,
+    "gsc_impressions_28d": 3847,
+    "gsc_clicks_28d": 3,
+    "gsc_indexed_pages": 69,
+    "gsc_indexed_label": "CACHED",
+    "gsc_label": "LIVE",
+    "sessions_28d": 166,
+    "pageviews_28d": 374,
+    "revenue_value": null,
+    "revenue_status": "NOT_AVAILABLE",
+    "revenue_source": "NOT_AVAILABLE"
+  },
+  "okr_section": "---\n## 🟡 今日 OKR 速览（Q4 目标折算）\n| 关键结果 | 当前 | 目标 | 进度 | 状态 |\n| :--- | :--- | :--- | :--- | :--- |\n| 日访问用户 | 21人 | 30人 | 70% | 🟡 |\n| 日新增文章 | 0篇 | 1篇 | 0% | 🟡 今日无新发（距上次 7 天，周更节奏内） |\n| 日搜索曝光（7天窗口日均） | 283.9次 | 73次 | 100% | ✅ 当前 283.9次 = 目标的 4×，进度封顶 100%（目标偏低） |\n| 日联盟佣金 | 0$ | 2$ | 0% | 🟡 |\n| 邮件订阅（昨日新增） | 2人 | 3人 | 67% | 🟡 |",
+  "advice_section": "---\n## 📌 运营建议（自动生成）\n- 🟡 **跳出率（7日滚动） 83% 偏高**：首屏未抓住用户：检查页面加载速度、首屏内容与访客预期匹配度\n- 🟡 **联盟 5 次点击 / 0 转化**：链路已被触达：CTA 破零已解冻并入队 affiliate_cta_adjust_queue.json（2 个 CTA slot，pending_review），由 CI 社媒密钥执行；仅 REV001、DRIVE-001 实验页保持冻结（REV002 已 RETIRED 不在范围），禁新增 partner/UTM/tracking\n- 🟠 **自然搜索仅 1/21 人（5%）**：搜索基本盘未起量：已收录页排名靠后，优先补内链与内容密度、持续提交新页 sitemap，观察排名波动（不自动改标题）"
+}
