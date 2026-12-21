@@ -1,9 +1,9 @@
 {
   "stats": {
-    "drafts": 2,
+    "drafts": 4,
     "slug_conflict": 0,
-    "topic_duplicate": 1,
-    "publishable": 1,
+    "topic_duplicate": 2,
+    "publishable": 2,
     "mergeable_paras": 0
   },
   "drafts": [
@@ -34,6 +34,34 @@
       "paras_mergeable": 0,
       "paragraphs": [],
       "action": "none: no conflict, leave for normal publishing"
+    },
+    {
+      "draft_file": "content/_draft/2026-12-21-2026-worlds-travel-hotel-awards-gloriously-released-in-hong-kong-china-attempt1.md",
+      "draft_slug": "2026-worlds-travel-hotel-awards-gloriously-released-in-hong-kong-china",
+      "kind": "publishable",
+      "match_file": "",
+      "match_slug": "",
+      "sim": 0.264,
+      "policy_blocked": false,
+      "policy_reason": "",
+      "paras_total": 5,
+      "paras_mergeable": 0,
+      "paragraphs": [],
+      "action": "none: no conflict, leave for normal publishing"
+    },
+    {
+      "draft_file": "content/_draft/2026-12-21-china-travel-etiquette-for-first-timers-dining-gifts-and-social-customs-attempt2.md",
+      "draft_slug": "china-travel-etiquette-for-first-timers-dining-gifts-and-social-customs",
+      "kind": "topic_duplicate",
+      "match_file": "content/posts/2026-08-31-china-travel-etiquette-tipping-photos-and-unwritten-rules-guide.md",
+      "match_slug": "china-travel-etiquette-tipping-photos-and-unwritten-rules-guide",
+      "sim": 0.488,
+      "policy_blocked": false,
+      "policy_reason": "",
+      "paras_total": 0,
+      "paras_mergeable": 0,
+      "paragraphs": [],
+      "action": "skip: nothing new to add"
     }
   ]
 }

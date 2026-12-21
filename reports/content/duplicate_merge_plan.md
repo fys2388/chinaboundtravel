@@ -1,13 +1,13 @@
 # Duplicate Draft Merge Plan
 
-Generated 2026-12-20 07:13 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
+Generated 2026-12-21 07:59 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
 
 **Dry run — no files modified.** Re-run with `--apply` to merge.
 
-- Drafts scanned: **2**
+- Drafts scanned: **4**
 - `slug_conflict` (never merge): **0**
-- `topic_duplicate`: **1**
-- `publishable` (no conflict): **1**
+- `topic_duplicate`: **2**
+- `publishable` (no conflict): **2**
 - Mergeable paragraphs total: **0**
 
 ## `2026-12-14-china-visa-rules-for-americans-visa-free-transit-reciprocity-and-limits-attempt1.md`
@@ -21,3 +21,14 @@ Generated 2026-12-20 07:13 UTC by `scripts/content_dedup_merge.py` (deterministi
 - kind: `publishable`  sim=0.237
 - paragraphs: 34 total, 0 mergeable
 - action: none: no conflict, leave for normal publishing
+
+## `2026-12-21-2026-worlds-travel-hotel-awards-gloriously-released-in-hong-kong-china-attempt1.md`
+- kind: `publishable`  sim=0.264
+- paragraphs: 5 total, 0 mergeable
+- action: none: no conflict, leave for normal publishing
+
+## `2026-12-21-china-travel-etiquette-for-first-timers-dining-gifts-and-social-customs-attempt2.md`
+- kind: `topic_duplicate`  sim=0.488
+- target: `content/posts/2026-08-31-china-travel-etiquette-tipping-photos-and-unwritten-rules-guide.md`
+- paragraphs: 0 total, 0 mergeable
+- action: skip: nothing new to add
