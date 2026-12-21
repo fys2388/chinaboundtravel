@@ -142,3 +142,54 @@ def test_direct_is_never_treated_as_crawler(reporter):
             engaged_sessions=22,
         )
         assert a["suspect"] is False, bad
+
+
+# 12-20 的真实维度快照：噪音 76% 走 Direct，无 referrer 可归因
+CH_1220 = [
+    {"channel": "Direct", "users": 16, "sessions": 16},
+    {"channel": "Organic Social", "users": 3, "sessions": 3},
+    {"channel": "Unassigned", "users": 2, "sessions": 2},
+    {"channel": "Organic Search", "users": 1, "sessions": 1},
+]
+CO_1220 = [
+    {"country": "Singapore", "users": 7},
+    {"country": "United States", "users": 3},
+    {"country": "China", "users": 2},
+    {"country": "Colombia", "users": 2},
+    {"country": "Argentina", "users": 1},
+]
+
+
+def test_direct_heavy_zero_engagement_is_detected(reporter):
+    """12-20 形态：Direct 16/21 + 互动率 19%。
+
+    特征 8 抓不到它——Direct 没有 referrer 可归因，而我当初特意把 direct
+    排除在剔除之外以免误伤真实访客。结果 76% 的噪音全走这条盲道。
+    特征 10（直连占比 × 互动率）就是补这个洞。
+    """
+    a = reporter._assess_bot_traffic(
+        CH_1220, CO_1220, 21, 21, 23, 81.0, 19.0,
+        avg_duration=13, avg_duration_7d=44,
+        crawler_referrers=[],           # 没有任何可归因的爬虫域名
+        engaged_sessions=4,             # round(19% * 21)
+    )
+    assert a["suspect"] is True
+    joined = " ".join(a["reasons"])
+    assert "76%" in joined, a["reasons"]       # 特征 10
+    assert "19%" in joined, a["reasons"]       # 特征 9
+
+
+def test_direct_heavy_but_engaged_is_not_flagged(reporter):
+    """直连占比高但互动正常，不算机器流量。
+
+    直连本身不是罪证——老访客收藏、App 内跳转、邮件客户端都可能无 referrer。
+    只有「直连高 + 互动低」这个组合才可疑。
+    """
+    a = reporter._assess_bot_traffic(
+        CH_1220, CO_1220, 21, 21, 60, 35.0, 72.0,
+        avg_duration=150, avg_duration_7d=140,
+        crawler_referrers=[],
+        engaged_sessions=15,
+    )
+    assert a["suspect"] is False
+    assert a["reasons"] == []

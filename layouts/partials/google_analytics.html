@@ -7,14 +7,30 @@
      从数据入口杜绝机器流量污染统计。防护集中在此处（唯一数据入口），而非分散在
      每个工具里各管各的——未来新增内部工具只要带标识访问，自动就被排除。
      真人从不带该参数 → 零误伤。这是根治（不加载），不是事后估算/打标。
+     2026-12-21 起同一位置再加 AUTOMATION GUARD：navigator.webdriver /
+     HeadlessChrome UA 命中时不加载 gtag.js（见下方 isBot）。
 -->
 <script>
   (function () {
     var isInternal = false;
+    var isBot = false;
     try {
       isInternal = /[?&]cbd_internal=1(&|$)/.test(window.location.search);
+      // AUTOMATION GUARD（2026-12-21）：与 isInternal 同一思路——数据入口拦截，
+      // 不是事后估算。2026-12-18~20 实测每天 70-80% 会话是 0 秒 0 互动
+      // （12-20: 22 会话里只有 4 个 engagedSessions），把日报访客数系统性
+      // 虚高约 5 倍，OKR「日访问用户」因此长期假达标。
+      //
+      // 只认零误伤的特征：navigator.webdriver 在真实浏览器里恒为 false，
+      // 只有 Selenium/Puppeteer 驱动时才 true；HeadlessChrome/PhantomJS 是
+      // 无头浏览器的 UA 标记。两者真人永远不会命中。
+      //
+      // 已知局限：做了反检测（改 UA + 抹 webdriver 标记）的爬虫照样能过。
+      // 所以这只是源头收窄，报告层仍必须以 engagedSessions 兜底。
+      isBot = navigator.webdriver === true
+           || /HeadlessChrome|PhantomJS|SlimerJS/i.test(navigator.userAgent || '');
     } catch (e) { /* silent */ }
-    if (isInternal) {
+    if (isInternal || isBot) {
       // 内部访问：清空可能残留的 dataLayer，不定义 gtag，不注入 gtag.js。
       // 直接返回，GA4 完全不初始化。
       window.dataLayer = [];

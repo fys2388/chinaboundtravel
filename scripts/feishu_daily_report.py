@@ -884,12 +884,18 @@ class FeishuDailyReporter:
         # 避免「32 人」被读成成绩。2026-12-19：12-18 真实访客约 23，
         # 差额来自 aocr.org 的 9 个爬虫会话。
         _raw_visitors = data.get("visitors", 0) or 0
-        _clean_visitors = data.get("clean_visitors")
         _crawler_users = data.get("crawler_users") or 0
+        _engaged_visitors = data.get("engaged_visitors")
         if _single_day_missing:
             _visitors_display = "未回填"
-        elif _crawler_users > 0 and _clean_visitors is not None:
-            _visitors_display = f"{_raw_visitors:,} 人（剔除爬虫后 {_clean_visitors:,}）"
+        elif _engaged_visitors is not None and _raw_visitors:
+            # 2026-12-21：以 engagedSessions 为真实访客锚点。
+            # 不再只说「剔除爬虫后 N」——那个口径只去掉可归因的引荐域名，
+            # 而 12-20 的噪音 76% 走 Direct（无 referrer 可归因），剔不掉。
+            # 有效访客 = GA4 直接测量的有互动会话数，是唯一不需要估算的口径。
+            _noise_pct = round((1 - _engaged_visitors / _raw_visitors) * 100)
+            _visitors_display = (f"{_raw_visitors:,} 人（有效 {_engaged_visitors:,}"
+                                 f"，零互动占 {_noise_pct}%）")
         else:
             _visitors_display = f"{_raw_visitors:,} 人"
 
@@ -904,10 +910,20 @@ class FeishuDailyReporter:
                 f"{c['source']}({c['sessions']}会话/0互动)" for c in _crawlers[:3])
             country_str += (
                 f"\n🧹 已识别爬虫来源 {len(_crawlers)} 个：{_crawler_str}"
-                f"\n→ 已从「真实访客」中剔除 {data.get('crawler_users', 0)} 人"
-                f"/{data.get('crawler_sessions', 0)} 会话，"
-                f"真实访客 {data.get('clean_visitors', 'N/A')} 人。"
-                f"OKR 达标判断以剔除后口径为准；趋势对比仍用原始值（历史未剔除，口径需一致）。")
+                f"\n→ 其中 {data.get('crawler_users', 0)} 人"
+                f"/{data.get('crawler_sessions', 0)} 会话可归因到具体域名。"
+                f"OKR 与「有效访客」以 engagedSessions 为准（见流量总览）；"
+                f"趋势对比仍用原始值（历史未剔除，口径需一致）。")
+        # 2026-12-21：即使识别不出具体爬虫域名（12-20 的噪音 76% 走 Direct，
+        # 无 referrer 可归因），只要零互动占比高也必须说明——否则读者看到
+        # 「21 人」会当成真实增长。这是与特征 10 配套的披露义务。
+        _eng = data.get("engaged_visitors")
+        _noise = data.get("noise_ratio")
+        if (not _crawlers) and _eng is not None and _noise is not None and _noise >= 0.6:
+            country_str += (
+                f"\n🧹 本日 {data.get('sessions', 0)} 个会话中仅 {_eng} 个有互动"
+                f"（零互动占 {round(_noise*100)}%）。这部分多为 Direct/无来源，"
+                f"无法归因到具体域名，故不做逐个剔除，但已不计入「有效访客」与 OKR。")
         if _bot.get("suspect"):
             _low_note = "（小样本，特征不具统计意义）" if _bot.get("low_confidence") else ""
             country_str += (f"\n🚩 机器流量特征命中{_low_note}：{_bot.get('detail','')}"
@@ -1846,10 +1862,13 @@ class FeishuDailyReporter:
         # 12-18 报「32 人 / 目标 30 / 100% ✅」，实际 9 人是 aocr.org 爬虫，
         # 真实 23 人未达标。用原始值会让 OKR 长期假达标，掩盖真实差距。
         # 只覆盖 visitors 一个键，其余字段保持原样，避免影响其他 KR 的口径。
+        # 2026-12-21：改用 engaged_visitors（有互动会话），不再用「剔除爬虫后」。
+        # 理由同流量总览：可归因爬虫只占噪音的小部分，Direct 盲道占大头。
+        # 12-20 报 21/30=70%，真实 4/30=13%——不换口径 OKR 会长期假达标。
         _okr_input = data
-        if (data.get("crawler_users") or 0) > 0 and data.get("clean_visitors") is not None:
+        if data.get("engaged_visitors") is not None:
             _okr_input = dict(data)
-            _okr_input["visitors"] = data["clean_visitors"]
+            _okr_input["visitors"] = data["engaged_visitors"]
         okr_progress = okr_utils.build_okr_progress(_okr_input, "daily")
         merged_todos = base_todos + generate_priority_tasks(okr_progress, advice_items)
         seen, todos = set(), []
@@ -2350,6 +2369,21 @@ class FeishuDailyReporter:
                     f"仅 {engaged_sessions}/{sessions} 个会话有互动"
                     f"（{_eng_ratio*100:.0f}%，<30% 地板，多数会话空跑）")
 
+        # 10. 直连占比高 + 互动率低（2026-12-21 新增）
+        #     12-20 的真实形态：16/21 会话是 Direct，全部 0 秒 0 互动，分散在
+        #     9 个国家 12 个落地页。但特征 8（零互动引荐域名）抓不到它——因为
+        #     Direct 没有 referrer 可归因，我当时特意把 direct 排除在剔除之外
+        #     以免误伤真实访客，结果 76% 的噪音正好全走这条盲道。
+        #     这条不依赖 referrer，只看「直连占比 × 整体互动率」这个组合。
+        if top_channels and _uc > 0 and sessions:
+            _direct = sum(int(c.get("users", 0) or 0) for c in top_channels
+                          if c.get("channel", "").lower() == "direct")
+            _dshare = _direct / _uc
+            if _dshare >= 0.70 and (engagement_rate or 0) < 35:
+                reasons.append(
+                    f"Direct {_direct}/{_uc} 人（{_dshare*100:.0f}%）且整体互动率仅 "
+                    f"{engagement_rate}%（直连为主却几乎无互动，疑似抓取/预览器）")
+
         low_confidence = (sessions or 0) < 5
         suspect = len(reasons) >= 2  # 命中 ≥2 个特征才判机器流量，避免单特征误判
         detail = ("; ".join(reasons)) if reasons else "未发现明显机器流量特征"
@@ -2628,6 +2662,15 @@ class FeishuDailyReporter:
                 "clean_visitors": clean_users,
                 "clean_sessions": clean_sessions,
                 "engaged_sessions": _engaged_total,
+                # 真实访客锚点（2026-12-21）：engagedSessions 是 GA4 直接测量值，
+                # 定义是有互动会话（>10 秒 / ≥2 页 / 有转化事件），不是估算。
+                # 用它取代 activeUsers 作为「真人」口径：12-18~20 实测每天
+                # 70-80% 会话是 0 秒 0 互动，activeUsers 系统性虚高约 5 倍。
+                # 注：这是会话级而非用户级；本站每个真实访客基本 1 个会话，
+                # 两者近似相等，且会话级是可测的、不需要二次估算。
+                "engaged_visitors": _engaged_total,
+                "noise_ratio": round(
+                    1 - (_engaged_total / (yesterday_sessions or 1)), 4),
             }
                 
         except Exception as e:
@@ -2729,6 +2772,16 @@ class FeishuDailyReporter:
             "engagement_rate": engagement_rate,
             "top_pages": top_pages,
             "top_channels": top_channels,
+            # 2026-12-21：与 _fetch_ga4 保持同口径。回退路径没有 bot 判定
+            # （缺 country 维度），但「有效访客」能算：GA4 的 engagementRate
+            # 定义就是 engagedSessions/sessions，乘回去即可，无需额外查询。
+            "engaged_sessions": int(round((engagement_rate or 0) / 100 * (sessions or 0))),
+            "engaged_visitors": int(round((engagement_rate or 0) / 100 * (sessions or 0))),
+            "noise_ratio": round(1 - (engagement_rate or 0) / 100, 4),
+            "crawler_referrers": [],
+            "crawler_users": 0,
+            "crawler_sessions": 0,
+            "clean_visitors": visitors,
             "_age_days": age_days,  # 内部标记，供 data_status 使用
             "_single_day_missing": _single_day_missing,  # True=daily 缺目标单日（GA4 未回填），visitors 为 0 非真实
         }

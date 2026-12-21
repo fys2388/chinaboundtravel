@@ -230,7 +230,9 @@ def test_growth07_scope_only_allowed_objects():
                "content/posts/2026-06-23-sichuan-hotpot-guide-history-best-restaurants-and-cultural-significance.md",
                "content/posts/2026-05-25-shanghai-bund-french-concession-2-day-guide.md",
                "content/posts/2026-08-03-chinese-language-survival-phrases-guide.md",
-               "content/posts/2026-07-01-chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls.md"}
+               "content/posts/2026-07-01-chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls.md",
+               # P2-2026-11-02 authorized duplicate meta description fix (AU geo-targeting)
+               "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md"}
     # 本次"转化与排名优化"任务授权：联盟软推荐 + 分类规范化 + 深度优化
     allowed = allowed | CONVERSION_OPT_AUTHORIZED
     extra = set(posts_changed) - allowed
@@ -244,6 +246,11 @@ def test_growth07_scope_only_allowed_objects():
                       "layouts/shortcodes/affiliate-mid-cta.html",
                       # P1-GROWTH-27 authorized GA4 funnel attribution on A/B CTA
                       "layouts/shortcodes/ab-cta.html",
+                      # 2026-12-21 authorized AUTOMATION GUARD: GA4 tag 不加载
+                      # gtag.js 当 navigator.webdriver/HeadlessChrome 命中。
+                      # 数据卫生修复——12-18~20 每天 70-80% 会话是 0 秒 0 互动，
+                      # 访客数虚高约 5 倍。不涉及内容/URL/联盟链接。
+                      "layouts/partials/google_analytics.html",
                       # P1-BRAND-02 authorized editorial persona migration (brand surfaces)
                       "layouts/cities/single.html",
                       "layouts/partials/affiliate-disclosure.html",
