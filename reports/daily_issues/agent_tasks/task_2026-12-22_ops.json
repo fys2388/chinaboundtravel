@@ -1,0 +1,87 @@
+{
+  "agent": "ops",
+  "agent_name": "Ops Agent (部署/配置/权限)",
+  "task_id": "task_2026-12-22_ops",
+  "created_at": "2026-12-22T04:54:10.068325+00:00",
+  "updated_at": "2026-12-22T04:54:10.434906",
+  "target_date": "2026-12-22",
+  "issue_count": 2,
+  "severity_summary": {
+    "critical": 0,
+    "high": 2,
+    "medium": 0,
+    "low": 0
+  },
+  "issues": [
+    {
+      "id": "issue_1845581fdf37",
+      "type": "blog_generation_failed",
+      "title": "博客生成最近失败（all_attempts_failed，reason=chief_editor_failed，2026-12-21），需诊断并重试/放宽质量门控",
+      "description": "博客生成最近失败（all_attempts_failed，reason=chief_editor_failed，2026-12-21），需诊断并重试/放宽质量门控",
+      "page": "",
+      "file": "",
+      "evidence": "博客生成最近失败（all_attempts_failed，reason=chief_editor_failed，2026-12-21），需诊断并重试/放宽质量门控",
+      "recommended_action": "Review the issue and apply the documented remediation.",
+      "severity": "high",
+      "agent": "ops",
+      "action": "diagnose_and_fix",
+      "source": "daily_issue_router",
+      "source_file": "generation_events.jsonl",
+      "task_source": "daily_issue_router",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "ops",
+      "detected_at": "2026-12-22T04:54:10.064518"
+    },
+    {
+      "id": "issue_2a1681c5da50",
+      "type": "external_links_zero",
+      "title": "有效外链 0 条 / 目标 5 条。自动化只能起草问答文案；Reddit 无稳定投稿通道、Quora 无官方发帖 API，自动发布会被封号甚至域名拉黑，故发布环节需人工执行。",
+      "description": "有效外链 0 条 / 目标 5 条。自动化只能起草问答文案；Reddit 无稳定投稿通道、Quora 无官方发帖 API，自动发布会被封号甚至域名拉黑，故发布环节需人工执行。",
+      "page": "",
+      "file": "",
+      "evidence": "有效外链 0 条 / 目标 5 条。自动化只能起草问答文案；Reddit 无稳定投稿通道、Quora 无官方发帖 API，自动发布会被封号甚至域名拉黑，故发布环节需人工执行。",
+      "recommended_action": "Review the issue and apply the documented remediation.",
+      "severity": "high",
+      "agent": "ops",
+      "action": "diagnose_and_fix",
+      "source": "daily_issue_router",
+      "source_file": "config/backlinks.json",
+      "task_source": "daily_issue_router",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "ops",
+      "detected_at": "2026-12-22T04:54:10.037866"
+    }
+  ],
+  "priority_issue": {
+    "id": "issue_1845581fdf37",
+    "type": "blog_generation_failed",
+    "title": "博客生成最近失败（all_attempts_failed，reason=chief_editor_failed，2026-12-21），需诊断并重试/放宽质量门控",
+    "description": "博客生成最近失败（all_attempts_failed，reason=chief_editor_failed，2026-12-21），需诊断并重试/放宽质量门控",
+    "page": "",
+    "file": "",
+    "evidence": "博客生成最近失败（all_attempts_failed，reason=chief_editor_failed，2026-12-21），需诊断并重试/放宽质量门控",
+    "recommended_action": "Review the issue and apply the documented remediation.",
+    "severity": "high",
+    "agent": "ops",
+    "action": "diagnose_and_fix",
+    "source": "daily_issue_router",
+    "source_file": "generation_events.jsonl",
+    "task_source": "daily_issue_router",
+    "status": "new",
+    "assigned": true,
+    "assigned_to": "ops",
+    "detected_at": "2026-12-22T04:54:10.064518"
+  },
+  "expected_actions": [
+    "diagnose_and_fix"
+  ],
+  "status": "partial",
+  "execution": {
+    "resolved_count": 0,
+    "failed_count": 0,
+    "completed_at": null,
+    "note": "resolved=0, need_manual=2, failed=0"
+  }
+}
