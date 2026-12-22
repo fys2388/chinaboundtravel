@@ -17855,6 +17855,192 @@
       "target": "https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2026-12-21T10:16:44.990239"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "'Chinese Street Market: Night Markets Guide' -> 'Chinese Street Market: Night Markets Guide' (keyword: chinese street market)",
+      "timestamp": "2026-12-22T09:56:45.304621"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-07-monthly-update -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:47.646425"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:48.873341"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-high-speed-train-survival-guide-booking-classes-and-insider-tips -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:50.112777"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-photography-guide-capturing-the-wonders-of-the-middle-kingdom -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:51.582923"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-family-travel-tips-a-californians-guide -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:52.784574"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-etiquette-tipping-photos-and-unwritten-rules-guide -> hangzhou-west-lake-tea-culture-g20-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:53.951865"
+    },
+    {
+      "type": "internal_link",
+      "target": "alipay-for-foreigners-guide -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:55.185526"
+    },
+    {
+      "type": "internal_link",
+      "target": "western-sichuan-overland-camping-route -> shanghai-bund-french-concession-2-day-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:56.414293"
+    },
+    {
+      "type": "internal_link",
+      "target": "alipay-wechat-pay-foreigners-guide -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:57.593926"
+    },
+    {
+      "type": "internal_link",
+      "target": "best-china-itineraries-for-10-days-three-routes-compared -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:58.788715"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-extends-144-hour-visa-free-transit-policy-to-more-countries -> china-winter-travel-guide-where-to-go-and-how-to-pack-au",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:56:59.983383"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-08-monthly-update -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:01.157441"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinas-food-through-the-ages-guide -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:02.344739"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-tea-culture-where-to-experience-authentic-teahouses -> getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:03.934496"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-etiquette-tipping-photos-and-unwritten-rules-guide -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:05.164488"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-nightlife-guide-bars-clubs-and-evening-culture -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:06.348820"
+    },
+    {
+      "type": "internal_link",
+      "target": "kung-fu-and-martial-arts-in-china-where-to-see-and-train -> 7-day-china-itinerary-beijing-xian-shanghai-first-timers",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:07.535787"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-09-monthly-update -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:08.706861"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-visa-free-entry-2026-complete-guide-countries-rules-tips -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:10.086545"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-nightlife-guide-bars-clubs-and-evening-culture -> china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide",
+      "detail": "score=1",
+      "timestamp": "2026-12-22T09:57:11.278848"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/alipay-for-foreigners-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:11.786804"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-09-monthly-update/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:12.026209"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/alipay-wechat-pay-foreigners-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:12.283578"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-nightlife-guide-bars-clubs-and-evening-culture/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:12.545982"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-visa-free-entry-2026-complete-guide-countries-rules-tips/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:12.838743"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-08-monthly-update/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:13.118824"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:13.381412"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:13.695136"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-07-monthly-update/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:13.990758"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2026-12-22T09:57:14.285005"
     }
   ]
 }

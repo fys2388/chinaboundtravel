@@ -18,7 +18,7 @@ cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/food/night-market-chengdu.webp"
 categories: ["food"]
 tags: ["ChinaTravel", "TravelGuide", "China", "EuropeToChina", "Chengdu"]
-last_updated: "2026-12-21"
+last_updated: "2026-12-22"
 
 ---
 ## Your First Night at a Chinese Night Market
@@ -185,3 +185,5 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
 - [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
+
+- [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)

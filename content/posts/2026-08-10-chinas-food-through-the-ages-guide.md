@@ -107,3 +107,5 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 - [How to Order Food Delivery in China: Meituan & Ele.me Guide for Foreigners (2026)](/posts/chinese-food-delivery-meituan-eleme-guide/)
 
 - [Chinese Street Food: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
+
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)

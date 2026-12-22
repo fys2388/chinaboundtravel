@@ -215,6 +215,8 @@ So what are you waiting for? Pack your bags, grab your passport, and let's go ex
 
 - [Chinese Street Food: Night Markets Guide](/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/)
 
+- [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
+
 ## FAQ
 
 ### What should I know about recommended campsites in sichuan?

@@ -169,6 +169,8 @@ Here are some related articles on chinaboundtravel.com that you might enjoy:
 
 - [Chinese Tea Culture: History & Types](/posts/chinese-tea-culture-history-types-and-tea-ceremony-guide/)
 
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
+
 ## FAQ
 
 ### What should I know about chengdu traditional tea ceremony experience?

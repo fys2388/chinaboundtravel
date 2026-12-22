@@ -180,6 +180,8 @@ Keeping your phone connected in China is easier with an eSIM, which avoids a phy
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### What should I know about chengdu parent-child travel foreign tourists favorite?
