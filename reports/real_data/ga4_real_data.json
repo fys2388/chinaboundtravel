@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-21T13:45:14.459476",
-  "data_date": "2026-12-20",
+  "pull_time": "2026-12-22T13:08:07.800317",
+  "data_date": "2026-12-21",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 526,
-    "sessions": 560,
-    "screenPageViews": 611,
-    "engagedSessions": 85,
-    "bounceRate": 0.8482142857142857,
-    "averageSessionDuration": 24.44127565892857,
-    "engagementRate": 0.15178571428571427,
-    "newUsers": 523
+    "activeUsers": 502,
+    "sessions": 537,
+    "screenPageViews": 593,
+    "engagedSessions": 90,
+    "bounceRate": 0.8324022346368715,
+    "averageSessionDuration": 25.698616633147115,
+    "engagementRate": 0.16759776536312848,
+    "newUsers": 499
   },
   "daily": [
-    {
-      "date": "2026-11-24",
-      "sessions": 22,
-      "activeUsers": 22,
-      "pageviews": 22
-    },
     {
       "date": "2026-11-25",
       "sessions": 17,
@@ -179,41 +173,47 @@
     },
     {
       "date": "2026-12-21",
-      "sessions": 17,
-      "activeUsers": 17,
-      "pageviews": 23
+      "sessions": 19,
+      "activeUsers": 19,
+      "pageviews": 25
+    },
+    {
+      "date": "2026-12-22",
+      "sessions": 41,
+      "activeUsers": 40,
+      "pageviews": 49
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 101,
-      "sessions": 102
+      "pageviews": 100,
+      "sessions": 101
     },
     {
       "path": "/about/",
       "title": "About Joran & ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 24,
-      "sessions": 19
+      "pageviews": 26,
+      "sessions": 20
     },
     {
       "path": "/contact/",
       "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 24,
-      "sessions": 22
+      "pageviews": 23,
+      "sessions": 21
     },
     {
       "path": "/posts/7-day-china-itinerary/",
       "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
-      "pageviews": 24,
-      "sessions": 21
+      "pageviews": 23,
+      "sessions": 20
     },
     {
-      "path": "/posts/food-recommendations-guide/",
-      "title": "China Food Guide 2026: What to Eat & Where",
-      "pageviews": 20,
-      "sessions": 19
+      "path": "/posts/alipay-wechat-pay-foreigners-guide/",
+      "title": "How to Use Alipay & WeChat Pay in China 2026",
+      "pageviews": 19,
+      "sessions": 13
     },
     {
       "path": "/posts/cultural-etiquette-guide/",
@@ -224,26 +224,20 @@
     {
       "path": "/posts/144-hour-visa-free-transit-guide/",
       "title": "China 144 Hour Transit Visa: Complete Guide",
-      "pageviews": 18,
-      "sessions": 13
+      "pageviews": 17,
+      "sessions": 12
+    },
+    {
+      "path": "/posts/food-recommendations-guide/",
+      "title": "China Food Guide 2026: What to Eat & Where",
+      "pageviews": 16,
+      "sessions": 15
     },
     {
       "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
       "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
-      "pageviews": 16,
-      "sessions": 16
-    },
-    {
-      "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
-      "title": "WeChat Pay Setup Guide for Foreigners (2026)",
       "pageviews": 15,
       "sessions": 15
-    },
-    {
-      "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
-      "pageviews": 14,
-      "sessions": 14
     },
     {
       "path": "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
@@ -252,48 +246,54 @@
       "sessions": 13
     },
     {
-      "path": "/posts/alipay-for-foreigners-guide/",
-      "title": "Alipay in China: Setup & Payment Tips (2026)",
-      "pageviews": 11,
-      "sessions": 8
+      "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
+      "title": "WeChat Pay Setup Guide for Foreigners (2026)",
+      "pageviews": 14,
+      "sessions": 14
     },
     {
-      "path": "/pricing/",
-      "title": "Choose Your China Travel Pass | ChinaBound Travel",
-      "pageviews": 11,
+      "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "title": "How to Order Food Delivery in China: Meituan & Ele.me",
+      "pageviews": 13,
+      "sessions": 13
+    },
+    {
+      "path": "/posts/alipay-for-foreigners-guide/",
+      "title": "Alipay in China: Setup & Payment Tips (2026)",
+      "pageviews": 10,
+      "sessions": 7
+    },
+    {
+      "path": "/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/",
+      "title": "Alipay vs WeChat Pay: Which Payment App | ChinaBound Travel",
+      "pageviews": 10,
       "sessions": 10
     },
     {
       "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
       "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
-      "pageviews": 10,
-      "sessions": 10
-    },
-    {
-      "path": "/posts/accommodation-tips-guide/",
-      "title": "Accommodation In China: Complete 2026 Guide",
-      "pageviews": 10,
-      "sessions": 10
+      "pageviews": 9,
+      "sessions": 9
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 404,
-      "activeUsers": 397,
-      "engagementRate": 0.0223
+      "sessions": 380,
+      "activeUsers": 373,
+      "engagementRate": 0.0237
     },
     {
       "channel": "Organic Search",
-      "sessions": 81,
-      "activeUsers": 62,
-      "engagementRate": 0.284
+      "sessions": 77,
+      "activeUsers": 58,
+      "engagementRate": 0.3117
     },
     {
       "channel": "Organic Social",
-      "sessions": 58,
-      "activeUsers": 51,
-      "engagementRate": 0.8793
+      "sessions": 62,
+      "activeUsers": 55,
+      "engagementRate": 0.8871
     },
     {
       "channel": "Referral",
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-20"
+    "data_date": "2026-12-21"
   }
 }
