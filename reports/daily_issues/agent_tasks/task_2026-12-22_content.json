@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-22_content",
   "created_at": "2026-12-22T04:54:10.068515+00:00",
-  "updated_at": "2026-12-22T04:54:11.101193",
+  "updated_at": "2026-12-22T18:40:38.416486",
   "target_date": "2026-12-22",
   "issue_count": 18,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-22T04:54:10.131129+00:00"
     },
     {
-      "id": "site_health-1b6e5667d8657231",
+      "id": "site_health-426782b359daaa27",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-22T04:54:10.131142+00:00"
+      "detected_at": "2026-12-22T18:40:38.125530+00:00"
     },
     {
-      "id": "site_health-1e5f2d6e9583e6c0",
+      "id": "site_health-6f62b88e5441cfae",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-22T04:54:10.131136+00:00"
+      "detected_at": "2026-12-22T18:40:38.125526+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -331,10 +331,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-22T04:54:10.066855"
+      "detected_at": "2026-12-22T04:54:10.066863"
     },
     {
-      "id": "site_health-17c9c0e52b3c3cb3",
+      "id": "site_health-39ca6388fb4b75ca",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-22T04:54:10.131226+00:00"
+      "detected_at": "2026-12-22T18:40:38.125594+00:00"
     },
     {
       "id": "issue_bc76d2ced626",
