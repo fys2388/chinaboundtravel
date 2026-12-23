@@ -450,3 +450,5 @@ Safe travels, and welcome to China.
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)

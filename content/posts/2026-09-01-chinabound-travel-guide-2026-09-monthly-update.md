@@ -129,3 +129,5 @@ The current edition (2026.09) is included with every plan on [chinaboundtravel.c
 - [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
+- [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)

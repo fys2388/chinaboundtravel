@@ -198,6 +198,8 @@ Another thing to keep in mind when visiting the Chengdu Panda Base is the crowds
 
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
+- [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
 ## FAQ
 
 ### What should I know about dos and donts in china?
