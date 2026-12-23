@@ -1845,8 +1845,18 @@ class FeishuDailyReporter:
         data["reporting_snapshot"] = load_reporting_snapshot()
 
         # 9. 当期 OKR 进度速览（季度目标）
+        # 2026-12-23：OKR 表与待办列表此前用的是两套口径——表里用原始 visitors
+        # （51 人 / 100% ✅），待办用 engaged_visitors（10 人 / 33% 🟠），
+        # 同一份日报自相矛盾。根因是 12-21 只改了 build_okr_progress，
+        # 而表由 build_okr_section 渲染，它直接吃原始 data。
+        # 现在把口径计算提到这里，两处共用 _okr_input。
+        _okr_input = data
+        if data.get("engaged_visitors") is not None:
+            _okr_input = dict(data)
+            _okr_input["visitors"] = data["engaged_visitors"]
         # fix_daily_okr_signal：修正「日新增文章 0篇/1篇 = 0% 却标 🟢」的假绿。
-        data["okr_section"] = fix_daily_okr_signal(okr_utils.build_okr_section(data, "daily"))
+        data["okr_section"] = fix_daily_okr_signal(
+            okr_utils.build_okr_section(_okr_input, "daily"))
 
         # 10. 自动运营建议（基于真实数据精准生成）
         advice_items = report_advice.generate_advice(data, "daily")
@@ -1858,17 +1868,7 @@ class FeishuDailyReporter:
         # 会无条件排在前面，把 🟠/🔴 的生产中断/业务差距压在后面（10-10 日报
         # "审核 1 篇草稿"排在 #1 即此 bug）。_todo_severity_rank 见 L381。
         base_todos = self._generate_todos(data)
-        # 2026-12-19：OKR 的「日访问用户」必须用剔除爬虫后的口径。
-        # 12-18 报「32 人 / 目标 30 / 100% ✅」，实际 9 人是 aocr.org 爬虫，
-        # 真实 23 人未达标。用原始值会让 OKR 长期假达标，掩盖真实差距。
-        # 只覆盖 visitors 一个键，其余字段保持原样，避免影响其他 KR 的口径。
-        # 2026-12-21：改用 engaged_visitors（有互动会话），不再用「剔除爬虫后」。
-        # 理由同流量总览：可归因爬虫只占噪音的小部分，Direct 盲道占大头。
-        # 12-20 报 21/30=70%，真实 4/30=13%——不换口径 OKR 会长期假达标。
-        _okr_input = data
-        if data.get("engaged_visitors") is not None:
-            _okr_input = dict(data)
-            _okr_input["visitors"] = data["engaged_visitors"]
+        # 口径见上方第 9 步的注释：两处必须共用 _okr_input，否则日报自相矛盾。
         okr_progress = okr_utils.build_okr_progress(_okr_input, "daily")
         merged_todos = base_todos + generate_priority_tasks(okr_progress, advice_items)
         seen, todos = set(), []
@@ -2524,7 +2524,12 @@ class FeishuDailyReporter:
             # === 流量来源渠道 Top5 ===
             channel_payload = {
                 "dateRanges": [{"startDate": yesterday, "endDate": yesterday}],
-                "metrics": [{"name": "activeUsers"}, {"name": "sessions"}],
+                # engagedSessions：2026-12-23 加。运营建议里的「自然搜索占比」
+                # 此前用 activeUsers 做分子分母，两边都含爬虫——12-22 报
+                # 「4/51 人（8%）」，而真实有互动的自然搜索只有 1 个会话。
+                # 有了这个字段就能算有效口径，不必再拿被污染的分母下结论。
+                "metrics": [{"name": "activeUsers"}, {"name": "sessions"},
+                            {"name": "engagedSessions"}],
                 "dimensions": [{"name": "sessionDefaultChannelGroup"}],
                 "orderBys": [{"metric": {"metricName": "activeUsers"}, "desc": True}],
                 "limit": 5
@@ -2536,7 +2541,10 @@ class FeishuDailyReporter:
                     ch_name = row.get("dimensionValues", [{}])[0].get("value", "N/A")
                     ch_users = int(row.get("metricValues", [{}])[0].get("value", "0"))
                     ch_sessions = int(row.get("metricValues", [{}])[1].get("value", "0"))
-                    top_channels.append({"channel": ch_name, "users": ch_users, "sessions": ch_sessions})
+                    ch_engaged = int(row.get("metricValues", [{}, {}, {}])[2].get("value", "0")) \
+                        if len(row.get("metricValues", [])) > 2 else 0
+                    top_channels.append({"channel": ch_name, "users": ch_users,
+                                         "sessions": ch_sessions, "engaged": ch_engaged})
             
             # === 零互动引荐域名（爬虫指纹）===
             # 2026-12-19：12-18 有 32 访客、OKR 报 100% 达标，实际 36 个会话里

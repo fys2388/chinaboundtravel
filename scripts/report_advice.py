@@ -91,6 +91,31 @@ def _channel_users(data: dict, kind: str) -> tuple:
     return hit, total
 
 
+def _channel_engaged(data: dict, kind: str) -> tuple:
+    """返回指定渠道的有效会话数与渠道有效合计（2026-12-23 新增）。
+
+    为什么需要：activeUsers 含爬虫。12-22 的运营建议写「自然搜索仅 4/51 人
+    （8%）」，分子分母都被污染——真实有互动的自然搜索只有 1 个会话，
+    而 51 里 41 个是零互动会话。用被污染的数字下「搜索基本盘未起量」的结论，
+    结论方向对但幅度全错。
+    engagedSessions 是 GA4 直接测量的有互动会话数，用它算占比才反映真实读者结构。
+
+    任一渠道缺 engaged 字段（老快照/本地回退）时返回 (0, 0)，调用方回退旧口径。
+    """
+    chans = data.get("top_channels", []) or data.get("channels", []) or []
+    total = 0
+    hit = 0
+    matcher = _CHANNEL_MATCH.get(kind)
+    for c in chans:
+        if "engaged" not in c:
+            return 0, 0
+        e = float(c.get("engaged", 0) or 0)
+        total += e
+        if matcher and matcher(str(c.get("channel", ""))):
+            hit += e
+    return hit, total
+
+
 def generate_advice(data: dict, scope: str) -> list:
     """生成精准运营建议列表：[{icon, title, detail}]"""
     f = SCOPE_FIELDS.get(scope, SCOPE_FIELDS["daily"])
@@ -121,21 +146,27 @@ def generate_advice(data: dict, scope: str) -> list:
         _avg_pos = None
     rank_blocked = _avg_pos is not None and _avg_pos >= 20
     organic, total = _channel_users(data, "organic")
-    if users > 0:
-        ratio = organic / users * 100
+    # 优先有效会话口径（见 _channel_engaged 注释）；拿不到就回退旧口径。
+    _e_org, _e_tot = _channel_engaged(data, "organic")
+    if _e_tot > 0:
+        _num, _den, _unit = _e_org, _e_tot, "有效会话"
+    else:
+        _num, _den, _unit = organic, users, "人"
+    if _den > 0:
+        ratio = _num / _den * 100
         if ratio < 10:
-            advice.append({"icon": "🟠", "title": f"自然搜索仅 {organic:g}/{users:g} 人（{ratio:.0f}%）",
+            advice.append({"icon": "🟠", "title": f"自然搜索仅 {_num:g}/{_den:g} {_unit}（{ratio:.0f}%）",
                            "detail": "搜索基本盘未起量：已收录页排名靠后，优先补内链与内容密度、持续提交新页 sitemap，观察排名波动（不自动改标题）"})
         elif ratio < 30:
             if rank_blocked:
-                advice.append({"icon": "🟡", "title": f"自然搜索占比 {ratio:.0f}%（平均排名 {_avg_pos:g}）",
+                advice.append({"icon": "🟡", "title": f"自然搜索 {_num:g}/{_den:g} {_unit}（{ratio:.0f}%，平均排名 {_avg_pos:g}）",
                                "detail": "瓶颈是排名而非标题：平均排名在 20 名外，改标题最多移动 1-3 位，"
                                          "无法进入 Page 1。优先修 canonical 冲突、补内链到已有排名的页、"
                                          "并核实 Top 查询与该页事实是否对齐"})
             else:
-                advice.append({"icon": "🟡", "title": f"自然搜索占比 {ratio:.0f}%",
+                advice.append({"icon": "🟡", "title": f"自然搜索 {_num:g}/{_den:g} {_unit}（{ratio:.0f}%）",
                                "detail": "搜索开始起量，继续补收录与内链，在标题第一行加入明确关键词（城市/主题+年份）"})
-    elif users == 0:
+    elif _den == 0:
         advice.append({"icon": "🟠", "title": "本期无流量",
                        "detail": "检查社媒自动发布是否正常（Buffer/Feishu），并确认站点 200"})
 
