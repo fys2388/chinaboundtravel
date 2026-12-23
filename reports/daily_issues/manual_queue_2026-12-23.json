@@ -1,9 +1,9 @@
 {
   "queue_type": "manual",
   "reason": "issue type 不在 agent_task_executor.AUTO_FIXABLE_TYPES 内，executor 会返回 need_manual。改为一次性落盘，不再每天重派 agent 任务。",
-  "generated_at": "2026-12-23T04:03:43.277426",
+  "generated_at": "2026-12-23T18:35:16.992149",
   "target_date": "2026-12-23",
-  "issue_count": 5,
+  "issue_count": 4,
   "by_agent": {
     "ops": {
       "count": 1,
@@ -16,29 +16,9 @@
       "types": [
         "meta_description_too_long"
       ]
-    },
-    "social": {
-      "count": 1,
-      "types": [
-        "social_no_traffic"
-      ]
     }
   },
   "issues": [
-    {
-      "id": "issue_eb7ee6c08efd",
-      "type": "social_no_traffic",
-      "description": "社媒曝光39但点击为0，需检查帖子链接和CTA",
-      "severity": "high",
-      "agent": "social",
-      "action": "audit_links_and_cta",
-      "source_file": "social_daily_2026-12-21.json",
-      "page": "",
-      "detected_at": "2026-12-23T04:03:43.253643",
-      "status": "new",
-      "assigned": false,
-      "auto_fixable": false
-    },
     {
       "id": "issue_4f1522e59b4e",
       "type": "mailerlite_not_configured",
@@ -48,7 +28,7 @@
       "action": "diagnose_and_fix",
       "source_file": "subscription_health_20261019_210005.json",
       "page": "",
-      "detected_at": "2026-12-23T04:03:43.275763",
+      "detected_at": "2026-12-23T18:35:16.990466",
       "status": "new",
       "assigned": false,
       "auto_fixable": false
@@ -62,7 +42,7 @@
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-23.json",
       "page": "",
-      "detected_at": "2026-12-23T04:03:43.276068",
+      "detected_at": "2026-12-23T18:35:16.990711",
       "status": "new",
       "assigned": false,
       "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
@@ -77,7 +57,7 @@
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-23.json",
       "page": "",
-      "detected_at": "2026-12-23T04:03:43.276071",
+      "detected_at": "2026-12-23T18:35:16.990713",
       "status": "new",
       "assigned": false,
       "file": "content/posts/7-day-china-itinerary.md",
@@ -92,7 +72,7 @@
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-23.json",
       "page": "",
-      "detected_at": "2026-12-23T04:03:43.276074",
+      "detected_at": "2026-12-23T18:35:16.990715",
       "status": "new",
       "assigned": false,
       "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",

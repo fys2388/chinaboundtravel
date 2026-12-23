@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-23_content",
   "created_at": "2026-12-23T04:03:43.277327+00:00",
-  "updated_at": "2026-12-23T04:03:43.785314",
+  "updated_at": "2026-12-23T18:35:17.298155",
   "target_date": "2026-12-23",
   "issue_count": 18,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-23T04:03:43.333772+00:00"
     },
     {
-      "id": "site_health-7f1831cfaaf6809a",
+      "id": "site_health-387a3a02c2b1092c",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-23T04:03:43.333782+00:00"
+      "detected_at": "2026-12-23T18:35:17.032159+00:00"
     },
     {
-      "id": "site_health-23e606f2a33afe39",
+      "id": "site_health-5eba550309a3ee10",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-23T04:03:43.333778+00:00"
+      "detected_at": "2026-12-23T18:35:17.032155+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -331,10 +331,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-23T04:03:43.276060"
+      "detected_at": "2026-12-23T04:03:43.276065"
     },
     {
-      "id": "site_health-152bb7715f6734b4",
+      "id": "site_health-658e823e3607a9b8",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-23T04:03:43.333851+00:00"
+      "detected_at": "2026-12-23T18:35:17.032207+00:00"
     },
     {
       "id": "issue_9d725014500d",
