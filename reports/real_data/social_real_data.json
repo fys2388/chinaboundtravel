@@ -1,7 +1,7 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-22T13:08:11.406168",
-  "data_date": "2026-12-22",
+  "pull_time": "2026-12-23T12:50:45.669066",
+  "data_date": "2026-12-23",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
@@ -14,11 +14,59 @@
   },
   "posts": [
     {
-      "id": "6b2a265ab3b57be55d29ef20",
-      "text": "Chinese Train Stations: Survival Guide for\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?u",
+      "id": "6b2b715d6021d2a6abe023d1",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n· 7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-23T08:59:56.684Z",
+      "status": "sent",
+      "metrics_available": false,
+      "has_impression_metric": false,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b2b71596021d2a6abe023cd",
+      "text": "China Food Guide for European Travelers\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=ig&utm_medium=social&",
+      "platform": "instagram",
+      "channel_name": "chinaboundtravel",
+      "published_at": "2026-12-23T08:59:54.137Z",
+      "status": "sent",
+      "metrics_available": false,
+      "has_impression_metric": false,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b2b7155f61c67072206f044",
+      "text": "China 144 Hour Transit Visa: Complete Guide → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261223&utm_conte",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-23T08:59:46.249Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b2b715169204c2f7203860e",
+      "text": "China Food Guide: Must-Try Dishes &\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for",
       "platform": "facebook",
       "channel_name": "ChinaBound Travel",
-      "published_at": "2026-12-22T09:27:34.419Z",
+      "published_at": "2026-12-23T08:59:35.297Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -30,27 +78,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2a265657f52dcb110ab275",
-      "text": "China Food Guide for European Travelers\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-",
-      "platform": "facebook",
-      "channel_name": "ChinaBound Travel",
-      "published_at": "2026-12-22T09:27:34.391Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b2a264eb3fbd43a63c2491d",
-      "text": "China Food Guide: Must-Try Dishes & → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=x&utm_medium=social&u",
+      "id": "6b2b71034ea4082c4c4b4079",
+      "text": "🗺️ DESTINATION UPDATE\n\nChina Focus: Recovered relics go on display as China steps up efforts to bring lost artifacts home...\n\nChina Focus: Recovered relics go on display as China steps up efforts to b",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-22T09:27:16.118Z",
+      "published_at": "2026-12-23T08:58:16.165Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -62,11 +94,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2a25c8b3fbd43a63c21c02",
-      "text": "🗺️ DESTINATION UPDATE\n\nFormer China Cultural Heritage Official Under Investigation - Caixin Global\n\nFormer China Cultural Heritage Official Under Investigation Caixin Global\n\nSource: Google News RSS\n\n",
+      "id": "6b2b7101f61c67072206dcbd",
+      "text": "🗺️ DESTINATION UPDATE\n\nExhibition highlights China's efforts to recover relics - China Daily\n\nExhibition highlights China's efforts to recover relics China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTrav",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-22T09:25:04.396Z",
+      "published_at": "2026-12-23T08:58:16.166Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -78,11 +110,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2a25c563db521ce12fc7de",
-      "text": "🗺️ DESTINATION UPDATE\n\nNational Museum displays China's recovered treasures - China Daily\n\nNational Museum displays China's recovered treasures China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #Vi",
+      "id": "6b2b70ff4ea4082c4c4b4048",
+      "text": "🗺️ DESTINATION UPDATE\n\nSaudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 -...\n\nSaudi Arabia and UAE set to be fastest-growing business travel destinations",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-22T09:25:04.235Z",
+      "published_at": "2026-12-23T08:58:16.268Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -94,11 +126,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2a25c38ce2727aa12d9ec2",
-      "text": "📊 INDUSTRY NEWS\n\nChina's ice and snow tourism boom drives winter consumption growth - Global Times\n\nChina's ice and snow tourism boom drives winter consumption growth Global Times\n\nSource: Google News",
+      "id": "6b2b70fd28cbc3d510204b11",
+      "text": "📊 INDUSTRY NEWS\n\nGreece and China Set Tourism Priorities, Plan 2027 Conference - GTP Headlines\n\nGreece and China Set Tourism Priorities, Plan 2027 Conference GTP Headlines\n\nSource: Google News RSS\n\n\n\n",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-22T09:25:04.238Z",
+      "published_at": "2026-12-23T08:58:16.183Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -110,11 +142,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2a25c18ce2727aa12d9ebf",
-      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n\nChina Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n\n",
+      "id": "6b2b70fb69204c2f720367d8",
+      "text": "📊 INDUSTRY NEWS\n\nChina Space Tourism: CASC and Startups - Envanter Medya\n\nChina Space Tourism: CASC and Startups Envanter Medya\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismNews #TravelIndustry #C",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-22T09:25:04.087Z",
+      "published_at": "2026-12-23T08:58:16.122Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -126,11 +158,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b299bcfbbee64b4564e3f3c",
-      "text": "Today, our editorial team helps tourists at the Chengdu teahouse figure this stuff out—because let's be honest, paying as a foreigner in China without…\n\n· How to Use Alipay & WeChat Pay in China 2026\n",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-21T23:36:39.778Z",
+      "id": "6b2b70f78f6fef08f8baded4",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie...\n\nChina introduces policy measures to improve entry and exit for foreign",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-23T08:58:02.500Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -142,11 +174,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b299bcbde49ca2bc5f87267",
-      "text": "He squints at the twenty-dollar bill like it's a prop from a sci-fi movie.\n\n· Alipay vs WeChat Pay: Which Payment App\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-21T23:36:26.480Z",
+      "id": "6b2ad4c78eb991d929746fb0",
+      "text": "China Bargaining Guide: How to Haggle & Shop — How to bargain and shop in China: market etiquette, haggling phrases, and what to know before your trip, researched and verified by our editorial team.\n\n",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-23T08:51:46.396Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -158,11 +190,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b299bc6715798936f7cbe96",
-      "text": "Arriving in Chengdu as a wide-eyed tourist, not knowing what to expect.\n\n· Where to Stay in China: Complete 2026 Guide\n\nRead the full guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-21T23:36:25.280Z",
+      "id": "6b2a2652b73269c5662ed7d0",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\nChina 144 Hour Transit Visa: Complete Guide\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/144-hour-visa-free-tra",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-22T20:27:17.248Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -300,55 +332,23 @@
       "clicks": 0,
       "impressions": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "id": "6b2388977f34d5a51fe09886",
-      "text": "Is China Safe for Tourists in 2026? Honest | Everything you need to know about China travel — in one practical guide.\n\nIs China Safe for Tourists in 2026? Honest\n\n📌 Save this for your China trip plann",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-17T20:07:15.168Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b238889f2e4ce8c6e67f1cc",
-      "text": "China Food Guide for European Travelers | Visual guide to Food: what to see and capture.\n\nChina Food Guide for European Travelers\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.ch",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-17T20:07:17.240Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
     }
   ],
   "by_platform": {
-    "facebook": {
+    "instagram": {
       "posts": 2,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
     "twitter": {
-      "posts": 5,
+      "posts": 7,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
-    "instagram": {
-      "posts": 3,
+    "facebook": {
+      "posts": 1,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
@@ -363,12 +363,12 @@
   "raw_source": "Buffer GraphQL API",
   "status": "OK",
   "error": null,
-  "metrics_available_count": 20,
-  "impression_metric_count": 20,
+  "metrics_available_count": 18,
+  "impression_metric_count": 18,
   "freshness_info": {
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-22"
+    "data_date": "2026-12-23"
   }
 }
