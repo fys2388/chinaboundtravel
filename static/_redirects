@@ -102,13 +102,24 @@ https://chinaboundtravel.com/* https://www.chinaboundtravel.com/:splat 301!
 /posts/2026-09-01-chinabound-travel-guide-2026-09-monthly-update/ /posts/chinabound-travel-guide-2026-09-monthly-update/ 301
 /alipay-for-foreigners-guide/ /posts/alipay-for-foreigners-guide/ 301
 /alipay-wechat-pay-foreigners-guide/ /posts/alipay-wechat-pay-foreigners-guide/ 301
-/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/ /posts/food-recommendations-guide/ 301
-/accommodation-tips-guide/ /posts/accommodation-tips-guide/ 301
-/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ /posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ 301
-/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ /posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ 301
-/144-hour-visa-free-transit-guide/ /posts/144-hour-visa-free-transit-guide/ 301
-/is-china-safe-for-tourists-2026-honest-assessment/ /posts/is-china-safe-for-tourists-2026-honest-safety-assessment/ 301
-/7-day-china-itinerary/ /posts/7-day-china-itinerary/ 301
+# ===== 2026-12-23: 已迁出 6 条规则（不要再加回来）=====
+# Cloudflare Pages 实测只应用本文件的前 101 条有效规则，第 102 条起静默丢弃
+# （逐条实测：#101 生效，#102 起全部 404；已清缓存排除 CDN 旧状态）。
+# 下列 6 个旧路径原本排在第 102-108 位，规则写法与目标页都正确却始终 404，
+# 导致 23 条已发布社媒帖子的引流链接打不开。现改由 static/<slug>/index.html
+# 静态跳转页承接（不占 _redirects 配额，200 + canonical + meta refresh）：
+#   /a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/
+#   /accommodation-tips-guide/
+#   /alipay-vs-wechat-pay-which-tourists-should-use-china-2026/
+#   /7-day-china-itinerary-beijing-xian-shanghai-first-timers/
+#   /144-hour-visa-free-transit-guide/
+#   /is-china-safe-for-tourists-2026-honest-assessment/
+# 新增重定向前先确认有效规则总数 <= 101，否则新规则会静默失效。
+#
+# 2026-12-23: /7-day-china-itinerary/ 也在此删除。Hugo 已为该 slug 生成 alias 页
+# （200 + canonical + meta refresh -> /free-itinerary/），与原先这条
+# /posts/7-day-china-itinerary/ 的 301 目标互相矛盾。保留 alias 页、删掉规则，
+# 行为统一到 /free-itinerary/，同时把有效规则总数收回到 101 上限内。
 
 # 1) Non-www -> www redirect (keep first)
 # 2026-12-16: GA4 仍有流量但实测 404 的路径。这些规则曾放在文件末尾，
