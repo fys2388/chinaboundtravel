@@ -1,10 +1,20 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-22T20:58:32.688013+00:00",
-  "last_updated_date": "2026-12-22",
+  "last_updated": "2026-12-23T03:28:32.775436+00:00",
+  "last_updated_date": "2026-12-23",
   "total_items": 39,
   "digest": {
     "visa_policy": [
+      {
+        "title": "中国240小时过境免签“朋友圈”扩展至57国",
+        "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
+        "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
+        "date": "2026-12-23",
+        "source": "State Council 57-country notice",
+        "category": "visa_policy",
+        "type": "policy_page",
+        "_hash": "d35a146c4b77"
+      },
       {
         "title": "China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report",
         "summary": "China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
@@ -15,16 +25,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "9ecddd58972a"
-      },
-      {
-        "title": "中国240小时过境免签“朋友圈”扩展至57国",
-        "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
-        "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-22",
-        "source": "State Council 57-country notice",
-        "category": "visa_policy",
-        "type": "policy_page",
-        "_hash": "d35a146c4b77"
       },
       {
         "title": "China: Hainan Island expands visa-free entry to 20 more countries - VisasNews",
@@ -49,17 +49,6 @@
         "_hash": "1a03f71eba38"
       },
       {
-        "title": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 - deeparrival.com",
-        "summary": "China Extends Its 30-Day Visa Waiver for 49 Countries Through 2028 deeparrival.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYzRyVlludUlWQngwamdNNGRJcHdqQXI5Y1lqVjQ5VzZkeXN4WFMzR1ROR1NvLU8zOXd5Xy1mUGREN3R1UUV5dkJSWk5tSGJKVFNrNFQtUC1qLW5md3B2YzFpZWVBM2FLUmRQSUZmd2otNnczbmNtOFJMZ0JvUmJtajJoU3h6SEFiYWFnZENsVFNTY016d3lMdmtn?oc=5",
-        "date": "2026-12-05",
-        "source": "Google News RSS",
-        "source_query": "China+passport+policy+update",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "2993ccf951fc"
-      },
-      {
         "title": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase",
         "summary": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 Newland Chase",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFNpTmpvSHh4bzlleGZzV0RQWlNuU1pISGZqOXVla3g2czk0UjJvcDVYRGJXZVp5RkI0aG93a2ZHNnVXVjlDNkdlUkRvSmxEYWh2WXV2cmk3WjdVSDhfMDJMSFBUUHA2ZjNaTlFId2UyeGFzMUx3R2hfWlF3cC1teU9kQ01xbktJUGRYbzc4LWhyTkZmWTFNYnNGcDZGeF91SWR6Njl0anhNT3dFRnc?oc=5",
@@ -80,6 +69,17 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "768492ef87fd"
+      },
+      {
+        "title": "China extends 30-day visa-free entry for 49 countries through 2028 - Yahoo Finance",
+        "summary": "China extends 30-day visa-free entry for 49 countries through 2028 Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlB2NmFmS1EydnhkQzZlQkVIYURQaTVmOVVxcGhNd0w4bEFyZndvU2tRaFEtVlljd19EdWtKYnU1a0M0a0FVM1lGWHBIQm93ZUxNTzVZUXJ1TXpnZ2NBTFFEbElQTEJOUTFaczRNVlRSaURlNDRCZWpSZmZtTEk1NFUtaDNWS3RqQVFHUkx6Ui1zalBMTXFGYzlQYTdoeE9LUFNmM19OV2FuZGZhVS1maU5aLWhuUTNoaUJuRkRpTWs2ZG5QZ01TZUVtajY5c3ktMHlvVmRTZm1xMWdmaWc?oc=5",
+        "date": "2026-12-02",
+        "source": "Google News RSS",
+        "source_query": "China+visa+free+transit+240+hour",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "4d309977dd08"
       },
       {
         "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 - 中华人民共和国外交部",
@@ -104,18 +104,29 @@
         "_hash": "98bb2ff433bf"
       },
       {
-        "title": "China extends visa-free policy to end-2028 - The Straits Times",
-        "summary": "China extends visa-free policy to end-2028 The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTVlQ1ZyM0kxZnZqRHlNUTBzeUZmM3pFQ0xUb2hQU1dlVTlnOFJkVXJrVGxuODh6LTBzT3FzVkFxRmFSTk1rdmtxQlctWjZNWFpZM1lpVms3eHYyQV9TYXV5MXFVM0NrRmVndU1wWWZLZWgzZURXT1ZMZFJNb3Z1SENOeGtxNGgtYmlJU2R3MA?oc=5",
-        "date": "2026-12-01",
+        "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
+        "summary": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why IMI Daily",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNVNnpuRFZ1NmtKMGRyeUw3cENEUWdweTFGVmVTRUJUc1U0VWgtUjFGV3pIbVpicFJUODNxV0J4UlZ5T0p3WEZsZ3lveDBkTHhSQ0NySU5aZmYtYUMxODBRUk16Y2MtbnNfb2hOTVFLdGRxTW9LS0JwdlAzSHNXSGtaYWRzNHBKY2lnSlNoLVpYdERNQWVHQm1Ub1VncEVnZ0VGOHEta1BpRTVmUkJueVdLcjA4VjhJNHdOeUN6ZkY3QXc?oc=5",
+        "date": "2026-09-16",
         "source": "Google News RSS",
         "source_query": "China+passport+policy+update",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "e2c5b987d6df"
+        "_hash": "b3108c5c4f88"
       }
     ],
     "travel_industry": [
+      {
+        "title": "Greece and China pledge to boost tourism cooperation - eKathimerini.com",
+        "summary": "Greece and China pledge to boost tourism cooperation eKathimerini.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUJsTU1JN3N4YTNOX1BRQ3U2QWRscVA1Q1dLRWs5c1dDWTNPNWRrNGpQVGgwTDdvS0VlTHRTaElIUGdMYXVTZXpUemwzZnE3U1lxWUZaM0pQcG5ZRFB3OWdpVzMwa2VLenlGSnhPa1ExbU4yb29jUHlOOENZZjJLb3RlMU9KRFBoejdMYk4xNGdQUml3dlpkZHJ2dDE0eE0?oc=5",
+        "date": "2026-12-22",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "b068bfb9c2d0"
+      },
       {
         "title": "China Space Tourism: CASC and Startups - Envanter Medya",
         "summary": "China Space Tourism: CASC and Startups Envanter Medya",
@@ -148,17 +159,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "fffb0960eb86"
-      },
-      {
-        "title": "China's Hainan broadens tourism, consumption offerings as opening up deepens - CCTV.com English",
-        "summary": "China's Hainan broadens tourism, consumption offerings as opening up deepens CCTV.com English",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTnROcTJGSzV5UXZ3VWhiVDRtaU1FOVVVcjlSMjVzVFRObE96ZGVPajdLa3lGTUIxdkhDWHVrTXlKZng1SHZ2MXB5YlA1WnZ2d1RLdGNqUEs5Z2dRX2pBSHJjVGxROXEyRE5fUE10NEN0YkR5RS1Oa3M4OWg?oc=5",
-        "date": "2026-12-20",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "4b7ad8957d7b"
       },
       {
         "title": "Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily",
@@ -240,15 +240,26 @@
         "_hash": "7b86d952d8ee"
       },
       {
-        "title": "National Museum displays China's recovered treasures - China Daily",
-        "summary": "National Museum displays China's recovered treasures China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VbkF1RDZyYThvUE51Y05XNEt1NklQMHpBM1pMUFZPdDhjaFlJZ0Q2VlM1SXlBWlotLVk2bTBGUXowVC1vRzVtSlA1ZFM3a18zUW1LclZDUmxQQjlJTHgzU2lkZDg5bmdQdlQ5dEFnTjhVM3JWNXgwWUZTS0FLQQ?oc=5",
+        "title": "Exhibition highlights China's efforts to recover relics - China Daily",
+        "summary": "Exhibition highlights China's efforts to recover relics China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43aTVuTkdUVkhBVTNiSHg5UW9ReDhTMXhRQzBSd2NkRXUtOFJGMHdHTTZHN3g3RE5kS3RyNkhyRXpnVjhFM19SazkyUElWLWNIQ1ZnOWlBWFNiWGxsT2hQTW5scnNXYk5RY282WHBsLXJuV3dPdzI3b3JpeFRXUQ?oc=5",
         "date": "2026-12-22",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "b69b3995f8f9"
+        "_hash": "5ab88c3eaa86"
+      },
+      {
+        "title": "China Focus: Recovered relics go on display as China steps up efforts to bring lost artifacts home - Xinhua",
+        "summary": "China Focus: Recovered relics go on display as China steps up efforts to bring lost artifacts home Xinhua",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1INlQ4VDNHcF9qSXBRdFVQTldyRjVJbWVMVVNpNWI0TWJqVEJtNmwyNF9jNlFWcWFtZmZPZVdtaDBQUjNLdE5KUXJVMkxUNTBSM3ZDWFkxaVpaRkk5ektvLTRiYTgxdGpFZjhlMTJJbUF0U0VKempseHlqRnE?oc=5",
+        "date": "2026-12-22",
+        "source": "Google News RSS",
+        "source_query": "China+cultural+heritage+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "28e8a50a8ed6"
       },
       {
         "title": "Former China Cultural Heritage Official Under Investigation - Caixin Global",
@@ -260,17 +271,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "9261e9d8c5b7"
-      },
-      {
-        "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
-        "summary": "Chinese cuisine gains Unesco cultural heritage status BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RlBvRXRkc1FBWUNXdWtvQVY5N29Sb3RaSHlPMGVkT3NPekF5OHJTVGhlRkRwWTFHNUQ3Y25UWE9wU2V5enJBR1NNNnROdTNVT2ZtaFNsSk9mdWc?oc=5",
-        "date": "2026-12-02",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "2470bfb5fb1a"
       },
       {
         "title": "15 of the best China tours - The Times",
@@ -363,15 +363,15 @@
         "_hash": "684c40f0a3ee"
       },
       {
-        "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post",
-        "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX29Td1lLdUtFNVhoODFQRExWamc0TTdWSTI4VTQ1aTlwY2tyVGtVOWZEVGxtb2N1dUpHWl9iOTN0MGtCRVo4RGVkakFFYW4xMy1UOTBSbTQ1RVZyOVNxYmVqMFFmVXZSUGJTRjEyd0lHOWg3VUZQSzJCNDhya0JHa3B6R2ZoellDaEhJQm9KSGZrcGpITDJWMVpwTDl0SS1LRWtDTUcyZ3VQLUxCUVcxWndjNUl6RVd5QkV0b0hSVlBNQ1p3aFRyX0Q0QkLSAcwBQVVfeXFMUHYydXdKa1h4NGxvTDI4elZaOHZud2kweTFxT010bzlrVW1HM1EzYW1pSS04V3lyMlVWc0FBMnFjSDZ6WUU5TVR3bllHb1Y0anE1LVVnV2lyNFNlQURLQXJCemtMTlpfbC1lblRIVUFERm92ZVpTcHJ0RmdlSktjQVl4bVh2X25QNU4tRk4ycEh3RmxPamNPaHJodjVCM3hVVml3cGk2aXY5Nm1nVFVXa21iVWJBdWNjbktiRl9ScFNNZS1EVkhaSkxqUTJC?oc=5",
-        "date": "2026-12-15",
+        "title": "China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media",
+        "summary": "China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWt4VnNJcmFPdUlUeVR6aVh2Y0RsNXVta2o4b21yaDV3dWotcmFFTHJaSUVEUjB6Q3NQNHlXWXNGT0s1eF9pQVNGWVhfRVJCeUlEcmNPUEtOVkV1dHg1eERKLTVrYTkxZWJQcjJ0WjJZeHRYcjg0TUxkYlRQR3R1ZVNRX3BBbS1pSWppSnRJSU8wUDRGZEoyNm5TZVdkRjB4cDRfTUhzQVZWd28wZ2FSNjRhWkNPZUdubkE?oc=5",
+        "date": "2026-12-16",
         "source": "Google News RSS",
         "source_query": "China+weather+warning+travel",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "306e4e34e70b"
+        "_hash": "afbb7daf5802"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -394,17 +394,6 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "e0e95193bbcb"
-      },
-      {
-        "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
-        "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
-        "date": "2026-12-01",
-        "source": "Google News RSS",
-        "source_query": "China+transportation+update",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "98bb2ff433bf"
       },
       {
         "title": "US adds wrongful detention warning to China travel advisory - VOA - Voice of America English News",
@@ -438,18 +427,29 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "dc0c52f4626a"
+      },
+      {
+        "title": "Zero-emission medium- and heavy-duty vehicle market in China: A 2025 update - International Council on Clean Transportation",
+        "summary": "Zero-emission medium- and heavy-duty vehicle market in China: A 2025 update International Council on Clean Transportation",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTZHWkprYXE0MTBiLUhseXdZYlFJZlFJVTV1TzBGV0NWaXJCMG5zazRqR0ZicW5qQkVfTm1RcXRDZ0ZzWUVvcHhkeVh3MTllQjdGUXp1TEhZbmZOX0dWRWV4ekFjblNKTXh4Rl83TnZSbTJBQi1Rc1dYcjRhbmM0NnhkTGo2SzhUZzBhcll6R0lHSzNMaWROVzdwamlVdmNrQ0QzZE5rdWtaUExFODJUdEp3?oc=5",
+        "date": "2026-06-16",
+        "source": "Google News RSS",
+        "source_query": "China+transportation+update",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "a08c0d17a4a0"
       }
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-22] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
-    "travel_industry": "- [2026-12-22] China Space Tourism: CASC and Startups - Envanter Medya\n  China Space Tourism: CASC and Startups Envanter Medya\n- [2026-12-22] Greece and China Set Tourism Priorities, Plan 2027 Conference - GTP Headlines\n  Greece and China Set Tourism Priorities, Plan 2027 Conference GTP Headlines\n- [2026-12-20] Key tech staff face China travel curbs - Taipei Times\n  Key tech staff face China travel curbs Taipei Times",
-    "destination_news": "- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-22] National Museum displays China's recovered treasures - China Daily\n  National Museum displays China's recovered treasures China Daily\n- [2026-12-21] Former China Cultural Heritage Official Under Investigation - Caixin Global\n  Former China Cultural Heritage Official Under Investigation Caixin Global",
-    "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
+    "visa_policy": "- [2026-12-23] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+    "travel_industry": "- [2026-12-22] Greece and China pledge to boost tourism cooperation - eKathimerini.com\n  Greece and China pledge to boost tourism cooperation eKathimerini.com\n- [2026-12-22] China Space Tourism: CASC and Startups - Envanter Medya\n  China Space Tourism: CASC and Startups Envanter Medya\n- [2026-12-22] Greece and China Set Tourism Priorities, Plan 2027 Conference - GTP Headlines\n  Greece and China Set Tourism Priorities, Plan 2027 Conference GTP Headlines",
+    "destination_news": "- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-22] Exhibition highlights China's efforts to recover relics - China Daily\n  Exhibition highlights China's efforts to recover relics China Daily\n- [2026-12-22] China Focus: Recovered relics go on display as China steps up efforts to bring lost artifacts home - Xinhua\n  China Focus: Recovered relics go on display as China steps up efforts to bring lost artifacts home Xinhua",
+    "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media"
   },
   "sources": {
-    "Google News RSS": 38,
-    "State Council 57-country notice": 1
+    "State Council 57-country notice": 1,
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -462,14 +462,6 @@
     "countries": 57,
     "provinces": 24
   },
-  "policy_change": {
-    "changed_fields": {
-      "provinces": {
-        "old": null,
-        "new": 24
-      }
-    },
-    "detected_at": "2026-12-22T20:58:32.688229+00:00"
-  },
-  "official_state_checked_at": "2026-12-22T20:58:32.688233+00:00"
+  "policy_change": null,
+  "official_state_checked_at": "2026-12-23T03:28:32.775630+00:00"
 }
