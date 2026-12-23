@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T04:56:13",
+  "updated_at": "2026-12-23T06:59:44",
   "items": [
     {
       "id": "soc-000001",
@@ -1754,7 +1754,7 @@
       "source_title": "China Food Guide: Must-Try Dishes &",
       "platform": "fb",
       "type": "visual",
-      "caption": "Visual guide to Food: what to see and capture.\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=fb&utm_medium=social&utm_campaign=cbt_social_20261214&utm_content=fb_v1\n\n👇 Drop a comment below",
+      "caption": "China Food Guide: Must-Try Dishes &\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=fb&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=fb_v1\n\n👇 Drop a comment below",
       "image_prompt": "Chinese street food: dumplings, noodles, night market. wide 16:9 frame, layered depth with foreground interest, window light falling across the subject. Showing: Visual guide to Food: what to see and capture.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/a-gastronomic-adventure-in-china-food-re-fb-visual-8f08d756.jpg",
       "utm_params": {
@@ -1763,7 +1763,7 @@
         "utm_campaign": "cbt_social_20260910"
       },
       "status": "已发布",
-      "publish_date": "2026-12-16",
+      "publish_date": "2026-12-23",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -1772,8 +1772,8 @@
         "platform": "fb"
       },
       "_sig": "5019e804fe6b",
-      "recycled_at": "2026-12-14",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true,
       "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
     },
@@ -1783,7 +1783,7 @@
       "source_title": "China Food Guide: Must-Try Dishes &",
       "platform": "ig",
       "type": "conversion",
-      "caption": "Everything you need to know about Food — in one practical guide.\n\n· China Food Guide: Must-Try Dishes &\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261212&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
+      "caption": "China Food Guide: Must-Try Dishes &\n\n· China Food Guide: Must-Try Dishes &\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
       "image_prompt": "Chinese street food: dumplings, noodles, night market. vertical 4:5 frame, tight detail shot, late afternoon sun, warm long shadows. Showing: Everything you need to know about Food — in one practical guide.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/a-gastronomic-adventure-in-china-food-re-ig-conversion-bcc13869.jpg",
       "utm_params": {
@@ -1791,8 +1791,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-16",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -1801,8 +1801,8 @@
         "platform": "ig"
       },
       "_sig": "662fe3fdb673",
-      "recycled_at": "2026-12-12",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true,
       "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
     },
@@ -2731,7 +2731,7 @@
       "source_title": "Where to Stay in China: Complete 2026 Guide",
       "platform": "ig",
       "type": "knowledge",
-      "caption": "Research-backed facts about China travel every traveler should know.\n\nRead the full guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261212&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
+      "caption": "Where to Stay in China: Complete 2026 Guide\n\nRead the full guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
       "image_prompt": "iconic China travel scene, landmarks and culture. vertical 4:5 frame, candid off-centre framing, window light falling across the subject. Showing: Research-backed facts about China travel every traveler should know.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/accommodation-tips-guide-ig-knowledge-9d7dff26.jpg",
       "utm_params": {
@@ -2739,8 +2739,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-16",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -2749,8 +2749,8 @@
         "platform": "ig"
       },
       "_sig": "1e347be67a25",
-      "recycled_at": "2026-12-12",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true
     },
     {
@@ -4057,7 +4057,7 @@
       "source_title": "Alipay in China: Setup & Payment Tips (2026)",
       "platform": "x",
       "type": "knowledge",
-      "caption": "Research-backed facts about Alipay. → https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261215&utm_content=x_v1 #ChinaTravel",
+      "caption": "Alipay in China: Setup & Payment Tips (2026) → https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "smartphone showing mobile payment at a shop. wide 16:9 frame, symmetrical centred composition, blue hour, cool ambient light. Showing: Research-backed facts about Alipay. → https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=x&utm_med. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/alipay-for-foreigners-guide-x-knowledge-42626600.jpg",
       "utm_params": {
@@ -4065,8 +4065,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-16",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -4075,8 +4075,8 @@
         "platform": "x"
       },
       "_sig": "19fd419568c9",
-      "recycled_at": "2026-12-15",
-      "recycle_count": 11,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 12,
       "image_generated": true
     },
     {
@@ -5052,7 +5052,7 @@
       "source_title": "China 144 Hour Transit Visa: Complete Guide",
       "platform": "x",
       "type": "story",
-      "caption": "What travelers discover about Visa — lessons from the ground. → https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261216&utm_content=x_v1 #ChinaTravel",
+      "caption": "China 144 Hour Transit Visa: Complete Guide → https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "Chinese visa passport and travel documents. wide 16:9 frame, low angle looking up, late afternoon sun, warm long shadows. Showing: What travelers discover about Visa — lessons from the ground. → https://www.chinaboundtravel.com/144-hour-visa-free-tran. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/144-hour-visa-free-transit-guide-x-story-7b4639d5.jpg",
       "utm_params": {
@@ -5061,7 +5061,7 @@
         "utm_campaign": "cbt_social_20260913"
       },
       "status": "已发布",
-      "publish_date": "2026-12-16",
+      "publish_date": "2026-12-23",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -5070,8 +5070,8 @@
         "platform": "x"
       },
       "_sig": "5db3b0bd28b3",
-      "recycled_at": "2026-12-16",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true
     },
     {
@@ -5850,7 +5850,7 @@
       "source_title": "China Food Guide for European Travelers",
       "platform": "ig",
       "type": "story",
-      "caption": "What travelers discover about Food — practical lessons from the ground.\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261216&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
+      "caption": "China Food Guide for European Travelers\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
       "image_prompt": "Chinese street food: dumplings, noodles, night market. vertical 4:5 frame, tight detail shot, soft morning light with gentle shadows. Showing: What travelers discover about Food — practical lessons from the ground.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/a-gastronomic-adventure-in-china-a-foodi-ig-story-5c6dbb3b.jpg",
       "utm_params": {
@@ -5859,7 +5859,7 @@
         "utm_campaign": "cbt_social_20260913"
       },
       "status": "已发布",
-      "publish_date": "2026-12-16",
+      "publish_date": "2026-12-23",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -5868,8 +5868,8 @@
         "platform": "ig"
       },
       "_sig": "9f1c2906d3a3",
-      "recycled_at": "2026-12-16",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true,
       "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
     },
@@ -5908,7 +5908,7 @@
       "source_title": "China Food Guide for European Travelers",
       "platform": "x",
       "type": "conversion",
-      "caption": "Food: everything you need in one guide. China Food Guide for European → https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261214&utm_content=x_v1 #ChinaTravel",
+      "caption": "China Food Guide for European Travelers China Food Guide for European → https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "Chinese street food: dumplings, noodles, night market. wide 16:9 frame, low angle looking up, late afternoon sun, warm long shadows. Showing: Food: everything you need in one guide. China Food Guide for European → https://www.chinaboundtravel.com/a-gastronomic-a. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/a-gastronomic-adventure-in-china-a-foodi-x-conversion-62bc1e18.jpg",
       "utm_params": {
@@ -5916,8 +5916,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260913"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-16",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -5926,8 +5926,8 @@
         "platform": "x"
       },
       "_sig": "a5bd829c1fd9",
-      "recycled_at": "2026-12-14",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true,
       "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
     },
@@ -6457,7 +6457,7 @@
       "source_title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
       "platform": "ig",
       "type": "conversion",
-      "caption": "Everything you need to know about Itinerary — in one practical guide.\n\n· 7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261216&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
+      "caption": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n· 7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261223&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
       "image_prompt": "iconic China travel scene, landmarks and culture. vertical 4:5 frame, tight detail shot, overcast diffused light, muted natural colors. Showing: Everything you need to know about Itinerary — in one practical guide.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/7-day-china-itinerary-beijing-xian-shang-ig-conversion-8235aba8.jpg",
       "utm_params": {
@@ -6466,7 +6466,7 @@
         "utm_campaign": "cbt_social_20260916"
       },
       "status": "已发布",
-      "publish_date": "2026-12-16",
+      "publish_date": "2026-12-23",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6475,8 +6475,8 @@
         "platform": "ig"
       },
       "_sig": "b27f158ce87b",
-      "recycled_at": "2026-12-16",
-      "recycle_count": 13,
+      "recycled_at": "2026-12-23",
+      "recycle_count": 14,
       "image_generated": true
     },
     {
