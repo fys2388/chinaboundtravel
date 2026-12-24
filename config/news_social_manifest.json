@@ -42,7 +42,7 @@
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
-      "posted_at": "2026-12-22T07:24:48.665090+00:00",
+      "posted_at": "2026-12-24T07:12:07.378014+00:00",
       "platforms": [
         "x"
       ],
@@ -114,30 +114,6 @@
         "x"
       ],
       "success": false
-    },
-    "895222af7393": {
-      "title": "China’s New Rules for Overseas Investment and Offshore Wealt",
-      "posted_at": "2026-11-23T08:45:18.298720+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "4eec7da02d4b": {
-      "title": "China's second homegrown large cruise ship begins maiden com",
-      "posted_at": "2026-11-23T08:45:21.704292+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "eebd798e9cb7": {
-      "title": "China is becoming easier to visit but harder to leave - The ",
-      "posted_at": "2026-11-23T08:45:23.621808+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "15a9882d3119": {
       "title": "China Visa Rules for Americans: Visa-Free Transit, Reciproci",
@@ -1057,11 +1033,11 @@
     },
     "a857e21ff8df": {
       "title": "China to boost extreme weather warnings by 2027 amid rising ",
-      "posted_at": "2026-12-17T06:58:30.700837+00:00",
+      "posted_at": "2026-12-24T07:12:07.918650+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "afbb7daf5802": {
       "title": "China to expand extreme weather warnings in 2027 after deadl",
@@ -1350,9 +1326,41 @@
         "x"
       ],
       "success": true
+    },
+    "447361c0338a": {
+      "title": "People’s Daily takes aim at China’s copycat tourism slogans:",
+      "posted_at": "2026-12-24T07:12:10.346065+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "8dfa17096534": {
+      "title": "Riding the rails into northeast China's winter tourism boom ",
+      "posted_at": "2026-12-24T07:12:12.528525+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "ddad0c364b64": {
+      "title": "Chinese travelers help lift Australia's tourism sector - chi",
+      "posted_at": "2026-12-24T07:12:14.466064+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "7fe9e241d0ee": {
+      "title": "China strives to bring lost cultural heritage back home. - V",
+      "posted_at": "2026-12-24T07:12:15.768499+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
     }
   },
-  "last_run": "2026-12-23T06:58:12.230862+00:00",
-  "total_posts": 163,
-  "total_failures": 153
+  "last_run": "2026-12-24T07:12:15.768520+00:00",
+  "total_posts": 164,
+  "total_failures": 156
 }
