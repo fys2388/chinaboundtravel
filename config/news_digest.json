@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-24T14:59:00.064753+00:00",
+  "last_updated": "2026-12-24T20:45:45.032255+00:00",
   "last_updated_date": "2026-12-24",
   "total_items": 39,
   "digest": {
@@ -27,15 +27,15 @@
         "_hash": "9ecddd58972a"
       },
       {
-        "title": "China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors - Business Insider Africa",
-        "summary": "China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors Business Insider Africa",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMldla0JIWlFJQWRWb2xoc003bU53Y3NXblhvbW45Y1J3eV9scVhiME0zTnRZZC1MVkNPZWllQ25WTVQ4QkpFb010UV9RejNlX3NmZGJVMmNaU0ZMZVRCcWI0VE5HbXV0dVdaNmdIdXRGMW1uQnVfWmFQU0NRV3J6SmpheFhGdW9oUEs3empjVkdRYUp4OFh5bGdYVzIzRkFRYkhGRWVndFBibG5ZVDVtUFQtM0NNR1JFYTgtYmVBYjNmLVFLRUFFSVNxWUcxTXFhd2pJ?oc=5",
-        "date": "2026-12-18",
+        "title": "China: Hainan Island expands visa-free entry to 20 more countries - VisasNews",
+        "summary": "China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDNQRHRxRzdUc3RfNk5zLTBENGRDVlRHYzBEZXVHd0FldUVqallOX2ZQZGdFcGdzc2ZPSGdoLXhBY3ViYTA3VFFzbnB2OEdmbk1wZjFUMGlXX3Z2T1g5bG9iWG1rMDBGd3JDN09SaURCZlpTRnVrWV9EVU5icUlZd2tnZW5JaDA4M1lpMTNQWmdWdWxq?oc=5",
+        "date": "2026-12-17",
         "source": "Google News RSS",
         "source_query": "China+entry+policy+foreign+travelers",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "874b5bca1730"
+        "_hash": "4b8c08f3747d"
       },
       {
         "title": "Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen",
@@ -117,15 +117,15 @@
     ],
     "travel_industry": [
       {
-        "title": "China expands services to attract overseas tourists - China Daily",
-        "summary": "China expands services to attract overseas tourists China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZQ3llUUNIUXlPLW50ZXhsNmFjTGNoRERwdGdZc0ZGZkJtRFh4LXBUQVllTXNic0tyQjcxTW1Nb2NkM0RjVEFCUjNDcGotTGd3MXhKd3BKYW1aNFo3OHdwMThJaV9ZQ3hXRUFLWmdhUnJJcGJiN2VQdjJHd2hpdw?oc=5",
+        "title": "China expands services to attract overseas tourists - China Daily Global Edition",
+        "summary": "China expands services to attract overseas tourists China Daily Global Edition",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUMxN1hXS1lHNTd6VHdrbmphRnk4bUtMTGt3TkhsSmN3bDBuM1ktLW0tRGkxT1hPZHh2amhSNzhOZ0lKaDVWMDNjVUdGdDk0T1ZKSUg2b2RnX1B4bU5jTmV4T1I0azg5dFpJaHJjelRicllOTnhlUWxsVDVUNVRCcENR?oc=5",
         "date": "2026-12-24",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "bb3a6c96a220"
+        "_hash": "ad082dbdb4e5"
       },
       {
         "title": "Chinese travelers help lift Australia's tourism sector - chinadailyhk",
@@ -159,6 +159,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "fffb0960eb86"
+      },
+      {
+        "title": "Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily",
+        "summary": "Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMkt4MnFEWVBXWHZtaHBkQm1NZDEwbjZGdzBrbFBDa25kSzViazhCYUhsa1doZmdsRXUwZ2xWYl9oS0VLXzJWcEFSeUpvUHdLVjhUQmhxbFd4eW5hZVF0UGY0cDhQNkFmN0NtaTZhQ0lkdXdJa0M2Z1ZVSk84QQ?oc=5",
+        "date": "2026-12-18",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "68d1078a6858"
       },
       {
         "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo Finance",
@@ -214,17 +225,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "24e164f507d2"
-      },
-      {
-        "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
-        "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
-        "date": "2026-10-02",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "f9c470f71dbe"
       }
     ],
     "destination_news": [
@@ -238,17 +238,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "9f2d4e3bc4fe"
-      },
-      {
-        "title": "National Museum displays China’s recovered treasures - Asia News Network",
-        "summary": "National Museum displays China’s recovered treasures Asia News Network",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRExJWlgxSzB1VGYxMlFlNVVEUjF1aEJETS10OG1JUUJWR1NQV2tXRWNxOG9RQnc5eVJBNFNZTElMU3ZQcHVObXdCRU10ZXFVQkVuYU9zcHJvNHF4S3pMeG0wSW5aOWpJOW1xRThCbzd1OFc3MG9GcVF6NGh3cHExS3dSUQ?oc=5",
-        "date": "2026-12-23",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "66de9c13a074"
       },
       {
         "title": "Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business",
@@ -273,15 +262,15 @@
         "_hash": "5ab88c3eaa86"
       },
       {
-        "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
-        "summary": "Unlock an Unexpected Upgrade lauches in China Hospitality Net",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlFidlFhMmdEX1VHN0FCOFduZUl0bENRc3QxVnI2NFRXNG5mbTlZSlBGZWdUdWNwOW9LZ2NJQ0hHem5zZUwtd09lTG1oa2pMeHYxaFZWWHJyVkRhelJfOE8wb3hBSUdfV25pQnZmeG9mbFBqY3p3WVA1YnAwTW5BWC0xXzNOdWdzVGphUjZoeG5XNGs?oc=5",
-        "date": "2026-12-04",
+        "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
+        "summary": "Chinese cuisine gains Unesco cultural heritage status BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RlBvRXRkc1FBWUNXdWtvQVY5N29Sb3RaSHlPMGVkT3NPekF5OHJTVGhlRkRwWTFHNUQ3Y25UWE9wU2V5enJBR1NNNnROdTNVT2ZtaFNsSk9mdWc?oc=5",
+        "date": "2026-12-02",
         "source": "Google News RSS",
-        "source_query": "China+travel+destination+news",
+        "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "215ac4bf6d29"
+        "_hash": "2470bfb5fb1a"
       },
       {
         "title": "15 of the best China tours - The Times",
@@ -326,6 +315,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "ddef6c0eb336"
+      },
+      {
+        "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - Resident™ Magazine",
+        "summary": "China Travel News Highlights Emerging Destinations Attracting More Visitors Resident™ Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2lXUElvTzlTQlR5Mmk4T1huV25XejlPZjFqWGUtRU1oVFU3SUd3WXY4Tm4zX2dpMXZ4SkVpbHFMQ2FGWE1FNU5aSmpjeVRoRV94Y0NuZHZvVWdFWHExQlZENnpWeXZPaFZ5VWJvLUdOYUE1RGZXRDNZeGh4eVBLODNjbXNUNUp2aTVqWjB1bHhPbWdLQm1kM254UGMtbC1kaFB3TUpMX0hwdkF5cXNfcGFsMnFvUzRIVlpMaTJjLWNwdw?oc=5",
+        "date": "2026-09-11",
+        "source": "Google News RSS",
+        "source_query": "China+travel+destination+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "0523b9c3744f"
       },
       {
         "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
@@ -442,9 +442,9 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-24] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-18] China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international visitors - Business Insider Africa\n  China extends visa-free access to 20 countries across Europe, America and 3 African nations, opening its $113 billion island to more international vis",
-    "travel_industry": "- [2026-12-24] China expands services to attract overseas tourists - China Daily\n  China expands services to attract overseas tourists China Daily\n- [2026-12-23] Chinese travelers help lift Australia's tourism sector - chinadailyhk\n  Chinese travelers help lift Australia's tourism sector chinadailyhk\n- [2026-12-23] Riding the rails into northeast China's winter tourism boom - Xinhua\n  Riding the rails into northeast China's winter tourism boom Xinhua",
-    "destination_news": "- [2026-12-24] Chinese cuisine enters Unesco intangible cultural heritage list - The Manila Times\n  Chinese cuisine enters Unesco intangible cultural heritage list The Manila Times\n- [2026-12-23] National Museum displays China’s recovered treasures - Asia News Network\n  National Museum displays China’s recovered treasures Asia News Network\n- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business",
+    "visa_policy": "- [2026-12-24] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+    "travel_industry": "- [2026-12-24] China expands services to attract overseas tourists - China Daily Global Edition\n  China expands services to attract overseas tourists China Daily Global Edition\n- [2026-12-23] Chinese travelers help lift Australia's tourism sector - chinadailyhk\n  Chinese travelers help lift Australia's tourism sector chinadailyhk\n- [2026-12-23] Riding the rails into northeast China's winter tourism boom - Xinhua\n  Riding the rails into northeast China's winter tourism boom Xinhua",
+    "destination_news": "- [2026-12-24] Chinese cuisine enters Unesco intangible cultural heritage list - The Manila Times\n  Chinese cuisine enters Unesco intangible cultural heritage list The Manila Times\n- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-22] Exhibition highlights China's efforts to recover relics - China Daily\n  Exhibition highlights China's efforts to recover relics China Daily",
     "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
   },
   "sources": {
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-24T14:59:00.064956+00:00"
+  "official_state_checked_at": "2026-12-24T20:45:45.032435+00:00"
 }
