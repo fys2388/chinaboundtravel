@@ -200,6 +200,8 @@ Another thing to keep in mind when visiting the Chengdu Panda Base is the crowds
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
+
 ## FAQ
 
 ### What should I know about dos and donts in china?

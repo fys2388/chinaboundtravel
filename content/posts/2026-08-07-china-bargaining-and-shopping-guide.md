@@ -226,6 +226,8 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
+
 ## FAQ
 
 ### What should I know about how to get around china tariffs?
