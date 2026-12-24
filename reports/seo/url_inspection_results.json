@@ -62,6 +62,9 @@
   "https://www.chinaboundtravel.com/contact/": {
     "coverage_state": "Submitted and indexed"
   },
+  "https://www.chinaboundtravel.com/content/": {
+    "coverage_state": "Submitted and indexed"
+  },
   "https://www.chinaboundtravel.com/disclaimer/": {
     "coverage_state": "Submitted and indexed"
   },
@@ -78,6 +81,12 @@
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/free-itinerary/": {
+    "coverage_state": "Submitted and indexed"
+  },
+  "https://www.chinaboundtravel.com/payments/": {
+    "coverage_state": "Submitted and indexed"
+  },
+  "https://www.chinaboundtravel.com/posts/": {
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/": {
@@ -270,9 +279,6 @@
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/tags/airporttransfer/": {
-    "coverage_state": "Submitted and indexed"
-  },
-  "https://www.chinaboundtravel.com/tags/chinacamping/": {
     "coverage_state": "Submitted and indexed"
   },
   "https://www.chinaboundtravel.com/tags/freeguides/": {
