@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-24_content",
   "created_at": "2026-12-24T04:10:56.750195+00:00",
-  "updated_at": "2026-12-24T04:10:57.320697",
+  "updated_at": "2026-12-24T18:14:08.565670",
   "target_date": "2026-12-24",
   "issue_count": 18,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-24T04:10:56.797032+00:00"
     },
     {
-      "id": "site_health-47bc15af52bca95d",
+      "id": "site_health-2091a6f40163c938",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-24T04:10:56.797039+00:00"
+      "detected_at": "2026-12-24T18:14:08.346348+00:00"
     },
     {
-      "id": "site_health-1f390a2720eab5e8",
+      "id": "site_health-5478ed638dc27dbe",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-24T04:10:56.797036+00:00"
+      "detected_at": "2026-12-24T18:14:08.346344+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -331,10 +331,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-24T04:10:56.749166"
+      "detected_at": "2026-12-24T04:10:56.749171"
     },
     {
-      "id": "site_health-6672bdac0dcf4bd2",
+      "id": "site_health-6872d6de0fa31b04",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-24T04:10:56.797109+00:00"
+      "detected_at": "2026-12-24T18:14:08.346402+00:00"
     },
     {
       "id": "issue_793c786322b0",
