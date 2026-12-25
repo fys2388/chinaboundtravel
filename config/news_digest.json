@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-25T14:58:29.766839+00:00",
+  "last_updated": "2026-12-25T20:44:06.192096+00:00",
   "last_updated_date": "2026-12-25",
   "total_items": 39,
   "digest": {
@@ -82,17 +82,6 @@
         "_hash": "768492ef87fd"
       },
       {
-        "title": "China extends 30-day visa-free entry for 49 countries through 2028 - Yahoo Finance",
-        "summary": "China extends 30-day visa-free entry for 49 countries through 2028 Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlB2NmFmS1EydnhkQzZlQkVIYURQaTVmOVVxcGhNd0w4bEFyZndvU2tRaFEtVlljd19EdWtKYnU1a0M0a0FVM1lGWHBIQm93ZUxNTzVZUXJ1TXpnZ2NBTFFEbElQTEJOUTFaczRNVlRSaURlNDRCZWpSZmZtTEk1NFUtaDNWS3RqQVFHUkx6Ui1zalBMTXFGYzlQYTdoeE9LUFNmM19OV2FuZGZhVS1maU5aLWhuUTNoaUJuRkRpTWs2ZG5QZ01TZUVtajY5c3ktMHlvVmRTZm1xMWdmaWc?oc=5",
-        "date": "2026-12-02",
-        "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "4d309977dd08"
-      },
-      {
         "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 - 中华人民共和国外交部",
         "summary": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 中华人民共和国外交部",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUmhXa0JlajFIcUUzanJMMFEtcVItVG96N29nRENnaGFQQkdzUG9CdDRoOG84WjF3a01ONUR0dUhkbUJIWkZsZWhRUEpjX0VPWGRZejVqUF9qMGh2RkhrX1hCWG4wdnh2ZkRmeTkwd1hsaHZPNXd6XzRjNElIVHM?oc=5",
@@ -113,6 +102,17 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "98bb2ff433bf"
+      },
+      {
+        "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
+        "summary": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why IMI Daily",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNVNnpuRFZ1NmtKMGRyeUw3cENEUWdweTFGVmVTRUJUc1U0VWgtUjFGV3pIbVpicFJUODNxV0J4UlZ5T0p3WEZsZ3lveDBkTHhSQ0NySU5aZmYtYUMxODBRUk16Y2MtbnNfb2hOTVFLdGRxTW9LS0JwdlAzSHNXSGtaYWRzNHBKY2lnSlNoLVpYdERNQWVHQm1Ub1VncEVnZ0VGOHEta1BpRTVmUkJueVdLcjA4VjhJNHdOeUN6ZkY3QXc?oc=5",
+        "date": "2026-09-16",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "b3108c5c4f88"
       }
     ],
     "travel_industry": [
@@ -262,17 +262,6 @@
         "_hash": "5ab88c3eaa86"
       },
       {
-        "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
-        "summary": "Unlock an Unexpected Upgrade lauches in China Hospitality Net",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlFidlFhMmdEX1VHN0FCOFduZUl0bENRc3QxVnI2NFRXNG5mbTlZSlBGZWdUdWNwOW9LZ2NJQ0hHem5zZUwtd09lTG1oa2pMeHYxaFZWWHJyVkRhelJfOE8wb3hBSUdfV25pQnZmeG9mbFBqY3p3WVA1YnAwTW5BWC0xXzNOdWdzVGphUjZoeG5XNGs?oc=5",
-        "date": "2026-12-04",
-        "source": "Google News RSS",
-        "source_query": "China+travel+destination+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "215ac4bf6d29"
-      },
-      {
         "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
         "summary": "Chinese cuisine gains Unesco cultural heritage status BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RlBvRXRkc1FBWUNXdWtvQVY5N29Sb3RaSHlPMGVkT3NPekF5OHJTVGhlRkRwWTFHNUQ3Y25UWE9wU2V5enJBR1NNNnROdTNVT2ZtaFNsSk9mdWc?oc=5",
@@ -315,6 +304,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "ddef6c0eb336"
+      },
+      {
+        "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - Resident™ Magazine",
+        "summary": "China Travel News Highlights Emerging Destinations Attracting More Visitors Resident™ Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2lXUElvTzlTQlR5Mmk4T1huV25XejlPZjFqWGUtRU1oVFU3SUd3WXY4Tm4zX2dpMXZ4SkVpbHFMQ2FGWE1FNU5aSmpjeVRoRV94Y0NuZHZvVWdFWHExQlZENnpWeXZPaFZ5VWJvLUdOYUE1RGZXRDNZeGh4eVBLODNjbXNUNUp2aTVqWjB1bHhPbWdLQm1kM254UGMtbC1kaFB3TUpMX0hwdkF5cXNfcGFsMnFvUzRIVlpMaTJjLWNwdw?oc=5",
+        "date": "2026-09-11",
+        "source": "Google News RSS",
+        "source_query": "China+travel+destination+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "0523b9c3744f"
       },
       {
         "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-25T14:58:29.767030+00:00"
+  "official_state_checked_at": "2026-12-25T20:44:06.192258+00:00"
 }
