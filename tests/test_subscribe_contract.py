@@ -15,6 +15,7 @@
 防止将来有人再把 success 硬编码成 true。
 """
 from pathlib import Path
+import re
 
 REPO = Path(__file__).resolve().parent.parent
 SUBSCRIBE = REPO / "functions" / "api" / "subscribe.js"
@@ -30,13 +31,23 @@ def _read(p):
 
 class TestSubscribeBackendContract:
     def test_no_unconditional_success_true(self):
-        """不得出现「result 初始化即 success:true」或「无条件置 true」的写法。"""
+        """不得出现「result 初始化即 success:true」或「无条件置 true」的写法。
+
+        2026-12-25：新增蜜罐分支（闸门 3）刻意返回假 success —— 它要让刷单
+        机器人以为得手、从而停止重试，同时绝不写 MailerLite。这是唯一允许的
+        例外，所以先把该分支整段剥掉再检查，避免把设计当回归；同时也断言
+        蜜罐分支还在，防止有人删掉它导致这条用例静默失效。
+        """
         src = _read(SUBSCRIBE)
-        assert "success: true," not in src, (
+        honeypot = re.compile(r"// 闸门 3：蜜罐.*?\}, 200, corsHeaders\);", re.S)
+        assert honeypot.search(src), (
+            "蜜罐分支（闸门 3）不见了 —— 订阅接口重新暴露在机器人批量 POST 下")
+        src_wo_honeypot = honeypot.sub("", src)
+        assert "success: true," not in src_wo_honeypot, (
             "subscribe.js 仍把 result.success 初始化为 true —— "
             "这正是静默假成功的根源")
         # 允许在注释里提到 success: true（说明历史 bug），但不得作为赋值出现
-        for line in src.splitlines():
+        for line in src_wo_honeypot.splitlines():
             code = line.split("//")[0]  # 去掉行内注释
             assert "result.success = true" not in code, (
                 "仍存在无条件 `result.success = true`")

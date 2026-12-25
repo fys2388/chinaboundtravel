@@ -150,7 +150,11 @@ class TestOkrFakeGreen:
 
     def test_far_above_target_is_flagged(self):
         rows = okr_utils.build_okr_progress(_load_snapshot(), "daily", datetime(2026, 9, 19))
-        gsc = [r for r in rows if "曝光" in r["name"]]
+        # 按「搜索」匹配而非「曝光」：2026-12-25 该 KR 从「月搜索曝光」改为
+        # 「月搜索点击」（曝光 100% 达标但 CTR 0.13%，不带来访问）。这条用例
+        # 验证的是「current 远超 target 时标注目标偏低」的通用行为，与具体
+        # 指标无关，所以匹配词要能扛住改名。
+        gsc = [r for r in rows if "搜索" in r["name"]]
         assert gsc
         r = gsc[0]
         if r.get("available") and r["current"] > r["target"]:

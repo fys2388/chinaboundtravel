@@ -54,6 +54,55 @@ function cors(origin) {
   };
 }
 
+// ── 防刷闸门 (2026-12-25) ───────────────────────────────────────────────
+// 背景：2026-12-16 起订阅量异常增长（8 天 18→55 人），而日报的真实访客
+// 只有 3-13 人/天。12-24 当天 6 个订阅 vs 3 个真实访客 = 200% 转化率，
+// 冷流量不可能做到。根因是本接口此前只校验邮箱格式，没有限流、没有验证码、
+// 没有服务端 Origin 校验 —— 机器人可直接 POST 无限写库，而订阅数还是 OKR 指标。
+const ALLOWED_HOSTS = ['chinaboundtravel.com', 'www.chinaboundtravel.com'];
+// 明显伪造/一次性邮箱域：真实用户不会用 example.com 订阅旅行指南
+const FAKE_DOMAIN_RE = /@(example\.(com|org|net)|mailinator\.com|yopmail\.com|guerrillamail\.com|10minutemail\.com|sharklasers\.com|trashmail\.[a-z]+|tempmail\.[a-z]+)$/i;
+const RATE_WINDOW_MS = 10 * 60 * 1000;   // 10 分钟窗口
+const RATE_MAX = 5;                       // 同 IP 最多 5 次
+
+// 限流桶是 isolate 级内存，不跨实例共享：Cloudflare Pages Functions 会在
+// 多实例间负载均衡，所以这只是「提高门槛」，不是硬限流。真正的硬限流要在
+// Cloudflare 控制台配 Rate Limiting 规则（见 docs/SUBSCRIBE_ABUSE_FIX.md）。
+const rateBucket = new Map();
+
+function hostOf(u) {
+  try { return new URL(u).hostname.toLowerCase(); } catch (e) { return ''; }
+}
+
+function isAllowedHost(host) {
+  if (!host) return false;
+  if (ALLOWED_HOSTS.includes(host)) return true;
+  // Cloudflare Pages 预览域名（PR/branch 预览会从 *.pages.dev 提交）
+  return host.endsWith('.pages.dev');
+}
+
+// Turnstile 校验。TURNSTILE_SECRET 未配置时直接放行（skipped），
+// 这样代码可以先上线，等控制台配好 site key/secret 后自动生效。
+async function verifyTurnstile(secret, token, ip) {
+  if (!secret) return { ok: true, skipped: true };
+  if (!token) return { ok: false, reason: 'missing_token' };
+  const form = new URLSearchParams();
+  form.append('secret', secret);
+  form.append('response', token);
+  if (ip) form.append('remoteip', ip);
+  try {
+    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      body: form,
+    });
+    const j = await r.json();
+    return { ok: !!j.success, reason: (j['error-codes'] || []).join(',') };
+  } catch (e) {
+    // 校验服务不可达时放行：宁可漏一次机器人，也不要挡住真实订阅。
+    return { ok: true, reason: 'verify_unreachable' };
+  }
+}
+
 function resolveMagnet(leadMagnetParam) {
   const key = (leadMagnetParam || '').toString().trim();
   return LEAD_MAGNETS[key] || LEAD_MAGNETS[DEFAULT_MAGNET];
@@ -121,6 +170,19 @@ export async function onRequestPost({ request, env }) {
     return new Response(null, { status: 204, headers: corsHeaders });
   }
 
+  // 闸门 1：Origin/Referer 必须是本站。CORS 响应头只是浏览器侧的礼貌约定，
+  // 机器人用 curl/fetch 直接 POST 时完全无视它 —— 必须在服务端自己判。
+  const reqOrigin = origin || request.headers.get('Referer') || '';
+  if (!isAllowedHost(hostOf(reqOrigin))) {
+    return jsonResponse({ error: 'Forbidden origin', success: false }, 403, corsHeaders);
+  }
+
+  // 闸门 2：只接受 application/json。表单式/纯文本提交多为脚本。
+  const ctype = (request.headers.get('Content-Type') || '').toLowerCase();
+  if (!ctype.includes('application/json')) {
+    return jsonResponse({ error: 'Unsupported content type', success: false }, 415, corsHeaders);
+  }
+
   // P0-FIX v2: 先读 text 再手动 JSON.parse，确保解析错误100%被捕获
   let body;
   try {
@@ -128,6 +190,35 @@ export async function onRequestPost({ request, env }) {
     body = JSON.parse(rawText);
   } catch (jsonErr) {
     return jsonResponse({ error: 'Invalid JSON body', success: false }, 400, corsHeaders);
+  }
+
+  // 闸门 3：蜜罐。真实用户看不到这个字段（CSS 移出视口），
+  // 机器人会自动填满所有 input。命中就返回 200 假成功，让它以为得手，
+  // 但绝不写 MailerLite —— 这样不会给攻击者任何反馈信号。
+  if (String(body.hp || body.website || '').trim() !== '') {
+    return jsonResponse({
+      success: true, delivered_pdf: true, subscriber_created: true, detail: 'ok',
+    }, 200, corsHeaders);
+  }
+
+  // 闸门 4：限流（isolate 级尽力而为，见 rateBucket 注释）
+  const clientIp = request.headers.get('CF-Connecting-IP') || '';
+  if (clientIp) {
+    const now = Date.now();
+    const hits = (rateBucket.get(clientIp) || []).filter((t) => now - t < RATE_WINDOW_MS);
+    if (hits.length >= RATE_MAX) {
+      return jsonResponse({ error: 'Too many requests', success: false }, 429, corsHeaders);
+    }
+    hits.push(now);
+    rateBucket.set(clientIp, hits);
+    // 防止 Map 在长生命周期 isolate 里无限增长
+    if (rateBucket.size > 5000) rateBucket.clear();
+  }
+
+  // 闸门 5：Turnstile（配好 TURNSTILE_SECRET 后自动生效，未配置则跳过）
+  const ts = await verifyTurnstile(cleanToken(env.TURNSTILE_SECRET), body.turnstile_token, clientIp);
+  if (!ts.ok) {
+    return jsonResponse({ error: 'Verification failed', success: false }, 403, corsHeaders);
   }
 
   try {
@@ -141,6 +232,10 @@ export async function onRequestPost({ request, env }) {
     if (!email || !emailRe.test(email)) {
       // P0-FIX: 确保无效 email 返回 400，不被外层 catch 拦截
       return jsonResponse({ error: 'Invalid email address', success: false }, 400, corsHeaders);
+    }
+    // 闸门 6：一次性/伪造邮箱域
+    if (FAKE_DOMAIN_RE.test(email)) {
+      return jsonResponse({ error: 'Disposable email not allowed', success: false }, 400, corsHeaders);
     }
 
     const apiToken = cleanToken(env.MAILERLITE_API_TOKEN);

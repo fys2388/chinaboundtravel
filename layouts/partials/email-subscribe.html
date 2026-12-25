@@ -35,6 +35,7 @@
 
     <form class="subscribe-form" id="emailSubscribeForm" data-magnet="{{ $magnetName }}" data-source="{{ .Section }}">
         <div class="subscribe-fields">
+            <input type="text" name="hp" class="subscribe-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
             <label for="subscribe-email" class="sr-only">Email address</label>
             <input
                 type="email"
@@ -101,7 +102,10 @@
                 body: JSON.stringify({
                     email: email,
                     source: form.dataset.source || 'article',
-                    lead_magnet: form.dataset.magnet || 'visa-free-checklist'
+                    lead_magnet: form.dataset.magnet || 'visa-free-checklist',
+                    // 蜜罐：正常用户这个字段永远为空；机器人会填满所有 input。
+                    // 服务端见到非空就假成功返回，不写 MailerLite（见 subscribe.js 闸门 3）。
+                    hp: (form.querySelector('input[name="hp"]') || {}).value || ''
                 })
             });
             var data = await resp.json();

@@ -1,6 +1,9 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+{{- /* robots 指令：支持 .Params.robotsNoIndex 或 .Params.robots 含 "noindex"。
+       2026-12-25：content/search.md 曾写成 `robotsdisallow: true` —— 模板不认这个键，
+       于是搜索页被 Google 索引。新增内容要 noindex 请用 robotsNoIndex: true。 */ -}}
 {{- $robotsNoIndex := or .Params.robotsNoIndex (and .Params.robots (findRE "(?i)noindex" .Params.robots)) -}}
 {{- if and (or hugo.IsProduction (eq site.Params.env "production")) (not $robotsNoIndex) }}
 <meta name="robots" content="index, follow">

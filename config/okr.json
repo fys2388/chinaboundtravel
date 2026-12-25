@@ -6,34 +6,268 @@
   "annual": {
     "name": "2026 年度 OKR（建站日 5/12 起算，约 7.6 个月）",
     "krs": [
-      {"id": "traffic", "name": "月访问用户", "unit": "人", "target": 400, "source": "ga4_users", "targets": {"monthly": 400, "quarterly": 1200, "yearly": 2000}},
-      {"id": "content", "name": "年度新增文章", "unit": "篇", "target": 60, "source": "content_new", "targets": {"monthly": 8, "quarterly": 24, "yearly": 60}},
-      {"id": "gsc", "name": "月搜索曝光", "unit": "次", "target": 1000, "source": "gsc_impressions", "targets": {"monthly": 1000, "quarterly": 3000, "yearly": 6000}},
-      {"id": "revenue", "name": "月联盟佣金", "unit": "$", "target": 50, "source": "tp_revenue", "targets": {"monthly": 50, "quarterly": 150, "yearly": 300}},
-      {"id": "email", "name": "邮件订阅", "unit": "人", "target": 100, "source": "ml_total", "targets": {"monthly": 100, "quarterly": 100, "yearly": 100}}
+      {
+        "id": "traffic",
+        "name": "月访问用户",
+        "unit": "人",
+        "target": 400,
+        "source": "ga4_users",
+        "targets": {
+          "monthly": 400,
+          "quarterly": 1200,
+          "yearly": 2000
+        }
+      },
+      {
+        "id": "content",
+        "name": "年度新增文章",
+        "unit": "篇",
+        "target": 60,
+        "source": "content_new",
+        "targets": {
+          "monthly": 8,
+          "quarterly": 24,
+          "yearly": 60
+        }
+      },
+      {
+        "id": "gsc",
+        "name": "月搜索点击",
+        "unit": "次",
+        "target": 120,
+        "source": "gsc_clicks",
+        "targets": {
+          "monthly": 120,
+          "quarterly": 360,
+          "yearly": 1440
+        },
+        "note": "2026-12-25 由「月搜索曝光 1000」改为点击，口径同 Q4。年度取 Q4 的 120/月 × 12 个月下限折算。"
+      },
+      {
+        "id": "revenue",
+        "name": "月联盟佣金",
+        "unit": "$",
+        "target": 50,
+        "source": "tp_revenue",
+        "targets": {
+          "monthly": 50,
+          "quarterly": 150,
+          "yearly": 300
+        }
+      },
+      {
+        "id": "email",
+        "name": "邮件订阅",
+        "unit": "人",
+        "target": 100,
+        "source": "ml_total",
+        "targets": {
+          "monthly": 100,
+          "quarterly": 100,
+          "yearly": 100
+        }
+      }
     ]
   },
   "quarters": [
-    {"q": 2, "name": "Q2 启动期（5/12-6/30，约50天）", "krs": [
-      {"id": "traffic", "name": "月访问用户", "unit": "人", "target": 70, "source": "ga4_users", "targets": {"monthly": 70, "quarterly": 105, "yearly": 1200}},
-      {"id": "content", "name": "季度新增文章", "unit": "篇", "target": 20, "source": "content_new", "targets": {"monthly": 14, "quarterly": 20, "yearly": 60}},
-      {"id": "gsc", "name": "月搜索曝光", "unit": "次", "target": 120, "source": "gsc_impressions", "targets": {"monthly": 120, "quarterly": 180, "yearly": 1200}},
-      {"id": "revenue", "name": "月联盟佣金", "unit": "$", "target": 5, "source": "tp_revenue", "targets": {"monthly": 5, "quarterly": 8, "yearly": 120}},
-      {"id": "email", "name": "邮件订阅", "unit": "人", "target": 5, "source": "ml_total", "targets": {"monthly": 5, "quarterly": 5, "yearly": 100}}
-    ]},
-    {"q": 3, "name": "Q3 流量与内容基建（7-9月）", "krs": [
-      {"id": "traffic", "name": "月访问用户", "unit": "人", "target": 200, "source": "ga4_users", "targets": {"monthly": 200, "quarterly": 600, "yearly": 2000}},
-      {"id": "content", "name": "季度新增文章", "unit": "篇", "target": 20, "source": "content_new", "targets": {"monthly": 7, "quarterly": 20, "yearly": 60}},
-      {"id": "gsc", "name": "月搜索曝光", "unit": "次", "target": 400, "source": "gsc_impressions", "targets": {"monthly": 400, "quarterly": 1200, "yearly": 6000}},
-      {"id": "revenue", "name": "月联盟佣金", "unit": "$", "target": 10, "source": "tp_revenue", "targets": {"monthly": 10, "quarterly": 30, "yearly": 300}},
-      {"id": "email", "name": "邮件订阅", "unit": "人", "target": 20, "source": "ml_total", "targets": {"monthly": 20, "quarterly": 20, "yearly": 100}}
-    ]},
-    {"q": 4, "name": "Q4 增长与变现冲刺（10-12月）", "krs": [
-      {"id": "traffic", "name": "月访问用户", "unit": "人", "target": 900, "source": "ga4_users", "targets": {"monthly": 900, "quarterly": 1500, "yearly": 2000}},
-      {"id": "content", "name": "季度新增文章", "unit": "篇", "target": 18, "source": "content_new", "targets": {"monthly": 6, "quarterly": 18, "yearly": 120}},
-      {"id": "gsc", "name": "月搜索曝光", "unit": "次", "target": 2200, "source": "gsc_impressions", "targets": {"monthly": 2200, "quarterly": 3500, "yearly": 6000}},
-      {"id": "revenue", "name": "月联盟佣金", "unit": "$", "target": 50, "source": "tp_revenue", "targets": {"monthly": 50, "quarterly": 150, "yearly": 300}},
-      {"id": "email", "name": "邮件订阅", "unit": "人", "target": 100, "source": "ml_total", "targets": {"monthly": 100, "quarterly": 100, "yearly": 100}}
-    ]}
+    {
+      "q": 2,
+      "name": "Q2 启动期（5/12-6/30，约50天）",
+      "krs": [
+        {
+          "id": "traffic",
+          "name": "月访问用户",
+          "unit": "人",
+          "target": 70,
+          "source": "ga4_users",
+          "targets": {
+            "monthly": 70,
+            "quarterly": 105,
+            "yearly": 1200
+          }
+        },
+        {
+          "id": "content",
+          "name": "季度新增文章",
+          "unit": "篇",
+          "target": 20,
+          "source": "content_new",
+          "targets": {
+            "monthly": 14,
+            "quarterly": 20,
+            "yearly": 60
+          }
+        },
+        {
+          "id": "gsc",
+          "name": "月搜索曝光",
+          "unit": "次",
+          "target": 120,
+          "source": "gsc_impressions",
+          "targets": {
+            "monthly": 120,
+            "quarterly": 180,
+            "yearly": 1200
+          }
+        },
+        {
+          "id": "revenue",
+          "name": "月联盟佣金",
+          "unit": "$",
+          "target": 5,
+          "source": "tp_revenue",
+          "targets": {
+            "monthly": 5,
+            "quarterly": 8,
+            "yearly": 120
+          }
+        },
+        {
+          "id": "email",
+          "name": "邮件订阅",
+          "unit": "人",
+          "target": 5,
+          "source": "ml_total",
+          "targets": {
+            "monthly": 5,
+            "quarterly": 5,
+            "yearly": 100
+          }
+        }
+      ]
+    },
+    {
+      "q": 3,
+      "name": "Q3 流量与内容基建（7-9月）",
+      "krs": [
+        {
+          "id": "traffic",
+          "name": "月访问用户",
+          "unit": "人",
+          "target": 200,
+          "source": "ga4_users",
+          "targets": {
+            "monthly": 200,
+            "quarterly": 600,
+            "yearly": 2000
+          }
+        },
+        {
+          "id": "content",
+          "name": "季度新增文章",
+          "unit": "篇",
+          "target": 20,
+          "source": "content_new",
+          "targets": {
+            "monthly": 7,
+            "quarterly": 20,
+            "yearly": 60
+          }
+        },
+        {
+          "id": "gsc",
+          "name": "月搜索曝光",
+          "unit": "次",
+          "target": 400,
+          "source": "gsc_impressions",
+          "targets": {
+            "monthly": 400,
+            "quarterly": 1200,
+            "yearly": 6000
+          }
+        },
+        {
+          "id": "revenue",
+          "name": "月联盟佣金",
+          "unit": "$",
+          "target": 10,
+          "source": "tp_revenue",
+          "targets": {
+            "monthly": 10,
+            "quarterly": 30,
+            "yearly": 300
+          }
+        },
+        {
+          "id": "email",
+          "name": "邮件订阅",
+          "unit": "人",
+          "target": 20,
+          "source": "ml_total",
+          "targets": {
+            "monthly": 20,
+            "quarterly": 20,
+            "yearly": 100
+          }
+        }
+      ]
+    },
+    {
+      "q": 4,
+      "name": "Q4 增长与变现冲刺（10-12月）",
+      "krs": [
+        {
+          "id": "traffic",
+          "name": "月访问用户",
+          "unit": "人",
+          "target": 900,
+          "source": "ga4_users",
+          "targets": {
+            "monthly": 900,
+            "quarterly": 1500,
+            "yearly": 2000
+          }
+        },
+        {
+          "id": "content",
+          "name": "季度新增文章",
+          "unit": "篇",
+          "target": 18,
+          "source": "content_new",
+          "targets": {
+            "monthly": 6,
+            "quarterly": 18,
+            "yearly": 120
+          }
+        },
+        {
+          "id": "gsc",
+          "name": "月搜索点击",
+          "unit": "次",
+          "target": 120,
+          "source": "gsc_clicks",
+          "targets": {
+            "monthly": 120,
+            "quarterly": 360,
+            "yearly": 1440
+          },
+          "note": "2026-12-25 由「月搜索曝光 2200」改为点击。理由：曝光长期 100% 达标但 CTR 仅 0.13%、organic search 每天 1-2 个会话，指标无法驱动行动。120 = 当前 7972 曝光 × position~10 基准 CTR 1.5%，即「曝光不变、点击率正常化」的应有值。"
+        },
+        {
+          "id": "revenue",
+          "name": "月联盟佣金",
+          "unit": "$",
+          "target": 50,
+          "source": "tp_revenue",
+          "targets": {
+            "monthly": 50,
+            "quarterly": 150,
+            "yearly": 300
+          }
+        },
+        {
+          "id": "email",
+          "name": "邮件订阅",
+          "unit": "人",
+          "target": 100,
+          "source": "ml_total",
+          "targets": {
+            "monthly": 100,
+            "quarterly": 100,
+            "yearly": 100
+          }
+        }
+      ]
+    }
   ]
 }

@@ -18,6 +18,15 @@ the "prevent future unintended edits" intent is preserved.
 """
 
 CONVERSION_OPT_AUTHORIZED = {
+    # --- authorized search-page noindex fix (2026-12-25) ---
+    # content/search.md 原本写 `robotsdisallow: true`，但 layouts/partials/head.html
+    # 只认 `robotsNoIndex` / `robots: noindex` —— 该键从未被任何模板读取，是死参数。
+    # 结果 /search/ 一直返回 200 且无 robots meta，被 Google 索引：GA4 实测
+    # 12-24 有 1 个真实会话从 Google 落到 /search/（4 次页浏览）。搜索页是空壳页，
+    # 被索引只会浪费抓取预算并把流量引到无内容页面。
+    # 本次只改这一个键名（robotsdisallow -> robotsNoIndex），未动 title/description/
+    # date/slug/canonicalURL/正文，与转化优化任务无关，故在此单独登记。
+    "content/search.md",
     # --- authorized internal-link / dead-link repair (Test Regression Gate, issue #130) ---
     # These 3 posts had genuinely broken internal links: truncated markdown links
     # (missing closing paren / cut-off URL) and links pointing at 301 redirect

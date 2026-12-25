@@ -19,6 +19,7 @@
   </div>
   <form class="lm-cta-form" data-magnet="{{ $magnet }}" data-source="{{ .Page.Section | default "page" }}">
     <div class="lm-cta-fields">
+      <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
       <label for="lm-cta-email-{{ $magnet }}" class="sr-only">Email address</label>
       <input type="email" id="lm-cta-email-{{ $magnet }}" name="email" class="lm-cta-input"
              placeholder="Enter your email for instant access" required autocomplete="email">
@@ -92,7 +93,10 @@
           body: JSON.stringify({
             email: email,
             source: form.dataset.source || 'article',
-            lead_magnet: form.dataset.magnet || 'itinerary-template'
+            lead_magnet: form.dataset.magnet || 'itinerary-template',
+            // 蜜罐：正常用户此字段恒为空；机器人会填满所有 input。
+            // 服务端见非空即返回假成功、不写 MailerLite（subscribe.js 闸门 3）。
+            hp: (form.querySelector('input[name="hp"]') || {}).value || ''
           })
         });
         var data = await resp.json();

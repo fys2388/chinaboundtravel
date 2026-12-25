@@ -269,6 +269,14 @@ def test_growth07_scope_only_allowed_objects():
                       "layouts/partials/templates/opengraph.html",
                       "layouts/partials/templates/twitter_cards.html",
                       "config/content_governance.json",
+                      # 2026-12-25 authorized 订阅接口防刷：lead-magnet-cta.html
+                      # 加隐藏蜜罐字段（机器人填满所有 input 时服务端假成功、不写库）。
+                      # 未动 CTA 文案/链接/UTM，与实验变量无关。
+                      "layouts/shortcodes/lead-magnet-cta.html",
+                      # 2026-12-25 authorized 搜索 KR 由「曝光」改为「点击」：
+                      # 曝光长期 100% 达标但 CTR 仅 0.13%，无法驱动行动。
+                      # 只改 gsc KR 的 name/source/targets，其余 KR 原样。
+                      "config/okr.json",
                       # P1-GROWTH-30R authorized redirect-chain closure (direct-to-final 301)
                       "static/_redirects"}
     forbidden = [p for p in changed

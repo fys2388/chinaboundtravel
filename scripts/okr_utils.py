@@ -22,6 +22,9 @@ KR_ALIASES = {
     "content_new": ["new_posts", "weekly_new_posts", "monthly_new_posts", "quarter_new_posts", "year_new_posts"],
     "content_total": ["total_posts"],
     "gsc_impressions": ["gsc_impressions"],
+    # 2026-12-25：搜索 KR 从曝光改为点击。曝光已 100% 达标但 CTR 只有 0.13%，
+    # 衡量的是「Google 见过页面」而非「有人要来」，无法驱动任何行动。
+    "gsc_clicks": ["gsc_clicks"],
     "tp_revenue": ["tp_revenue", "week_revenue", "month_revenue", "quarter_revenue", "year_revenue"],
     "ml_total": ["ml_total_subscribers", "total_subscribers"],
     "ml_new": ["ml_new_subscribers"],
@@ -44,6 +47,7 @@ CUMULATIVE_TO_DAILY = {
 # 且不会因为窗口跨 7 天而自动达标。
 WINDOW_DAYS_FOR_DAILY = {
     "gsc_impressions": 7,
+    "gsc_clicks": 7,  # 与 gsc_impressions 同一 7 天窗口
 }
 
 
