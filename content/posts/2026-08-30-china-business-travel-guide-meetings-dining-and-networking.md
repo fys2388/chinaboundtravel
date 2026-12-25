@@ -197,6 +197,8 @@ International credit cards are accepted at major hotels, high-end restaurants, a
 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
+
 ## FAQ
 
 ### What should I know about traveling to china for business?
