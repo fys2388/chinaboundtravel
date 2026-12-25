@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-24T20:45:45.032255+00:00",
-  "last_updated_date": "2026-12-24",
+  "last_updated": "2026-12-25T03:16:12.688409+00:00",
+  "last_updated_date": "2026-12-25",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,7 +9,7 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -128,17 +128,6 @@
         "_hash": "ad082dbdb4e5"
       },
       {
-        "title": "Chinese travelers help lift Australia's tourism sector - chinadailyhk",
-        "summary": "Chinese travelers help lift Australia's tourism sector chinadailyhk",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJa2ZmQnBVMzdDZVlNdFJxcVdJZFl3Ykpmc1lfSWVtRG95WExoUGxuSkV2M09oNTZ1QjRzTGdYR0VGVlRJb1pFTlZ6YlBubi1zbmptbjhZaG0?oc=5",
-        "date": "2026-12-23",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "ddad0c364b64"
-      },
-      {
         "title": "Riding the rails into northeast China's winter tourism boom - Xinhua",
         "summary": "Riding the rails into northeast China's winter tourism boom Xinhua",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FWnh0cDJPV3U1UU5sU1ctNlRzSFRTYmxmOFpaNnlhbEwzRTB6eXAwZVZmb2wwSWZSS3hySDRLN2g4SVY2YnEwNVVIOFRUWEpmaFhLWjFQVTBpOVdNb0hRVG4xNXM3ai1xSXp1UGlncGdIbHJZdi1BWTEtbDg?oc=5",
@@ -148,6 +137,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "8dfa17096534"
+      },
+      {
+        "title": "Why Roger Federer, Novak Djokovic and international tourists flock to China’s tailors - Global Times",
+        "summary": "Why Roger Federer, Novak Djokovic and international tourists flock to China’s tailors Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjcVFpOHlyd0hJU01wTWV3RUtyeF94OTlJLWhKdXhUdTd4aVkycjhCOTMwckdQd2ZDWmdsUnk0ZEV0NFZPNGFWaUphbVl1Wl9LTWxmcHpHX1U2Tl9oVkFGZHh3?oc=5",
+        "date": "2026-12-22",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "5c4690de2146"
       },
       {
         "title": "Key tech staff face China travel curbs - Taipei Times",
@@ -183,6 +183,17 @@
         "_hash": "264fd99ad2c2"
       },
       {
+        "title": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY - Global Guardian",
+        "summary": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY Global Guardian",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5raFhWS0ZIZFYtM1BlQnQ1VFpVdlZYSEJQcXZKR19uMW90X05ockZJcXBOYUJWdC11c3JYZVNmcTRJT21HQmVUS1pMVHpuQzZtVnlBb1BRN2RYczg4V2xyZWFyMDVRbkFIMnNudDVjV0xsbjVrS1Qw?oc=5",
+        "date": "2026-12-14",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "808aeb375cc8"
+      },
+      {
         "title": "Could inbound tourism be China's next economic growth engine? - CNBC",
         "summary": "Could inbound tourism be China's next economic growth engine? CNBC",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPREljRUNCWmxXa3RWSW8xTnRFaGJWSVMwaGlQT2Q3eW1MLVlGV29UbEtqb1pDUjAzQVltdzFacjg3czl4MmRwaDRXc0p0WXVlbGR5bjBLdGpOU0RwbS11UUlGQm1QYU9XNlFZRjMyWmhBVy0xcFRSd0lfczdzbGdld214RjVLbXdJQmx3MTFMNFg0YmZYWUZUMFNyWkZQM3FScTlpMmp3MVpPMUVVbHc?oc=5",
@@ -214,30 +225,19 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "18966a9cd38e"
-      },
-      {
-        "title": "How China turned inbound tourism into a growth engine - Hospitality Investor",
-        "summary": "How China turned inbound tourism into a growth engine Hospitality Investor",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUpDaHdkaHhxMGFpa1VNb1BaRGFEUDVzVUdjcmg0OVcycGFDN1diTWdxZXpsUU1jWTRkMFJ1bjRyd08zdEJPNi1vbDdVTTU2TmpyN0NrOHNrLU9nR2pzMkwzUF95d0Jsblc1azJHYWVFRlotY2hGQTRNN3k5eEc1ZUN1Sm9aSlA1aG9jMml1ZnN2eGNoSHVaWA?oc=5",
-        "date": "2026-10-21",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "24e164f507d2"
       }
     ],
     "destination_news": [
       {
-        "title": "Chinese cuisine enters Unesco intangible cultural heritage list - The Manila Times",
-        "summary": "Chinese cuisine enters Unesco intangible cultural heritage list The Manila Times",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1U0UW9ScnRPeTlUVmVNVEVmSDE4RE1iU3hDWjFGSHBGWlVfSVhUSHJiaW1RcmRaZnZFQTFzRnR2ZHRJbTJzemtlOWJ4dEVyNGJtMXlTM0Z5N29DSGlhSHBjY2xYb3RkWmltbE5KOUN2aDlOZGNWUnNObVltNTJ2WWV4ZHlpRnl0dnhRcW1XSWZWQzNUQW44SHU0WGpNemVrN2JnWmFSWERsOVlDbGdTdHpmenZZdnM0cVppXzlnanXSAcYBQVVfeXFMUFNHZnd0TWdHS05UejRqZWVjeVJ5Y2hFUkd2LTBHdmNsUzRXYVRHOGstQVlrLTcxR1loR3FTb2dELTJjdk5KOTlFa1lKamF2ZFp0Vkl3dW5wb1MyTVlXUjBqd2s1QlR3T3QySHN5Q3Z6RGhLbW0yT015cEl4SWNjYmo1SHZwZmM3R08zbDd5OG1pVklxOW1QQkt1aDJ5d1hwLWFsRG5iQktFSXlZRUdQVnFqbnFpeG1qeWRSd1I0Rm9pZlp0bDB3?oc=5",
-        "date": "2026-12-24",
+        "title": "National Museum displays China’s recovered treasures - Asia News Network",
+        "summary": "National Museum displays China’s recovered treasures Asia News Network",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRExJWlgxSzB1VGYxMlFlNVVEUjF1aEJETS10OG1JUUJWR1NQV2tXRWNxOG9RQnc5eVJBNFNZTElMU3ZQcHVObXdCRU10ZXFVQkVuYU9zcHJvNHF4S3pMeG0wSW5aOWpJOW1xRThCbzd1OFc3MG9GcVF6NGh3cHExS3dSUQ?oc=5",
+        "date": "2026-12-23",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "9f2d4e3bc4fe"
+        "_hash": "66de9c13a074"
       },
       {
         "title": "Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business",
@@ -260,6 +260,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "5ab88c3eaa86"
+      },
+      {
+        "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
+        "summary": "Unlock an Unexpected Upgrade lauches in China Hospitality Net",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlFidlFhMmdEX1VHN0FCOFduZUl0bENRc3QxVnI2NFRXNG5mbTlZSlBGZWdUdWNwOW9LZ2NJQ0hHem5zZUwtd09lTG1oa2pMeHYxaFZWWHJyVkRhelJfOE8wb3hBSUdfV25pQnZmeG9mbFBqY3p3WVA1YnAwTW5BWC0xXzNOdWdzVGphUjZoeG5XNGs?oc=5",
+        "date": "2026-12-04",
+        "source": "Google News RSS",
+        "source_query": "China+travel+destination+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "215ac4bf6d29"
       },
       {
         "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
@@ -295,17 +306,6 @@
         "_hash": "6fe72a77cb3a"
       },
       {
-        "title": "Chongqing Sees Holiday Tourism Gains as Cross-Provincial Travel Picks Up - iChongqing",
-        "summary": "Chongqing Sees Holiday Tourism Gains as Cross-Provincial Travel Picks Up iChongqing",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWN5Y1UxWTdsYmo0OUFKaHhkT2hzX2Q4TmViYW5FRzdSWG1NNmV1MG9Cakk3eXVSTE9nMnl4aW81d25QSmxGbjJ4Mm9Cek94SVFmMFRrYTlNdGpiTUVsZWhZamNPXzc2eDU0RmRBZzBsLVE1SGtsVGl1MHBzXzduSUhUdXowLW1RT3IyZFE5TDI1ZXBaNTNKU3hxRnVlTzd5S2dkX0k5eVowRnQydGRFUk530gG3AUFVX3lxTE5VRV9vSXVTeC16QUpfZG1aSWt5UEdzZ2ZkRWNaTUZKRUg2S3AxREVmM0d5SW5ITDJKSjAzRlU2VTRuWXlsOW1IUGtHY0J0LVBzaDNOTkNLWmR0VEZsZll6TF9BNEhEalI2Q3NXb2gwQXlQZWhXRG5tZWpQRS0yajhERi1Dc0xSY0pSNjF1cy1LeXJDZ0dyREViRWNVNE5iY0tCVWtnckxEVTdtSjBlV2NqbDBvalZTbw?oc=5",
-        "date": "2026-10-10",
-        "source": "Google News RSS",
-        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "5889336961d7"
-      },
-      {
         "title": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil - Variety",
         "summary": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil Variety",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHZVdTQ3U2hYUjNhZlRiMHVUU3VIY0xiOXVfNkpQZG92V1poRzk1N3U0VmZVMk50akdJQnhWUFpsNjdTa09fbDBtMVRWVkE0Zk1XcWZ6TnpDUDJ4bVpoYm1vV05NMWNwbWZQb051R0JjT0NGcXkyWFp6ZzBKM0NWZi13X1d5bEpxS2p4UWJoQ3JNc2lBZzdjY09qYw?oc=5",
@@ -317,17 +317,6 @@
         "_hash": "ddef6c0eb336"
       },
       {
-        "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - Resident™ Magazine",
-        "summary": "China Travel News Highlights Emerging Destinations Attracting More Visitors Resident™ Magazine",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2lXUElvTzlTQlR5Mmk4T1huV25XejlPZjFqWGUtRU1oVFU3SUd3WXY4Tm4zX2dpMXZ4SkVpbHFMQ2FGWE1FNU5aSmpjeVRoRV94Y0NuZHZvVWdFWHExQlZENnpWeXZPaFZ5VWJvLUdOYUE1RGZXRDNZeGh4eVBLODNjbXNUNUp2aTVqWjB1bHhPbWdLQm1kM254UGMtbC1kaFB3TUpMX0hwdkF5cXNfcGFsMnFvUzRIVlpMaTJjLWNwdw?oc=5",
-        "date": "2026-09-11",
-        "source": "Google News RSS",
-        "source_query": "China+travel+destination+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "0523b9c3744f"
-      },
-      {
         "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
         "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
@@ -337,6 +326,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "50db6fcb2739"
+      },
+      {
+        "title": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive - South China Morning Post",
+        "summary": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmhuUUJvYmNtMEhiR21pR2tRMzJYUk54bHdHUUZxTlNreTVkVWlzQlVFUS1VLTMzdXlQZDdYTUV6QkljTllPWTU0NzNvOUppNWI3V3FoR0VaLTFvQV9KN2daRmI4Qlg2eFppOURaT21nZDlxZkRvd3V2UV81Tk5zdHBObWJ6ckEwQXhOLXRJS19UREdPUTZQdElXbWVwRDFqQVJXYUgwVHpiSHpXVWtLLW15Smw5d0pEeGJYbdIBvAFBVV95cUxQX2ZOVFd1YjF6am12T0kycVBjbVB1dFBRMnRib0xkSk1BbFJRWU5sVlIwMXk5dDZNY1VKNFVKeTBtaDhjektjeEN2WWw1ZHFFdS1pNkhlb0RoRlZVam9FNHhXckNPaFZFeU9MUnJMQTRsU3BPRU1JLUYxOElzc0MtdEh0R2owT2FMOGxNSV9ZNlBwdGhzcV9QR0R5Q0c5T2dwc205a2Jidk1vOGFRcG9ra1BJN2NRY3AtZy1ncQ?oc=5",
+        "date": "2026-06-16",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "94aac9bc0109"
       }
     ],
     "safety_alerts": [
@@ -363,15 +363,15 @@
         "_hash": "684c40f0a3ee"
       },
       {
-        "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post",
-        "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX29Td1lLdUtFNVhoODFQRExWamc0TTdWSTI4VTQ1aTlwY2tyVGtVOWZEVGxtb2N1dUpHWl9iOTN0MGtCRVo4RGVkakFFYW4xMy1UOTBSbTQ1RVZyOVNxYmVqMFFmVXZSUGJTRjEyd0lHOWg3VUZQSzJCNDhya0JHa3B6R2ZoellDaEhJQm9KSGZrcGpITDJWMVpwTDl0SS1LRWtDTUcyZ3VQLUxCUVcxWndjNUl6RVd5QkV0b0hSVlBNQ1p3aFRyX0Q0QkLSAcwBQVVfeXFMUHYydXdKa1h4NGxvTDI4elZaOHZud2kweTFxT010bzlrVW1HM1EzYW1pSS04V3lyMlVWc0FBMnFjSDZ6WUU5TVR3bllHb1Y0anE1LVVnV2lyNFNlQURLQXJCemtMTlpfbC1lblRIVUFERm92ZVpTcHJ0RmdlSktjQVl4bVh2X25QNU4tRk4ycEh3RmxPamNPaHJodjVCM3hVVml3cGk2aXY5Nm1nVFVXa21iVWJBdWNjbktiRl9ScFNNZS1EVkhaSkxqUTJC?oc=5",
-        "date": "2026-12-15",
+        "title": "China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media",
+        "summary": "China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWt4VnNJcmFPdUlUeVR6aVh2Y0RsNXVta2o4b21yaDV3dWotcmFFTHJaSUVEUjB6Q3NQNHlXWXNGT0s1eF9pQVNGWVhfRVJCeUlEcmNPUEtOVkV1dHg1eERKLTVrYTkxZWJQcjJ0WjJZeHRYcjg0TUxkYlRQR3R1ZVNRX3BBbS1pSWppSnRJSU8wUDRGZEoyNm5TZVdkRjB4cDRfTUhzQVZWd28wZ2FSNjRhWkNPZUdubkE?oc=5",
+        "date": "2026-12-16",
         "source": "Google News RSS",
         "source_query": "China+weather+warning+travel",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "306e4e34e70b"
+        "_hash": "afbb7daf5802"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -442,10 +442,10 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-24] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
-    "travel_industry": "- [2026-12-24] China expands services to attract overseas tourists - China Daily Global Edition\n  China expands services to attract overseas tourists China Daily Global Edition\n- [2026-12-23] Chinese travelers help lift Australia's tourism sector - chinadailyhk\n  Chinese travelers help lift Australia's tourism sector chinadailyhk\n- [2026-12-23] Riding the rails into northeast China's winter tourism boom - Xinhua\n  Riding the rails into northeast China's winter tourism boom Xinhua",
-    "destination_news": "- [2026-12-24] Chinese cuisine enters Unesco intangible cultural heritage list - The Manila Times\n  Chinese cuisine enters Unesco intangible cultural heritage list The Manila Times\n- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-22] Exhibition highlights China's efforts to recover relics - China Daily\n  Exhibition highlights China's efforts to recover relics China Daily",
-    "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
+    "visa_policy": "- [2026-12-25] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+    "travel_industry": "- [2026-12-24] China expands services to attract overseas tourists - China Daily Global Edition\n  China expands services to attract overseas tourists China Daily Global Edition\n- [2026-12-23] Riding the rails into northeast China's winter tourism boom - Xinhua\n  Riding the rails into northeast China's winter tourism boom Xinhua\n- [2026-12-22] Why Roger Federer, Novak Djokovic and international tourists flock to China’s tailors - Global Times\n  Why Roger Federer, Novak Djokovic and international tourists flock to China’s tailors Global Times",
+    "destination_news": "- [2026-12-23] National Museum displays China’s recovered treasures - Asia News Network\n  National Museum displays China’s recovered treasures Asia News Network\n- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-22] Exhibition highlights China's efforts to recover relics - China Daily\n  Exhibition highlights China's efforts to recover relics China Daily",
+    "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media"
   },
   "sources": {
     "State Council 57-country notice": 1,
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-24T20:45:45.032435+00:00"
+  "official_state_checked_at": "2026-12-25T03:16:12.688620+00:00"
 }
