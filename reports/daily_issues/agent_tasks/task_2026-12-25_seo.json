@@ -3,7 +3,7 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2026-12-25_seo",
   "created_at": "2026-12-25T03:54:34.752051+00:00",
-  "updated_at": "2026-12-25T03:54:35.192421",
+  "updated_at": "2026-12-25T18:14:49.660425",
   "target_date": "2026-12-25",
   "issue_count": 1,
   "severity_summary": {
@@ -14,13 +14,13 @@
   },
   "issues": [
     {
-      "id": "site_health-521f858f2169d086",
+      "id": "site_health-c22abd8d5ad1f33",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
-      "page": "content/posts/7-day-china-itinerary.md",
-      "file": "content/posts/7-day-china-itinerary.md",
-      "evidence": "Meta description过长(184字符)",
+      "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+      "evidence": "Meta description过长(182字符)",
       "recommended_action": "Review and remediate the reported issue.",
       "severity": "medium",
       "agent": "seo",
@@ -31,17 +31,17 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2026-12-25T03:54:34.750612+00:00"
+      "detected_at": "2026-12-25T18:14:49.461967+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-521f858f2169d086",
+    "id": "site_health-c22abd8d5ad1f33",
     "type": "meta_description_too_long",
     "title": "meta_description_too_long",
     "description": "meta_description_too_long",
-    "page": "content/posts/7-day-china-itinerary.md",
-    "file": "content/posts/7-day-china-itinerary.md",
-    "evidence": "Meta description过长(184字符)",
+    "page": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+    "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+    "evidence": "Meta description过长(182字符)",
     "recommended_action": "Review and remediate the reported issue.",
     "severity": "medium",
     "agent": "seo",
@@ -52,7 +52,7 @@
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2026-12-25T03:54:34.750612+00:00"
+    "detected_at": "2026-12-25T18:14:49.461967+00:00"
   },
   "expected_actions": [
     "manual_review"
@@ -61,7 +61,7 @@
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
-    "completed_at": "2026-12-25T03:54:35.192433",
+    "completed_at": "2026-12-25T18:14:49.660436",
     "note": "resolved=0, need_manual=0, failed=0"
   }
 }
