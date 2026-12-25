@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T14:14:33+00:00",
+  "generated_at": "2026-12-25T14:11:25+00:00",
   "counts": {
-    "collected": 1361,
+    "collected": 1375,
     "failed": 0,
-    "passed": 1361,
+    "passed": 1375,
     "skipped": 0,
     "baseline": 0,
     "new_failures": 0,
