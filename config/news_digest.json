@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-25T20:44:06.192096+00:00",
-  "last_updated_date": "2026-12-25",
+  "last_updated": "2026-12-26T03:12:54.888829+00:00",
+  "last_updated_date": "2026-12-26",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,7 +9,7 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -117,15 +117,15 @@
     ],
     "travel_industry": [
       {
-        "title": "China's winter tourism gains momentum as ski resorts, hot springs draw visitors - 巴士的報",
-        "summary": "China's winter tourism gains momentum as ski resorts, hot springs draw visitors 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdlVnSkZwdjJBM2xVSC11YTAwT19VM2tkOTJfT1lOY1FORTBhN0dTb1VkbVVvcTlWMFFMYWlOVWh0Q01sZzJpVkhkQkxTRWozUldZTVVWbDdyNmtZZ3puSXNWaDJiQWpvdXFaZy1wbE0zQlFTY3hmNm81Ykl1MkY0QVhRUDczRjFtcXI2TjExRWFDc1M3Si01XzRnTTF0TV9QeUhwYXFtYm95M2Fkd2pCbFFMNHBYX3Nud0RUY05FeDBKVXBWOHltOA?oc=5",
-        "date": "2026-12-25",
+        "title": "Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News",
+        "summary": "Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjZuRE91Wkh0MUVFQWdSLXFvWmRRY2VweERWOUxYV3ZIT2RlUlM4YUJZbU0zMmtBTldsX0MycHR3SUhkYzdGZVdQQ1dEN2tIbjRjMkctMUFybXBuVDM0TTd3cWl3WTIwNUg4R0E3NlVJcjZJSVdYVV9iYk4yMUt4MFRfSlZ1MTBUUVdBU0RLUVptdjgzVUg0anJ5Q21sbEFsc0tZWUstcWhzV29kSWVPSA?oc=5",
+        "date": "2026-12-26",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "58e070bbe391"
+        "_hash": "da54bde0436f"
       },
       {
         "title": "China expands services to attract overseas tourists - China Daily Global Edition",
@@ -251,17 +251,6 @@
         "_hash": "7b86d952d8ee"
       },
       {
-        "title": "Exhibition highlights China's efforts to recover relics - China Daily",
-        "summary": "Exhibition highlights China's efforts to recover relics China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43aTVuTkdUVkhBVTNiSHg5UW9ReDhTMXhRQzBSd2NkRXUtOFJGMHdHTTZHN3g3RE5kS3RyNkhyRXpnVjhFM19SazkyUElWLWNIQ1ZnOWlBWFNiWGxsT2hQTW5scnNXYk5RY282WHBsLXJuV3dPdzI3b3JpeFRXUQ?oc=5",
-        "date": "2026-12-22",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "5ab88c3eaa86"
-      },
-      {
         "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
         "summary": "Chinese cuisine gains Unesco cultural heritage status BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85RlBvRXRkc1FBWUNXdWtvQVY5N29Sb3RaSHlPMGVkT3NPekF5OHJTVGhlRkRwWTFHNUQ3Y25UWE9wU2V5enJBR1NNNnROdTNVT2ZtaFNsSk9mdWc?oc=5",
@@ -306,6 +295,17 @@
         "_hash": "ddef6c0eb336"
       },
       {
+        "title": "ICE repatriates 58 objects of cultural heritage to the People’s Republic of China - ICE | U.S. Immigration and Customs Enforcement (.gov)",
+        "summary": "ICE repatriates 58 objects of cultural heritage to the People’s Republic of China ICE | U.S. Immigration and Customs Enforcement (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWkJFSVlqejhUaTZUank3TWMxVzM2Y0h0d3RnTXB3MlVFV28wS3JTa3BHalEtTDVJaEdRalpHYTV6bXhDaGpVdFpuNDM2LUtnQnRiLTFCVjdBVGFmbW9xNmFXZWJPcWtwRTk5WHVuNzVKeFpDYmJEd1IxTkswV1hDWU0tV2lfMjFtRlplX29IbVpaemMyOWxQRVZZN3g0VjNHZWxV?oc=5",
+        "date": "2026-09-30",
+        "source": "Google News RSS",
+        "source_query": "China+cultural+heritage+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "a7e960271e22"
+      },
+      {
         "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - Resident™ Magazine",
         "summary": "China Travel News Highlights Emerging Destinations Attracting More Visitors Resident™ Magazine",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2lXUElvTzlTQlR5Mmk4T1huV25XejlPZjFqWGUtRU1oVFU3SUd3WXY4Tm4zX2dpMXZ4SkVpbHFMQ2FGWE1FNU5aSmpjeVRoRV94Y0NuZHZvVWdFWHExQlZENnpWeXZPaFZ5VWJvLUdOYUE1RGZXRDNZeGh4eVBLODNjbXNUNUp2aTVqWjB1bHhPbWdLQm1kM254UGMtbC1kaFB3TUpMX0hwdkF5cXNfcGFsMnFvUzRIVlpMaTJjLWNwdw?oc=5",
@@ -317,17 +317,6 @@
         "_hash": "0523b9c3744f"
       },
       {
-        "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
-        "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
-        "date": "2026-09-04",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "a4a3bb151462"
-      },
-      {
         "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
         "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
@@ -337,6 +326,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "50db6fcb2739"
+      },
+      {
+        "title": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive - South China Morning Post",
+        "summary": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmhuUUJvYmNtMEhiR21pR2tRMzJYUk54bHdHUUZxTlNreTVkVWlzQlVFUS1VLTMzdXlQZDdYTUV6QkljTllPWTU0NzNvOUppNWI3V3FoR0VaLTFvQV9KN2daRmI4Qlg2eFppOURaT21nZDlxZkRvd3V2UV81Tk5zdHBObWJ6ckEwQXhOLXRJS19UREdPUTZQdElXbWVwRDFqQVJXYUgwVHpiSHpXVWtLLW15Smw5d0pEeGJYbdIBvAFBVV95cUxQX2ZOVFd1YjF6am12T0kycVBjbVB1dFBRMnRib0xkSk1BbFJRWU5sVlIwMXk5dDZNY1VKNFVKeTBtaDhjektjeEN2WWw1ZHFFdS1pNkhlb0RoRlZVam9FNHhXckNPaFZFeU9MUnJMQTRsU3BPRU1JLUYxOElzc0MtdEh0R2owT2FMOGxNSV9ZNlBwdGhzcV9QR0R5Q0c5T2dwc205a2Jidk1vOGFRcG9ra1BJN2NRY3AtZy1ncQ?oc=5",
+        "date": "2026-06-16",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "94aac9bc0109"
       }
     ],
     "safety_alerts": [
@@ -442,9 +442,9 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-25] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
-    "travel_industry": "- [2026-12-25] China's winter tourism gains momentum as ski resorts, hot springs draw visitors - 巴士的報\n  China's winter tourism gains momentum as ski resorts, hot springs draw visitors 巴士的報\n- [2026-12-24] China expands services to attract overseas tourists - China Daily Global Edition\n  China expands services to attract overseas tourists China Daily Global Edition\n- [2026-12-23] Riding the rails into northeast China's winter tourism boom - Xinhua\n  Riding the rails into northeast China's winter tourism boom Xinhua",
-    "destination_news": "- [2026-12-23] National Museum displays China’s recovered treasures - Asia News Network\n  National Museum displays China’s recovered treasures Asia News Network\n- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-22] Exhibition highlights China's efforts to recover relics - China Daily\n  Exhibition highlights China's efforts to recover relics China Daily",
+    "visa_policy": "- [2026-12-26] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+    "travel_industry": "- [2026-12-26] Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News\n  Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News\n- [2026-12-24] China expands services to attract overseas tourists - China Daily Global Edition\n  China expands services to attract overseas tourists China Daily Global Edition\n- [2026-12-23] Riding the rails into northeast China's winter tourism boom - Xinhua\n  Riding the rails into northeast China's winter tourism boom Xinhua",
+    "destination_news": "- [2026-12-23] National Museum displays China’s recovered treasures - Asia News Network\n  National Museum displays China’s recovered treasures Asia News Network\n- [2026-12-22] Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 - Arabian Business\n  Saudi Arabia and UAE set to be fastest-growing business travel destinations after China in 2027 Arabian Business\n- [2026-12-02] Chinese cuisine gains Unesco cultural heritage status - BBC\n  Chinese cuisine gains Unesco cultural heritage status BBC",
     "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
   },
   "sources": {
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-25T20:44:06.192258+00:00"
+  "official_state_checked_at": "2026-12-26T03:12:54.889007+00:00"
 }
