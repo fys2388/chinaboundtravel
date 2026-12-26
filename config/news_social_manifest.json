@@ -8,14 +8,6 @@
       ],
       "success": false
     },
-    "fa31abf1d061": {
-      "title": "U.S. Adds Wrongful Detention Warning to China Travel Advisor",
-      "posted_at": "2026-11-25T09:41:20.083385+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "e848ebb2cc94": {
       "title": "Mercedes readies 2030 strategy update with China at its core",
       "posted_at": "2026-12-09T12:29:03.362643+00:00",
@@ -31,14 +23,6 @@
         "x"
       ],
       "success": true
-    },
-    "7a3227c9b470": {
-      "title": "Iran exempts ships from India, China, Iraq, Qatar from Hormu",
-      "posted_at": "2026-11-25T09:41:17.872590+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
@@ -62,14 +46,6 @@
     "cf9e85885c3a": {
       "title": "Shipping from China to Australia [Updated November 2026 ] - ",
       "posted_at": "2026-11-30T09:36:45.736337+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
-    "c9915ae30a33": {
-      "title": "Only a fraction of World Heritage sites are in Africa. China",
-      "posted_at": "2026-11-25T09:41:25.198397+00:00",
       "platforms": [
         "x"
       ],
@@ -114,30 +90,6 @@
         "x"
       ],
       "success": false
-    },
-    "4c49ad7b8794": {
-      "title": "Chongqing and Sichuan Unveil Tourism Routes Linking Europe, ",
-      "posted_at": "2026-11-25T09:41:17.372102+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "600591d119fa": {
-      "title": "Why Australia is a goldmine for China's inbound tourism - Ch",
-      "posted_at": "2026-11-25T09:41:22.573513+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "b3fc167c7042": {
-      "title": "Chinese Archaeologists Announce Findings From Four Key Sites",
-      "posted_at": "2026-11-25T09:41:24.447843+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "979fc4379d64": {
       "title": "Nha Trang – Khanh Hoa Brings Its Tourism Story to China, Sta",
@@ -498,14 +450,11 @@
     },
     "2470bfb5fb1a": {
       "title": "Chinese cuisine gains Unesco cultural heritage status - BBC",
-      "posted_at": "2026-12-04T01:52:53.932858+00:00",
+      "posted_at": "2026-12-26T07:03:57.055419+00:00",
       "platforms": [
-        "x",
-        "facebook",
-        "instagram",
-        "pinterest"
+        "x"
       ],
-      "success": true
+      "success": false
     },
     "b3c42ebf72b8": {
       "title": "China Extends Unilateral Visa-Free Policy for 49 Countries T",
@@ -905,11 +854,11 @@
     },
     "306e4e34e70b": {
       "title": "Freezing blizzards shut down central China with 830-plus fli",
-      "posted_at": "2026-12-15T20:06:58.954618+00:00",
+      "posted_at": "2026-12-26T07:03:54.383252+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "e0e95193bbcb": {
       "title": "Geopolitics and the geometry of global trade: December 2026 ",
@@ -1049,11 +998,11 @@
     },
     "4b8c08f3747d": {
       "title": "China: Hainan Island expands visa-free entry to 20 more coun",
-      "posted_at": "2026-12-19T05:59:53.633876+00:00",
+      "posted_at": "2026-12-26T07:03:53.908686+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "a26aba327da4": {
       "title": "Life Power List 2026: China’s draw grows on affordable eats,",
@@ -1326,9 +1275,17 @@
         "x"
       ],
       "success": true
+    },
+    "da54bde0436f": {
+      "title": "Kim Jong Un opens ski resort on China border, a centerpiece ",
+      "posted_at": "2026-12-26T07:03:56.500236+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-25T07:30:37.434084+00:00",
-  "total_posts": 161,
-  "total_failures": 158
+  "last_run": "2026-12-26T07:03:57.055440+00:00",
+  "total_posts": 156,
+  "total_failures": 161
 }
