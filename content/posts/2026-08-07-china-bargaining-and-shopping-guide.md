@@ -22,7 +22,7 @@ weight: "1"
 cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/general/china-bargaining-and-shopping-guide.webp"
 categories: ["shopping", "travel"]
-last_updated: "2026-12-24"
+last_updated: "2026-12-26"
 
 ---
 ## Introduction
