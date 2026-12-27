@@ -221,3 +221,5 @@ One less thing to stress about. And that's often welcome. Before you land, make 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
+- [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)

@@ -125,6 +125,8 @@ China is a vast and diverse country with something to offer everyone. Whether yo
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## Related Reading
 
 - [Ele.Me China 2026: Meituan & Ele.me](/posts/chinese-food-delivery-meituan-eleme-guide/)

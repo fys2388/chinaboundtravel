@@ -187,3 +187,5 @@ Where you stay shapes a city trip. Comparing hotel options across platforms help
 - [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)

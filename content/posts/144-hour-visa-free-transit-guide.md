@@ -326,6 +326,8 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
 
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
+
 ## FAQ
 
 ### Is china 240 hour transit visa still valid in 2026?
