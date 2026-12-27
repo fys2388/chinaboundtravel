@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-27T14:43:27.538308+00:00",
+  "last_updated": "2026-12-27T19:55:02.895651+00:00",
   "last_updated_date": "2026-12-27",
-  "total_items": 38,
+  "total_items": 39,
   "digest": {
     "visa_policy": [
       {
@@ -93,15 +93,26 @@
         "_hash": "4d309977dd08"
       },
       {
-        "title": "China's 240-hour visa-free transit policy - English.gov.cn",
-        "summary": "China's 240-hour visa-free transit policy English.gov.cn",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
-        "date": "2026-08-21",
+        "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
+        "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
+        "date": "2026-12-01",
         "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
+        "source_query": "China+passport+policy+update",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "007efa1b5d47"
+        "_hash": "98bb2ff433bf"
+      },
+      {
+        "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
+        "summary": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why IMI Daily",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNVNnpuRFZ1NmtKMGRyeUw3cENEUWdweTFGVmVTRUJUc1U0VWgtUjFGV3pIbVpicFJUODNxV0J4UlZ5T0p3WEZsZ3lveDBkTHhSQ0NySU5aZmYtYUMxODBRUk16Y2MtbnNfb2hOTVFLdGRxTW9LS0JwdlAzSHNXSGtaYWRzNHBKY2lnSlNoLVpYdERNQWVHQm1Ub1VncEVnZ0VGOHEta1BpRTVmUkJueVdLcjA4VjhJNHdOeUN6ZkY3QXc?oc=5",
+        "date": "2026-09-16",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "b3108c5c4f88"
       }
     ],
     "travel_industry": [
@@ -172,17 +183,6 @@
         "_hash": "808aeb375cc8"
       },
       {
-        "title": "Could inbound tourism be China's next economic growth engine? - CNBC",
-        "summary": "Could inbound tourism be China's next economic growth engine? CNBC",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPREljRUNCWmxXa3RWSW8xTnRFaGJWSVMwaGlQT2Q3eW1MLVlGV29UbEtqb1pDUjAzQVltdzFacjg3czl4MmRwaDRXc0p0WXVlbGR5bjBLdGpOU0RwbS11UUlGQm1QYU9XNlFZRjMyWmhBVy0xcFRSd0lfczdzbGdld214RjVLbXdJQmx3MTFMNFg0YmZYWUZUMFNyWkZQM3FScTlpMmp3MVpPMUVVbHc?oc=5",
-        "date": "2026-12-10",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "7d9859d2ab5a"
-      },
-      {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
         "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
@@ -214,6 +214,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "24e164f507d2"
+      },
+      {
+        "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
+        "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
+        "date": "2026-10-02",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "f9c470f71dbe"
       }
     ],
     "destination_news": [
@@ -240,15 +251,15 @@
         "_hash": "a8bd7c3b933c"
       },
       {
-        "title": "Leveraging classrooms to pass on heritage - China Daily",
-        "summary": "Leveraging classrooms to pass on heritage China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBldXJxSDZidE50aGlwRmFCYjBtVncwLVpaSjhwcTlGcXZJaUxMamJReDBpVEVfQ3J3RXVTclFjTF81WXNVRWN5MDl0b1dYbkpkSUhoWUl1NGFBeWdLU2dPd0xuZlQwTjhNTzhBVi1SR09kOFk0b0hlaDE1dGxvdw?oc=5",
+        "title": "China regains 2,300-year-old silk manuscript volume from US - CGTN",
+        "summary": "China regains 2,300-year-old silk manuscript volume from US CGTN",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjZkVmNnX0d0bWYtc0pXMndPVmItZDlUdVJmUXlXQ1M3OEZSSEVqZlZLYjc2MVpXc3FXeVdDSXNwejJkQ2xmTmxkTUpMcDdRaERNcy1DZ1o4Y3R6QkJsS0NVVzBMQmZVYWZjMklERzVGVlZXTGRCTHVtbkZuZnlyY19mSlpNMnZJeWdJSTdNNXNXRG1iSHhuQ1dwc09IM002N3VRVUlNOTliVjVSVWNNX3IzRm9ZQjg?oc=5",
         "date": "2026-12-26",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "29949106953e"
+        "_hash": "0a1deb289e0d"
       },
       {
         "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
@@ -262,6 +273,17 @@
         "_hash": "215ac4bf6d29"
       },
       {
+        "title": "The World’s Highest Bridge Just Opened—and You Can Walk Across a Glass Platform or Bungee Jump 2,000 Feet Above a Canyon - Travel + Leisure",
+        "summary": "The World’s Highest Bridge Just Opened—and You Can Walk Across a Glass Platform or Bungee Jump 2,000 Feet Above a Canyon Travel + Leisure",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnl0Q0F1WlRyUDkxWjlPdWFCd1JrN2o3djFPaGJaQ2U5VlNPV2FLVFhoazJYaXgzT2JsVFZtYk93RFJnUERPMXBoeHViODR0TGVkZUlBYWNIZC14Ykd0MXEtOTRzLU1jSkh1NXZGZmlLVUZRY1RORXk0Y0FiRUZuSkpDS2tVdnJhRWZQaW10ckFISTRTV1E?oc=5",
+        "date": "2026-11-30",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "7d32c872c9a7"
+      },
+      {
         "title": "15 of the best China tours - The Times",
         "summary": "15 of the best China tours The Times",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFNaai1RNHl1VGo3TGQ1SWhEOUFuU2xUbjFLTDBjVENHa3dUSC13dW93RDF4SE9rRmxkRTZqRS1HOGJlWHBVVGdFbEx3ell5TmN4enJOX2FrNDA3VTJkdktVREZGR1ZGaHdoSGJoekVVNmhQWmZxcG5razlyMkJ3czBpd0dudHV6TjZVOGFHMDN6RE0?oc=5",
@@ -271,6 +293,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "295912ca76ac"
+      },
+      {
+        "title": "ZXMOTO motorcycle founder sets Guinness record for longest ride on open water - China Daily",
+        "summary": "ZXMOTO motorcycle founder sets Guinness record for longest ride on open water China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtcnN0eEtzOHJOYkRNTUZ4QndhbGw2Y1NxNVZSX3pZa3RJRXlJMkZWZjhkb0JZZmhyZ3NaRFEtYUd1NWFZSFpxRmI4UUxNRng1SlpmM3lhZnRuNWMzS2lYZHNYVVhneXFvMmNyMjNkVWctekJQeVh2ZW9LNmlydw?oc=5",
+        "date": "2026-10-25",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "2befc88d438f"
       },
       {
         "title": "Americans could be detained for years in popular travel destination, officials warn - Fox News",
@@ -304,28 +337,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "0523b9c3744f"
-      },
-      {
-        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
-        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
-        "date": "2026-07-23",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "50db6fcb2739"
-      },
-      {
-        "title": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive - South China Morning Post",
-        "summary": "On This Day | In 2016, ‘China’s Disneyland’ opens in Shanghai – SCMP archive South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmhuUUJvYmNtMEhiR21pR2tRMzJYUk54bHdHUUZxTlNreTVkVWlzQlVFUS1VLTMzdXlQZDdYTUV6QkljTllPWTU0NzNvOUppNWI3V3FoR0VaLTFvQV9KN2daRmI4Qlg2eFppOURaT21nZDlxZkRvd3V2UV81Tk5zdHBObWJ6ckEwQXhOLXRJS19UREdPUTZQdElXbWVwRDFqQVJXYUgwVHpiSHpXVWtLLW15Smw5d0pEeGJYbdIBvAFBVV95cUxQX2ZOVFd1YjF6am12T0kycVBjbVB1dFBRMnRib0xkSk1BbFJRWU5sVlIwMXk5dDZNY1VKNFVKeTBtaDhjektjeEN2WWw1ZHFFdS1pNkhlb0RoRlZVam9FNHhXckNPaFZFeU9MUnJMQTRsU3BPRU1JLUYxOElzc0MtdEh0R2owT2FMOGxNSV9ZNlBwdGhzcV9QR0R5Q0c5T2dwc205a2Jidk1vOGFRcG9ra1BJN2NRY3AtZy1ncQ?oc=5",
-        "date": "2026-06-16",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "94aac9bc0109"
       }
     ],
     "safety_alerts": [
@@ -366,7 +377,7 @@
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
         "summary": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTG1xazZrSHFpQTZMMllUU0paTmJ6aTg4Rzh5VHRXVkU5TnI4Vkt3a2xRSnJwR1ZDU0R4T0FiQzkxeDZNdzd0T0QtQnY1eW9zZkh0NmdCOEdQVXNpWVllNHd2TVJPM196Ulc2emQ3QV9ha0dCX0d2RllQYVU4SWZkVUoybVhkNmhycEZncHEwdzJNQ09pd1I4bXln?oc=5",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "source": "Google News RSS",
         "source_query": "China+travel+safety+alert",
         "category": "safety_alerts",
@@ -433,12 +444,12 @@
   "llm_summary": {
     "visa_policy": "- [2026-12-27] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
     "travel_industry": "- [2026-12-27] China's New Year tourism market heats up - 巴士的報\n  China's New Year tourism market heats up 巴士的報\n- [2026-12-27] Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers - The Star\n  Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers The Star\n- [2026-12-26] Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News\n  Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News",
-    "destination_news": "- [2026-12-27] China recovers final volume of 2,300-year-old classical text from the US - South China Morning Post\n  China recovers final volume of 2,300-year-old classical text from the US South China Morning Post\n- [2026-12-27] Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報\n  Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection 巴士的報\n- [2026-12-26] Leveraging classrooms to pass on heritage - China Daily\n  Leveraging classrooms to pass on heritage China Daily",
+    "destination_news": "- [2026-12-27] China recovers final volume of 2,300-year-old classical text from the US - South China Morning Post\n  China recovers final volume of 2,300-year-old classical text from the US South China Morning Post\n- [2026-12-27] Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報\n  Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection 巴士的報\n- [2026-12-26] China regains 2,300-year-old silk manuscript volume from US - CGTN\n  China regains 2,300-year-old silk manuscript volume from US CGTN",
     "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 37
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -452,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-27T14:43:27.538505+00:00"
+  "official_state_checked_at": "2026-12-27T19:55:02.895843+00:00"
 }
