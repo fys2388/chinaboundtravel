@@ -1,12 +1,12 @@
 {
   "source": "buffer_api",
-  "pull_time": "2026-12-26T12:03:53.163862",
-  "data_date": "2026-12-26",
+  "pull_time": "2026-12-27T12:18:10.208803",
+  "data_date": "2026-12-27",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_posts": 20,
-    "total_impressions": 29,
+    "total_impressions": 0,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -14,11 +14,43 @@
   },
   "posts": [
     {
-      "id": "6b2f67662b0a8710742561f2",
-      "text": "Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&utm_campaign=cbt_soci",
+      "id": "6b30b6f0eecc05c0d3d92673",
+      "text": "Is China Safe for Tourists in 2026? Honest\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-27T08:58:04.560Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b30b6ec6a8dfd2bf7920389",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shan",
+      "platform": "facebook",
+      "channel_name": "ChinaBound Travel",
+      "published_at": "2026-12-27T08:58:04.467Z",
+      "status": "sent",
+      "metrics_available": true,
+      "has_impression_metric": true,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "engagement_rate": 0.0
+    },
+    {
+      "id": "6b30b6e908ffecf39ecf600e",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\n· China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_me",
       "platform": "instagram",
       "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-26T09:07:27.787Z",
+      "published_at": "2026-12-27T08:58:10.247Z",
       "status": "sent",
       "metrics_available": false,
       "has_impression_metric": false,
@@ -30,11 +62,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2f67639150bd720a926bbc",
-      "text": "Is China Safe for Tourists in 2026? Honest → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=x&utm_medium=social&utm_campaign=cb",
+      "id": "6b30b6b0eecc05c0d3d9180c",
+      "text": "🗺️ DESTINATION UPDATE\n\nChina regains 2,300-year-old silk manuscript volume from US - CGTN\n\nChina regains 2,300-year-old silk manuscript volume from US CGTN\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #Vi",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-26T09:06:16.155Z",
+      "published_at": "2026-12-27T08:57:03.381Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -46,11 +78,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2f675f73b72b98a400e5b8",
-      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026 → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=x&utm_medium=social&utm_camp",
+      "id": "6b30b6ae6a8dfd2bf791f8b1",
+      "text": "🗺️ DESTINATION UPDATE\n\nLeveraging classrooms to pass on heritage - China Daily\n\nLeveraging classrooms to pass on heritage China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #VisitChina #TravelChina ",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-26T09:06:16.114Z",
+      "published_at": "2026-12-27T08:57:03.415Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -62,11 +94,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2f66db73b72b98a4008e05",
-      "text": "📊 INDUSTRY NEWS\n\nKim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News\n\nKim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News\n\nS",
+      "id": "6b30b6ac37f76de5f0cdd224",
+      "text": "📊 INDUSTRY NEWS\n\nChina expands services to attract overseas tourists - China Daily\n\nChina expands services to attract overseas tourists China Daily\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #TourismNew",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-26T09:04:01.461Z",
+      "published_at": "2026-12-27T08:56:46.212Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -78,11 +110,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2ec0c020526577bb772274",
-      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261225&utm_co",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-25T21:15:29.802Z",
+      "id": "6b30b6aa6a8dfd2bf791f6d7",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n\nUruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 Vi",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-27T08:56:46.282Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -94,11 +126,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2e1bf19150bd720a264c2e",
-      "text": "Chinese Train Stations: Survival Guide for\n\n· Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_sou",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-25T09:32:57.156Z",
+      "id": "6b30004ceecc05c0d39ab54f",
+      "text": "How to Use Alipay & WeChat Pay in China 2026 → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_co",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-26T19:58:46.034Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -110,11 +142,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2e1be51444d0e1aa329e04",
-      "text": "China Food Guide: Must-Try Dishes &\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=ig&utm_medium=s",
-      "platform": "instagram",
-      "channel_name": "chinaboundtravel",
-      "published_at": "2026-12-25T09:32:53.666Z",
+      "id": "6b3000442b0a8710745e8db4",
+      "text": "Alipay vs WeChat Pay: Which Payment App → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/?utm_source=x&utm_medium=social&utm_campaign=cbt_soci",
+      "platform": "twitter",
+      "channel_name": "fys2388",
+      "published_at": "2026-12-26T19:58:31.155Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -126,11 +158,11 @@
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2e1b9c6a8dfd2bf7ad4b18",
-      "text": "🗺️ DESTINATION UPDATE\n\nNational Museum displays China’s recovered treasures - Asia News Network\n\nNational Museum displays China’s recovered treasures Asia News Network\n\nSource: Google News RSS\n\n\n\n#Chi",
+      "id": "6b3000413b7750b7ea182339",
+      "text": "Where to Stay in China: Complete 2026 Guide → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=x_v1",
       "platform": "twitter",
       "channel_name": "fys2388",
-      "published_at": "2026-12-25T09:30:54.901Z",
+      "published_at": "2026-12-26T19:58:31.183Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -138,15 +170,15 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 0,
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2e1b991190b2fe847e426e",
-      "text": "📊 INDUSTRY NEWS\n\nWhy Roger Federer, Novak Djokovic and international tourists flock to China’s tailors - Global Times\n\nWhy Roger Federer, Novak Djokovic and international tourists flock to China’s tai",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-25T09:30:54.995Z",
+      "id": "6b300048e8f6f9c9e76618be",
+      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nAlipay in China: Setup & Payment Tips (2026)\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/alipay-for-foreigner",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-27T06:58:46.120Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -154,15 +186,15 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 0,
       "engagement_rate": 0.0
     },
     {
-      "id": "6b2e1b981444d0e1aa32866a",
-      "text": "📊 INDUSTRY NEWS\n\nChina expands services to attract overseas tourists - China Daily Global Edition\n\nChina expands services to attract overseas tourists China Daily Global Edition\n\nSource: Google News R",
-      "platform": "twitter",
-      "channel_name": "fys2388",
-      "published_at": "2026-12-25T09:30:54.902Z",
+      "id": "6b2f675bb240e18b87d419b3",
+      "text": "China Food Guide: Must-Try Dishes &\n\nChina Food Guide: Must-Try Dishes &\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-",
+      "platform": "pinterest",
+      "channel_name": "Joranchinatravel",
+      "published_at": "2026-12-26T20:06:16.426Z",
       "status": "sent",
       "metrics_available": true,
       "has_impression_metric": true,
@@ -170,7 +202,7 @@
       "comments": 0,
       "shares": 0,
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 0,
       "engagement_rate": 0.0
     },
     {
@@ -300,50 +332,24 @@
       "clicks": 0,
       "impressions": 0,
       "engagement_rate": 0.0
-    },
-    {
-      "id": "6b2a2652b73269c5662ed7d0",
-      "text": "China 144 Hour Transit Visa: Complete Guide\n\nChina 144 Hour Transit Visa: Complete Guide\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/144-hour-visa-free-tra",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-22T20:27:17.248Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
-    },
-    {
-      "id": "6b276ef3425e7504c48426fe",
-      "text": "Chinese Train Stations: Survival Guide for\n\nChinese Train Stations: Survival Guide for\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-surviv",
-      "platform": "pinterest",
-      "channel_name": "Joranchinatravel",
-      "published_at": "2026-12-20T19:05:32.592Z",
-      "status": "sent",
-      "metrics_available": true,
-      "has_impression_metric": true,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "clicks": 0,
-      "impressions": 0,
-      "engagement_rate": 0.0
     }
   ],
   "by_platform": {
+    "facebook": {
+      "posts": 2,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0
+    },
     "instagram": {
-      "posts": 4,
+      "posts": 1,
       "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
     "twitter": {
-      "posts": 6,
-      "impressions": 29,
+      "posts": 7,
+      "impressions": 0,
       "clicks": 0,
       "likes": 0
     },
@@ -363,6 +369,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 0,
-    "data_date": "2026-12-26"
+    "data_date": "2026-12-27"
   }
 }
