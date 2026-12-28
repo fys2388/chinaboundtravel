@@ -1,6 +1,6 @@
 # SYN-001 内容-社媒协同机制报告
 
-**生成时间**: 2026-12-21 04:41:35
+**生成时间**: 2026-12-28 05:21:35
 **协同ID**: SYN-001
 **机制**: 高表现内容自动进入社媒优先分发队列
 
@@ -39,16 +39,16 @@
 
 | 排名 | 平台 | 文章标题 | 发布时间 | 优先级 | 推荐Hook |
 |------|------|---------|----------|--------|----------|
-| 1 | pinterest | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-22 | high | Essential China trav |
-| 2 | x | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-22 | high | Research-backed fact |
-| 3 | facebook | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-22 | high | What travelers disco |
-| 4 | instagram | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-22 | high | What travelers disco |
-| 5 | pinterest | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-22 | high | Essential China trav |
-| 6 | x | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-22 | high | Research-backed fact |
-| 7 | facebook | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-22 | high | What travelers disco |
-| 8 | instagram | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-22 | high | What travelers disco |
-| 9 | pinterest | 2026 06 23 Sichuan Hotpot Guide History  | 2026-12-23 | high | Essential China trav |
-| 10 | x | 2026 06 23 Sichuan Hotpot Guide History  | 2026-12-23 | high | Research-backed fact |
+| 1 | pinterest | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-29 | high | Essential China trav |
+| 2 | x | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-29 | high | Research-backed fact |
+| 3 | facebook | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-29 | high | What travelers disco |
+| 4 | instagram | 2026 06 22 Shanghai Beyond The Bund Hidd | 2026-12-29 | high | What travelers disco |
+| 5 | pinterest | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-29 | high | Essential China trav |
+| 6 | x | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-29 | high | Research-backed fact |
+| 7 | facebook | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-29 | high | What travelers disco |
+| 8 | instagram | 2026 05 26 Is China Safe For Tourists 20 | 2026-12-29 | high | What travelers disco |
+| 9 | pinterest | 2026 06 23 Sichuan Hotpot Guide History  | 2026-12-30 | high | Essential China trav |
+| 10 | x | 2026 06 23 Sichuan Hotpot Guide History  | 2026-12-30 | high | Research-backed fact |
 
 ---
 
@@ -92,4 +92,4 @@ Social Engine优先消费队列项
 ---
 
 *报告由SYN-001内容-社媒协同机制自动生成*
-*生成时间: 2026-12-21 04:41:35*
+*生成时间: 2026-12-28 05:21:35*

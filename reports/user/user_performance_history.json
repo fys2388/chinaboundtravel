@@ -616,8 +616,22 @@
       "metadata": {},
       "calculated": {},
       "segment": ""
+    },
+    {
+      "type": "page_engagement",
+      "page": "/posts/china-airport-transfer-guide/",
+      "title": "China Airport Transfer Guide (2026) | ChinaBound Travel",
+      "date": "2026-12-27",
+      "metrics": {
+        "pageviews": 18,
+        "sessions": 11,
+        "users": 0
+      },
+      "metadata": {},
+      "calculated": {},
+      "segment": ""
     }
   ],
   "version": "1.0",
-  "last_updated": "2026-12-21T04:41:35.829151"
+  "last_updated": "2026-12-28T05:21:35.709909"
 }

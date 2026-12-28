@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261221_044135",
-  "last_updated": "2026-12-21T04:41:35.800851",
+  "version": "2.0-20261228_052135",
+  "last_updated": "2026-12-28T05:21:35.680127",
   "keyword_rules": {
     "target_difficulty": "low_medium",
     "min_search_volume": 100,
@@ -116,7 +116,7 @@
     },
     {
       "pattern": "快速提升机会关键词",
-      "description": "发现 36 个排名在4-10之间的关键词，小幅优化即可进入Top 3",
+      "description": "发现 37 个排名在4-10之间的关键词，小幅优化即可进入Top 3",
       "recommendation": "优先优化这些关键词的页面，提升内链和内容质量",
       "keywords": [
         "https://www.chinaboundtravel.com/cancel/",
@@ -127,13 +127,5 @@
       ]
     }
   ],
-  "strategy_changes": [
-    {
-      "field": "best_keywords",
-      "reason": "基于GSC数据分析，更新最佳关键词排名",
-      "version": "2.1",
-      "timestamp": "2026-12-21T04:41:35.789218",
-      "evidence": "based on performance data analysis"
-    }
-  ]
+  "strategy_changes": []
 }

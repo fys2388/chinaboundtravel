@@ -1,6 +1,6 @@
 {
-  "version": "2.0-20261221_044135",
-  "last_updated": "2026-12-21T04:41:35.830298",
+  "version": "2.0-20261228_052135",
+  "last_updated": "2026-12-28T05:21:35.711182",
   "segmentation_rules": {
     "new_user": "首次访问，无历史记录",
     "returning_user": "7天内再次访问",

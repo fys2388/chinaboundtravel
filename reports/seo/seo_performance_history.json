@@ -3193,8 +3193,67 @@
         "is_optimization_candidate": false
       },
       "search_type": "web"
+    },
+    {
+      "type": "query",
+      "keyword": "240-hour visa-free china rules",
+      "date": "2026-12-25",
+      "metrics": {
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3
+      },
+      "metadata": {
+        "search_type": "web"
+      },
+      "calculated": {
+        "traffic_potential": 1.4,
+        "is_opportunity": false,
+        "is_optimization_candidate": 0
+      },
+      "page": "",
+      "search_type": "web"
+    },
+    {
+      "type": "page",
+      "keyword": "https://www.chinaboundtravel.com/categories/itinerary/",
+      "page": "https://www.chinaboundtravel.com/categories/itinerary/",
+      "date": "2026-12-25",
+      "metrics": {
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9.2
+      },
+      "metadata": {},
+      "calculated": {
+        "traffic_potential": 0.6400000000000006,
+        "is_opportunity": true,
+        "is_optimization_candidate": true
+      },
+      "search_type": "web"
+    },
+    {
+      "type": "page",
+      "keyword": "https://www.chinaboundtravel.com/categories/travel/page/2/",
+      "page": "https://www.chinaboundtravel.com/categories/travel/page/2/",
+      "date": "2026-12-25",
+      "metrics": {
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 13.5
+      },
+      "metadata": {},
+      "calculated": {
+        "traffic_potential": 0,
+        "is_opportunity": true,
+        "is_optimization_candidate": true
+      },
+      "search_type": "web"
     }
   ],
   "version": "1.0",
-  "last_updated": "2026-12-21T04:41:35.786920"
+  "last_updated": "2026-12-28T05:21:35.665553"
 }
