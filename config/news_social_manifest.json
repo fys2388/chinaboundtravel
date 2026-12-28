@@ -1,13 +1,5 @@
 {
   "posts": {
-    "38c86176c05c": {
-      "title": "US adds ‘wrongful detention’ warning for Americans travellin",
-      "posted_at": "2026-11-27T09:32:10.415766+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
     "e848ebb2cc94": {
       "title": "Mercedes readies 2030 strategy update with China at its core",
       "posted_at": "2026-12-09T12:29:03.362643+00:00",
@@ -26,7 +18,7 @@
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
-      "posted_at": "2026-12-27T06:56:41.066965+00:00",
+      "posted_at": "2026-12-28T07:52:36.021518+00:00",
       "platforms": [
         "x"
       ],
@@ -82,46 +74,6 @@
         "x"
       ],
       "success": false
-    },
-    "1e46e108c38c": {
-      "title": "Gary Bowerman explores the forces reshaping China’s tourism ",
-      "posted_at": "2026-11-27T09:32:12.786252+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "eba3dd3619ef": {
-      "title": "China-Mongolia-Russia rail service restarts after 6-year hia",
-      "posted_at": "2026-11-27T09:32:19.192873+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "15b43bf3e667": {
-      "title": "Chinese culture comes to Kuwaiti youth at GUST International",
-      "posted_at": "2026-11-27T09:32:20.836762+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "2086dfedf2ac": {
-      "title": "Global mayors explore sustainable urban development, cultura",
-      "posted_at": "2026-11-27T09:32:22.758420+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "9ce19c03a0b0": {
-      "title": "Foreign guests of third Orchid Awards explore Shanxi's cultu",
-      "posted_at": "2026-11-27T09:32:24.621454+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "c715aaf77935": {
       "title": "Chinese and Vietnamese travel industries meet in Beijing to ",
@@ -806,7 +758,7 @@
     },
     "306e4e34e70b": {
       "title": "Freezing blizzards shut down central China with 830-plus fli",
-      "posted_at": "2026-12-26T07:03:54.383252+00:00",
+      "posted_at": "2026-12-28T07:52:37.020809+00:00",
       "platforms": [
         "x"
       ],
@@ -1046,11 +998,11 @@
     },
     "684c40f0a3ee": {
       "title": "China sought safe transit from Houthis for Red Sea oil shipm",
-      "posted_at": "2026-12-21T07:00:35.029435+00:00",
+      "posted_at": "2026-12-28T07:52:36.515612+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "fffb0960eb86": {
       "title": "Key tech staff face China travel curbs - Taipei Times",
@@ -1267,9 +1219,49 @@
         "x"
       ],
       "success": true
+    },
+    "96d27796fdf3": {
+      "title": "Post about your holiday in Sanya, China and score discounts ",
+      "posted_at": "2026-12-28T07:52:39.059348+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "cf11cecf0862": {
+      "title": "China's New Year tourism market heats up - 巴士的報",
+      "posted_at": "2026-12-28T07:52:41.189541+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "f6ca34cb89c7": {
+      "title": "Thailand faces 5.2 million shortfall on initial 2026 tourist",
+      "posted_at": "2026-12-28T07:52:43.224800+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "19eca4cb319c": {
+      "title": "Chinese cuisine celebrated by Unesco for its rich cultural h",
+      "posted_at": "2026-12-28T07:52:45.512032+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "a8bd7c3b933c": {
+      "title": "Return of earliest surviving silk manuscripts marks mileston",
+      "posted_at": "2026-12-28T07:52:47.849587+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-27T06:56:50.178429+00:00",
-  "total_posts": 154,
-  "total_failures": 163
+  "last_run": "2026-12-28T07:52:47.849607+00:00",
+  "total_posts": 153,
+  "total_failures": 166
 }
