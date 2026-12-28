@@ -1,8 +1,8 @@
 # P1-BRAND-02 — Legacy Persona Content Review
 
-- Generated: 2026-12-21
+- Generated: 2026-12-28
 
-统计：content/posts 共 67 篇，命中 legacy persona 短语 0 篇。
+统计：content/posts 共 68 篇，命中 legacy persona 短语 0 篇。
 
 本轮**不修改** legacy 文章；统一标记 LEGACY_PERSONA_CONTENT，后续单独处理。
 
@@ -62,6 +62,7 @@
 | 2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md | 0 | - |
 | 2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md | 0 | - |
 | 2026-12-14-is-china-safe-for-solo-female-travelers-honest-2026-guide.md | 0 | - |
+| 2026-12-28-chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says.md | 0 | - |
 | 7-day-china-itinerary.md | 0 | - |
 | alipay-for-foreigners-guide.md | 0 | - |
 | alipay-wechat-pay-foreigners-guide.md | 0 | - |

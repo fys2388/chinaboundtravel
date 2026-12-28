@@ -1,8 +1,8 @@
 {
-  "month_post_count": 2,
+  "month_post_count": 3,
   "last_reset_date": "2026-12-01",
   "last_social_publish": "2026-12-14 12:08:00",
-  "daily_social_publish_date": "2026-12-21",
+  "daily_social_publish_date": "2026-12-28",
   "daily_social_publish_count": 0,
   "daily_social_publish_limit": 5,
   "history_topics": [
@@ -137,6 +137,12 @@
       "geo_region": "AU",
       "category": "safety",
       "create_date": "2026-12-14"
+    },
+    {
+      "topic": "China\u2019s Inbound Tourism Has Room to Grow, Trip.com CEO Says",
+      "geo_region": "EU",
+      "category": "travel",
+      "create_date": "2026-12-28"
     }
   ],
   "keyword_convert_rate": {
