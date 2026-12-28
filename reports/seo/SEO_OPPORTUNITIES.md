@@ -31,23 +31,23 @@ Top 20 query opportunities (28-day window). ctr is a ratio (0.05 = 5%); page col
 
 | page | query | impressions | clicks | ctr | position | opportunity_type | recommended_action |
 |---|---|---|---|---|---|---|---|
-| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 1678 | 0 | 0.0% | 4.43 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 1678 | 0 | 0.0% | 4.43 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 668 | 0 | 0.0% | 47.38 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 668 | 0 | 0.0% | 47.38 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 601 | 5 | 0.8% | 13.78 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 601 | 5 | 0.8% | 13.78 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
-| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 439 | 3 | 0.7% | 22.03 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 439 | 3 | 0.7% | 22.03 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
-| https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ |  | 394 | 0 | 0.0% | 29.67 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ |  | 394 | 0 | 0.0% | 29.67 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 197 | 1 | 0.5% | 38.64 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 197 | 1 | 0.5% | 38.64 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
-| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 190 | 0 | 0.0% | 27.81 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 190 | 0 | 0.0% | 27.81 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/ |  | 184 | 0 | 0.0% | 28.91 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/ |  | 184 | 0 | 0.0% | 28.91 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ |  | 141 | 0 | 0.0% | 62.43 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ |  | 141 | 0 | 0.0% | 62.43 | D_HIGH_IMP_ZERO_CLICK | TITLE |
-| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 138 | 0 | 0.0% | 67.65 | A_HIGH_IMP_LOW_CTR | META |
-| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 138 | 0 | 0.0% | 67.65 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 3125 | 0 | 0.0% | 3.78 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/ebook/7-day-china-itinerary.pdf |  | 3125 | 0 | 0.0% | 3.78 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 598 | 4 | 0.7% | 13.9 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/ |  | 598 | 4 | 0.7% | 13.9 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
+| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 460 | 0 | 0.0% | 46.34 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ |  | 460 | 0 | 0.0% | 46.34 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 394 | 2 | 0.5% | 23.86 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/ |  | 394 | 2 | 0.5% | 23.86 | F_HIGH_CLICK_WEAK_CTR | CONTENT_UPDATE |
+| https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ |  | 360 | 0 | 0.0% | 29.96 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-remote-work-guide-a-californians-5-year-chengdu-experience/ |  | 360 | 0 | 0.0% | 29.96 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 199 | 0 | 0.0% | 36.94 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ |  | 199 | 0 | 0.0% | 36.94 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/ |  | 193 | 0 | 0.0% | 30.51 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/how-to-use-wechat-pay-as-a-foreigner/ |  | 193 | 0 | 0.0% | 30.51 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 137 | 0 | 0.0% | 34.34 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/cultural-etiquette-guide/ |  | 137 | 0 | 0.0% | 34.34 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 135 | 0 | 0.0% | 69.77 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/ |  | 135 | 0 | 0.0% | 69.77 | D_HIGH_IMP_ZERO_CLICK | TITLE |
+| https://www.chinaboundtravel.com/cities/western-sichuan/ |  | 125 | 0 | 0.0% | 22.4 | A_HIGH_IMP_LOW_CTR | META |
+| https://www.chinaboundtravel.com/cities/western-sichuan/ |  | 125 | 0 | 0.0% | 22.4 | D_HIGH_IMP_ZERO_CLICK | TITLE |
