@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-28T03:01:52.654451+00:00",
+  "last_updated": "2026-12-28T18:00:10.576354+00:00",
   "last_updated_date": "2026-12-28",
-  "total_items": 38,
+  "total_items": 39,
   "digest": {
     "visa_policy": [
       {
@@ -82,17 +82,6 @@
         "_hash": "768492ef87fd"
       },
       {
-        "title": "China extends 30-day visa-free entry for 49 countries through 2028 - Yahoo Finance",
-        "summary": "China extends 30-day visa-free entry for 49 countries through 2028 Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlB2NmFmS1EydnhkQzZlQkVIYURQaTVmOVVxcGhNd0w4bEFyZndvU2tRaFEtVlljd19EdWtKYnU1a0M0a0FVM1lGWHBIQm93ZUxNTzVZUXJ1TXpnZ2NBTFFEbElQTEJOUTFaczRNVlRSaURlNDRCZWpSZmZtTEk1NFUtaDNWS3RqQVFHUkx6Ui1zalBMTXFGYzlQYTdoeE9LUFNmM19OV2FuZGZhVS1maU5aLWhuUTNoaUJuRkRpTWs2ZG5QZ01TZUVtajY5c3ktMHlvVmRTZm1xMWdmaWc?oc=5",
-        "date": "2026-12-02",
-        "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "4d309977dd08"
-      },
-      {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
         "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
@@ -102,6 +91,17 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "98bb2ff433bf"
+      },
+      {
+        "title": "China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits - Diplomacy and Law",
+        "summary": "China Visa Rules for Americans: Visa-Free Transit, Reciprocity and Limits Diplomacy and Law",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tMFozWUhKdFM1SHJ4OGpQVkxFQTVGbjZsNk5vY0oyVDIyQ0hPWnBnWGhvaDB4RDM3bFJHN295Q1JKT0JCSFRSLU9SZkxFdEV0VDFnVGJOZ21meVd5LXAwc0tpZUU3NlEydTU5NEkxNWV4ZVl6OWc?oc=5",
+        "date": "2026-11-23",
+        "source": "Google News RSS",
+        "source_query": "China+visa+free+transit+240+hour",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "15a9882d3119"
       },
       {
         "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
@@ -117,37 +117,26 @@
     ],
     "travel_industry": [
       {
-        "title": "Post about your holiday in Sanya, China and score discounts and freebies - The Straits Times",
-        "summary": "Post about your holiday in Sanya, China and score discounts and freebies The Straits Times",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUNBNWlhR1U3cGJBVHFqeEIwZTc4U1NqeVdxZTBqTFhpOHRQeHdKZkZxQzhsbU13Rml2MnF6TGN4c3NndGFJWVpZRUJrdS1tSDdTMTdib29RZmVZbzRiMW5QNzFJYkxvQU5uMjJKUS15U0xscjd4UDFUVEtkcGYtdXgwRTBZVmZKeTRKWUtHR1NwcHlKSmNqU2o0d1F0Rnkxczh5UUpoRmxfSEtfemRBNjNR?oc=5",
+        "title": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services - Yicai Global",
+        "summary": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services Yicai Global",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2ZYczBuUEFQejlGbk5qcEt1WmtNa1hUYVhuLUR5SDY5SVZEWWtKMmJhb2tydktmT0E3Y2RqdUwyRFZqcEtCQ0JCd1JrVGg1YjYzYTM4UFc3QS1rakNic1ZBUjQ5bnBCaXl0MzV4VWQ2SkZQa25TbFZQRzRDNmNkNnFJdHpaRDdpdUVxWV8tcFVHeXlYUzhlYkRHVk5lNmgxNFlYNUFEZGJRbjRI?oc=5",
         "date": "2026-12-28",
         "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
+        "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "96d27796fdf3"
+        "_hash": "7690998f4dab"
       },
       {
-        "title": "China's New Year tourism market heats up - 巴士的報",
-        "summary": "China's New Year tourism market heats up 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbWRNZEhEcXNDS0VaMWRWbERfbzVtTV9lenZGN2pMVHdOcTFsTm1oRWl0amQ3aE40b0hpUldvQ0txcXhRd29Pa0VFaGVzVHFOUkYwNkVvRjFRc0k2OFlvUWE1bUtRa19QY1dyME5SNEhfMjg2U1c2QjJVMkNla3NBNUs4cTlMY28zUzBHNmpidmxnbjk4alE?oc=5",
-        "date": "2026-12-27",
+        "title": "From snowfields to sunny coasts: China's winter tourism heats up - CGTN",
+        "summary": "From snowfields to sunny coasts: China's winter tourism heats up CGTN",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzRHNjd4TlpjV1Rla2w4XzJEY3FkV25KTjF0cmRHaVZhVV9pUFd5aFY1QmdDUFFLVEtLN3BnVElvWXJqUmVoX2lRcHZVZ2hCRzhVMXNjd1pVc2l2RUxkMDQwN2ZNMHF0eER3eWhpX3lXNHBRZzlWUWg3RWJLMFVSUjl3SXk2T2YyTGZTQTd2MTVvX0I5Qm1NTC1wMDdMcVBscEFDQ1g4eUxqeVZnRGxYS3pLMGJQSkl0WVkzVA?oc=5",
+        "date": "2026-12-28",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "cf11cecf0862"
-      },
-      {
-        "title": "Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers - The Star",
-        "summary": "Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers The Star",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNU3NobnZYWWJLb0laRDdiZmwtR3B6UjRJQUQwWkgyWnBLS1I0c1pVRWo3YTByam1QeEVLbDJTWld1WW9rdmctb256RE5GdGFMQmo4Mlh6emtYNEJzRElfUGttNHQzZENVWHZTX09uVVZNdWtKR2VoVkhyalMxUU1BdjBHeUFTNlRGX3dZa1dvWUxqMnBjS05LSlM5QXpzNnF3WjBxbFJkZ0hIZE93d1NtZkY5cllXRHhvUk5iTzRLZ3k4UGZTN01iVmUzNHBvUEt4TEdoYnBUdC01YWpqSkNoZWQzSy1jcDcwejAxSUxrYU05aW84ZUtLVjc5Vk1BZ1U?oc=5",
-        "date": "2026-12-27",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "f6ca34cb89c7"
+        "_hash": "8438711fe482"
       },
       {
         "title": "Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News",
@@ -159,6 +148,28 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "da54bde0436f"
+      },
+      {
+        "title": "Key tech staff face China travel curbs - Taipei Times",
+        "summary": "Key tech staff face China travel curbs Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qWlJtWDlhVG1wdm1nSWRqOEQ3d0E3cjRyaE1uZWZYNi1rZUs5N0lxcGxiS2lRUlo5T21DUjFHOVMydTg4X05XaVpDd3NOWnl1dENZMFUxLVV6TUZ4MTA2MHhSQk5wQTBtVGlETDNJOEFmYTRzR29wMw?oc=5",
+        "date": "2026-12-20",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "fffb0960eb86"
+      },
+      {
+        "title": "Moroccan travel agents seek tourism cooperation at 2026 CITM - China Daily",
+        "summary": "Moroccan travel agents seek tourism cooperation at 2026 CITM China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kMkt4MnFEWVBXWHZtaHBkQm1NZDEwbjZGdzBrbFBDa25kSzViazhCYUhsa1doZmdsRXUwZ2xWYl9oS0VLXzJWcEFSeUpvUHdLVjhUQmhxbFd4eW5hZVF0UGY0cDhQNkFmN0NtaTZhQ0lkdXdJa0M2Z1ZVSk84QQ?oc=5",
+        "date": "2026-12-18",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "68d1078a6858"
       },
       {
         "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo Finance",
@@ -218,6 +229,17 @@
     ],
     "destination_news": [
       {
+        "title": "A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The Montrealer",
+        "summary": "A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage The Montrealer",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDhSdkx1b05wWThLdWxXc3d5NkRseWdGSm5ta2lKT3dHdjBiUEE1WjBibEtVc2Z5MDdXOVJROUdTc2lzLWdaOEdDWjZOSTA4TzJRMVRsbEFkdjB3YjRBQVNQUGQxZlZJZjl4TjNJLWNpRl9FMExHa1hzYzFBOWxRM1lFeUI3UzVWNXpGbjJra0k5ZEotckxkVm9kVDVkaG4tRFdSanJwdEw0UVdpb1Ztd1JFT0h1Z1hORUNISTRyTm5uX3Y1MFE?oc=5",
+        "date": "2026-12-28",
+        "source": "Google News RSS",
+        "source_query": "China+cultural+heritage+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "403daa69d2fb"
+      },
+      {
         "title": "Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post",
         "summary": "Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXhFZnhVQ3ZlOVV2c0hfVi1lWXVJNkVSWHlZMmUzeHJTRTNlVFdHUk80UG5uWWJ0dER0YmdNQWR2aFp6ZzI4VmhyUzJQMnpoU2JtQ3daV3BMTk9tcDBFNUkxWlBNazVUNXpMX1BnSHlEMFI2SFVPeE5hSUVDS29fZHJGQThjS3psZ1F0RFphMEZhd19RLXZ0UE9pTDZQOXByR2JBOEhJc2JTRTRCc2NDdVItb1lXRTZSblFv?oc=5",
@@ -229,26 +251,15 @@
         "_hash": "19eca4cb319c"
       },
       {
-        "title": "Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報",
-        "summary": "Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection 巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0hrSV9lX0lmRGY3TV9Kc0YxdkI1MmlFNXkxSUpoM1RBX3lJY09HY293dUJvWVZkZ1gwR1ZRUW8yUjFhTmUzZFBGNm9tTHlGbHN3bVBaUmVkblpodnk0OWgxREt2Nk5HdDM5RE5kZDFMTVpXOWJjYUc1d1NDc1pCN2c0VHZCN0pXNWxYdGhHMkFoeHRfN01XbmY5d3VrN3JBTXFia3Z2NmJxODZKUHl3anVGQUZXRHpxZGM2YVBfbGltTlpoMjRiN1VGLXJ2UGJBNVhDQlN5amhtSUxUM2JJWEVFeEVpa1ls?oc=5",
-        "date": "2026-12-27",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "a8bd7c3b933c"
-      },
-      {
-        "title": "China regains 2,300-year-old silk manuscript volume from US - CGTN",
-        "summary": "China regains 2,300-year-old silk manuscript volume from US CGTN",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjZkVmNnX0d0bWYtc0pXMndPVmItZDlUdVJmUXlXQ1M3OEZSSEVqZlZLYjc2MVpXc3FXeVdDSXNwejJkQ2xmTmxkTUpMcDdRaERNcy1DZ1o4Y3R6QkJsS0NVVzBMQmZVYWZjMklERzVGVlZXTGRCTHVtbkZuZnlyY19mSlpNMnZJeWdJSTdNNXNXRG1iSHhuQ1dwc09IM002N3VRVUlNOTliVjVSVWNNX3IzRm9ZQjg?oc=5",
+        "title": "US returns 2,300-year-old silk manuscript volume to China - China Daily",
+        "summary": "US returns 2,300-year-old silk manuscript volume to China China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mVXRxTk5TNGdYUllNLWxmTjdOLTJ5QlU2TFpIT2pZV2FzMkh0R2RGWVFrb2x2T3Q3N2ZiMUhIWFBTdXVCZ0xxeTNxUDA0Si1MVFZrSFpDb2tzcmVkd2huMEFhUlNpQ2ZtRVROaUJsY2lWbFhtLWhrNV95MnAxdw?oc=5",
         "date": "2026-12-26",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "0a1deb289e0d"
+        "_hash": "d6e26c4f9272"
       },
       {
         "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
@@ -432,13 +443,13 @@
   },
   "llm_summary": {
     "visa_policy": "- [2026-12-28] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-    "travel_industry": "- [2026-12-28] Post about your holiday in Sanya, China and score discounts and freebies - The Straits Times\n  Post about your holiday in Sanya, China and score discounts and freebies The Straits Times\n- [2026-12-27] China's New Year tourism market heats up - 巴士的報\n  China's New Year tourism market heats up 巴士的報\n- [2026-12-27] Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers - The Star\n  Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers The Star",
-    "destination_news": "- [2026-12-27] Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n  Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post\n- [2026-12-27] Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報\n  Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection 巴士的報\n- [2026-12-26] China regains 2,300-year-old silk manuscript volume from US - CGTN\n  China regains 2,300-year-old silk manuscript volume from US CGTN",
+    "travel_industry": "- [2026-12-28] China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services - Yicai Global\n  China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services Yicai Global\n- [2026-12-28] From snowfields to sunny coasts: China's winter tourism heats up - CGTN\n  From snowfields to sunny coasts: China's winter tourism heats up CGTN\n- [2026-12-26] Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News\n  Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News",
+    "destination_news": "- [2026-12-28] A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The Montrealer\n  A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage The Montrealer\n- [2026-12-27] Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n  Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post\n- [2026-12-26] US returns 2,300-year-old silk manuscript volume to China - China Daily\n  US returns 2,300-year-old silk manuscript volume to China China Daily",
     "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 37
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -452,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-28T03:01:52.654627+00:00"
+  "official_state_checked_at": "2026-12-28T18:00:10.576534+00:00"
 }

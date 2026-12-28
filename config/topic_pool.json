@@ -924,10 +924,22 @@
       "source": "news_monitor",
       "created_at": "2026-12-15T00:00:00",
       "depth": "news"
+    },
+    {
+      "id": "news-e5cf7951",
+      "title": "Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027",
+      "category": "visa",
+      "geo": "US",
+      "keywords": [],
+      "priority": 3,
+      "status": "pending",
+      "source": "news_monitor",
+      "created_at": "2026-12-28T00:00:00",
+      "depth": "news"
     }
   ],
   "used_topics": [],
-  "last_update": "2026-12-15T00:00:00",
+  "last_update": "2026-12-28T00:00:00",
   "news_ingested_hashes": [
     "007efa1b5d47",
     "15a9882d3119",
@@ -937,6 +949,7 @@
     "9b41db697c57",
     "cfb17fbd81b2",
     "d5bb78f10bff",
+    "e5cf795114eb",
     "f1c408210991",
     "f2404d973fed"
   ]
