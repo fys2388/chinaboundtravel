@@ -1,0 +1,54 @@
+{
+  "report_type": "daily",
+  "period": "2026-12-28",
+  "generated_at": "2026-12-28 00:31:28",
+  "plan": [
+    {
+      "task": "🟠 日访问用户：当前 6人 / 目标 30人（20%），需重点推进",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟠 日新增文章：当前 0篇 / 目标 1篇（0%），已连续 14 天未发布（超出周更节奏 7 天）",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟠 月搜索点击（7天窗口日均）：当前 0.4次 / 目标 4次（10%），需重点推进",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟡 邮件订阅（昨日新增）：当前 2人 / 目标 3人（67%），保持推进",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟡 自然搜索 1/6 有效会话（17%）：搜索开始起量，继续补收录与内链，在标题第一行加入明确关键词（城市/主题+年份）",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟡 平均时长（7日滚动） 7 秒：内容未形成阅读：强化文章开头钩子与图文节奏，优先优化高流量页",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟡 联盟 3 次点击 / 0 转化：链路已被触达：CTA 破零已解冻并入队 affiliate_cta_adjust_queue.json（2 个 CTA slot，pending_review），由 CI 社媒密钥执行；仅 REV001、DRIVE-001 实验页保持冻结（REV002 已 RETIRED 不在范围），禁新增 partner/UTM/tracking",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "审核并发布 5 篇草稿文章",
+      "priority": "high",
+      "period": "今日"
+    }
+  ],
+  "krs": {
+    "traffic": 15.0,
+    "content": 0.0,
+    "gsc": 3.0,
+    "revenue": 0.0,
+    "email": 61.0
+  }
+}
