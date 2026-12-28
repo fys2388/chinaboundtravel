@@ -1,37 +1,15 @@
 {
-  "generated_at": "2026-12-21T04:27:22.351635",
-  "total_recommendations": 26,
+  "generated_at": "2026-12-28T05:09:55.428740",
+  "total_recommendations": 31,
   "type_distribution": {
-    "infographic": 24,
+    "infographic": 27,
     "video_script": 1,
-    "step_diagram": 1
+    "step_diagram": 3
   },
   "priority_distribution": {
-    "high": 26
+    "high": 31
   },
   "recommendations": [
-    {
-      "id": "mm_content_china-travel-insuran_0",
-      "content_id": "content_china-travel-insuran",
-      "content_title": "China Travel Insurance: Do You Really Need It and ",
-      "media_type": "infographic",
-      "description": "添加2-3张高质量相关图片（封面图、步骤示意图、信息图）",
-      "purpose": "seo + engagement",
-      "priority": "high",
-      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
-      "creation_complexity": "medium"
-    },
-    {
-      "id": "mm_content_china-travel-insuran_1",
-      "content_id": "content_china-travel-insuran",
-      "content_title": "China Travel Insurance: Do You Really Need It and ",
-      "media_type": "infographic",
-      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
-      "purpose": "seo + engagement",
-      "priority": "high",
-      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
-      "creation_complexity": "medium"
-    },
     {
       "id": "mm_content_chinese-food-deliver_0",
       "content_id": "content_chinese-food-deliver",
@@ -47,6 +25,28 @@
       "id": "mm_content_chinese-food-deliver_1",
       "content_id": "content_chinese-food-deliver",
       "content_title": "How to Order Food Delivery in China: Meituan & Ele",
+      "media_type": "infographic",
+      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_china-travel-insuran_0",
+      "content_id": "content_china-travel-insuran",
+      "content_title": "China Travel Insurance: Do You Really Need It and ",
+      "media_type": "infographic",
+      "description": "添加2-3张高质量相关图片（封面图、步骤示意图、信息图）",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_china-travel-insuran_1",
+      "content_id": "content_china-travel-insuran",
+      "content_title": "China Travel Insurance: Do You Really Need It and ",
       "media_type": "infographic",
       "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
       "purpose": "seo + engagement",
@@ -77,6 +77,17 @@
       "creation_complexity": "medium"
     },
     {
+      "id": "mm_content_china-remote-work-gu_0",
+      "content_id": "content_china-remote-work-gu",
+      "content_title": "China Remote Work Guide 2026: Digital Nomad Tips",
+      "media_type": "infographic",
+      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
       "id": "mm_content_7-day-china-itinerar_0",
       "content_id": "content_7-day-china-itinerar",
       "content_title": "Free 7-Day China Itinerary Template (2026) — Visa-",
@@ -97,28 +108,6 @@
       "priority": "high",
       "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
       "creation_complexity": "high"
-    },
-    {
-      "id": "mm_content_china-remote-work-gu_0",
-      "content_id": "content_china-remote-work-gu",
-      "content_title": "China Remote Work Guide 2026: Digital Nomad Tips",
-      "media_type": "infographic",
-      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
-      "purpose": "seo + engagement",
-      "priority": "high",
-      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
-      "creation_complexity": "medium"
-    },
-    {
-      "id": "mm_content_cultural-etiquette-g_0",
-      "content_id": "content_cultural-etiquette-g",
-      "content_title": "China Cultural Etiquette 2026: Dos and Don'ts",
-      "media_type": "infographic",
-      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
-      "purpose": "seo + engagement",
-      "priority": "high",
-      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
-      "creation_complexity": "medium"
     },
     {
       "id": "mm_content_144-hour-visa-free-t_0",
@@ -176,6 +165,39 @@
       "creation_complexity": "medium"
     },
     {
+      "id": "mm_content_china-business-trave_0",
+      "content_id": "content_china-business-trave",
+      "content_title": "Traveling To China For Business 2026: Meetings, Di",
+      "media_type": "infographic",
+      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_cultural-etiquette-g_0",
+      "content_id": "content_cultural-etiquette-g",
+      "content_title": "China Cultural Etiquette 2026: Dos and Don'ts",
+      "media_type": "infographic",
+      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_wechat-pay-for-forei_0",
+      "content_id": "content_wechat-pay-for-forei",
+      "content_title": "WeChat Pay Setup Guide for Foreigners (2026)",
+      "media_type": "infographic",
+      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
       "id": "mm_content_chinese-tea-culture-_0",
       "content_id": "content_chinese-tea-culture-",
       "content_title": "How To Tea Ceremony For Outdoor Enthusiasts: Histo",
@@ -187,9 +209,9 @@
       "creation_complexity": "medium"
     },
     {
-      "id": "mm_content_accommodation-tips-g_0",
-      "content_id": "content_accommodation-tips-g",
-      "content_title": "Accommodation In China: Complete 2026 Guide",
+      "id": "mm_content_china-bargaining-and_0",
+      "content_id": "content_china-bargaining-and",
+      "content_title": "How To Get Around China Tariffs 2026: How to Haggl",
       "media_type": "infographic",
       "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
       "purpose": "seo + engagement",
@@ -198,9 +220,9 @@
       "creation_complexity": "medium"
     },
     {
-      "id": "mm_content_china-business-trave_0",
-      "content_id": "content_china-business-trave",
-      "content_title": "Traveling To China For Business 2026: Meetings, Di",
+      "id": "mm_content_accommodation-tips-g_0",
+      "content_id": "content_accommodation-tips-g",
+      "content_title": "Accommodation In China: Complete 2026 Guide",
       "media_type": "infographic",
       "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
       "purpose": "seo + engagement",
@@ -231,28 +253,6 @@
       "creation_complexity": "medium"
     },
     {
-      "id": "mm_content_wechat-pay-for-forei_0",
-      "content_id": "content_wechat-pay-for-forei",
-      "content_title": "WeChat Pay Setup Guide for Foreigners (2026)",
-      "media_type": "infographic",
-      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
-      "purpose": "seo + engagement",
-      "priority": "high",
-      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
-      "creation_complexity": "medium"
-    },
-    {
-      "id": "mm_content_china-bargaining-and_0",
-      "content_id": "content_china-bargaining-and",
-      "content_title": "How To Get Around China Tariffs 2026: How to Haggl",
-      "media_type": "infographic",
-      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
-      "purpose": "seo + engagement",
-      "priority": "high",
-      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
-      "creation_complexity": "medium"
-    },
-    {
       "id": "mm_content_alipay-vs-wechat-pay_0",
       "content_id": "content_alipay-vs-wechat-pay",
       "content_title": "Alipay vs WeChat Pay: Which Payment App",
@@ -262,6 +262,39 @@
       "priority": "high",
       "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
       "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_china-visa-free-entr_0",
+      "content_id": "content_china-visa-free-entr",
+      "content_title": "China Visa-Free Entry 2026: Complete Guide",
+      "media_type": "infographic",
+      "description": "添加2-3张高质量相关图片（封面图、步骤示意图、信息图）",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_china-visa-free-entr_1",
+      "content_id": "content_china-visa-free-entr",
+      "content_title": "China Visa-Free Entry 2026: Complete Guide",
+      "media_type": "infographic",
+      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_china-visa-free-entr_2",
+      "content_id": "content_china-visa-free-entr",
+      "content_title": "China Visa-Free Entry 2026: Complete Guide",
+      "media_type": "step_diagram",
+      "description": "创建步骤示意图（Step-by-step diagram），降低理解门槛",
+      "purpose": "understanding",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "low"
     },
     {
       "id": "mm_content_how-to-use-alipay-as_0",
@@ -275,9 +308,20 @@
       "creation_complexity": "medium"
     },
     {
-      "id": "mm_content_china-photography-gu_0",
-      "content_id": "content_china-photography-gu",
-      "content_title": "China Photography Guide: Best Spots, Gear & Tips f",
+      "id": "mm_content_internet-connection-_0",
+      "content_id": "content_internet-connection-",
+      "content_title": "Internet in China: eSIM vs SIM vs VPN (2026)",
+      "media_type": "infographic",
+      "description": "添加2-3张高质量相关图片（封面图、步骤示意图、信息图）",
+      "purpose": "seo + engagement",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_internet-connection-_1",
+      "content_id": "content_internet-connection-",
+      "content_title": "Internet in China: eSIM vs SIM vs VPN (2026)",
       "media_type": "infographic",
       "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
       "purpose": "seo + engagement",
@@ -286,15 +330,26 @@
       "creation_complexity": "medium"
     },
     {
-      "id": "mm_content_yunnan-adventure-ric_0",
-      "content_id": "content_yunnan-adventure-ric",
-      "content_title": "Yunnan Travel Guide 2026: 7-Day Itinerary, Rice Te",
+      "id": "mm_content_china-extends-144-ho_0",
+      "content_id": "content_china-extends-144-ho",
+      "content_title": "China Extends 240-Hour Visa-Free Transit to 57 Cou",
       "media_type": "infographic",
-      "description": "创建信息图（Infographic）总结核心要点，便于分享和Pinterest引流",
+      "description": "添加2-3张高质量相关图片（封面图、步骤示意图、信息图）",
       "purpose": "seo + engagement",
       "priority": "high",
       "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
       "creation_complexity": "medium"
+    },
+    {
+      "id": "mm_content_china-extends-144-ho_1",
+      "content_id": "content_china-extends-144-ho",
+      "content_title": "China Extends 240-Hour Visa-Free Transit to 57 Cou",
+      "media_type": "step_diagram",
+      "description": "创建步骤示意图（Step-by-step diagram），降低理解门槛",
+      "purpose": "understanding",
+      "priority": "high",
+      "estimated_impact": "高 - 高流量页面，多模态内容可显著提升停留和转化",
+      "creation_complexity": "low"
     }
   ]
 }

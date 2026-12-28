@@ -1,6 +1,6 @@
 # ChinaBound Travel 内容智能优化报告
 
-**生成时间**: 2026-12-21 04:27:22
+**生成时间**: 2026-12-28 05:09:55
 **引擎版本**: v1.0
 **成熟度目标**: L3 → L4
 
@@ -10,13 +10,13 @@
 
 | 指标 | 数值 |
 |------|------|
-| 文章总数 | 67 |
+| 文章总数 | 68 |
 | 平均质量分 | 70.5/100 |
-| 平均字数 | 2211 |
-| 高优先级优化 | 28篇 |
-| 中优先级优化 | 20篇 |
+| 平均字数 | 2219 |
+| 高优先级优化 | 27篇 |
+| 中优先级优化 | 22篇 |
 | 选题推荐 | 10个 |
-| 多模态内容建议 | 26个 |
+| 多模态内容建议 | 31个 |
 
 ---
 
@@ -26,22 +26,22 @@
 
 | 质量等级 | 文章数 | 占比 |
 |----------|--------|------|
-| excellent | 5 | 7.5% |
-| good | 53 | 79.1% |
-| average | 9 | 13.4% |
+| excellent | 5 | 7.4% |
+| good | 52 | 76.5% |
+| average | 11 | 16.2% |
 | poor | 0 | 0.0% |
 
 ### 各维度平均分
 
 | 维度 | 平均分 | 说明 |
 |------|--------|------|
-| 内容深度 | 75.8/100 | |
+| 内容深度 | 76.2/100 | |
 | 互动性 | 77.9/100 | |
-| 内容新鲜度 | 70.1/100 | |
-| 多媒体丰富度 | 46.3/100 | |
+| 内容新鲜度 | 69.6/100 | |
+| 多媒体丰富度 | 46.8/100 | |
 | 可读性 | 84.0/100 | |
-| SEO优化 | 63.1/100 | |
-| 结构完整性 | 76.6/100 | |
+| SEO优化 | 62.9/100 | |
+| 结构完整性 | 76.3/100 | |
 
 ---
 
@@ -49,16 +49,16 @@
 
 | 排名 | 文章 | 质量分 | 展示量 | 点击量 | 排名 | 主要问题 |
 |------|------|--------|--------|--------|------|----------|
-| 1 | Alipay Tutorial 2026: Complete | 74 | 81 | 0 | 42 | 长文章缺少目录导航; 搜索排名靠后（第42位） |
-| 2 | China Extends 240-Hour Visa-Free Transit | 76 | 55 | 0 | 19 | 内容深度一般（<1500词）; 高展示低CTR（55次展示，CTR 0.0%） |
-| 3 | China Travel Insurance: Do You Really Ne | 72 | 689 | 0 | 48 | 长文章缺少目录导航; 搜索排名靠后（第48位） |
-| 4 | ChinaBound Travel Guide 2026.09 Update | 59 | 2 | 0 | 8 | 内容过短（<1000词），深度不足; 缺少FAQ区块 |
-| 5 | Top-rated Travel Insurance for China 202 | 59 | 0 | 0 | 0 | 长文章缺少目录导航; 页面未被Google索引 |
-| 6 | Chinese Street Market: Night Markets Gui | 74 | 55 | 0 | 19 | 缺少FAQ区块; 长文章缺少目录导航 |
-| 7 | China Photography Guide: Best Spots, Gea | 76 | 79 | 0 | 47 | 长文章缺少目录导航; 搜索排名靠后（第47位） |
-| 8 | How to Order Food Delivery in China: Mei | 69 | 602 | 5 | 14 | 长文章缺少目录导航; 高展示低CTR（602次展示，CTR 0.0%） |
-| 9 | China Winter Travel Guide for Australian | 73 | 67 | 1 | 11 | 缺少FAQ区块; 长文章缺少目录导航 |
-| 10 | How to Use Alipay & WeChat Pay in China  | 56 | 0 | 0 | 0 | 内容深度一般（<1500词）; 缺少FAQ区块 |
+| 1 | Alipay Tutorial 2026: Complete | 74 | 68 | 0 | 42 | 长文章缺少目录导航; 搜索排名靠后（第42位） |
+| 2 | China Travel Insurance: Do You Really Ne | 72 | 486 | 0 | 46 | 长文章缺少目录导航; 搜索排名靠后（第46位） |
+| 3 | Internet in China: eSIM vs SIM vs VPN (2 | 64 | 67 | 0 | 16 | 缺少FAQ区块; 长文章缺少目录导航 |
+| 4 | China Photography Guide: Best Spots, Gea | 76 | 61 | 0 | 45 | 长文章缺少目录导航; 搜索排名靠后（第45位） |
+| 5 | Chinese Street Market: Night Markets Gui | 72 | 51 | 0 | 22 | 缺少FAQ区块; 长文章缺少目录导航 |
+| 6 | China Tourist Visa Guide: How to Apply i | 57 | 0 | 0 | 0 | 缺少FAQ区块; 长文章缺少目录导航 |
+| 7 | Free 7-Day China Itinerary Template (202 | 68 | 353 | 16 | 8 | 内容过短（<1000词），深度不足; 高展示低CTR（353次展示，CTR 0.0%） |
+| 8 | Yunnan Travel Guide 2026: 7-Day Itinerar | 77 | 62 | 0 | 17 | 缺少FAQ区块; 长文章缺少目录导航 |
+| 9 | China 144 Hour Transit Visa: Complete Gu | 71 | 199 | 0 | 37 | 长文章缺少目录导航; 搜索排名靠后（第37位） |
+| 10 | Can Foreigners Use WeChat Pay in China?  | 67 | 184 | 0 | 28 | 长文章缺少目录导航; 搜索排名靠后（第28位） |
 
 ---
 
@@ -98,18 +98,18 @@
 
 | 媒体类型 | 数量 | 说明 |
 |----------|------|------|
-| 信息图 | 24 | |
+| 信息图 | 27 | |
+| 步骤示意图 | 3 | |
 | 视频脚本 | 1 | |
-| 步骤示意图 | 1 | |
 
 ### 高优先级多模态任务（Top 5）
 
 | 优先级 | 文章 | 媒体类型 | 建议 | 目的 |
 |--------|------|----------|------|------|
-| 🔴 high | China Travel Insurance: Do You | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
-| 🔴 high | China Travel Insurance: Do You | infographic | 创建信息图（Infographic）总结核心要点，便于分享和Pinterest引 | seo + engagement |
 | 🔴 high | How to Order Food Delivery in  | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
 | 🔴 high | How to Order Food Delivery in  | infographic | 创建信息图（Infographic）总结核心要点，便于分享和Pinterest引 | seo + engagement |
+| 🔴 high | China Travel Insurance: Do You | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
+| 🔴 high | China Travel Insurance: Do You | infographic | 创建信息图（Infographic）总结核心要点，便于分享和Pinterest引 | seo + engagement |
 | 🔴 high | China High-Speed Rail: Complet | infographic | 添加2-3张高质量相关图片（封面图、步骤示意图、信息图） | seo + engagement |
 
 ---
@@ -117,7 +117,7 @@
 ## 🚀 下一步行动计划
 
 ### 立即执行（1-3天）
-1. 优化28篇高优先级文章的Title和Meta描述
+1. 优化27篇高优先级文章的Title和Meta描述
 2. 为无图片的文章添加2-3张高质量图片
 3. 提交未索引页面到GSC
 
@@ -139,5 +139,5 @@
 
 ---
 
-*报告由内容智能优化Agent自动生成 | 2026-12-21 04:27:22*
+*报告由内容智能优化Agent自动生成 | 2026-12-28 05:09:55*
 *引擎版本: v1.0 | 成熟度目标: L3 → L4*
