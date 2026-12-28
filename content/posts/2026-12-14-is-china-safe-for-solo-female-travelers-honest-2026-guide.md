@@ -186,6 +186,8 @@ If you have any questions or need more information, feel free to leave a comment
 
 - [Yunnan Travel Guide 2026: 7-Day Itinerary, Rice Terraces & Ancient Towns](/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## Related Reading
 
 - [WeChat Pay Setup Guide for Foreigners (2026)](/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/)

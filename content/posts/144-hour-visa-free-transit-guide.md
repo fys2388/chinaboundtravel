@@ -328,6 +328,8 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
 
+- [China's Inbound Tourism Has Room to Grow, Trip.com CEO Says](/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/)
+
 ## FAQ
 
 ### Is china 240 hour transit visa still valid in 2026?

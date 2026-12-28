@@ -227,3 +227,5 @@ Using the official app gives you a clear transaction history, which helps with b
 - [China Winter Travel Guide for Australians: Where to Go and How to Pack](/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/)
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
+- [China's Inbound Tourism Has Room to Grow, Trip.com CEO Says](/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/)

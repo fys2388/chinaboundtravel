@@ -350,3 +350,5 @@ For airport transfers, pre-booking a registered ride or using the metro often sa
 - [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
+- [China's Inbound Tourism Has Room to Grow, Trip.com CEO Says](/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/)
