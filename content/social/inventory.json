@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:55:06",
+  "updated_at": "2026-12-28T23:16:56",
   "items": [
     {
       "id": "soc-000001",
@@ -2851,8 +2851,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-28",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -3906,8 +3906,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-28",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6325,8 +6325,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260915"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-28",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
