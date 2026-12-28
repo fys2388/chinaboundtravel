@@ -2495,6 +2495,30 @@
         "position": 27.4
       },
       "metrics_after": {}
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/china-packing-list-2026-what-to-bring-and-what-to-leave-at-home/",
+      "action": "first_paragraph_intent_flagged",
+      "date": "2026-12-28T08:55:44.855567",
+      "result": "pending",
+      "metrics_before": {
+        "impressions": 462,
+        "clicks": 0,
+        "position": 7.6
+      },
+      "metrics_after": {}
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/posts/china-bargaining-and-shopping-guide/",
+      "action": "first_paragraph_intent_flagged",
+      "date": "2026-12-28T08:55:46.110133",
+      "result": "pending",
+      "metrics_before": {
+        "impressions": 204,
+        "clicks": 0,
+        "position": 27.7
+      },
+      "metrics_after": {}
     }
   ]
 }

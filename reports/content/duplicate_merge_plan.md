@@ -1,13 +1,13 @@
 # Duplicate Draft Merge Plan
 
-Generated 2026-12-27 07:54 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
+Generated 2026-12-28 08:55 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
 
 **Dry run — no files modified.** Re-run with `--apply` to merge.
 
-- Drafts scanned: **4**
+- Drafts scanned: **5**
 - `slug_conflict` (never merge): **0**
 - `topic_duplicate`: **2**
-- `publishable` (no conflict): **2**
+- `publishable` (no conflict): **3**
 - Mergeable paragraphs total: **0**
 
 ## `2026-12-14-china-visa-rules-for-americans-visa-free-transit-reciprocity-and-limits-attempt1.md`
@@ -32,3 +32,8 @@ Generated 2026-12-27 07:54 UTC by `scripts/content_dedup_merge.py` (deterministi
 - target: `content/posts/2026-08-31-china-travel-etiquette-tipping-photos-and-unwritten-rules-guide.md`
 - paragraphs: 0 total, 0 mergeable
 - action: skip: nothing new to add
+
+## `2026-12-28-chengdu-travel-guide-pandas-food-and-day-trips-for-first-timers-attempt1.md`
+- kind: `publishable`  sim=0.323
+- paragraphs: 10 total, 0 mergeable
+- action: none: no conflict, leave for normal publishing
