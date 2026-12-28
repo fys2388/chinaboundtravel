@@ -1,15 +1,15 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-27T19:55:02.895651+00:00",
-  "last_updated_date": "2026-12-27",
-  "total_items": 39,
+  "last_updated": "2026-12-28T03:01:52.654451+00:00",
+  "last_updated_date": "2026-12-28",
+  "total_items": 38,
   "digest": {
     "visa_policy": [
       {
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -117,6 +117,17 @@
     ],
     "travel_industry": [
       {
+        "title": "Post about your holiday in Sanya, China and score discounts and freebies - The Straits Times",
+        "summary": "Post about your holiday in Sanya, China and score discounts and freebies The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUNBNWlhR1U3cGJBVHFqeEIwZTc4U1NqeVdxZTBqTFhpOHRQeHdKZkZxQzhsbU13Rml2MnF6TGN4c3NndGFJWVpZRUJrdS1tSDdTMTdib29RZmVZbzRiMW5QNzFJYkxvQU5uMjJKUS15U0xscjd4UDFUVEtkcGYtdXgwRTBZVmZKeTRKWUtHR1NwcHlKSmNqU2o0d1F0Rnkxczh5UUpoRmxfSEtfemRBNjNR?oc=5",
+        "date": "2026-12-28",
+        "source": "Google News RSS",
+        "source_query": "China+inbound+tourism",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "96d27796fdf3"
+      },
+      {
         "title": "China's New Year tourism market heats up - 巴士的報",
         "summary": "China's New Year tourism market heats up 巴士的報",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbWRNZEhEcXNDS0VaMWRWbERfbzVtTV9lenZGN2pMVHdOcTFsTm1oRWl0amQ3aE40b0hpUldvQ0txcXhRd29Pa0VFaGVzVHFOUkYwNkVvRjFRc0k2OFlvUWE1bUtRa19QY1dyME5SNEhfMjg2U1c2QjJVMkNla3NBNUs4cTlMY28zUzBHNmpidmxnbjk4alE?oc=5",
@@ -148,17 +159,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "da54bde0436f"
-      },
-      {
-        "title": "Key tech staff face China travel curbs - Taipei Times",
-        "summary": "Key tech staff face China travel curbs Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qWlJtWDlhVG1wdm1nSWRqOEQ3d0E3cjRyaE1uZWZYNi1rZUs5N0lxcGxiS2lRUlo5T21DUjFHOVMydTg4X05XaVpDd3NOWnl1dENZMFUxLVV6TUZ4MTA2MHhSQk5wQTBtVGlETDNJOEFmYTRzR29wMw?oc=5",
-        "date": "2026-12-20",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "fffb0960eb86"
       },
       {
         "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo Finance",
@@ -214,30 +214,19 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "24e164f507d2"
-      },
-      {
-        "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
-        "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
-        "date": "2026-10-02",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "f9c470f71dbe"
       }
     ],
     "destination_news": [
       {
-        "title": "China recovers final volume of 2,300-year-old classical text from the US - South China Morning Post",
-        "summary": "China recovers final volume of 2,300-year-old classical text from the US South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzlsNUg3czNHZVd6amNGaWJFMlNTV0xEdnEwUV9jRG5oQlNEWC0xY2lMWURYRW1pUUt0OHBCb2RIYU1KS25aS3dDbjZSOVBEX1B2ZUZCc2RTdVBmR2JnT25jXzRzeVUzSFBmOXhSNTNXZlh5and1S2J1TktBTE5vRDZYSEpjV2EzeWtjRXIzYnBxOUNlRXd1VEZsMER2U2NfbGFXU1dyLVBoQUVteGNvZks5RnQ1N1XSAbcBQVVfeXFMUEtTdE14OElCdV9fb3hwVlRabGxEdXlScjlPVWRFNDZUM3JiUU1nTGtDaktwdllycWw1MjloRFhsMGpVT25rb3pQelZMZmlnVHljbHIydU1PNmIwc3NMOTB6VFB6R28yUVBOeGlRaDBiTnd2WkNXb2RkdHB4RVFUemtyYzZ2aE16WUdCVjBLQXoyMHQxZzd0UUNCVEZDX0hJTHVJRk55X2Ntd1VDb2Rvd2pER3ZRTGNB?oc=5",
+        "title": "Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post",
+        "summary": "Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXhFZnhVQ3ZlOVV2c0hfVi1lWXVJNkVSWHlZMmUzeHJTRTNlVFdHUk80UG5uWWJ0dER0YmdNQWR2aFp6ZzI4VmhyUzJQMnpoU2JtQ3daV3BMTk9tcDBFNUkxWlBNazVUNXpMX1BnSHlEMFI2SFVPeE5hSUVDS29fZHJGQThjS3psZ1F0RFphMEZhd19RLXZ0UE9pTDZQOXByR2JBOEhJc2JTRTRCc2NDdVItb1lXRTZSblFv?oc=5",
         "date": "2026-12-27",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "04a835cea092"
+        "_hash": "19eca4cb319c"
       },
       {
         "title": "Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報",
@@ -273,17 +262,6 @@
         "_hash": "215ac4bf6d29"
       },
       {
-        "title": "The World’s Highest Bridge Just Opened—and You Can Walk Across a Glass Platform or Bungee Jump 2,000 Feet Above a Canyon - Travel + Leisure",
-        "summary": "The World’s Highest Bridge Just Opened—and You Can Walk Across a Glass Platform or Bungee Jump 2,000 Feet Above a Canyon Travel + Leisure",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnl0Q0F1WlRyUDkxWjlPdWFCd1JrN2o3djFPaGJaQ2U5VlNPV2FLVFhoazJYaXgzT2JsVFZtYk93RFJnUERPMXBoeHViODR0TGVkZUlBYWNIZC14Ykd0MXEtOTRzLU1jSkh1NXZGZmlLVUZRY1RORXk0Y0FiRUZuSkpDS2tVdnJhRWZQaW10ckFISTRTV1E?oc=5",
-        "date": "2026-11-30",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "7d32c872c9a7"
-      },
-      {
         "title": "15 of the best China tours - The Times",
         "summary": "15 of the best China tours The Times",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFNaai1RNHl1VGo3TGQ1SWhEOUFuU2xUbjFLTDBjVENHa3dUSC13dW93RDF4SE9rRmxkRTZqRS1HOGJlWHBVVGdFbEx3ell5TmN4enJOX2FrNDA3VTJkdktVREZGR1ZGaHdoSGJoekVVNmhQWmZxcG5razlyMkJ3czBpd0dudHV6TjZVOGFHMDN6RE0?oc=5",
@@ -293,17 +271,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "295912ca76ac"
-      },
-      {
-        "title": "ZXMOTO motorcycle founder sets Guinness record for longest ride on open water - China Daily",
-        "summary": "ZXMOTO motorcycle founder sets Guinness record for longest ride on open water China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtcnN0eEtzOHJOYkRNTUZ4QndhbGw2Y1NxNVZSX3pZa3RJRXlJMkZWZjhkb0JZZmhyZ3NaRFEtYUd1NWFZSFpxRmI4UUxNRng1SlpmM3lhZnRuNWMzS2lYZHNYVVhneXFvMmNyMjNkVWctekJQeVh2ZW9LNmlydw?oc=5",
-        "date": "2026-10-25",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "2befc88d438f"
       },
       {
         "title": "Americans could be detained for years in popular travel destination, officials warn - Fox News",
@@ -317,15 +284,15 @@
         "_hash": "6fe72a77cb3a"
       },
       {
-        "title": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil - Variety",
-        "summary": "Peppa Pig Play Cafe Opening in China, New Transformers Ride in Brazil Variety",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORHZVdTQ3U2hYUjNhZlRiMHVUU3VIY0xiOXVfNkpQZG92V1poRzk1N3U0VmZVMk50akdJQnhWUFpsNjdTa09fbDBtMVRWVkE0Zk1XcWZ6TnpDUDJ4bVpoYm1vV05NMWNwbWZQb051R0JjT0NGcXkyWFp6ZzBKM0NWZi13X1d5bEpxS2p4UWJoQ3JNc2lBZzdjY09qYw?oc=5",
-        "date": "2026-10-06",
+        "title": "Chongqing Sees Holiday Tourism Gains as Cross-Provincial Travel Picks Up - iChongqing",
+        "summary": "Chongqing Sees Holiday Tourism Gains as Cross-Provincial Travel Picks Up iChongqing",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWN5Y1UxWTdsYmo0OUFKaHhkT2hzX2Q4TmViYW5FRzdSWG1NNmV1MG9Cakk3eXVSTE9nMnl4aW81d25QSmxGbjJ4Mm9Cek94SVFmMFRrYTlNdGpiTUVsZWhZamNPXzc2eDU0RmRBZzBsLVE1SGtsVGl1MHBzXzduSUhUdXowLW1RT3IyZFE5TDI1ZXBaNTNKU3hxRnVlTzd5S2dkX0k5eVowRnQydGRFUk530gG3AUFVX3lxTE5VRV9vSXVTeC16QUpfZG1aSWt5UEdzZ2ZkRWNaTUZKRUg2S3AxREVmM0d5SW5ITDJKSjAzRlU2VTRuWXlsOW1IUGtHY0J0LVBzaDNOTkNLWmR0VEZsZll6TF9BNEhEalI2Q3NXb2gwQXlQZWhXRG5tZWpQRS0yajhERi1Dc0xSY0pSNjF1cy1LeXJDZ0dyREViRWNVNE5iY0tCVWtnckxEVTdtSjBlV2NqbDBvalZTbw?oc=5",
+        "date": "2026-10-09",
         "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
+        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
         "category": "destination_news",
         "type": "news",
-        "_hash": "ddef6c0eb336"
+        "_hash": "5889336961d7"
       },
       {
         "title": "China Travel News Highlights Emerging Destinations Attracting More Visitors - Resident™ Magazine",
@@ -337,6 +304,28 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "0523b9c3744f"
+      },
+      {
+        "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
+        "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
+        "date": "2026-09-04",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "a4a3bb151462"
+      },
+      {
+        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
+        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
+        "date": "2026-07-23",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "50db6fcb2739"
       }
     ],
     "safety_alerts": [
@@ -377,7 +366,7 @@
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
         "summary": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTG1xazZrSHFpQTZMMllUU0paTmJ6aTg4Rzh5VHRXVkU5TnI4Vkt3a2xRSnJwR1ZDU0R4T0FiQzkxeDZNdzd0T0QtQnY1eW9zZkh0NmdCOEdQVXNpWVllNHd2TVJPM196Ulc2emQ3QV9ha0dCX0d2RllQYVU4SWZkVUoybVhkNmhycEZncHEwdzJNQ09pd1I4bXln?oc=5",
-        "date": "2026-12-14",
+        "date": "2026-12-13",
         "source": "Google News RSS",
         "source_query": "China+travel+safety+alert",
         "category": "safety_alerts",
@@ -442,14 +431,14 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-27] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-    "travel_industry": "- [2026-12-27] China's New Year tourism market heats up - 巴士的報\n  China's New Year tourism market heats up 巴士的報\n- [2026-12-27] Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers - The Star\n  Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers The Star\n- [2026-12-26] Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News\n  Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News",
-    "destination_news": "- [2026-12-27] China recovers final volume of 2,300-year-old classical text from the US - South China Morning Post\n  China recovers final volume of 2,300-year-old classical text from the US South China Morning Post\n- [2026-12-27] Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報\n  Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection 巴士的報\n- [2026-12-26] China regains 2,300-year-old silk manuscript volume from US - CGTN\n  China regains 2,300-year-old silk manuscript volume from US CGTN",
+    "visa_policy": "- [2026-12-28] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
+    "travel_industry": "- [2026-12-28] Post about your holiday in Sanya, China and score discounts and freebies - The Straits Times\n  Post about your holiday in Sanya, China and score discounts and freebies The Straits Times\n- [2026-12-27] China's New Year tourism market heats up - 巴士的報\n  China's New Year tourism market heats up 巴士的報\n- [2026-12-27] Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers - The Star\n  Thailand faces 5.2 million shortfall on initial 2026 tourist target; China and Malaysian visitors top numbers The Star",
+    "destination_news": "- [2026-12-27] Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n  Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post\n- [2026-12-27] Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection - 巴士的報\n  Return of earliest surviving silk manuscripts marks milestone for China's cultural heritage protection 巴士的報\n- [2026-12-26] China regains 2,300-year-old silk manuscript volume from US - CGTN\n  China regains 2,300-year-old silk manuscript volume from US CGTN",
     "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 38
+    "Google News RSS": 37
   },
   "source_config": {
     "google_news_queries": 15,
@@ -463,5 +452,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-27T19:55:02.895843+00:00"
+  "official_state_checked_at": "2026-12-28T03:01:52.654627+00:00"
 }
