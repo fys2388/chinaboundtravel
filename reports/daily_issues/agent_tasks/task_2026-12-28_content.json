@@ -3,7 +3,7 @@
   "agent_name": "Content Intelligence Agent (内容智能优化)",
   "task_id": "task_2026-12-28_content",
   "created_at": "2026-12-28T03:56:25.033114+00:00",
-  "updated_at": "2026-12-28T03:56:26.076760",
+  "updated_at": "2026-12-28T21:55:59.890816",
   "target_date": "2026-12-28",
   "issue_count": 18,
   "severity_summary": {
@@ -74,7 +74,7 @@
       "detected_at": "2026-12-28T03:56:25.097504+00:00"
     },
     {
-      "id": "site_health-39257c6eb8191467",
+      "id": "site_health-6b1bc016809d809d",
       "type": "garbled_text",
       "title": "garbled_text",
       "description": "garbled_text",
@@ -91,10 +91,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-28T03:56:25.097517+00:00"
+      "detected_at": "2026-12-28T21:55:59.344949+00:00"
     },
     {
-      "id": "site_health-79ef7831bce9ee44",
+      "id": "site_health-3ff041611ee39395",
       "type": "draft_leak",
       "title": "draft_leak",
       "description": "draft_leak",
@@ -111,7 +111,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-28T03:56:25.097511+00:00"
+      "detected_at": "2026-12-28T21:55:59.344944+00:00"
     },
     {
       "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -331,10 +331,10 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-28T03:56:25.031373"
+      "detected_at": "2026-12-28T03:56:25.031381"
     },
     {
-      "id": "site_health-7e5eed5a5d9984ef",
+      "id": "site_health-4c3aa543eeb44079",
       "type": "ai_forbidden_word",
       "title": "ai_forbidden_word",
       "description": "ai_forbidden_word",
@@ -351,7 +351,7 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "content",
-      "detected_at": "2026-12-28T03:56:25.097599+00:00"
+      "detected_at": "2026-12-28T21:55:59.345034+00:00"
     },
     {
       "id": "issue_85eca4db5901",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T03:56:22.777230+00:00",
+  "timestamp": "2026-12-28T21:55:56.523934+00:00",
   "agent": "site_health",
   "permission_level": "L2",
   "summary": {
@@ -10,10 +10,10 @@
     "low": 3,
     "auto_fixed": 8,
     "need_manual": 6,
-    "resolved": 27,
-    "inherited_resolved": 28,
+    "resolved": 28,
+    "inherited_resolved": 29,
     "in_progress": 0,
-    "last_updated": "2026-12-28T03:56:26.076058"
+    "last_updated": "2026-12-28T21:55:59.890046"
   },
   "issues": [
     {
@@ -75,6 +75,18 @@
       "assigned": true,
       "resolved_by": "content_agent",
       "resolution_note": "无替换表: ai_forbidden_word"
+    },
+    {
+      "type": "ai_forbidden_word",
+      "severity": "medium",
+      "file": "content/posts/2026-12-28-chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says.md",
+      "message": "AI禁用词: perfect",
+      "auto_fixable": false,
+      "agent": "content",
+      "status": "resolved",
+      "resolved_by": "content_agent",
+      "resolution_note": "已将 4 处 'perfect' 替换为 'excellent'  (content/posts/2026-10-12-kung-fu-and-martial-arts-in-china-where-to-see-and-train.md)",
+      "resolved_at": "2026-10-12T20:48:26.363751+00:00"
     },
     {
       "type": "ai_forbidden_word",
