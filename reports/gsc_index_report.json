@@ -1,12 +1,23 @@
 {
-  "timestamp": "2026-12-22 08:43:54",
+  "timestamp": "2026-12-29 09:22:19",
   "site_url": "https://www.chinaboundtravel.com/",
   "status": "success",
-  "indexed_count": 14,
+  "indexed_count": 13,
   "submitted_count": 20,
   "total_sitemap_urls": 50,
   "submitted_urls": 20,
   "results": [
+    {
+      "url": "https://www.chinaboundtravel.com/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/",
+      "status": "success",
+      "message": "indexing request submitted",
+      "inspect": {
+        "url": "https://www.chinaboundtravel.com/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/",
+        "verdict": "NEUTRAL",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "status": "success"
+      }
+    },
     {
       "url": "https://www.chinaboundtravel.com/posts/is-china-safe-for-solo-female-travelers-honest-2026-guide/",
       "status": "success",
@@ -211,17 +222,6 @@
       "message": "indexing request submitted",
       "inspect": {
         "url": "https://www.chinaboundtravel.com/posts/china-travel-etiquette-tipping-photos-and-unwritten-rules-guide/",
-        "verdict": "PASS",
-        "indexingState": "INDEXING_ALLOWED",
-        "status": "success"
-      }
-    },
-    {
-      "url": "https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/",
-      "status": "success",
-      "message": "indexing request submitted",
-      "inspect": {
-        "url": "https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/",
         "verdict": "PASS",
         "indexingState": "INDEXING_ALLOWED",
         "status": "success"
