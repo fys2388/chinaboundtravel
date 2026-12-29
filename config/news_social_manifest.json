@@ -18,7 +18,7 @@
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
-      "posted_at": "2026-12-28T07:52:36.021518+00:00",
+      "posted_at": "2026-12-29T07:58:10.645235+00:00",
       "platforms": [
         "x"
       ],
@@ -66,30 +66,6 @@
         "x"
       ],
       "success": false
-    },
-    "65d385844fb9": {
-      "title": "China, Mongolia, South Korea,…: Visa exemptions set to expir",
-      "posted_at": "2026-11-28T08:45:28.096322+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
-    "c715aaf77935": {
-      "title": "Chinese and Vietnamese travel industries meet in Beijing to ",
-      "posted_at": "2026-11-28T08:45:30.126988+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
-    "ca1763fc7bbe": {
-      "title": "Chud Thai takes centre stage in China as Thailand awaits his",
-      "posted_at": "2026-11-28T08:45:32.365989+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "1a0cfd5de423": {
       "title": "Inbound tourist arrivals at scenic spots of Chongqing's Wulo",
@@ -702,11 +678,11 @@
     },
     "ba7eed611570": {
       "title": "U.S. Threatens to Raise Travel Alert for China to Win Prison",
-      "posted_at": "2026-12-14T15:24:52.337537+00:00",
+      "posted_at": "2026-12-29T07:58:13.193334+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "e60e15865db3": {
       "title": "Amadeus Travel Intelligence reveals top destinations over th",
@@ -838,7 +814,7 @@
     },
     "afbb7daf5802": {
       "title": "China to expand extreme weather warnings in 2027 after deadl",
-      "posted_at": "2026-12-25T07:30:30.826070+00:00",
+      "posted_at": "2026-12-29T07:58:12.550288+00:00",
       "platforms": [
         "x"
       ],
@@ -902,7 +878,7 @@
     },
     "4b8c08f3747d": {
       "title": "China: Hainan Island expands visa-free entry to 20 more coun",
-      "posted_at": "2026-12-26T07:03:53.908686+00:00",
+      "posted_at": "2026-12-29T07:58:11.231826+00:00",
       "platforms": [
         "x"
       ],
@@ -1038,11 +1014,11 @@
     },
     "a629cb77bffc": {
       "title": "China Will Strengthen Extreme Weather Warnings In 2027: 8 ou",
-      "posted_at": "2026-12-22T07:24:50.820057+00:00",
+      "posted_at": "2026-12-29T07:58:11.940218+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "45a1446daf35": {
       "title": "China's ice and snow tourism boom drives winter consumption ",
@@ -1259,9 +1235,49 @@
         "x"
       ],
       "success": true
+    },
+    "8464aa6cdedb": {
+      "title": "North Korea’s new ski hub needs Chinese tourists to pay off ",
+      "posted_at": "2026-12-29T07:58:15.883022+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "11593ae5ddc5": {
+      "title": "Japan's Inbound Tourism Slows as Chinese Arrivals More Than ",
+      "posted_at": "2026-12-29T07:58:18.143222+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "ba4ac52ce4f8": {
+      "title": "FEATURE: China's Hainan rides wave of Russian tourism as tie",
+      "posted_at": "2026-12-29T07:58:20.166560+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "57c9c497a3c7": {
+      "title": "Library launches knowledge base to preserve China's culinary",
+      "posted_at": "2026-12-29T07:58:22.366229+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "403daa69d2fb": {
+      "title": "A Spring Festival Gala showcasing the richness and beauty of",
+      "posted_at": "2026-12-29T07:58:24.801423+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-28T07:52:47.849607+00:00",
-  "total_posts": 153,
-  "total_failures": 166
+  "last_run": "2026-12-29T07:58:24.801446+00:00",
+  "total_posts": 155,
+  "total_failures": 171
 }
