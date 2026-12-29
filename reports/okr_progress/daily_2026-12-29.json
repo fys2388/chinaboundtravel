@@ -1,0 +1,49 @@
+{
+  "report_type": "daily",
+  "period": "2026-12-29",
+  "generated_at": "2026-12-29 00:31:22",
+  "plan": [
+    {
+      "task": "🟠 日访问用户：当前 5人 / 目标 30人（17%），需重点推进",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟠 月搜索点击（7天窗口日均）：当前 0.6次 / 目标 4次（15%），需重点推进",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟠 自然搜索仅 0/5 有效会话（0%）：搜索基本盘未起量：已收录页排名靠后，优先补内链与内容密度、持续提交新页 sitemap，观察排名波动（不自动改标题）",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟡 平均时长（7日滚动） 6 秒：⚠️ 含机器流量（爬虫秒退压低），暂不可信、勿据此改内容——等干净数据再评估阅读深度",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟡 联盟 2 次点击 / 0 转化：链路已被触达：CTA 破零已解冻并入队 affiliate_cta_adjust_queue.json（2 个 CTA slot，pending_review），由 CI 社媒密钥执行；仅 REV001、DRIVE-001 实验页保持冻结（REV002 已 RETIRED 不在范围），禁新增 partner/UTM/tracking",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "审核并发布 6 篇草稿文章",
+      "priority": "high",
+      "period": "今日"
+    },
+    {
+      "task": "🟢 今日新增 1 篇：内容产出正常，保持节奏；优先放大已验证流量题材（144小时过境免签等）",
+      "priority": "high",
+      "period": "今日"
+    }
+  ],
+  "krs": {
+    "traffic": 21.0,
+    "content": 1.0,
+    "gsc": 4.0,
+    "revenue": 0.0,
+    "email": 64.0
+  }
+}
