@@ -217,6 +217,8 @@ So what are you waiting for? Pack your bags, grab your passport, and let's go ex
 
 - [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
 
+- [Hangzhou Travel Guide: West Lake & Tea](/posts/hangzhou-west-lake-tea-culture-g20-guide/)
+
 ## FAQ
 
 ### What should I know about recommended campsites in sichuan?
