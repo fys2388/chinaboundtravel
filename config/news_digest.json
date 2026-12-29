@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-28T18:00:10.576354+00:00",
-  "last_updated_date": "2026-12-28",
+  "last_updated": "2026-12-29T04:47:08.086134+00:00",
+  "last_updated_date": "2026-12-29",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,7 +9,7 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -25,17 +25,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "e5cf795114eb"
-      },
-      {
-        "title": "China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report",
-        "summary": "China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTS1YbS1ORHhQU3FCTUlzbkNsYWk5N0htZ3NEcXl2U3dNeWdqYkQ0MEVfYnpreHlQdExMZ3d4U294TThYMnpWVGYtbU15NTRtUnpuR3lLLXozUmdLVUdYSXhKTFNSUm42RnVsUFVHV0JuWmdNMVd4ZW8xWXY5V1dibmd3N3RNRXFCY2dlLXpxdDBZX0xTTlI2UFk4amRyeU5HQ25Hbm5uYk9VTFc5QUZUSnhXT1BiQ3JoVmV2YWJR?oc=5",
-        "date": "2026-12-22",
-        "source": "Google News RSS",
-        "source_query": "China+entry+policy+foreign+travelers",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "9ecddd58972a"
       },
       {
         "title": "China: Hainan Island expands visa-free entry to 20 more countries - VisasNews",
@@ -82,6 +71,17 @@
         "_hash": "768492ef87fd"
       },
       {
+        "title": "China Extends Visa-Free Policy Until 2028 for 49 Countries—Full List - Newsweek",
+        "summary": "China Extends Visa-Free Policy Until 2028 for 49 Countries—Full List Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3VrSjduUFViY2lGMzhMNVN4Y052N3RsMEI2MEp3WTZMeW5kN1FVcXlBUlJrdEFNRnduRUJtbV8waFlfaF91OE1LcEVkTWVZMnI3WVVXdE9vYXdUWWJmOEw2NjJJa09sS00yUm5Ta0pGSmY1a1hOdHFmdVEzekQ1SkQ0aHBSbFpaZi0xZnhLc0Zjd2gxcjFLV2U5ZndSdjNBRmhXbQ?oc=5",
+        "date": "2026-12-01",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "efb21885bc59"
+      },
+      {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
         "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
@@ -117,6 +117,39 @@
     ],
     "travel_industry": [
       {
+        "title": "North Korea’s new ski hub needs Chinese tourists to pay off - 데일리NK",
+        "summary": "North Korea’s new ski hub needs Chinese tourists to pay off 데일리NK",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTlCMmgyRnRSTnJZcThvVnQxNVRJQnBHSFRRN2cwa1pmNnl6WGtsZmc2NV9zUDlhcmF3bUlTRGs5Vnd1TzNfYnJTckd0Y3dSX21TRVBVTDVsVTI5aWkxLW1MX2Jwd3lTWWE1ZC1ubHdMcGRsdEg5VkJRX3JlSDRGZzBrcVVIOUhnaE90Vg?oc=5",
+        "date": "2026-12-29",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "8464aa6cdedb"
+      },
+      {
+        "title": "Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward",
+        "summary": "Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve JAPAN Forward",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iQjllSVFsYkJaNHRRVTVsTjZ6aW1OT2FnZjdkMzhWb3dwNUZsbVJrdHg4OG16dGNFWkxPTEUxUzVLMHZWNWZpWXlyQjZvbkNmY2tzaVpwdTd2bTVYZ0dMR2lFQk16d0d3R29yUFhyZw?oc=5",
+        "date": "2026-12-29",
+        "source": "Google News RSS",
+        "source_query": "China+inbound+tourism",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "11593ae5ddc5"
+      },
+      {
+        "title": "FEATURE: China's Hainan rides wave of Russian tourism as ties deepen - Japan Wire by Kyodo News",
+        "summary": "FEATURE: China's Hainan rides wave of Russian tourism as ties deepen Japan Wire by Kyodo News",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wVWFmNjlyM3FTb3dRTTVtYUVqblBpVHNhV21CdFBBMENOT3J2cDF5OFFqOVZKQ0tyV19oTldmQmZsZ0VNUVpuNmFNOXM0U3ktT1VNd2hsTjdqZw?oc=5",
+        "date": "2026-12-28",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "ba4ac52ce4f8"
+      },
+      {
         "title": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services - Yicai Global",
         "summary": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services Yicai Global",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2ZYczBuUEFQejlGbk5qcEt1WmtNa1hUYVhuLUR5SDY5SVZEWWtKMmJhb2tydktmT0E3Y2RqdUwyRFZqcEtCQ0JCd1JrVGg1YjYzYTM4UFc3QS1rakNic1ZBUjQ5bnBCaXl0MzV4VWQ2SkZQa25TbFZQRzRDNmNkNnFJdHpaRDdpdUVxWV8tcFVHeXlYUzhlYkRHVk5lNmgxNFlYNUFEZGJRbjRI?oc=5",
@@ -126,28 +159,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "7690998f4dab"
-      },
-      {
-        "title": "From snowfields to sunny coasts: China's winter tourism heats up - CGTN",
-        "summary": "From snowfields to sunny coasts: China's winter tourism heats up CGTN",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzRHNjd4TlpjV1Rla2w4XzJEY3FkV25KTjF0cmRHaVZhVV9pUFd5aFY1QmdDUFFLVEtLN3BnVElvWXJqUmVoX2lRcHZVZ2hCRzhVMXNjd1pVc2l2RUxkMDQwN2ZNMHF0eER3eWhpX3lXNHBRZzlWUWg3RWJLMFVSUjl3SXk2T2YyTGZTQTd2MTVvX0I5Qm1NTC1wMDdMcVBscEFDQ1g4eUxqeVZnRGxYS3pLMGJQSkl0WVkzVA?oc=5",
-        "date": "2026-12-28",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "8438711fe482"
-      },
-      {
-        "title": "Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News",
-        "summary": "Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjZuRE91Wkh0MUVFQWdSLXFvWmRRY2VweERWOUxYV3ZIT2RlUlM4YUJZbU0zMmtBTldsX0MycHR3SUhkYzdGZVdQQ1dEN2tIbjRjMkctMUFybXBuVDM0TTd3cWl3WTIwNUg4R0E3NlVJcjZJSVdYVV9iYk4yMUt4MFRfSlZ1MTBUUVdBU0RLUVptdjgzVUg0anJ5Q21sbEFsc0tZWUstcWhzV29kSWVPSA?oc=5",
-        "date": "2026-12-26",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "da54bde0436f"
       },
       {
         "title": "Key tech staff face China travel curbs - Taipei Times",
@@ -170,17 +181,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "68d1078a6858"
-      },
-      {
-        "title": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows - Yahoo Finance",
-        "summary": "Experience China Highlights Local Culture and Independent Travel as China's Inbound Tourism Grows Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGN1VFlVQVJSOEN3cUV2N0lKZ3hfUFFDc1Y3akxRMktZZjFBbFFaeHdVSVJnQ0hwWU1CWExuN3ROTHpnWmVVWnFTZjJ5SDlLWEJRNGpFNEE2cm51VDQ1N2E4a1NfMzliaVZIc19Mb01XRTdkekVjTWxuMC1iOXJtTHRGRGluZVctS3pOdGVxb3NZYzZwY1R1akdONVowTHR0Tm51Rl9oX0lYdw?oc=5",
-        "date": "2026-12-16",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "264fd99ad2c2"
       },
       {
         "title": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY - Global Guardian",
@@ -229,6 +229,17 @@
     ],
     "destination_news": [
       {
+        "title": "Library launches knowledge base to preserve China's culinary heritage - China Daily",
+        "summary": "Library launches knowledge base to preserve China's culinary heritage China Daily",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5MFNCd2dlemNtQmJpejF6ZnAzNUc5blNZbngtb2FoN1lsSzJKX1BaS2N4T0stczBNLTg2anNQbVNpWmJYNWNkM2NXTjA1emlJbmxicjhtcHk2dk5NcWpJOEU4cXFJeEQ3Qm94ckVWeFgxWHNya3duZ3JRWjVMQQ?oc=5",
+        "date": "2026-12-29",
+        "source": "Google News RSS",
+        "source_query": "China+cultural+heritage+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "57c9c497a3c7"
+      },
+      {
         "title": "A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The Montrealer",
         "summary": "A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage The Montrealer",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDhSdkx1b05wWThLdWxXc3d5NkRseWdGSm5ta2lKT3dHdjBiUEE1WjBibEtVc2Z5MDdXOVJROUdTc2lzLWdaOEdDWjZOSTA4TzJRMVRsbEFkdjB3YjRBQVNQUGQxZlZJZjl4TjNJLWNpRl9FMExHa1hzYzFBOWxRM1lFeUI3UzVWNXpGbjJra0k5ZEotckxkVm9kVDVkaG4tRFdSanJwdEw0UVdpb1Ztd1JFT0h1Z1hORUNISTRyTm5uX3Y1MFE?oc=5",
@@ -249,17 +260,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "19eca4cb319c"
-      },
-      {
-        "title": "US returns 2,300-year-old silk manuscript volume to China - China Daily",
-        "summary": "US returns 2,300-year-old silk manuscript volume to China China Daily",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mVXRxTk5TNGdYUllNLWxmTjdOLTJ5QlU2TFpIT2pZV2FzMkh0R2RGWVFrb2x2T3Q3N2ZiMUhIWFBTdXVCZ0xxeTNxUDA0Si1MVFZrSFpDb2tzcmVkd2huMEFhUlNpQ2ZtRVROaUJsY2lWbFhtLWhrNV95MnAxdw?oc=5",
-        "date": "2026-12-26",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "d6e26c4f9272"
       },
       {
         "title": "Unlock an Unexpected Upgrade lauches in China - Hospitality Net",
@@ -352,26 +352,15 @@
         "_hash": "a629cb77bffc"
       },
       {
-        "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye",
-        "summary": "China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOVRha1pYMzBzcnE1SW1wNTBjTm5jRDdEdEpMVkFsc2EwdTg2X19nWU0yazR0RFJMZkRpRWNoOEU3Mk1CeU8yR2lqOElkck1xVDcyVHY2dW8xaVFUYkFFLWtaY3VaX0ZaN1lZbF9HemFzQmRJR3dnNi1GOVhtRjIzZlBiTnk2X1FoaEl0cF9DcERsMTI0dnNNUXZISmV4MXByMkNCcy1vS0pFNFkxZ1E4eXplLWZGSXl0dkxv?oc=5",
-        "date": "2026-12-17",
-        "source": "Google News RSS",
-        "source_query": "China+transportation+update",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "684c40f0a3ee"
-      },
-      {
-        "title": "Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post",
-        "summary": "Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX29Td1lLdUtFNVhoODFQRExWamc0TTdWSTI4VTQ1aTlwY2tyVGtVOWZEVGxtb2N1dUpHWl9iOTN0MGtCRVo4RGVkakFFYW4xMy1UOTBSbTQ1RVZyOVNxYmVqMFFmVXZSUGJTRjEyd0lHOWg3VUZQSzJCNDhya0JHa3B6R2ZoellDaEhJQm9KSGZrcGpITDJWMVpwTDl0SS1LRWtDTUcyZ3VQLUxCUVcxWndjNUl6RVd5QkV0b0hSVlBNQ1p3aFRyX0Q0QkLSAcwBQVVfeXFMUHYydXdKa1h4NGxvTDI4elZaOHZud2kweTFxT010bzlrVW1HM1EzYW1pSS04V3lyMlVWc0FBMnFjSDZ6WUU5TVR3bllHb1Y0anE1LVVnV2lyNFNlQURLQXJCemtMTlpfbC1lblRIVUFERm92ZVpTcHJ0RmdlSktjQVl4bVh2X25QNU4tRk4ycEh3RmxPamNPaHJodjVCM3hVVml3cGk2aXY5Nm1nVFVXa21iVWJBdWNjbktiRl9ScFNNZS1EVkhaSkxqUTJC?oc=5",
-        "date": "2026-12-15",
+        "title": "China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media",
+        "summary": "China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORWt4VnNJcmFPdUlUeVR6aVh2Y0RsNXVta2o4b21yaDV3dWotcmFFTHJaSUVEUjB6Q3NQNHlXWXNGT0s1eF9pQVNGWVhfRVJCeUlEcmNPUEtOVkV1dHg1eERKLTVrYTkxZWJQcjJ0WjJZeHRYcjg0TUxkYlRQR3R1ZVNRX3BBbS1pSWppSnRJSU8wUDRGZEoyNm5TZVdkRjB4cDRfTUhzQVZWd28wZ2FSNjRhWkNPZUdubkE?oc=5",
+        "date": "2026-12-16",
         "source": "Google News RSS",
         "source_query": "China+weather+warning+travel",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "306e4e34e70b"
+        "_hash": "afbb7daf5802"
       },
       {
         "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
@@ -383,17 +372,6 @@
         "category": "safety_alerts",
         "type": "news",
         "_hash": "ba7eed611570"
-      },
-      {
-        "title": "Geopolitics and the geometry of global trade: December 2026 update - McKinsey & Company",
-        "summary": "Geopolitics and the geometry of global trade: December 2026 update McKinsey & Company",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JNHpCV0pXQVBEaUNuOFdvMXJDZWxBR0hLWG9CNnRsbEQ4X2w3d3FuWjZEeXJnNUhUd1V0dExiY0JNNjI2RTRfdW5IcXg4aFl6VXcwZG14eUF6YXBzNXdZMWItTUJYT0FudEFzMUtvTnQ1cDhJZURNdmFFQQ?oc=5",
-        "date": "2026-12-03",
-        "source": "Google News RSS",
-        "source_query": "China+transportation+update",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "e0e95193bbcb"
       },
       {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
@@ -429,6 +407,28 @@
         "_hash": "b81f67611792"
       },
       {
+        "title": "Holiday travel highlights China's transport strength - Mehr News Agency",
+        "summary": "Holiday travel highlights China's transport strength Mehr News Agency",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSkZVZEpUN0c4X0RKZXZPMnN1ZXN5cHJva0ZFTWxJTjVrMTBlOUYzenNIajM2UlN1SHJlQ2t0b3c4RzlKNGJ4eV9ROGJpTHJyTFVMcGp4SHNleC0zZU1BZThpYnN2VFRTNkluZXhSeTBlRjJzX05EMkJJeXV5N1p2ZEVoaWgyYUNYdXpQN3FvYThWZw?oc=5",
+        "date": "2026-10-07",
+        "source": "Google News RSS",
+        "source_query": "China+transportation+update",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "a0b17b9bc5c8"
+      },
+      {
+        "title": "Ford responds to federal government telling it to cut back China ties - The Detroit News",
+        "summary": "Ford responds to federal government telling it to cut back China ties The Detroit News",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaWNTaDZBSTlBeTdPNm1nVno2c1BFWmlzNEtUY2Z5dVFoaGkxOFhxeHJyYlEydDJMTkNfcUtEV3ZCVkM0MHhhWlBDa1VkbmtoUlRPdFhMZDlobmVmMHJGbHVvYWZGWUs4VkhtaHpSLWVocm9xM1BpN2JLMzNhcWZManJUd0tfMEZZUi1tc1FUclRxUktIay0yUXpHZXF1UUVfY1NyYnNNcERzeDMwT1RCUGJUZ3hiNmRFMVM0c3FuLTZteTlPS1h0RnlaZGI2SjZId0htZU5XcGsxSU4ybzNBSi16dks?oc=5",
+        "date": "2026-09-08",
+        "source": "Google News RSS",
+        "source_query": "China+transportation+update",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "39cecb180d6e"
+      },
+      {
         "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
         "summary": "Weather Alert: Typhoon Dolphin U.S. Embassy & Consulates in China",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yV3hGMHA1WU54b3BGVEpYeGFhMVJueXlyMHV4blV1STJBb1dVeFY2NmZJWDlrVGFwdURYQ2hTMmN4V2tyMzl4Vko2S3Rmc21mUHBVX0lMWW9kQlZ0MHZnWXh4RGctZWp6WGJmSDAzMjBUQi1jVGc?oc=5",
@@ -442,10 +442,10 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-28] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-    "travel_industry": "- [2026-12-28] China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services - Yicai Global\n  China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services Yicai Global\n- [2026-12-28] From snowfields to sunny coasts: China's winter tourism heats up - CGTN\n  From snowfields to sunny coasts: China's winter tourism heats up CGTN\n- [2026-12-26] Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive - NK News\n  Kim Jong Un opens ski resort on China border, a centerpiece of his tourism drive NK News",
-    "destination_news": "- [2026-12-28] A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The Montrealer\n  A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage The Montrealer\n- [2026-12-27] Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n  Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post\n- [2026-12-26] US returns 2,300-year-old silk manuscript volume to China - China Daily\n  US returns 2,300-year-old silk manuscript volume to China China Daily",
-    "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-15] Freezing blizzards shut down central China with 830-plus flights cancelled - South China Morning Post\n  Freezing blizzards shut down central China with 830-plus flights cancelled South China Morning Post"
+    "visa_policy": "- [2026-12-29] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+    "travel_industry": "- [2026-12-29] North Korea’s new ski hub needs Chinese tourists to pay off - 데일리NK\n  North Korea’s new ski hub needs Chinese tourists to pay off 데일리NK\n- [2026-12-29] Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward\n  Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve JAPAN Forward\n- [2026-12-28] FEATURE: China's Hainan rides wave of Russian tourism as ties deepen - Japan Wire by Kyodo News\n  FEATURE: China's Hainan rides wave of Russian tourism as ties deepen Japan Wire by Kyodo News",
+    "destination_news": "- [2026-12-29] Library launches knowledge base to preserve China's culinary heritage - China Daily\n  Library launches knowledge base to preserve China's culinary heritage China Daily\n- [2026-12-28] A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The Montrealer\n  A Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage The Montrealer\n- [2026-12-27] Chinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n  Chinese cuisine celebrated by Unesco for its rich cultural heritage South China Morning Post",
+    "safety_alerts": "- [2026-12-17] China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared - NewsCord\n  China Will Strengthen Extreme Weather Warnings In 2027: 8 outlets compared NewsCord\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
   },
   "sources": {
     "State Council 57-country notice": 1,
@@ -463,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-28T18:00:10.576534+00:00"
+  "official_state_checked_at": "2026-12-29T04:47:08.086327+00:00"
 }
