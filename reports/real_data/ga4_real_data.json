@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-28T05:21:29.838641",
-  "data_date": "2026-12-27",
+  "pull_time": "2026-12-29T14:09:32.458815",
+  "data_date": "2026-12-28",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 546,
-    "sessions": 591,
-    "screenPageViews": 689,
+    "activeUsers": 550,
+    "sessions": 595,
+    "screenPageViews": 701,
     "engagedSessions": 121,
-    "bounceRate": 0.7952622673434856,
-    "averageSessionDuration": 24.55351508460237,
-    "engagementRate": 0.20473773265651438,
-    "newUsers": 543
+    "bounceRate": 0.7966386554621848,
+    "averageSessionDuration": 24.39431608067227,
+    "engagementRate": 0.20336134453781513,
+    "newUsers": 547
   },
   "daily": [
-    {
-      "date": "2026-12-01",
-      "sessions": 6,
-      "activeUsers": 6,
-      "pageviews": 6
-    },
     {
       "date": "2026-12-02",
       "sessions": 10,
@@ -179,17 +173,23 @@
     },
     {
       "date": "2026-12-28",
-      "sessions": 9,
-      "activeUsers": 9,
-      "pageviews": 15
+      "sessions": 21,
+      "activeUsers": 21,
+      "pageviews": 29
+    },
+    {
+      "date": "2026-12-29",
+      "sessions": 32,
+      "activeUsers": 30,
+      "pageviews": 45
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 93,
-      "sessions": 93
+      "pageviews": 98,
+      "sessions": 98
     },
     {
       "path": "/about/",
@@ -200,25 +200,25 @@
     {
       "path": "/contact/",
       "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 29,
-      "sessions": 27
-    },
-    {
-      "path": "/posts/food-recommendations-guide/",
-      "title": "China Food Guide 2026: What to Eat & Where",
-      "pageviews": 26,
-      "sessions": 21
+      "pageviews": 31,
+      "sessions": 29
     },
     {
       "path": "/posts/7-day-china-itinerary/",
       "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
-      "pageviews": 23,
-      "sessions": 20
+      "pageviews": 24,
+      "sessions": 21
     },
     {
       "path": "/posts/alipay-wechat-pay-foreigners-guide/",
       "title": "How to Use Alipay & WeChat Pay in China 2026",
-      "pageviews": 23,
+      "pageviews": 22,
+      "sessions": 16
+    },
+    {
+      "path": "/posts/food-recommendations-guide/",
+      "title": "China Food Guide 2026: What to Eat & Where",
+      "pageviews": 22,
       "sessions": 17
     },
     {
@@ -242,8 +242,8 @@
     {
       "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
       "title": "How to Order Food Delivery in China: Meituan & Ele.me",
-      "pageviews": 17,
-      "sessions": 17
+      "pageviews": 18,
+      "sessions": 18
     },
     {
       "path": "/posts/is-china-safe-for-tourists-2026-honest-safety-assessment/",
@@ -260,40 +260,40 @@
     {
       "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
       "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
-      "pageviews": 15,
-      "sessions": 15
-    },
-    {
-      "path": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
-      "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
-      "pageviews": 15,
-      "sessions": 10
+      "pageviews": 14,
+      "sessions": 14
     },
     {
       "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
       "title": "WeChat Pay Setup Guide for Foreigners (2026)",
-      "pageviews": 15,
-      "sessions": 15
+      "pageviews": 14,
+      "sessions": 14
+    },
+    {
+      "path": "/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/",
+      "title": "China Transportation 2026: Trains & Didi | ChinaBound Travel",
+      "pageviews": 13,
+      "sessions": 8
     }
   ],
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 404,
-      "activeUsers": 395,
-      "engagementRate": 0.0322
+      "sessions": 408,
+      "activeUsers": 399,
+      "engagementRate": 0.0319
     },
     {
       "channel": "Organic Social",
-      "sessions": 86,
-      "activeUsers": 77,
-      "engagementRate": 0.8953
+      "sessions": 85,
+      "activeUsers": 76,
+      "engagementRate": 0.9059
     },
     {
       "channel": "Organic Search",
-      "sessions": 82,
-      "activeUsers": 57,
-      "engagementRate": 0.3537
+      "sessions": 83,
+      "activeUsers": 58,
+      "engagementRate": 0.3494
     },
     {
       "channel": "Referral",
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-27"
+    "data_date": "2026-12-28"
   }
 }

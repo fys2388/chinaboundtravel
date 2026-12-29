@@ -1,8 +1,8 @@
 # ChinaBound Travel Social Learning 闭环报告
 
-**生成时间**: 2026-12-28 05:21:35
+**生成时间**: 2026-12-29 14:09:41
 **闭环版本**: 2.0
-**策略版本**: 2.1-20261228_052135_quality_gated
+**策略版本**: 2.1-20261229_140941_quality_gated
 
 ---
 
@@ -20,8 +20,8 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 
 | 指标 | 数值 |
 |------|------|
-| 历史帖子总数 | 1213 |
-| 本轮新增记录 | 5 |
+| 历史帖子总数 | 1224 |
+| 本轮新增记录 | 0 |
 | 平台数量 | 6 |
 | 识别成功模式 | 1 |
 | 策略变更项 | 0 |
@@ -31,7 +31,7 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 ## 📱 平台表现
 
 ### 🔴 facebook
-- 帖子数: 179
+- 帖子数: 181
 - 总展示: 2910
 - 总点击: 82
 - 平均CTR: 0.16%
@@ -39,15 +39,15 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 - 表现评级: needs_improvement
 
 ### 🟢 twitter
-- 帖子数: 477
+- 帖子数: 483
 - 总展示: 506
 - 总点击: 1
-- 平均CTR: 6.99%
+- 平均CTR: 6.90%
 - 平均互动率: 0.00%
 - 表现评级: excellent
 
 ### 🔴 instagram
-- 帖子数: 276
+- 帖子数: 278
 - 总展示: 4725
 - 总点击: 94
 - 平均CTR: 0.07%
@@ -55,7 +55,7 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 - 表现评级: needs_improvement
 
 ### 🔴 pinterest
-- 帖子数: 261
+- 帖子数: 262
 - 总展示: 9248
 - 总点击: 364
 - 平均CTR: 0.15%
@@ -120,4 +120,4 @@ Observe ✅ → Record ✅ → Analyze ✅ → Learn ✅ → Decide ✅ → Act 
 ---
 
 *报告由Social Learning闭环系统自动生成*
-*生成时间: 2026-12-28 05:21:35*
+*生成时间: 2026-12-29 14:09:41*
