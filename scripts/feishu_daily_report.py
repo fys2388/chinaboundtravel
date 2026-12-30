@@ -1134,6 +1134,17 @@ class FeishuDailyReporter:
         todos_str = "✅ 所有正常，无待处理问题"
         if todos:
             todos_str = "\n".join([f"{i}. {t}" for i, t in enumerate(todos[:8], 1)])
+
+        # 社媒日报板块（昨日窗口）。渲染复用 social_reports.social_period_section_md，
+        # 与周/月/季/年报同一份实现，口径一致。失败降级为占位文案，不阻断日报。
+        try:
+            from social_reports import social_period_section_md
+            social_section = social_period_section_md(
+                data.get("social_daily"),
+                empty_msg="⚪ 昨日无社媒发布数据（资产库为空或不可用）",
+            )
+        except Exception:
+            social_section = "---\n## 📱 社媒运营\n⚪ 社媒数据不可用（渲染失败）"
         
         card = {
             "header": {
@@ -1285,6 +1296,16 @@ class FeishuDailyReporter:
 | 昨日新增 | {ml_new_str} |
 
 {('⚠️ **零增长告警**：昨日新增订阅为 0，建议排查 Lead Magnet / 订阅 CTA 覆盖' if data.get('ml_zero_growth_alert') else '✅ 订阅数据正常')}"""
+                    }
+                },
+                {"tag": "hr"},
+                
+                # === 6.5 社媒运营（昨日） ===
+                {
+                    "tag": "div",
+                    "text": {
+                        "tag": "lark_md",
+                        "content": social_section
                     }
                 },
                 {"tag": "hr"},
@@ -1878,6 +1899,23 @@ class FeishuDailyReporter:
                 todos.append(t)
         todos.sort(key=_todo_severity_rank)  # 稳定排序：🔴>🟠>🟡>⏳常规，同 rank 保原序
         data["high_priority_todos"] = todos[:8]
+
+        # 11. 社媒日报数据（昨日窗口）。失败不阻断日报，卡片侧渲染占位板块。
+        # 数据源与周/月/季/年报统一为 social_period_summary(1, end=yesterday)：
+        # 以 reports/social/social_performance_history.json 为主（唯一含真实曝光/
+        # 点击/点赞/评论/转发的来源）。注意必须传 end=昨日——默认 end=today 会把
+        # 窗口落在今天，日报是「昨日数据」会拿错一天。
+        try:
+            from social_reports import social_period_summary
+            _yesterday = date.today() - timedelta(days=1)
+            _sd = social_period_summary(1, end=_yesterday)
+            data["social_daily"] = _sd
+            print(f"11️⃣ 社媒日报数据: {_sd.get('total_published', 0)} 条 | "
+                  f"曝光 {_sd.get('total_impressions', 0)} | 互动 "
+                  f"{_sd.get('total_likes', 0) + _sd.get('total_comments', 0) + _sd.get('total_shares', 0)}")
+        except Exception as _e:
+            data["social_daily"] = None
+            print(f"   ⚠️ 社媒日报数据不可用: {_e}")
 
         return data
     
