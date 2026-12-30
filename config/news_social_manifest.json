@@ -51,14 +51,6 @@
       ],
       "success": true
     },
-    "965c1cefd5f0": {
-      "title": "Could China extend its 30-day visa-free policy through 2027?",
-      "posted_at": "2026-11-29T08:27:29.679930+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": false
-    },
     "295912ca76ac": {
       "title": "15 of the best China tours - The Times",
       "posted_at": "2026-12-11T16:12:23.563135+00:00",
@@ -66,30 +58,6 @@
         "x"
       ],
       "success": false
-    },
-    "1a0cfd5de423": {
-      "title": "Inbound tourist arrivals at scenic spots of Chongqing's Wulo",
-      "posted_at": "2026-11-29T08:27:32.803222+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "c78bd13574e6": {
-      "title": "CMG documentary on Xi's cultural heritage commitment launche",
-      "posted_at": "2026-11-29T08:27:35.027864+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "fcf0dbfa0ba4": {
-      "title": "Gold-and-silver inlaying | Intangible Cultural Heritage in X",
-      "posted_at": "2026-11-29T08:27:36.940190+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
     },
     "b37b095e5e7d": {
       "title": "Winter tourism blooms in snow-covered forests of northeast C",
@@ -418,12 +386,11 @@
     },
     "768492ef87fd": {
       "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - dee",
-      "posted_at": "2026-12-13T14:16:15.521982+00:00",
+      "posted_at": "2026-12-30T07:44:12.106239+00:00",
       "platforms": [
-        "x",
-        "facebook"
+        "x"
       ],
-      "success": true
+      "success": false
     },
     "7084de7cbae8": {
       "title": "UNESCO adds 60 new elements to Intangible Cultural Heritage ",
@@ -974,7 +941,7 @@
     },
     "684c40f0a3ee": {
       "title": "China sought safe transit from Houthis for Red Sea oil shipm",
-      "posted_at": "2026-12-28T07:52:36.515612+00:00",
+      "posted_at": "2026-12-30T07:44:15.074433+00:00",
       "platforms": [
         "x"
       ],
@@ -1275,9 +1242,49 @@
         "x"
       ],
       "success": true
+    },
+    "4e8365d9371f": {
+      "title": "Major winter storm brings heavy snow, blizzard warning to Si",
+      "posted_at": "2026-12-30T07:44:14.469622+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "2b031a5e883b": {
+      "title": "Shanghai became the first city in China to welcome more than",
+      "posted_at": "2026-12-30T07:44:17.357278+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "e48470c001b3": {
+      "title": "Leveraging the Hainan Free Trade Port: China's Sanya Strengt",
+      "posted_at": "2026-12-30T07:44:19.928297+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "31618cad9502": {
+      "title": "Kazakhstan and China Expand Cultural Cooperation with New Ce",
+      "posted_at": "2026-12-30T07:44:21.884568+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "1d38e07a0f3b": {
+      "title": "Couple Inspired by Shen Yun’s Stories of China’s Rich Cultur",
+      "posted_at": "2026-12-30T07:44:24.439552+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-29T07:58:24.801446+00:00",
-  "total_posts": 155,
-  "total_failures": 171
+  "last_run": "2026-12-30T07:44:24.439571+00:00",
+  "total_posts": 156,
+  "total_failures": 173
 }
