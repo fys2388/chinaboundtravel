@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T07:46:41.576380+00:00",
+  "timestamp": "2026-12-30T20:08:44.561642+00:00",
   "date": "2026-12-30",
   "days_covered": 7,
   "accounts": {
@@ -10,7 +10,7 @@
           "name": "fys2388",
           "followers": 0,
           "posts": 10,
-          "impressions": 11,
+          "impressions": 3,
           "clicks": 0,
           "likes": 0,
           "comments": 0,
@@ -32,7 +32,7 @@
           "name": "ChinaBound Travel",
           "followers": 0,
           "posts": 10,
-          "impressions": 12,
+          "impressions": 10,
           "clicks": 0,
           "likes": 0,
           "comments": 0,
@@ -40,7 +40,7 @@
         }
       ],
       "posts": 30,
-      "impressions": 23,
+      "impressions": 13,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -101,7 +101,7 @@
     },
     "facebook": {
       "posts": 10,
-      "impressions": 12,
+      "impressions": 10,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -109,7 +109,7 @@
     },
     "twitter": {
       "posts": 10,
-      "impressions": 11,
+      "impressions": 3,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -126,13 +126,79 @@
   },
   "totals": {
     "posts": 40,
-    "impressions": 23,
+    "impressions": 13,
     "clicks": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0
   },
   "posts": [
+    {
+      "id": "6b34b6d5ee76f8b08e5d2a8b",
+      "platform": "twitter",
+      "text": "China 144 Hour Transit Visa: Complete Guide → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261230&utm_conte",
+      "created_at": "2026-12-30T09:46:31.005Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b34b65783506ddadd25ff93",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nCouple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations\n\nCouple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Cr",
+      "created_at": "2026-12-30T09:44:31.108Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b34b654131484acae62ea2a",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nKazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n\nKazakhstan and China Expand Cultural Cooperation with New Center in Astana The Ast",
+      "created_at": "2026-12-30T09:44:31.209Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b34b652816c717eb786f58f",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nLeveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global Tourism One...\n\nLeveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global",
+      "created_at": "2026-12-30T09:44:31.131Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b34b650929979eff7a9e682",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nShanghai became the first city in China to welcome more than 10 million foreign tourists in a...\n\nShanghai became the first city in China to welcome more than 10 million foreign touri",
+      "created_at": "2026-12-30T09:44:31.199Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b34b64d83506ddadd25fab6",
+      "platform": "twitter",
+      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno\n\nMajor winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno",
+      "created_at": "2026-12-30T09:44:16.091Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
     {
       "id": "6b3368e6f01cea63a0e4c31f",
       "platform": "twitter",
@@ -178,10 +244,10 @@
       "shares": 0
     },
     {
-      "id": "6b336818f01cea63a0e446a2",
-      "platform": "twitter",
-      "text": "📊 INDUSTRY NEWS\n\nJapan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward\n\nJapan's Inbound Tourism Slows as Chinese Arrivals More Than Halve JAPAN Forward\n\nSource: Google News",
-      "created_at": "2026-12-29T09:58:31.309Z",
+      "id": "6b34b6dd131484acae632c72",
+      "platform": "instagram",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n· 7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian",
+      "created_at": "2026-12-30T09:46:56.027Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,
@@ -189,55 +255,11 @@
       "shares": 0
     },
     {
-      "id": "6b33681628d8733306f33872",
-      "platform": "twitter",
-      "text": "📊 INDUSTRY NEWS\n\nNorth Korea’s new ski hub needs Chinese tourists to pay off - 데일리NK\n\nNorth Korea’s new ski hub needs Chinese tourists to pay off 데일리NK\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #Touris",
-      "created_at": "2026-12-29T09:58:16.000Z",
+      "id": "6b34b6d983506ddadd263414",
+      "platform": "instagram",
+      "text": "China Food Guide for European Travelers\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=ig&utm_medium=social&",
+      "created_at": "2026-12-30T09:46:55.211Z",
       "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b3215d7f9cc51f51ebed315",
-      "platform": "twitter",
-      "text": "Chinese Train Stations: Survival Guide for → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_2026",
-      "created_at": "2026-12-28T09:55:16.102Z",
-      "impressions": 2,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b3215cf71989f3988036ab0",
-      "platform": "twitter",
-      "text": "China Food Guide for European Travelers → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=x&utm_medium=social&utm_cam",
-      "created_at": "2026-12-28T09:55:01.990Z",
-      "impressions": 1,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b32154ec62895d0de56254d",
-      "platform": "twitter",
-      "text": "🗺️ DESTINATION UPDATE\n\nReturn of earliest surviving silk manuscripts marks milestone for China's cultural heritage...\n\nReturn of earliest surviving silk manuscripts marks milestone for China's cultura",
-      "created_at": "2026-12-28T09:53:02.765Z",
-      "impressions": 1,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b32154c1ba997d516316ce8",
-      "platform": "twitter",
-      "text": "🗺️ DESTINATION UPDATE\n\nChinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n\nChinese cuisine celebrated by Unesco for its rich cultural heritage South China M",
-      "created_at": "2026-12-28T09:52:46.204Z",
-      "impressions": 7,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -332,21 +354,10 @@
       "shares": 0
     },
     {
-      "id": "6b2f67662b0a8710742561f2",
-      "platform": "instagram",
-      "text": "Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&utm_campaign=cbt_soci",
-      "created_at": "2026-12-26T09:07:27.787Z",
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b2ec0c020526577bb772274",
-      "platform": "instagram",
-      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261225&utm_co",
-      "created_at": "2026-12-25T21:15:29.802Z",
+      "id": "6b34b6d0ee76f8b08e5d2931",
+      "platform": "facebook",
+      "text": "China Food Guide: Must-Try Dishes &\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for",
+      "created_at": "2026-12-30T09:46:33.956Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,
@@ -453,11 +464,11 @@
       "shares": 0
     },
     {
-      "id": "6b2cc62ca67e7d5caa78d814",
-      "platform": "facebook",
-      "text": "China 144 Hour Transit Visa: Complete Guide\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=fb&u",
-      "created_at": "2026-12-24T09:14:07.716Z",
-      "impressions": 2,
+      "id": "6b341af4929979eff76e8587",
+      "platform": "pinterest",
+      "text": "China Bargaining Guide: How to Haggle & Shop\n\nChina Bargaining Guide: How to Haggle & Shop\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/china-bargaining-and",
+      "created_at": "2026-12-30T09:41:31.392Z",
+      "impressions": 0,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -556,17 +567,6 @@
       "platform": "pinterest",
       "text": "Is China Safe for Tourists in 2026? Honest\n\nIs China Safe for Tourists in 2026? Honest\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe",
       "created_at": "2026-12-25T20:32:01.570Z",
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b2e1be9b153ef714d119a1d",
-      "platform": "pinterest",
-      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/7-",
-      "created_at": "2026-12-25T20:32:01.517Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,

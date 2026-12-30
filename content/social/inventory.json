@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T07:46:41",
+  "updated_at": "2026-12-30T20:08:57",
   "items": [
     {
       "id": "soc-000001",
@@ -1769,7 +1769,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "fb"
+        "platform": "fb",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "5019e804fe6b",
       "recycled_at": "2026-12-30",
@@ -1792,8 +1798,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-30",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -1805,7 +1811,8 @@
       "recycled_at": "2026-12-30",
       "recycle_count": 15,
       "image_generated": true,
-      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
+      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定",
+      "buffer_post_id": "6b3564b92d966fc1e3cd2574"
     },
     {
       "id": "soc-000066",
@@ -2740,8 +2747,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-30",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -2752,7 +2759,8 @@
       "_sig": "1e347be67a25",
       "recycled_at": "2026-12-30",
       "recycle_count": 15,
-      "image_generated": true
+      "image_generated": true,
+      "buffer_post_id": "6b3564beefeef029ca3ccc9c"
     },
     {
       "id": "soc-000102",
@@ -4066,8 +4074,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-30",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -4078,7 +4086,8 @@
       "_sig": "19fd419568c9",
       "recycled_at": "2026-12-30",
       "recycle_count": 13,
-      "image_generated": true
+      "image_generated": true,
+      "buffer_post_id": "6b3564c31ce30ac4b7179f16"
     },
     {
       "id": "soc-000152",
@@ -5064,11 +5073,17 @@
       "status": "已发布",
       "publish_date": "2026-12-30",
       "metrics": {
-        "impressions": 0,
+        "impressions": 1,
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "x"
+        "platform": "x",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "5db3b0bd28b3",
       "recycled_at": "2026-12-30",
@@ -5867,7 +5882,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "ig"
+        "platform": "ig",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "9f1c2906d3a3",
       "recycled_at": "2026-12-30",
@@ -5919,8 +5940,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260913"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2026-12-30",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -5932,7 +5953,8 @@
       "recycled_at": "2026-12-30",
       "recycle_count": 15,
       "image_generated": true,
-      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
+      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定",
+      "buffer_post_id": "6b3564c81ce30ac4b7179fa9"
     },
     {
       "id": "soc-000221",
@@ -6475,7 +6497,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "ig"
+        "platform": "ig",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "b27f158ce87b",
       "recycled_at": "2026-12-30",
