@@ -1,0 +1,581 @@
+{
+  "timestamp": "2026-12-30T07:46:41.576380+00:00",
+  "date": "2026-12-30",
+  "days_covered": 7,
+  "accounts": {
+    "account_a": {
+      "channels": [
+        {
+          "service": "twitter",
+          "name": "fys2388",
+          "followers": 0,
+          "posts": 10,
+          "impressions": 11,
+          "clicks": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        {
+          "service": "instagram",
+          "name": "chinaboundtravel",
+          "followers": 0,
+          "posts": 10,
+          "impressions": 0,
+          "clicks": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        {
+          "service": "facebook",
+          "name": "ChinaBound Travel",
+          "followers": 0,
+          "posts": 10,
+          "impressions": 12,
+          "clicks": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      ],
+      "posts": 30,
+      "impressions": 23,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "account_b": {
+      "channels": [
+        {
+          "service": "youtube",
+          "name": "Joran Fan",
+          "followers": 0,
+          "posts": 0,
+          "impressions": 0,
+          "clicks": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        {
+          "service": "tiktok",
+          "name": "petshome001",
+          "followers": 0,
+          "posts": 0,
+          "impressions": 0,
+          "clicks": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        },
+        {
+          "service": "pinterest",
+          "name": "Joranchinatravel",
+          "followers": 0,
+          "posts": 10,
+          "impressions": 0,
+          "clicks": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0
+        }
+      ],
+      "posts": 10,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  },
+  "by_platform": {
+    "instagram": {
+      "posts": 10,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "facebook": {
+      "posts": 10,
+      "impressions": 12,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "twitter": {
+      "posts": 10,
+      "impressions": 11,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    "pinterest": {
+      "posts": 10,
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  },
+  "totals": {
+    "posts": 40,
+    "impressions": 23,
+    "clicks": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+  },
+  "posts": [
+    {
+      "id": "6b3368e6f01cea63a0e4c31f",
+      "platform": "twitter",
+      "text": "China Food Guide: Must-Try Dishes & → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=x&utm_medium=social&u",
+      "created_at": "2026-12-29T10:04:54.778Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b33681ff01cea63a0e44abd",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nA Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The...\n\nA Spring Festival Gala showcasing the richness and beauty of Chinese cultural he",
+      "created_at": "2026-12-29T09:58:31.465Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b33681d540cfa94438ee46e",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nLibrary launches knowledge base to preserve China's culinary heritage - China Daily\n\nLibrary launches knowledge base to preserve China's culinary heritage China Daily\n\nSource: G",
+      "created_at": "2026-12-29T09:58:31.205Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b33681a7cf40506c886f86c",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nFEATURE: China's Hainan rides wave of Russian tourism as ties deepen - Japan Wire by Kyodo News\n\nFEATURE: China's Hainan rides wave of Russian tourism as ties deepen Japan Wire by Kyo",
+      "created_at": "2026-12-29T09:58:31.170Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b336818f01cea63a0e446a2",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nJapan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward\n\nJapan's Inbound Tourism Slows as Chinese Arrivals More Than Halve JAPAN Forward\n\nSource: Google News",
+      "created_at": "2026-12-29T09:58:31.309Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b33681628d8733306f33872",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nNorth Korea’s new ski hub needs Chinese tourists to pay off - 데일리NK\n\nNorth Korea’s new ski hub needs Chinese tourists to pay off 데일리NK\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #Touris",
+      "created_at": "2026-12-29T09:58:16.000Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3215d7f9cc51f51ebed315",
+      "platform": "twitter",
+      "text": "Chinese Train Stations: Survival Guide for → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_2026",
+      "created_at": "2026-12-28T09:55:16.102Z",
+      "impressions": 2,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3215cf71989f3988036ab0",
+      "platform": "twitter",
+      "text": "China Food Guide for European Travelers → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_source=x&utm_medium=social&utm_cam",
+      "created_at": "2026-12-28T09:55:01.990Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b32154ec62895d0de56254d",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nReturn of earliest surviving silk manuscripts marks milestone for China's cultural heritage...\n\nReturn of earliest surviving silk manuscripts marks milestone for China's cultura",
+      "created_at": "2026-12-28T09:53:02.765Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b32154c1ba997d516316ce8",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nChinese cuisine celebrated by Unesco for its rich cultural heritage - South China Morning Post\n\nChinese cuisine celebrated by Unesco for its rich cultural heritage South China M",
+      "created_at": "2026-12-28T09:52:46.204Z",
+      "impressions": 7,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b341afc131484acae289a33",
+      "platform": "instagram",
+      "text": "Top-rated China Itineraries for 10 Days: Three Routes Compared\n\nRead the full guide: https://www.chinaboundtravel.com/best-china-itineraries-for-10-days-three-routes-compared/?utm_source=ig&utm_medium",
+      "created_at": "2026-12-29T22:41:56.001Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b32ede57cf40506c85be3d6",
+      "platform": "instagram",
+      "text": "How to Use Alipay & WeChat Pay in China 2026\n\n· How to Use Alipay & WeChat Pay in China 2026\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=ig&ut",
+      "created_at": "2026-12-29T01:17:13.500Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b32ede1f01cea63a0b89aab",
+      "platform": "instagram",
+      "text": "Alipay vs WeChat Pay: Which Payment App\n\n· Alipay vs WeChat Pay: Which Payment App\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/?utm",
+      "created_at": "2026-12-29T01:17:12.060Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b32eddc6e77178542f9483d",
+      "platform": "instagram",
+      "text": "Where to Stay in China: Complete 2026 Guide\n\n· Where to Stay in China: Complete 2026 Guide\n\nRead the full guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=ig&utm_medium=soc",
+      "created_at": "2026-12-29T01:16:55.976Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3215d3292e10551fc166ce",
+      "platform": "instagram",
+      "text": "Is China Safe for Tourists in 2026? Honest\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=ig&utm_medium=social&utm_camp",
+      "created_at": "2026-12-28T09:55:11.408Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3215cbc62895d0de563cc4",
+      "platform": "instagram",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261228&ut",
+      "created_at": "2026-12-28T09:56:10.583Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b31e5727b4f623d92c2643a",
+      "platform": "instagram",
+      "text": "✨ China's Inbound Tourism Has Room to Grow, Trip.com CEO Says\n\nChina’s Inbound Tourism Has Room to Grow, Trip.com CEO Says for travelers visiting China. Practical guide for foreign travelers visiting ",
+      "created_at": "2026-12-28T06:28:56.315Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b30b6e908ffecf39ecf600e",
+      "platform": "instagram",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\n· China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_me",
+      "created_at": "2026-12-27T08:58:10.247Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2f67662b0a8710742561f2",
+      "platform": "instagram",
+      "text": "Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&utm_campaign=cbt_soci",
+      "created_at": "2026-12-26T09:07:27.787Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2ec0c020526577bb772274",
+      "platform": "instagram",
+      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261225&utm_co",
+      "created_at": "2026-12-25T21:15:29.802Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b341af8131484acae28973b",
+      "platform": "facebook",
+      "text": "China Airport Transfer Guide (2026)\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/china-airport-transfer-guide/?utm_source=fb&utm_medium=so",
+      "created_at": "2026-12-29T22:41:35.956Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3368f213c76ae0622cc970",
+      "platform": "facebook",
+      "text": "Chinese Train Stations: Survival Guide for\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?u",
+      "created_at": "2026-12-29T10:05:01.828Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3368ee28d8733306f3bbcd",
+      "platform": "facebook",
+      "text": "China Food Guide for European Travelers\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-",
+      "created_at": "2026-12-29T10:05:04.426Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3157f1ff2c8162da7de71d",
+      "platform": "facebook",
+      "text": "How to Use Alipay & WeChat Pay in China 2026\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=f",
+      "created_at": "2026-12-27T20:25:05.235Z",
+      "impressions": 3,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3157e9becfa98201932766",
+      "platform": "facebook",
+      "text": "Alipay vs WeChat Pay: Which Payment App\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-",
+      "created_at": "2026-12-27T20:24:50.510Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3157e665381f754b4f79ca",
+      "platform": "facebook",
+      "text": "Where to Stay in China: Complete 2026 Guide\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=fb&utm_mediu",
+      "created_at": "2026-12-27T20:24:50.430Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b30b6f0eecc05c0d3d92673",
+      "platform": "facebook",
+      "text": "Is China Safe for Tourists in 2026? Honest\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-",
+      "created_at": "2026-12-27T08:58:04.560Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b30b6ec6a8dfd2bf7920389",
+      "platform": "facebook",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shan",
+      "created_at": "2026-12-27T08:58:04.467Z",
+      "impressions": 2,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2d722b780f48bf2a7c1f7a",
+      "platform": "facebook",
+      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=fb&utm_m",
+      "created_at": "2026-12-24T21:27:50.176Z",
+      "impressions": 1,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2cc62ca67e7d5caa78d814",
+      "platform": "facebook",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=fb&u",
+      "created_at": "2026-12-24T09:14:07.716Z",
+      "impressions": 2,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b3368eb5a6ad1030a30c18d",
+      "platform": "pinterest",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\nChina 144 Hour Transit Visa: Complete Guide\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/144-hour-visa-free-tra",
+      "created_at": "2026-12-29T21:06:28.605Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b31e5747b4f623d92c2643d",
+      "platform": "pinterest",
+      "text": "A high-speed train passing through a tunnel, with the tracks stretching out in f | China Travel Guide\n\n📌 What you'll learn:\n• How to avoid tourist traps\n• Practical tips for international travelers\n• ",
+      "created_at": "2026-12-28T17:28:46.531Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b30b6f337f76de5f0cddf0e",
+      "platform": "pinterest",
+      "text": "Chinese Train Stations: Survival Guide for\n\nChinese Train Stations: Survival Guide for\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/2026-05-27-how-to-surviv",
+      "created_at": "2026-12-27T19:58:02.029Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b300048e8f6f9c9e76618be",
+      "platform": "pinterest",
+      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nAlipay in China: Setup & Payment Tips (2026)\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/alipay-for-foreigner",
+      "created_at": "2026-12-27T06:58:46.120Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2f675bb240e18b87d419b3",
+      "platform": "pinterest",
+      "text": "China Food Guide: Must-Try Dishes &\n\nChina Food Guide: Must-Try Dishes &\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-",
+      "created_at": "2026-12-26T20:06:16.426Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2ec0c49150bd720a5db6ac",
+      "platform": "pinterest",
+      "text": "How to Use Alipay & WeChat Pay in China 2026\n\nHow to Use Alipay & WeChat Pay in China 2026\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/alipay-wechat-pay-fo",
+      "created_at": "2026-12-26T08:15:31.093Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2ec0bc2b0a871074efdf3a",
+      "platform": "pinterest",
+      "text": "Alipay vs WeChat Pay: Which Payment App\n\nAlipay vs WeChat Pay: Which Payment App\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tou",
+      "created_at": "2026-12-26T08:15:16.116Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2ec0b82b0a871074efdf2c",
+      "platform": "pinterest",
+      "text": "Where to Stay in China: Complete 2026 Guide\n\nWhere to Stay in China: Complete 2026 Guide\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/accommodation-tips-gui",
+      "created_at": "2026-12-26T08:15:16.115Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2e1bed6a8dfd2bf7ad6145",
+      "platform": "pinterest",
+      "text": "Is China Safe for Tourists in 2026? Honest\n\nIs China Safe for Tourists in 2026? Honest\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/2026-05-26-is-china-safe",
+      "created_at": "2026-12-25T20:32:01.570Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b2e1be9b153ef714d119a1d",
+      "platform": "pinterest",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/7-",
+      "created_at": "2026-12-25T20:32:01.517Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  ],
+  "metrics_available_count": 40,
+  "impression_metric_count": 40,
+  "status": "ok",
+  "data_source": "buffer_api"
+}

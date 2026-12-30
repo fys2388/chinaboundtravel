@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T05:21:35.890800",
-  "date": "2026-12-28",
+  "timestamp": "2026-12-30T07:46:45.383407+00:00",
+  "date": "2026-12-30",
   "traffic": {
     "activeUsers": 546,
     "sessions": 591,
@@ -19,12 +19,49 @@
     "articles_with_internal_links": 67
   },
   "social": {
-    "total_posts": 20,
-    "total_impressions": 16,
+    "total_posts": 40,
+    "total_impressions": 23,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
-    "total_shares": 0
+    "total_shares": 0,
+    "by_platform": {
+      "instagram": {
+        "posts": 10,
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "facebook": {
+        "posts": 10,
+        "impressions": 12,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "twitter": {
+        "posts": 10,
+        "impressions": 11,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "pinterest": {
+        "posts": 10,
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    "last_updated": "2026-12-30T07:46:45.383421+00:00",
+    "data_source": "buffer_api",
+    "status": "ok"
   },
   "conversion": {},
   "revenue": {},
