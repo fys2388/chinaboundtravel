@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """运营建议与 OKR 口径一致性测试。
 
 背景（2026-12-23）
@@ -97,3 +97,41 @@ def test_okr_section_respects_engaged_visitors_override():
     assert "51人" in raw, "前提失效：原始口径应显示 51 人"
     assert "51人" not in fixed_sec, "覆盖 visitors 后不应再出现 51 人"
     assert "10人" in fixed_sec, fixed_sec[:400]
+
+
+def test_high_traffic_zero_affiliate_uses_engaged_basis():
+    """「高流量但联盟零点击」必须用有效访客判定，不能用含爬虫的原始 visitors。
+
+    12-29 实测：visitors=37（含 31 个零互动爬虫）但 engaged_visitors=6，
+    按 users>=10 判出的「高流量」不成立——真实读者只有 6 个，
+    拿 37 人下「联盟入口不可见」的结论会误导去改 CTA 位置。
+    """
+    data = dict(_base_data(CH_ENGAGED))
+    data["engaged_visitors"] = 6
+    data["tp_clicks"] = 0
+    data["tp_orders"] = 0
+    advice = report_advice.generate_advice(data, "daily")
+    titles = " ".join(a["title"] for a in advice)
+    assert "高流量但联盟零点击" not in titles, titles
+
+
+def test_high_traffic_zero_affiliate_fires_when_engaged_sufficient():
+    """有效访客 >= 10 且联盟零点击时，建议应照常出现。"""
+    data = dict(_base_data(CH_ENGAGED))
+    data["engaged_visitors"] = 12
+    data["tp_clicks"] = 0
+    data["tp_orders"] = 0
+    advice = report_advice.generate_advice(data, "daily")
+    titles = " ".join(a["title"] for a in advice)
+    assert "高流量但联盟零点击" in titles, titles
+
+
+def test_high_traffic_zero_affiliate_falls_back_when_no_engaged_field():
+    """老数据无 engaged_visitors 字段时回退原始 users（规则不丢）。"""
+    data = dict(_base_data(CH_ENGAGED))
+    data.pop("engaged_visitors", None)
+    data["tp_clicks"] = 0
+    data["tp_orders"] = 0
+    advice = report_advice.generate_advice(data, "daily")
+    titles = " ".join(a["title"] for a in advice)
+    assert "高流量但联盟零点击" in titles, titles

@@ -203,6 +203,16 @@ def generate_advice(data: dict, scope: str) -> list:
                            "detail": "内容未形成阅读：强化文章开头钩子与图文节奏，优先优化高流量页"})
 
     # 4) 变现
+    # 「高流量」用有效访客口径（engaged_visitors），不用原始 users。
+    # 为什么：原始 visitors 含爬虫。12-29 原始 37 人但有效仅 6 人，按 users>=10
+    # 判出的「高流量但联盟零点击」在这天不成立——真实读者只有 6 个，
+    # 拿 37 个（含 31 个零互动爬虫）下「联盟入口不可见」的结论会误导去改 CTA。
+    # 老数据无 engaged_visitors 字段时回退 users（不丢规则）。
+    _aff_users = data.get("engaged_visitors")
+    try:
+        _aff_users = float(_aff_users) if _aff_users not in (None, "", "NULL") else users
+    except (TypeError, ValueError):
+        _aff_users = users
     if tp_clicks > 0 and tp_orders == 0:
         # CTA 破零建议：动态读 experiments.json（REV001 RUNNING 冻结 / REV002 RETIRED 不冻结）
         # + CTA 自动调整队列（11-16 人工解冻，已入队 3 slot 待 CI 执行）。REV002 已 RETIRED，
@@ -232,7 +242,7 @@ def generate_advice(data: dict, scope: str) -> list:
                       f"（REV002 已 RETIRED 不在冻结范围），需人工复核后评估")
         advice.append({"icon": "🟡", "title": f"联盟 {tp_clicks:.0f} 次点击 / 0 转化",
                        "detail": detail})
-    elif tp_clicks == 0 and users >= 10:
+    elif tp_clicks == 0 and _aff_users >= 10:
         advice.append({"icon": "🟠", "title": "高流量但联盟零点击",
                        "detail": "联盟入口不可见：在高流量页评估 CTA 位置是否可见（需人工复核）"})
 
