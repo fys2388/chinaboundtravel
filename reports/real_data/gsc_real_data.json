@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-12-29T14:09:35.361730",
-  "data_date": "2026-12-26",
+  "pull_time": "2026-12-30T06:58:00.135154",
+  "data_date": "2026-12-27",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 5228,
+    "impressions": 5301,
     "clicks": 3,
     "ctr": 0.06,
-    "average_position": 20.1,
+    "average_position": 19.5,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-11-29",
-      "impressions": 250,
-      "clicks": 1,
-      "ctr": 0.0,
-      "position": 28.2
-    },
     {
       "date": "2026-11-30",
       "impressions": 338,
@@ -208,6 +201,13 @@
       "clicks": 1,
       "ctr": 0.0,
       "position": 28.7
+    },
+    {
+      "date": "2026-12-27",
+      "impressions": 228,
+      "clicks": 1,
+      "ctr": 0.0,
+      "position": 12.5
     }
   ],
   "top_queries": [
@@ -289,13 +289,6 @@
       "position": 72
     },
     {
-      "query": "144 visa requirements",
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 91
-    },
-    {
       "query": "144-hour visa-free transit",
       "impressions": 1,
       "clicks": 0,
@@ -325,10 +318,10 @@
     },
     {
       "query": "240 hour visa free china",
-      "impressions": 1,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 7
+      "position": 5
     },
     {
       "query": "240 visa china",
@@ -350,50 +343,64 @@
       "clicks": 0,
       "ctr": 0,
       "position": 3
+    },
+    {
+      "query": "240h visa free transit china",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
     }
   ],
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 314,
+      "impressions": 304,
       "clicks": 16,
       "ctr": 0.05,
-      "position": 8.2
+      "position": 8.3
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 582,
-      "clicks": 5,
+      "impressions": 576,
+      "clicks": 4,
       "ctr": 0.01,
-      "position": 14.3
+      "position": 14.1
     },
     {
       "page": "https://www.chinaboundtravel.com/free-itinerary/",
-      "impressions": 89,
+      "impressions": 90,
       "clicks": 2,
       "ctr": 0.02,
-      "position": 14.0
+      "position": 13.9
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 369,
+      "impressions": 344,
       "clicks": 2,
       "ctr": 0.01,
-      "position": 24.5
+      "position": 25.2
     },
     {
       "page": "https://www.chinaboundtravel.com/",
-      "impressions": 36,
+      "impressions": 32,
       "clicks": 1,
       "ctr": 0.03,
-      "position": 17.9
+      "position": 18.0
     },
     {
       "page": "https://www.chinaboundtravel.com/contact/",
-      "impressions": 6,
+      "impressions": 7,
       "clicks": 1,
-      "ctr": 0.17,
-      "position": 5.3
+      "ctr": 0.14,
+      "position": 5.7
+    },
+    {
+      "page": "https://www.chinaboundtravel.com/content/",
+      "impressions": 2,
+      "clicks": 1,
+      "ctr": 0.5,
+      "position": 6.5
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
@@ -485,13 +492,6 @@
       "clicks": 0,
       "ctr": 0,
       "position": 13.5
-    },
-    {
-      "page": "https://www.chinaboundtravel.com/cities/",
-      "impressions": 3,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 6.7
     }
   ],
   "raw_source": "Google Search Console REST API v3",
@@ -501,6 +501,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-12-26"
+    "data_date": "2026-12-27"
   }
 }
