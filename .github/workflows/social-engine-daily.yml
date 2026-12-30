@@ -77,6 +77,18 @@ jobs:
             python scripts/social_content_agent.py build-inventory --top-n 20
           fi
 
+      - name: Backfill metrics before schedule (use latest snapshot)
+        # 时序修复：此前 plan 在 backfill 之前执行，当天排期只能用到前一天的
+        # 指标。这里先用最新 Buffer 快照回填一次，让本次 plan 就能按最新表现选材。
+        run: |
+          SNAP=$(ls -t data/social/analytics_*.json 2>/dev/null | head -1)
+          if [ -n "$SNAP" ]; then
+            python scripts/social_content_agent.py backfill-metrics --file "$SNAP" \
+              || echo "pre-schedule backfill failed (non-fatal)"
+          else
+            echo "no snapshot yet, skip pre-schedule backfill"
+          fi
+
       - name: Generate schedule
         run: |
           python scripts/social_content_agent.py plan --date "${{ github.event.inputs.date || 'today' }}" 2>/dev/null || \
