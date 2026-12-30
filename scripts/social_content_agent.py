@@ -1031,7 +1031,27 @@ def build_schedule(data: dict, start_date: date = None) -> list:
     for it in pending:
         by_article.setdefault(it["source_article"], []).append(it)
 
-    articles = sorted(by_article)
+    # ---- 智能选材：按已验证的真实指标给文章打分 ----
+    # 数据闭环的价值在于"用表现决定下一轮发什么"。此前这里只是字母序
+    # sorted(by_article)，回流回来的 metrics 从未参与选材（数据回流做了
+    # 但决策不用）。这里按文章聚合其「已发布」素材的真实表现，表现好的
+    # 文章优先获得下一轮排期；没有指标（全 0 / 无发布）的文章保持字母序兜底。
+    # 注意：by_article 只含待审核素材（metrics 恒为 0），所以必须从全量
+    # data["items"] 里按 source_article 聚合已发布素材的指标。
+    _published = [i for i in data.get("items", []) if i.get("status") == "已发布"]
+
+    def _article_score(art: str) -> float:
+        imp = clk = eng = 0
+        for i in _published:
+            if i.get("source_article") != art:
+                continue
+            m = i.get("metrics") or {}
+            imp += int(m.get("impressions", 0) or 0)
+            clk += int(m.get("clicks", 0) or 0)
+            eng += int(m.get("engagements", 0) or 0)
+        return imp + clk * 20 + eng * 5
+
+    articles = sorted(by_article, key=lambda a: (-_article_score(a), a))
     total = len(articles)
     # 约 20% 文章贡献转化型：每 CONV_EVERY 篇选 1 篇转化。
     # 注意：conversion 素材只存在于部分文章；若按排序位置硬选（idx % CONV_EVERY），
