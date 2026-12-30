@@ -192,6 +192,18 @@ jobs:
         run: |
           python scripts/social_analytics_pull.py --days 7 || echo "analytics pull skipped (no token or API error)"
 
+      - name: Backfill per-post metrics into inventory (Buffer snapshot)
+        # 2026-12-30 修复：此前 inventory 的 metrics 全为 0，反馈链断裂。
+        # 用当天最新的 Buffer 快照按 buffer_post_id 回填逐帖指标。
+        run: |
+          SNAP=$(ls -t data/social/analytics_*.json 2>/dev/null | head -1)
+          if [ -n "$SNAP" ]; then
+            python scripts/social_content_agent.py backfill-metrics --file "$SNAP" \
+              || echo "backfill failed (non-fatal)"
+          else
+            echo "no analytics snapshot yet, skip backfill"
+          fi
+
       - name: Generate daily social report
         env:
           FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
@@ -203,9 +215,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          # 提交所有生成的产物（inventory / 排期 / 日报 / manifest），
+          # 提交所有生成的产物（inventory / 排期 / 日报 / manifest / Buffer 快照 / 指标），
           # 避免遗漏导致 pull --rebase 报 unstaged changes
-          git add -A content/social reports/social manifest.json static/img/china-dest/social 2>/dev/null || true
+          # 2026-12-30 修复：data/social 与 reports/measurement 此前未纳入，
+          # 导致 analytics 快照和 current_metrics.json 长期停留在旧日期。
+          git add -A content/social reports/social manifest.json \
+            data/social reports/measurement/current_metrics.json \
+            static/img/china-dest/social 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "无待提交变更"
           else

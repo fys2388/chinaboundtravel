@@ -205,19 +205,77 @@ class SocialIntelligenceAgent:
         self._load_existing_data()
 
     def _load_existing_data(self):
-        """加载现有数据"""
-        # 加载帖子性能数据
-        if POST_PERFORMANCE_FILE.exists():
-            try:
-                with open(POST_PERFORMANCE_FILE, encoding="utf-8") as f:
-                    data = json.load(f)
-                    self.posts = [SocialPost(**p) for p in data.get("posts", [])]
-            except Exception as e:
-                print(f"  ⚠️ 加载帖子数据失败: {e}")
+        """加载现有数据。
 
-        # 如果没有数据，生成模拟数据用于演示
+        数据源优先级（2026-12-30 修复）：
+          1. Buffer 快照 data/social/analytics_*.json（真实逐帖指标）
+          2. inventory.json 的 metrics（已回填的真实指标）
+        不再使用 reports/social/post_performance_data.json —— 那是示例数据
+        （post_001 / sample-article-0），会让「最佳发布时间」之类的建议建立在
+        编造数字上。真实数据缺失时保持空列表，不生成模拟数据。
+        """
+        self.posts = []
+
+        # 1) 优先从 inventory.json 读（backfill_metrics 回填后的真实指标）
+        try:
+            inv_path = Path(__file__).resolve().parent.parent / "content" / "social" / "inventory.json"
+            if inv_path.exists():
+                inv = json.loads(inv_path.read_text(encoding="utf-8"))
+                for it in inv.get("items", []):
+                    if it.get("status") != "已发布":
+                        continue
+                    m = it.get("metrics") or {}
+                    self.posts.append(SocialPost(
+                        id=str(it.get("id", "")),
+                        platform=str(it.get("platform", "")),
+                        content_type=str(it.get("type", "")),
+                        title=str(it.get("source_title", "")),
+                        caption=str(it.get("caption", "")),
+                        article_url=str(it.get("source_article", "")),
+                        utm_source=str(it.get("platform", "")),
+                        publish_time=str(it.get("publish_date", "")),
+                        status="published",
+                        impressions=int(m.get("impressions", 0) or 0),
+                        clicks=int(m.get("clicks", 0) or 0),
+                        likes=int(m.get("likes", 0) or 0),
+                        comments=int(m.get("comments", 0) or 0),
+                        shares=int(m.get("shares", 0) or 0),
+                        engagement_rate=float(m.get("engagement_rate", 0) or 0),
+                    ))
+        except Exception as e:
+            print(f"  ⚠️ 从 inventory 加载帖子数据失败: {e}")
+
+        # 2) 兜底：直接读 Buffer 快照
         if not self.posts:
-            self._generate_sample_data()
+            snap_dir = Path(__file__).resolve().parent.parent / "data" / "social"
+            snaps = sorted(snap_dir.glob("analytics_*.json"),
+                           key=lambda p: p.stat().st_mtime, reverse=True)
+            for snap in snaps[:1]:
+                try:
+                    payload = json.loads(snap.read_text(encoding="utf-8"))
+                    for p in payload.get("posts", []) or []:
+                        self.posts.append(SocialPost(
+                            id=str(p.get("id", "")),
+                            platform=str(p.get("platform", "")),
+                            content_type="",
+                            title=(p.get("text", "") or "")[:80],
+                            caption=p.get("text", "") or "",
+                            article_url="",
+                            utm_source=str(p.get("platform", "")),
+                            publish_time=str(p.get("created_at", "") or ""),
+                            status="published",
+                            impressions=int(p.get("impressions", 0) or 0),
+                            clicks=int(p.get("clicks", 0) or 0),
+                            likes=int(p.get("likes", 0) or 0),
+                            comments=int(p.get("comments", 0) or 0),
+                            shares=int(p.get("shares", 0) or 0),
+                        ))
+                except Exception as e:
+                    print(f"  ⚠️ 从 Buffer 快照加载失败: {e}")
+
+        if not self.posts:
+            print("  ℹ️ 无真实社媒数据（inventory 无已发布条目或 Buffer 快照缺失），"
+                  "跳过效果分析。")
 
     def _generate_sample_data(self):
         """生成模拟数据用于演示（实际使用时应从Buffer API获取）"""

@@ -1282,7 +1282,11 @@ def publish_item(item: dict, endpoint: str, dry_run: bool = True) -> dict:
         "cover": cover_url,
         "url": post_url,  # 必须传给 worker，否则链接会被剥离或回退首页
         "custom_text": item["caption"],
-        "content_id": "",
+        # 身份映射：item_id 作为 content_id 传给 worker，worker 据此建立
+        # dedupKey / track 记录（见 buffer-worker/dedup.mjs buildDedupKey）。
+        # 历史上这里是空字符串，导致（1）去重不生效（2）Buffer 帖子无法映射回
+        # inventory item_id，指标无法回填（见 backfill_metrics）。
+        "content_id": item.get("id", ""),
         "content_variant": f"{item['platform']}_{item['type']}",
         "source_workflow": "social_content_agent",
         # 2026-08-28 修复：显式声明目标平台，防止 worker 广播到所有渠道
@@ -1296,6 +1300,14 @@ def publish_item(item: dict, endpoint: str, dry_run: bool = True) -> dict:
         resp.raise_for_status()
         data = resp.json()
         platforms = (data.get("platforms") or {}).get("success", [])
+        # worker 返回的 details 里带 postId（Buffer post id），用于回写 inventory
+        # 的 buffer_post_id —— 这是 metrics 回填的身份映射键。历史上只取了
+        # platforms（平台名列表），postId 被丢弃，导致指标无法按帖回填。
+        _details = (data.get("platforms") or {}).get("details", []) or []
+        _post_ids = [
+            d.get("postId") for d in _details
+            if isinstance(d, dict) and d.get("postId")
+        ]
         # worker 单日限流时返回 202 + queued:true（稿件已入重试队列，次日自动发布），
         # 视为成功交接而非失败，避免限流日被误报为发布失败。
         # worker 内容去重命中时返回 200 + success:false + error:'Duplicate content'，
@@ -1305,6 +1317,7 @@ def publish_item(item: dict, endpoint: str, dry_run: bool = True) -> dict:
         ok = bool(data.get("success")) or bool(data.get("queued")) or dup
         return {"success": ok, "queued": bool(data.get("queued")), "skipped": dup,
                 "endpoint": endpoint, "platforms": platforms,
+                "post_ids": _post_ids,
                 "error": "" if ok else (data.get("message") or data.get("error", ""))}
     except requests.exceptions.Timeout:
         return {"success": False, "endpoint": endpoint, "error": "Timeout after 90s"}
@@ -1422,6 +1435,13 @@ def distribute_items(items: list, dry_run: bool = True,
             if rec:
                 rec["status"] = "已发布"
                 rec["publish_date"] = date.today().isoformat()
+                # 身份映射：把 worker 返回的 Buffer post id 存进 inventory，
+                # 供 backfill_metrics 按 buffer_post_id 回填逐帖指标。
+                _pids = res.get("post_ids") or []
+                if _pids:
+                    rec["buffer_post_id"] = _pids[0]
+                    if len(_pids) > 1:
+                        rec["buffer_post_ids"] = _pids
         results.append({"item_id": item["id"], "platform": item["platform"],
                         "type": item["type"], "source_article": item["source_article"],
                         "image_issues": _img_issues,
@@ -1441,8 +1461,11 @@ def backfill_metrics(metrics_file: Path,
                      inventory_path: Path = INVENTORY_FILE) -> int:
     """把外部指标 JSON 回填到资产库 metrics 字段。
 
-    metrics_file 格式：{"items": [{"item_id": "...", "impressions": N,
-      "clicks": N, "engagements": N, "uv": N}, ...]}
+    metrics_file 支持两种格式：
+      1. 精简格式：{"items": [{"item_id": "...", "impressions": N, ...}]}
+      2. Buffer 快照格式：{"posts": [{"id": "<buffer post id>", "impressions": N, ...}]}
+         —— 按 inventory 的 buffer_post_id 匹配（身份映射建立后可用）。
+
     返回更新条数。
     """
     if not metrics_file.exists():
@@ -1455,15 +1478,44 @@ def backfill_metrics(metrics_file: Path,
         return 0
     data = load_inventory(inventory_path)
     by_id = {it["id"]: it for it in data["items"]}
+    by_post_id = {
+        it.get("buffer_post_id"): it for it in data["items"]
+        if it.get("buffer_post_id")
+    }
+
+    rows = list(mdata.get("items", []) or [])
+    for post in mdata.get("posts", []) or []:
+        if not isinstance(post, dict) or not post.get("id"):
+            continue
+        rows.append({
+            "item_id": None,
+            "buffer_post_id": post.get("id"),
+            "impressions": post.get("impressions", 0),
+            "clicks": post.get("clicks", 0),
+            "likes": post.get("likes", 0),
+            "comments": post.get("comments", 0),
+            "shares": post.get("shares", 0),
+            "engagement_rate": post.get("engagement_rate", 0),
+        })
+
     updated = 0
-    for row in mdata.get("items", []):
+    unmatched = 0
+    for row in rows:
         rec = by_id.get(row.get("item_id"))
+        if rec is None and row.get("buffer_post_id"):
+            rec = by_post_id.get(row.get("buffer_post_id"))
         if not rec:
+            unmatched += 1
             continue
         metrics = rec.setdefault("metrics", {})
         for k in ("impressions", "clicks", "engagements", "uv"):
             if k in row:
                 metrics[k] = int(row.get(k, 0) or 0)
+        for k in ("likes", "comments", "shares"):
+            if k in row:
+                metrics[k] = int(row.get(k, 0) or 0)
+        if "engagement_rate" in row:
+            metrics["engagement_rate"] = row.get("engagement_rate") or 0
         metrics["source"] = (
             mdata.get("data_source")
             or mdata.get("source")
