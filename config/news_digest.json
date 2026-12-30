@@ -1,30 +1,19 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-29T15:54:14.223702+00:00",
-  "last_updated_date": "2026-12-29",
-  "total_items": 36,
+  "last_updated": "2026-12-30T03:36:20.924635+00:00",
+  "last_updated_date": "2026-12-30",
+  "total_items": 39,
   "digest": {
     "visa_policy": [
       {
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
         "_hash": "d35a146c4b77"
-      },
-      {
-        "title": "Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews",
-        "summary": "Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUFfWkJIcWF4YnQ5RERrR2h5UTVOaEJ3LXdDMlR0ZzVrUHE2NF9pbk9sYkhXcllJQkFtN2huMlhJSTViQVhCaG56dkdBOTV3S2hvRk5YNkp4ejhiQUtNVmdva2ZyZlFqLUxON044QzlNMWpZN3V5aVp5c3JwYmduaDlTODFYUU92cWJrX2VFRUEwZmhXQjhSc0M4WWVuLUh0YW9RdERB?oc=5",
-        "date": "2026-12-24",
-        "source": "Google News RSS",
-        "source_query": "China+visa+policy+2026",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "e5cf795114eb"
       },
       {
         "title": "China: Hainan Island expands visa-free entry to 20 more countries - VisasNews",
@@ -38,15 +27,15 @@
         "_hash": "4b8c08f3747d"
       },
       {
-        "title": "Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen",
-        "summary": "Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjhNTy1ER29kSlI5a094LW1SV3paR2czSFZScWkwZW91MVFMeW9lWERhOXY1NVRvRHc3NjhVeWV2SzFXcjBDR2RBcVNYaENYWFRxWEZJNDhqS0JyRHFsTUI0dnNybl9MZTJTeF9qOENVcUtoQWlUVTBEUDFuOFZQdTNLaGlCUUNVM19BaTkwRHhtOVRrRFBJU3pGX2o0T1NTdG9Ic2pkOFo?oc=5",
-        "date": "2026-12-14",
+        "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com",
+        "summary": "China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYVc1RVhUU1lQWlV5cHk1c3k1dDVpWFVsalIxQnBkSXZNQkdsMFNFdm1MRHdHYzdlaHRib1QtdnlDbXBWZ0ZMWjhQcFJWTWhJT29KYVRNNlhqQ25aUmpxcG5QeXdUdHQwUHZqOTZBdUd0V3d6?oc=5",
+        "date": "2026-12-03",
         "source": "Google News RSS",
-        "source_query": "China+visa+policy+2026",
+        "source_query": "China+visa+free+transit+240+hour",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "1a03f71eba38"
+        "_hash": "768492ef87fd"
       },
       {
         "title": "China Extends Unilateral Visa-Free Policy for 49 Countries Through 31 December 2028 - Newland Chase",
@@ -60,26 +49,15 @@
         "_hash": "b3c42ebf72b8"
       },
       {
-        "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 - 中华人民共和国外交部",
-        "summary": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 中华人民共和国外交部",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YUmhXa0JlajFIcUUzanJMMFEtcVItVG96N29nRENnaGFQQkdzUG9CdDRoOG84WjF3a01ONUR0dUhkbUJIWkZsZWhRUEpjX0VPWGRZejVqUF9qMGh2RkhrX1hCWG4wdnh2ZkRmeTkwd1hsaHZPNXd6XzRjNElIVHM?oc=5",
-        "date": "2026-12-01",
-        "source": "Google News RSS",
-        "source_query": "China+visa+policy+2026",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "677076adf481"
-      },
-      {
-        "title": "China Extends Visa-Free Policy Until 2028 for 49 Countries—Full List - Newsweek",
-        "summary": "China Extends Visa-Free Policy Until 2028 for 49 Countries—Full List Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3VrSjduUFViY2lGMzhMNVN4Y052N3RsMEI2MEp3WTZMeW5kN1FVcXlBUlJrdEFNRnduRUJtbV8waFlfaF91OE1LcEVkTWVZMnI3WVVXdE9vYXdUWWJmOEw2NjJJa09sS00yUm5Ta0pGSmY1a1hOdHFmdVEzekQ1SkQ0aHBSbFpaZi0xZnhLc0Zjd2gxcjFLV2U5ZndSdjNBRmhXbQ?oc=5",
-        "date": "2026-12-01",
+        "title": "China extends visa-free policy for 49 countries to the end of 2028 - 朝日新聞",
+        "summary": "China extends visa-free policy for 49 countries to the end of 2028 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53MmV3ZVdWV2xqeHBBRlY2UUNqVm9JTi1yOTF5U1oyLVJhaGg2d3pWQ0dqSWRNRk5QRlZ4VW9yQVJNaDFmTG9oUmI3Y014czl2VFJ4djRB?oc=5",
+        "date": "2026-12-02",
         "source": "Google News RSS",
         "source_query": "China+entry+policy+foreign+travelers",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "efb21885bc59"
+        "_hash": "2b2db30df7c8"
       },
       {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
@@ -104,39 +82,61 @@
         "_hash": "15a9882d3119"
       },
       {
-        "title": "I Visited China as an American Without a Visa—Here’s How You Can Do It Too - Condé Nast Traveler",
-        "summary": "I Visited China as an American Without a Visa—Here’s How You Can Do It Too Condé Nast Traveler",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEFZeVA5azlWWTNHUDh5U296a2p5T2VwbWExcnB5Q3lSWDF3UTVjN25jTVV5ZWo4N1NONzV6UDBhS0pXM1NqOS1wMGp1VnBJSEJVam1iUFBZdGJDVVpnQXBRSDlKUzVZRmpIZm5sVHNUcVVnZXBDUGI4bjhkeWFCU183dG9JMWpBekhZVmhTR3dJSXg0cnFGUGFXaHJabTJWSkJlSzBHMWJBQQ?oc=5",
-        "date": "2026-11-10",
+        "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
+        "summary": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why IMI Daily",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNVNnpuRFZ1NmtKMGRyeUw3cENEUWdweTFGVmVTRUJUc1U0VWgtUjFGV3pIbVpicFJUODNxV0J4UlZ5T0p3WEZsZ3lveDBkTHhSQ0NySU5aZmYtYUMxODBRUk16Y2MtbnNfb2hOTVFLdGRxTW9LS0JwdlAzSHNXSGtaYWRzNHBKY2lnSlNoLVpYdERNQWVHQm1Ub1VncEVnZ0VGOHEta1BpRTVmUkJueVdLcjA4VjhJNHdOeUN6ZkY3QXc?oc=5",
+        "date": "2026-09-16",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "b3108c5c4f88"
+      },
+      {
+        "title": "China's 240-hour visa-free transit policy - English.gov.cn",
+        "summary": "China's 240-hour visa-free transit policy English.gov.cn",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
+        "date": "2026-08-21",
         "source": "Google News RSS",
         "source_query": "China+visa+free+transit+240+hour",
         "category": "visa_policy",
         "type": "news",
-        "_hash": "7fcd3edbe304"
+        "_hash": "007efa1b5d47"
+      },
+      {
+        "title": "China Tightens Entry And Exit Rules From Sept 15 - Migrant Times",
+        "summary": "China Tightens Entry And Exit Rules From Sept 15 Migrant Times",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObS1uWjBXeVJwRzV5Ui13N3BLbHhQM202X2lWRS00blc3b24zQk9NVVRmMXBFaFVPU2pBY3NVUlRibUQ4RFhIR3ZoNzNYX3dKVHhENmJ2UENxdl9wWkRIaWM4bmhVWHhyN09lSExTT21MdkdjeWpQZXQ3bFNZYm1WWXJKc2hXMkJoc0o1bGNnQ244Y092WlBJR2RBX1QxcFY1a2c?oc=5",
+        "date": "2026-08-15",
+        "source": "Google News RSS",
+        "source_query": "China+passport+policy+update",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "47da71bd3f02"
       }
     ],
     "travel_industry": [
       {
-        "title": "Thai Domestic Tourism Under Threat as Thais Fly Abroad to Destinations in China and Vietnam - - Howl.Link",
-        "summary": "Thai Domestic Tourism Under Threat as Thais Fly Abroad to Destinations in China and Vietnam - Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9YQTFFRlB1MGhNVXJfS2xsRWdvWk9pLUR1YXo4eDY2d0Q2cm90cWdpVWFONUhCdERtQ2M40gE7QVVfeXFMT1hBMUVGUHUwaE1Vcl9LbGxFZ29aT2ktRHVhejh4NjZ3RDZyb3RxZ2lVYU41SEJ0RG1DYzg?oc=5",
+        "title": "Shanghai became the first city in China to welcome more than 10 million foreign tourists in a single year - www.unian.info",
+        "summary": "Shanghai became the first city in China to welcome more than 10 million foreign tourists in a single year www.unian.info",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjhSVnNscnBYSEY2ZUJnNEV2a0NDNGFKbzFBbzhFam5jOVpRM05fZ01OUzFPUjRwanl4Qmt4R1FqQnluZGpSUnFaaUdtTm1BMEhjQlowX3E4M3VZNm53ZkZWdnVyeDNjSmtZdmppQ0lGT2tIWTJTODhYcy1FQUhPcmZQVUdnUi1VNURYYlFDOGEydk5VVmpkWjJ2dTJEd3M?oc=5",
         "date": "2026-12-29",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "0fcb2a772679"
+        "_hash": "2b031a5e883b"
       },
       {
-        "title": "Gov't launches task force for Korea-China media collaboration - Korea JoongAng Daily",
-        "summary": "Gov't launches task force for Korea-China media collaboration Korea JoongAng Daily",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUlsTTZ0dU9VRnJmMXRlTmpabENKOXlHZXlPWTZQcjJDSnRUY3NPNEh4TG84dDI0bTNkcFRGYUNOcFpJUUJlZUxMSzhpMVpPSnVPazY5d1hSNFBqNGNrLVE5UTl2RHVlZWZRUUE0MEVwbmpoM01ZNE9jZlZoMHlTeVJ4TGw1ZURwVkY2eEN2azhsV2hJWjlUbGRYZVZ2ZEw2anROSlNmMURqZXpEcHc?oc=5",
+        "title": "Leveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global Tourism One Year into Special Customs Operations - USA Today",
+        "summary": "Leveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global Tourism One Year into Special Customs Operations USA Today",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTVZhQllnTlRIWjBaZDRPRFNTdmQxbnlQTkpQSmZIaTlYam80Z2IwSWJTeXNyT3I2WXVLQlJfNG1TQXJ0Ti00bDNSemFJQlhUR21Bb2U4TnRVc0ltRXV0a3BJd2g4OG5jeVhxNlRqa09pNmpNMHQ5S0lZSWZicnZnNmc3ZGtTNENLeVVjaFdwVWhwN2k4Tk03WkR3N2tqZ1NONnZFZFN5UVZncFBVekZUMjM3V1dyeGRSVjR4Z202QVg3bVFtVXI4cFdFWU5kVlpLSEVhYWtvcFRYbl9QOHM5eDVuTG5oLTgxSTNyX09xbnlLTWQxclhKQXoxUFJPbnRoQVZRVFB6V05YQmtlVmxHYWNR?oc=5",
         "date": "2026-12-29",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "bf393843192d"
+        "_hash": "e48470c001b3"
       },
       {
         "title": "Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward",
@@ -161,17 +161,6 @@
         "_hash": "ba4ac52ce4f8"
       },
       {
-        "title": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services - Yicai Global",
-        "summary": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services Yicai Global",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2ZYczBuUEFQejlGbk5qcEt1WmtNa1hUYVhuLUR5SDY5SVZEWWtKMmJhb2tydktmT0E3Y2RqdUwyRFZqcEtCQ0JCd1JrVGg1YjYzYTM4UFc3QS1rakNic1ZBUjQ5bnBCaXl0MzV4VWQ2SkZQa25TbFZQRzRDNmNkNnFJdHpaRDdpdUVxWV8tcFVHeXlYUzhlYkRHVk5lNmgxNFlYNUFEZGJRbjRI?oc=5",
-        "date": "2026-12-28",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "7690998f4dab"
-      },
-      {
         "title": "Business ties between Brazil and China strengthen, driving international travel in 2026 - International Business Times",
         "summary": "Business ties between Brazil and China strengthen, driving international travel in 2026 International Business Times",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5WXJ3TXE1dFBiV3o3eldfaWRCbDRjaFdZOTBwRGNKYktIYldaRU1VR3ZrTGdEaWJ3UGkwTDZIZ09RaGdoNENFdnljU0l1QnEyZC1pdDlJVVp2RjN6Y2tGanhxMnNIQXBlUy1lUlFR?oc=5",
@@ -194,15 +183,15 @@
         "_hash": "fffb0960eb86"
       },
       {
-        "title": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY - Global Guardian",
-        "summary": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY Global Guardian",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5raFhWS0ZIZFYtM1BlQnQ1VFpVdlZYSEJQcXZKR19uMW90X05ockZJcXBOYUJWdC11c3JYZVNmcTRJT21HQmVUS1pMVHpuQzZtVnlBb1BRN2RYczg4V2xyZWFyMDVRbkFIMnNudDVjV0xsbjVrS1Qw?oc=5",
-        "date": "2026-12-14",
+        "title": "China is opening up to the world, 30 days at a time - The Economist",
+        "summary": "China is opening up to the world, 30 days at a time The Economist",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHE1RXdYVlNRUmZZcF9UWURzckpIQkNKSGhHUlNLUExWTHRTVUloaGhzeW5oVmhmMzZPOUZxMnlMWWRoaWstdVNOQjg1MHVaZWVfVVhWMnh0bjUwUTJDdnhMZ0JtM25sZVFERDcwNDA1ZFlYcFJFTXBKU2ptajhmd2ozS2dINHdDQ1l5QXhqeFRNV1lCVVZVaA?oc=5",
+        "date": "2026-12-07",
         "source": "Google News RSS",
-        "source_query": "China+travel+restrictions+update",
+        "source_query": "China+inbound+tourism",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "808aeb375cc8"
+        "_hash": "8c61eae47b69"
       },
       {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
@@ -225,6 +214,17 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "18966a9cd38e"
+      },
+      {
+        "title": "How China turned inbound tourism into a growth engine - Hospitality Investor",
+        "summary": "How China turned inbound tourism into a growth engine Hospitality Investor",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUpDaHdkaHhxMGFpa1VNb1BaRGFEUDVzVUdjcmg0OVcycGFDN1diTWdxZXpsUU1jWTRkMFJ1bjRyd08zdEJPNi1vbDdVTTU2TmpyN0NrOHNrLU9nR2pzMkwzUF95d0Jsblc1azJHYWVFRlotY2hGQTRNN3k5eEc1ZUN1Sm9aSlA1aG9jMml1ZnN2eGNoSHVaWA?oc=5",
+        "date": "2026-10-21",
+        "source": "Google News RSS",
+        "source_query": "China+inbound+tourism",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "24e164f507d2"
       }
     ],
     "destination_news": [
@@ -284,6 +284,17 @@
         "_hash": "215ac4bf6d29"
       },
       {
+        "title": "15 of the best China tours - The Times",
+        "summary": "15 of the best China tours The Times",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFNaai1RNHl1VGo3TGQ1SWhEOUFuU2xUbjFLTDBjVENHa3dUSC13dW93RDF4SE9rRmxkRTZqRS1HOGJlWHBVVGdFbEx3ell5TmN4enJOX2FrNDA3VTJkdktVREZGR1ZGaHdoSGJoekVVNmhQWmZxcG5razlyMkJ3czBpd0dudHV6TjZVOGFHMDN6RE0?oc=5",
+        "date": "2026-10-26",
+        "source": "Google News RSS",
+        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "295912ca76ac"
+      },
+      {
         "title": "Americans could be detained for years in popular travel destination, officials warn - Fox News",
         "summary": "Americans could be detained for years in popular travel destination, officials warn Fox News",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNREkwZEZOV0xpUG9ubFphM3dsbFBYTU9ZcXFrTDAyMGxsbDI5MUhqU0o0TGNaWGlKTlA5dC1USlhYZWVBTTVCNDRGeXVfMjFyeW0xNmNaM0c0ZDk2bmR1RU1FNmhCUGJ1eFFxVV9rVm5kajlPSy16YUltX3p4eFhWNzFENF9pWjhfTmJQQjB6Zmx4UdIBlwFBVV95cUxPQktOT0hNOEh6YWRxcDVEa0ozQ0twZ1pqVUJCbkd1ODJwREIyb3RxTjlJYndLcXVlWU5sZWJGQmhNck5jeVlkMTl0OVY2eGZhVXlMaDZsWURUQlc1UzRPZXhPV1VrV3Etak9TVVJWYTNpaVE1RHFsNFdPOVZiRzhXSko4V2M1LXpGWkZlNkY3WUlIVWVVZE9N?oc=5",
@@ -326,20 +337,20 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "50db6fcb2739"
-      },
-      {
-        "title": "Globus & Cosmos Add 2027 Tours Across Asia & Africa - Travel Market Report",
-        "summary": "Globus & Cosmos Add 2027 Tours Across Asia & Africa Travel Market Report",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONEw3NU03ejBzS2dwV1AxYUtGWU1LUGFMSWs0eVNoZFlTWkdWdnJsd0xZQTFhZGZ3dGsyX29JUTRXN0ZiVXg5T3Z0czJZT0tiRzRUcGpZbmxsQ1laRG5FS3lBcGN3aWRfamU0YnB1ZDRsUDZIUjdRZmc2dGNWUkpFbER2djlGWU9oOVFyaU1sX0V6d0hqWkFJcUFNWC1ZUTJHdENvd1dESlJuVWc?oc=5",
-        "date": "2026-07-14",
-        "source": "Google News RSS",
-        "source_query": "Chengdu+Shanghai+Beijing+Xian+travel",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "a19072f393dd"
       }
     ],
     "safety_alerts": [
+      {
+        "title": "Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno",
+        "summary": "Major winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYURsLWdjVzFYaEtUQ1IxY3VHWnRIQk9rOHlUd1VRcVNWQzJwMEJWT3lpNVFBNEJ5QXVhYWd3Mng4bVNxTnI5RnRNdWpjeENBMlNlU3E2M3EzbHlFdFBIX0MwUTZKVXV5bExxTU9aUEM5NmtVZE93QUFUaHdzdkkzX3JucXp2blZpcU95LWdLN0p6TG5KcDJ1VzJhSU9PdElnS2fSAacBQVVfeXFMTkZDV2hJZkRQS3dNSWxxdzNEcklwRnBINFJzczluRUZ5SXNtTDB2SXl2UnE1R29DS3A3NHFDRExybUN5YmV4MU1qbUx2NnJJVVRSdUlBcThBVVJ0akJ0MDNFVlJVazh3a29hLU5iYnlVczFaWkstUWNTR3pnaXVhN0R4bHgtN2lhOGN2b0ViZUFkejU0VXE3U0h6NThybENyRDlvMEs1eXM?oc=5",
+        "date": "2026-12-30",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "4e8365d9371f"
+      },
       {
         "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye",
         "summary": "China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye",
@@ -363,15 +374,26 @@
         "_hash": "afbb7daf5802"
       },
       {
-        "title": "Geopolitics and the geometry of global trade: December 2026 update - McKinsey & Company",
-        "summary": "Geopolitics and the geometry of global trade: December 2026 update McKinsey & Company",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JNHpCV0pXQVBEaUNuOFdvMXJDZWxBR0hLWG9CNnRsbEQ4X2w3d3FuWjZEeXJnNUhUd1V0dExiY0JNNjI2RTRfdW5IcXg4aFl6VXcwZG14eUF6YXBzNXdZMWItTUJYT0FudEFzMUtvTnQ1cDhJZURNdmFFQQ?oc=5",
-        "date": "2026-12-03",
+        "title": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
+        "summary": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTG1xazZrSHFpQTZMMllUU0paTmJ6aTg4Rzh5VHRXVkU5TnI4Vkt3a2xRSnJwR1ZDU0R4T0FiQzkxeDZNdzd0T0QtQnY1eW9zZkh0NmdCOEdQVXNpWVllNHd2TVJPM196Ulc2emQ3QV9ha0dCX0d2RllQYVU4SWZkVUoybVhkNmhycEZncHEwdzJNQ09pd1I4bXln?oc=5",
+        "date": "2026-12-13",
+        "source": "Google News RSS",
+        "source_query": "China+travel+safety+alert",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "ba7eed611570"
+      },
+      {
+        "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
+        "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
+        "date": "2026-12-01",
         "source": "Google News RSS",
         "source_query": "China+transportation+update",
         "category": "safety_alerts",
         "type": "news",
-        "_hash": "e0e95193bbcb"
+        "_hash": "98bb2ff433bf"
       },
       {
         "title": "Mercedes readies 2030 strategy update with China at its core - Reuters",
@@ -385,12 +407,23 @@
         "_hash": "e848ebb2cc94"
       },
       {
+        "title": "US adds wrongful detention warning to China travel advisory - VOA - Voice of America English News",
+        "summary": "US adds wrongful detention warning to China travel advisory VOA - Voice of America English News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNHlfWEZDUFNEd0pRVkVRMHNfbHVfZ1lGeDJOeXhsbDVPcjBlN2JadTE3NjJPZHd0dUkxQUJZR2xRY0VXVWVpRkFobDJmT2owUm1EVWNtZWp0dTRZOHpwX05seXJtSmVCUVBMRUg3Q1VvT1FqcVozNUMyTkY4UXItNnpuLUd4QWV2MHZoLTAtN0NINHZTMWlJZHlyb2h2MUnSAaIBQVVfeXFMUHBoSWxKTmUxYkNaM202S3ctSFpsdEduVU5jNUYwdGpTOVhBUXNiazI4ZkhLOVJNdjlWRkVHWWlzLWM4b0VpRE5rTkJVQnNUMHpzMlY4VTZZOU9ULUplWDhKSVJYbmV2Qmc3Q2o4RS0yUUphZWpZcElaRnVPQ2prRV9WbkF6ZlZtT3h3bTlRakNCd1IxbERKSmo1TGJESi15dzZR?oc=5",
+        "date": "2026-10-21",
+        "source": "Google News RSS",
+        "source_query": "China+travel+safety+alert",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "18966a9cd38e"
+      },
+      {
         "title": "U.S. Issues New Travel Warnings for Multiple Countries - Fodors Travel Guide",
         "summary": "U.S. Issues New Travel Warnings for Multiple Countries Fodors Travel Guide",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczZ5UnlzYzBsYnFXT2dfUDk1VWJINWlsNDh2bUZNOVV0ckpBeTNDZm1GRkZjVWx3NmtsRXdEWS1ZMUdHT01MZmd1X2NyRVRLako4TjR6anNrTWdVLUR3QWhaN1JJMXM2VVM5ZGJFQzRLdnFUWXYxeFFESXVzUWoyTjlZUkFaYmNLNWEteUNFWWpmZw?oc=5",
         "date": "2026-10-20",
         "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
+        "source_query": "China+travel+safety+alert",
         "category": "safety_alerts",
         "type": "news",
         "_hash": "b81f67611792"
@@ -409,14 +442,14 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-29] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-24] Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 - VisasNews\n  Uruguay to grant visa-free entry to Chinese travelers starting January 1, 2027 VisasNews\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
-    "travel_industry": "- [2026-12-29] Thai Domestic Tourism Under Threat as Thais Fly Abroad to Destinations in China and Vietnam - - Howl.Link\n  Thai Domestic Tourism Under Threat as Thais Fly Abroad to Destinations in China and Vietnam - Howl.Link\n- [2026-12-29] Gov't launches task force for Korea-China media collaboration - Korea JoongAng Daily\n  Gov't launches task force for Korea-China media collaboration Korea JoongAng Daily\n- [2026-12-29] Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward\n  Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve JAPAN Forward",
+    "visa_policy": "- [2026-12-30] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews\n- [2026-12-03] China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com\n  China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com",
+    "travel_industry": "- [2026-12-29] Shanghai became the first city in China to welcome more than 10 million foreign tourists in a single year - www.unian.info\n  Shanghai became the first city in China to welcome more than 10 million foreign tourists in a single year www.unian.info\n- [2026-12-29] Leveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global Tourism One Year into Special Customs Operations - USA Today\n  Leveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global Tourism One Year into Special Customs Operations USA Today\n- [2026-12-29] Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve - JAPAN Forward\n  Japan's Inbound Tourism Slows as Chinese Arrivals More Than Halve JAPAN Forward",
     "destination_news": "- [2026-12-29] Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n  Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times\n- [2026-12-29] Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations\n  Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Creations\n- [2026-12-29] Library launches knowledge base to preserve China's culinary heritage - China Daily\n  Library launches knowledge base to preserve China's culinary heritage China Daily",
-    "safety_alerts": "- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media\n- [2026-12-03] Geopolitics and the geometry of global trade: December 2026 update - McKinsey & Company\n  Geopolitics and the geometry of global trade: December 2026 update McKinsey & Company"
+    "safety_alerts": "- [2026-12-30] Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno\n  Major winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-16] China to expand extreme weather warnings in 2027 after deadly disasters - Plataforma Media\n  China to expand extreme weather warnings in 2027 after deadly disasters Plataforma Media"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 35
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -430,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-29T15:54:14.223926+00:00"
+  "official_state_checked_at": "2026-12-30T03:36:20.924819+00:00"
 }
