@@ -225,6 +225,8 @@ Sources: National Immigration Administration
 
 - [China Photography Guide: Best Spots, Gear & Tips from a China Pro](/posts/china-photography-guide-capturing-the-wonders-of-the-middle-kingdom/)
 
+- [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
+
 ## FAQ
 
 ### Do I need a visa for China?

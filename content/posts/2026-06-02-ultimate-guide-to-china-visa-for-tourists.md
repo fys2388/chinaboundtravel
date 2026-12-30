@@ -345,3 +345,5 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 - [Shanghai 48-Hour: Bund & French Concession](/posts/shanghai-bund-french-concession-2-day-guide/)
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)

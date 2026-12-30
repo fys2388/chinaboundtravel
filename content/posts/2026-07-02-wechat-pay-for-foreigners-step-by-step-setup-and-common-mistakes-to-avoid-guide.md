@@ -294,3 +294,5 @@ WeChat Pay transforms your travel experience in China from a constant scramble f
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
 - [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
+
+- [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)

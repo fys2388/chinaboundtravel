@@ -202,6 +202,8 @@ Account restrictions usually happen when Alipay's security system flags unusual 
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
+- [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)
+
 ## FAQ
 
 ### Can foreigners use how to use alipay?

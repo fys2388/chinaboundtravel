@@ -257,6 +257,8 @@ No — China is massive and 7 days only covers three cities. But this itinerary 
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)
+
 ## FAQ
 
 ### What should I know about china travel 7 day itinerary?

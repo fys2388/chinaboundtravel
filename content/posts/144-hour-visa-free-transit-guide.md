@@ -330,6 +330,8 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [China's Inbound Tourism Has Room to Grow, Trip.com CEO Says](/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/)
 
+- [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)
+
 ## FAQ
 
 ### Is china 240 hour transit visa still valid in 2026?

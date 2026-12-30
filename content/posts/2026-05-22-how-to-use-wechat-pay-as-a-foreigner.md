@@ -231,3 +231,5 @@ Using the official app gives you a clear transaction history, which helps with b
 - [China's Inbound Tourism Has Room to Grow, Trip.com CEO Says](/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/)
 
 - [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
+- [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)
