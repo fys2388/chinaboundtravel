@@ -2,47 +2,6 @@
   "version": 1,
   "snapshots": [
     {
-      "timestamp": "2026-12-22T08:01:20.285317+00:00",
-      "summary": {
-        "total": 18,
-        "P0": 0,
-        "P1": 6,
-        "P2": 12,
-        "by_source": {
-          "content": 13,
-          "site_health": 4,
-          "visual": 1
-        },
-        "by_owner": {
-          "content": 16,
-          "engineering": 1,
-          "seo": 1
-        }
-      },
-      "issue_ids": [
-        "content-media-2026-10-19-best-china-itineraries-for-10-days-three-routes-compared-au.md",
-        "content-media-2026-10-26-how-to-choose-your-first-city-in-china-a-decision-guide.md",
-        "content-media-2026-10-31-china-winter-travel-guide-where-to-go-and-how-to-pack.md",
-        "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
-        "content-seo-2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md",
-        "content-seo-2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md",
-        "content-seo-2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
-        "content-seo-2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
-        "content-seo-2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
-        "content-seo-2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
-        "content-seo-7-day-china-itinerary.md",
-        "content-seo-apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
-        "content-seo-china-extends-144-hour-visa-free-transit-policy-to-more-countries.md",
-        "eda93581fbec80e3",
-        "site_health-1aa1b3068d0de51e",
-        "site_health-2b6e1a44be213838",
-        "site_health-42258b5baf0b0859",
-        "site_health-73a2c857154c24a7"
-      ],
-      "opened": 4,
-      "resolved": 4
-    },
-    {
       "timestamp": "2026-12-22T08:31:12.727786+00:00",
       "summary": {
         "total": 18,
@@ -14965,7 +14924,48 @@
       ],
       "opened": 4,
       "resolved": 4
+    },
+    {
+      "timestamp": "2026-12-31T01:01:21.600255+00:00",
+      "summary": {
+        "total": 18,
+        "P0": 0,
+        "P1": 6,
+        "P2": 12,
+        "by_source": {
+          "content": 13,
+          "site_health": 4,
+          "visual": 1
+        },
+        "by_owner": {
+          "content": 16,
+          "engineering": 1,
+          "seo": 1
+        }
+      },
+      "issue_ids": [
+        "content-media-2026-10-19-best-china-itineraries-for-10-days-three-routes-compared-au.md",
+        "content-media-2026-10-26-how-to-choose-your-first-city-in-china-a-decision-guide.md",
+        "content-media-2026-10-31-china-winter-travel-guide-where-to-go-and-how-to-pack.md",
+        "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
+        "content-seo-2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md",
+        "content-seo-2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md",
+        "content-seo-2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
+        "content-seo-2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
+        "content-seo-2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
+        "content-seo-2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
+        "content-seo-7-day-china-itinerary.md",
+        "content-seo-apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
+        "content-seo-china-extends-144-hour-visa-free-transit-policy-to-more-countries.md",
+        "eda93581fbec80e3",
+        "site_health-3e70fe91cfa76fce",
+        "site_health-3e96322838078e30",
+        "site_health-5d1b5dd7addf5804",
+        "site_health-5d2ba7e4803cd19b"
+      ],
+      "opened": 4,
+      "resolved": 4
     }
   ],
-  "updated_at": "2026-12-30T21:52:01.232544+00:00"
+  "updated_at": "2026-12-31T01:01:21.600255+00:00"
 }
