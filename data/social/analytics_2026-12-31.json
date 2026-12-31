@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T07:49:37.065278+00:00",
+  "timestamp": "2026-12-31T20:28:29.431305+00:00",
   "date": "2026-12-31",
   "days_covered": 7,
   "accounts": {
@@ -10,7 +10,7 @@
           "name": "fys2388",
           "followers": 0,
           "posts": 10,
-          "impressions": 3,
+          "impressions": 6,
           "clicks": 0,
           "likes": 0,
           "comments": 0,
@@ -32,7 +32,7 @@
           "name": "ChinaBound Travel",
           "followers": 0,
           "posts": 10,
-          "impressions": 11,
+          "impressions": 10,
           "clicks": 0,
           "likes": 0,
           "comments": 0,
@@ -40,7 +40,7 @@
         }
       ],
       "posts": 30,
-      "impressions": 14,
+      "impressions": 16,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -101,7 +101,7 @@
     },
     "facebook": {
       "posts": 10,
-      "impressions": 11,
+      "impressions": 10,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -109,7 +109,7 @@
     },
     "twitter": {
       "posts": 10,
-      "impressions": 3,
+      "impressions": 6,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -126,7 +126,7 @@
   },
   "totals": {
     "posts": 40,
-    "impressions": 14,
+    "impressions": 16,
     "clicks": 0,
     "likes": 0,
     "comments": 0,
@@ -134,11 +134,44 @@
   },
   "posts": [
     {
+      "id": "6b3608a01ce30ac4b7594f04",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nChinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper -...\n\nChinese cuisine enters UNESCO intangible cultural heritage list | Los Angel",
+      "created_at": "2026-12-31T09:47:46.070Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b36089d1ce30ac4b7594e11",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nChina reviews Tourism Law to address industry challenges and boost growth - China Daily\n\nChina reviews Tourism Law to address industry challenges and boost growth China Daily\n\nSource:",
+      "created_at": "2026-12-31T09:47:46.241Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b36089a1ce30ac4b7594c5a",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nFrom tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? - South China Morning...\n\nFrom tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? South",
+      "created_at": "2026-12-31T09:47:46.160Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
       "id": "6b3564c81ce30ac4b7179fa9",
       "platform": "twitter",
       "text": "China Food Guide for European Travelers China Food Guide for European → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-a-foodies-guide-for-european-travelers/?utm_sour",
       "created_at": "2026-12-30T22:08:46.228Z",
-      "impressions": 0,
+      "impressions": 1,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -171,7 +204,7 @@
       "platform": "twitter",
       "text": "🗺️ DESTINATION UPDATE\n\nCouple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations\n\nCouple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Cr",
       "created_at": "2026-12-30T09:44:31.108Z",
-      "impressions": 1,
+      "impressions": 2,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -204,39 +237,17 @@
       "platform": "twitter",
       "text": "📊 INDUSTRY NEWS\n\nShanghai became the first city in China to welcome more than 10 million foreign tourists in a...\n\nShanghai became the first city in China to welcome more than 10 million foreign touri",
       "created_at": "2026-12-30T09:44:31.199Z",
-      "impressions": 0,
+      "impressions": 1,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
       "shares": 0
     },
     {
-      "id": "6b34b64d83506ddadd25fab6",
-      "platform": "twitter",
-      "text": "⚠️ SAFETY ADVISORY\n\nURGENT: Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno\n\nMajor winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno",
-      "created_at": "2026-12-30T09:44:16.091Z",
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b3368e6f01cea63a0e4c31f",
-      "platform": "twitter",
-      "text": "China Food Guide: Must-Try Dishes & → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=x&utm_medium=social&u",
-      "created_at": "2026-12-29T10:04:54.778Z",
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b33681ff01cea63a0e44abd",
-      "platform": "twitter",
-      "text": "🗺️ DESTINATION UPDATE\n\nA Spring Festival Gala showcasing the richness and beauty of Chinese cultural heritage - The...\n\nA Spring Festival Gala showcasing the richness and beauty of Chinese cultural he",
-      "created_at": "2026-12-29T09:58:31.465Z",
+      "id": "6b360909066df54c82f1faa3",
+      "platform": "instagram",
+      "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=ig&utm_medium=social&u",
+      "created_at": "2026-12-31T09:49:39.115Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,
@@ -343,10 +354,10 @@
       "shares": 0
     },
     {
-      "id": "6b3215cbc62895d0de563cc4",
-      "platform": "instagram",
-      "text": "China 144 Hour Transit Visa: Complete Guide\n\nRead the full guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261228&ut",
-      "created_at": "2026-12-28T09:56:10.583Z",
+      "id": "6b360901066df54c82f1fa45",
+      "platform": "facebook",
+      "text": "China 144 Hour Transit Visa: Complete Guide\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=fb&u",
+      "created_at": "2026-12-31T09:49:34.269Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,
@@ -447,17 +458,6 @@
       "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shan",
       "created_at": "2026-12-27T08:58:04.467Z",
       "impressions": 3,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b2d722b780f48bf2a7c1f7a",
-      "platform": "facebook",
-      "text": "Alipay in China: Setup & Payment Tips (2026)\n\nWhat's your biggest China travel question? Drop it below. 👇\n\nFull guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=fb&utm_m",
-      "created_at": "2026-12-24T21:27:50.176Z",
-      "impressions": 1,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -574,8 +574,8 @@
       "shares": 0
     }
   ],
-  "metrics_available_count": 40,
-  "impression_metric_count": 40,
+  "metrics_available_count": 39,
+  "impression_metric_count": 39,
   "status": "ok",
   "data_source": "buffer_api"
 }
