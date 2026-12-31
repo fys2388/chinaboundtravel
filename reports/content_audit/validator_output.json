@@ -1496,6 +1496,36 @@
       "passed": true
     },
     {
+      "file": "2026-12-28-chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says.md",
+      "frontmatter_ok": true,
+      "content_id_ok": true,
+      "url_ok": true,
+      "canonical_ok": true,
+      "brand_issues": [],
+      "language_issues": [
+        "可",
+        "爱",
+        "的"
+      ],
+      "mojibake_issues": [],
+      "encoding_errors": [],
+      "fact_issues": [],
+      "seo_issues": [],
+      "media_issues": [],
+      "cover_ok": true,
+      "cover_image": "https://www.chinaboundtravel.com/img/china-dest/general/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says.jpg",
+      "scores": {
+        "brand": 100,
+        "fact": 100,
+        "language": 40,
+        "mojibake": 100,
+        "seo": 100,
+        "media": 100
+      },
+      "trust_score": 97.0,
+      "passed": true
+    },
+    {
       "file": "7-day-china-itinerary.md",
       "frontmatter_ok": true,
       "content_id_ok": true,
@@ -1843,6 +1873,6 @@
       "passed": true
     }
   ],
-  "passed_count": 67,
-  "total": 67
+  "passed_count": 68,
+  "total": 68
 }
