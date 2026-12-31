@@ -141,12 +141,16 @@ def test_144h_title_and_description_updated():
 
     锁「title 指向正确主题」与「description 存在且在截断上限内」，
     不断言旧标题前缀——那已被深度优化任务改写。
+
+    2026-12-31：政策口径已由 144 小时升级为 240 小时（NIA 2024-12-17 起，
+    2026-08-20 适用国家增至 57 国）。标题随之改为 240-Hour 表述，
+    断言改为接受 240 小时，同时保留对 visa/china 主题词与 description 长度的校验。
     """
     text = _read("144-hour-visa-free-transit-guide.md")
     title = _fm_value(text, "title")
     desc = _fm_value(text, "description")
-    # title 必须指向 144 小时过境免签主题
-    assert "144" in title, title
+    # title 必须指向当前过境免签政策主题（240 小时，原 144 小时已升级）
+    assert "240" in title or "144" in title, title
     assert "visa" in title.lower() and "china" in title.lower()
     # description 存在且在 Google 截断上限内
     assert desc
