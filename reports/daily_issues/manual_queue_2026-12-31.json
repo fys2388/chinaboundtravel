@@ -1,7 +1,7 @@
 {
   "queue_type": "manual",
   "reason": "issue type 不在 agent_task_executor.AUTO_FIXABLE_TYPES 内，executor 会返回 need_manual。改为一次性落盘，不再每天重派 agent 任务。",
-  "generated_at": "2026-12-31T04:23:37.243539",
+  "generated_at": "2026-12-31T19:26:28.942279",
   "target_date": "2026-12-31",
   "issue_count": 5,
   "by_agent": {
@@ -26,15 +26,15 @@
   },
   "issues": [
     {
-      "id": "issue_6f6211d6437e",
+      "id": "issue_59693038d647",
       "type": "social_no_traffic",
-      "description": "社媒曝光1但点击为0，需检查帖子链接和CTA",
+      "description": "社媒曝光3但点击为0，需检查帖子链接和CTA",
       "severity": "high",
       "agent": "social",
       "action": "audit_links_and_cta",
-      "source_file": "social_daily_2026-12-29.json",
+      "source_file": "social_daily_2026-12-30.json",
       "page": "",
-      "detected_at": "2026-12-31T04:23:37.227114",
+      "detected_at": "2026-12-31T19:26:28.909190",
       "status": "new",
       "assigned": false,
       "auto_fixable": false
@@ -48,24 +48,9 @@
       "action": "diagnose_and_fix",
       "source_file": "subscription_health_20261019_210005.json",
       "page": "",
-      "detected_at": "2026-12-31T04:23:37.242193",
+      "detected_at": "2026-12-31T19:26:28.939226",
       "status": "new",
       "assigned": false,
-      "auto_fixable": false
-    },
-    {
-      "id": "issue_749b86573cc9",
-      "type": "meta_description_too_long",
-      "description": "Meta description过长(182字符)",
-      "severity": "low",
-      "agent": "seo",
-      "action": "optimize_meta",
-      "source_file": "site_health_issues_2026-12-31.json",
-      "page": "",
-      "detected_at": "2026-12-31T04:23:37.242437",
-      "status": "new",
-      "assigned": false,
-      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
       "auto_fixable": false
     },
     {
@@ -77,10 +62,25 @@
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-31.json",
       "page": "",
-      "detected_at": "2026-12-31T04:23:37.242439",
+      "detected_at": "2026-12-31T19:26:28.939697",
       "status": "new",
       "assigned": false,
       "file": "content/posts/7-day-china-itinerary.md",
+      "auto_fixable": false
+    },
+    {
+      "id": "issue_749b86573cc9",
+      "type": "meta_description_too_long",
+      "description": "Meta description过长(182字符)",
+      "severity": "low",
+      "agent": "seo",
+      "action": "optimize_meta",
+      "source_file": "site_health_issues_2026-12-31.json",
+      "page": "",
+      "detected_at": "2026-12-31T19:26:28.939701",
+      "status": "new",
+      "assigned": false,
+      "file": "content/posts/2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
       "auto_fixable": false
     },
     {
@@ -92,7 +92,7 @@
       "action": "optimize_meta",
       "source_file": "site_health_issues_2026-12-31.json",
       "page": "",
-      "detected_at": "2026-12-31T04:23:37.242441",
+      "detected_at": "2026-12-31T19:26:28.939704",
       "status": "new",
       "assigned": false,
       "file": "content/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
