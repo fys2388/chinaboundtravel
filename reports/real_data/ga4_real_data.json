@@ -1,26 +1,20 @@
 {
   "source": "ga4_api",
-  "pull_time": "2026-12-30T13:19:47.469686",
-  "data_date": "2026-12-29",
+  "pull_time": "2026-12-31T13:38:21.364802",
+  "data_date": "2026-12-30",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "activeUsers": 580,
-    "sessions": 627,
-    "screenPageViews": 748,
-    "engagedSessions": 127,
-    "bounceRate": 0.7974481658692185,
-    "averageSessionDuration": 25.374222732057415,
-    "engagementRate": 0.2025518341307815,
-    "newUsers": 577
+    "activeUsers": 590,
+    "sessions": 642,
+    "screenPageViews": 768,
+    "engagedSessions": 130,
+    "bounceRate": 0.7975077881619937,
+    "averageSessionDuration": 24.546950101246104,
+    "engagementRate": 0.20249221183800623,
+    "newUsers": 587
   },
   "daily": [
-    {
-      "date": "2026-12-03",
-      "sessions": 20,
-      "activeUsers": 15,
-      "pageviews": 21
-    },
     {
       "date": "2026-12-04",
       "sessions": 35,
@@ -179,47 +173,47 @@
     },
     {
       "date": "2026-12-30",
-      "sessions": 17,
-      "activeUsers": 17,
-      "pageviews": 24
+      "sessions": 23,
+      "activeUsers": 21,
+      "pageviews": 31
+    },
+    {
+      "date": "2026-12-31",
+      "sessions": 18,
+      "activeUsers": 18,
+      "pageviews": 21
     }
   ],
   "top_pages": [
     {
       "path": "/",
       "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
-      "pageviews": 109,
-      "sessions": 108
+      "pageviews": 108,
+      "sessions": 107
     },
     {
       "path": "/about/",
       "title": "About Joran & ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 38,
-      "sessions": 26
-    },
-    {
-      "path": "/contact/",
-      "title": "Contact ChinaBound Travel | ChinaBound Travel",
-      "pageviews": 33,
-      "sessions": 31
+      "pageviews": 42,
+      "sessions": 28
     },
     {
       "path": "/posts/food-recommendations-guide/",
       "title": "China Food Guide 2026: What to Eat & Where",
-      "pageviews": 32,
-      "sessions": 22
+      "pageviews": 38,
+      "sessions": 25
+    },
+    {
+      "path": "/contact/",
+      "title": "Contact ChinaBound Travel | ChinaBound Travel",
+      "pageviews": 34,
+      "sessions": 32
     },
     {
       "path": "/posts/144-hour-visa-free-transit-guide/",
       "title": "China 144 Hour Transit Visa: Complete Guide",
       "pageviews": 25,
       "sessions": 15
-    },
-    {
-      "path": "/posts/7-day-china-itinerary/",
-      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
-      "pageviews": 25,
-      "sessions": 22
     },
     {
       "path": "/posts/alipay-wechat-pay-foreigners-guide/",
@@ -230,8 +224,14 @@
     {
       "path": "/posts/chinese-food-delivery-meituan-eleme-guide/",
       "title": "How to Order Food Delivery in China: Meituan & Ele.me",
+      "pageviews": 22,
+      "sessions": 22
+    },
+    {
+      "path": "/posts/7-day-china-itinerary/",
+      "title": "Free 7-Day China Itinerary Template (2026) — Visa-Ready, No-",
       "pageviews": 21,
-      "sessions": 21
+      "sessions": 19
     },
     {
       "path": "/posts/cultural-etiquette-guide/",
@@ -254,8 +254,8 @@
     {
       "path": "/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/",
       "title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
-      "pageviews": 16,
-      "sessions": 13
+      "pageviews": 15,
+      "sessions": 12
     },
     {
       "path": "/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
@@ -279,21 +279,21 @@
   "traffic_sources": [
     {
       "channel": "Direct",
-      "sessions": 432,
-      "activeUsers": 423,
-      "engagementRate": 0.0301
+      "sessions": 443,
+      "activeUsers": 432,
+      "engagementRate": 0.0293
     },
     {
       "channel": "Organic Social",
-      "sessions": 90,
-      "activeUsers": 80,
-      "engagementRate": 0.9111
+      "sessions": 92,
+      "activeUsers": 82,
+      "engagementRate": 0.913
     },
     {
       "channel": "Organic Search",
-      "sessions": 85,
-      "activeUsers": 60,
-      "engagementRate": 0.3412
+      "sessions": 86,
+      "activeUsers": 59,
+      "engagementRate": 0.3488
     },
     {
       "channel": "Referral",
@@ -315,6 +315,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 1,
-    "data_date": "2026-12-29"
+    "data_date": "2026-12-30"
   }
 }
