@@ -1,6 +1,6 @@
 # AFFILIATE GAPS
 
-- Generated: 2026-12-24
+- Generated: 2026-12-31
 
 Detection rules:
 - A: high commercial intent + no affiliate
@@ -11,13 +11,14 @@ Detection rules:
 
 | content_id | url | type | detail |
 |---|---|---|---|
-| cbt-7d7d2026abc1 | https://www.chinaboundtravel.com/posts/7-day-china-itinerary/ | A_HIGH_INTENT_NO_AFFILIATE | intent=VISA, impressions=408.0 |
+| cbt-7d7d2026abc1 | https://www.chinaboundtravel.com/posts/7-day-china-itinerary/ | A_HIGH_INTENT_NO_AFFILIATE | intent=VISA, impressions=331.0 |
 | cbt-0adceab18b53 | https://www.chinaboundtravel.com/posts/alipay-for-foreigners-guide/ | A_HIGH_INTENT_NO_AFFILIATE | intent=PAYMENT, impressions=0 |
-| cbt-5fb03fd3414a | https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/ | A_HIGH_INTENT_NO_AFFILIATE | intent=TRAIN, impressions=91.0 |
+| cbt-5fb03fd3414a | https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/ | A_HIGH_INTENT_NO_AFFILIATE | intent=TRAIN, impressions=98.0 |
 | cbt-1b29ba47ef46 | https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/ | A_HIGH_INTENT_NO_AFFILIATE | intent=INSURANCE, impressions=0 |
 | cbt-7a8b2a7f172c | https://www.chinaboundtravel.com/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/ | A_HIGH_INTENT_NO_AFFILIATE | intent=INTERNET, impressions=0 |
 | cbt-fee36f7750bd | https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/ | A_HIGH_INTENT_NO_AFFILIATE | intent=TRAIN, impressions=0 |
 | cbt-2c1a7da9138f | https://www.chinaboundtravel.com/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train/ | A_HIGH_INTENT_NO_AFFILIATE | intent=TRAIN, impressions=0 |
+| cbt-b4ff4381a014 | https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
 | cbt-c885da2cf5d9 | https://www.chinaboundtravel.com/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=5 |
 | cbt-baa2f6fba2f0 | https://www.chinaboundtravel.com/posts/accommodation-tips-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=5 |
 | cbt-a1b2c3d4e5f6 | https://www.chinaboundtravel.com/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=2 |
@@ -51,6 +52,7 @@ Detection rules:
 | cbt-558f85f45e9a | https://www.chinaboundtravel.com/posts/the-history-and-culture-of-the-great-wall-beyond-the-tourist-trail-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=6 |
 | cbt-73f33c49bc51 | https://www.chinaboundtravel.com/posts/ultimate-guide-to-china-visa-for-tourists/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
 | cbt-255af4ed003a | https://www.chinaboundtravel.com/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
+| cbt-80f6c218ad94 | https://www.chinaboundtravel.com/posts/western-sichuan-overland-camping-route/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=5 |
 | cbt-d7747b73c978 | https://www.chinaboundtravel.com/posts/xian-terracotta-army-history-discovery-and-insider-tips/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=6 |
 | cbt-23c31fe5b281 | https://www.chinaboundtravel.com/posts/yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=3 |
 | cbt-34777b6c17c1 | https://www.chinaboundtravel.com/posts/zhangjiajie-avatar-mountains-complete-guide-to-chinas-most-spectacular-park/ | B_AFFILIATE_LOW_VISIBILITY | impressions=0, partners=6 |
