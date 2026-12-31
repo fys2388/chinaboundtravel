@@ -1,25 +1,18 @@
 {
   "source": "gsc_api",
-  "pull_time": "2026-12-30T13:19:49.416129",
-  "data_date": "2026-12-27",
+  "pull_time": "2026-12-31T07:01:08.385260",
+  "data_date": "2026-12-28",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
-    "impressions": 5301,
+    "impressions": 5337,
     "clicks": 3,
     "ctr": 0.06,
-    "average_position": 19.5,
+    "average_position": 18.1,
     "sitemap_count": 1,
     "sitemap_last_submitted": "2026-09-08T00:57:40.422Z"
   },
   "daily": [
-    {
-      "date": "2026-11-30",
-      "impressions": 338,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 38.6
-    },
     {
       "date": "2026-12-01",
       "impressions": 282,
@@ -208,15 +201,22 @@
       "clicks": 1,
       "ctr": 0.0,
       "position": 12.5
+    },
+    {
+      "date": "2026-12-28",
+      "impressions": 249,
+      "clicks": 1,
+      "ctr": 0.0,
+      "position": 12.3
     }
   ],
   "top_queries": [
     {
       "query": "china visa itinerary template",
-      "impressions": 12,
+      "impressions": 9,
       "clicks": 1,
-      "ctr": 0.08,
-      "position": 6.6
+      "ctr": 0.11,
+      "position": 7.1
     },
     {
       "query": "contact person",
@@ -227,10 +227,10 @@
     },
     {
       "query": "sample itinerary for china visa application",
-      "impressions": 5,
+      "impressions": 4,
       "clicks": 1,
-      "ctr": 0.2,
-      "position": 5.8
+      "ctr": 0.25,
+      "position": 5.5
     },
     {
       "query": "12306 china railway",
@@ -268,11 +268,11 @@
       "position": 85
     },
     {
-      "query": "144 hours visa china",
+      "query": "144 hours china visa free",
       "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 70.5
+      "position": 68.5
     },
     {
       "query": "144 hours visa free china",
@@ -280,13 +280,6 @@
       "clicks": 0,
       "ctr": 0,
       "position": 79
-    },
-    {
-      "query": "144 visa free china",
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 72
     },
     {
       "query": "144-hour visa-free transit",
@@ -303,13 +296,6 @@
       "position": 4
     },
     {
-      "query": "24 hour visa free transit china",
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 31
-    },
-    {
       "query": "24-hour visa-free transit china",
       "impressions": 2,
       "clicks": 0,
@@ -318,10 +304,10 @@
     },
     {
       "query": "240 hour visa free china",
-      "impressions": 2,
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "position": 5
+      "position": 3
     },
     {
       "query": "240 visa china",
@@ -350,43 +336,57 @@
       "clicks": 0,
       "ctr": 0,
       "position": 11
+    },
+    {
+      "query": "7 day trip to china",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 58
+    },
+    {
+      "query": "7 days in china",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 42.7
     }
   ],
   "top_pages": [
     {
       "page": "https://www.chinaboundtravel.com/posts/7-day-china-itinerary/",
-      "impressions": 304,
+      "impressions": 282,
       "clicks": 16,
-      "ctr": 0.05,
-      "position": 8.3
+      "ctr": 0.06,
+      "position": 8.6
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
-      "impressions": 576,
+      "impressions": 570,
       "clicks": 4,
       "ctr": 0.01,
       "position": 14.1
     },
     {
+      "page": "https://www.chinaboundtravel.com/",
+      "impressions": 33,
+      "clicks": 2,
+      "ctr": 0.06,
+      "position": 18.8
+    },
+    {
       "page": "https://www.chinaboundtravel.com/free-itinerary/",
-      "impressions": 90,
+      "impressions": 88,
       "clicks": 2,
       "ctr": 0.02,
-      "position": 13.9
+      "position": 13.7
     },
     {
       "page": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-how-to-book-tickets/",
-      "impressions": 344,
+      "impressions": 335,
       "clicks": 2,
       "ctr": 0.01,
-      "position": 25.2
-    },
-    {
-      "page": "https://www.chinaboundtravel.com/",
-      "impressions": 32,
-      "clicks": 1,
-      "ctr": 0.03,
-      "position": 18.0
+      "position": 25.6
     },
     {
       "page": "https://www.chinaboundtravel.com/contact/",
@@ -474,10 +474,10 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/categories/china-essentials/",
-      "impressions": 10,
+      "impressions": 11,
       "clicks": 0,
       "ctr": 0,
-      "position": 6.1
+      "position": 6.5
     },
     {
       "page": "https://www.chinaboundtravel.com/categories/itinerary/",
@@ -488,10 +488,10 @@
     },
     {
       "page": "https://www.chinaboundtravel.com/categories/travel/page/2/",
-      "impressions": 2,
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "position": 13.5
+      "position": 20
     }
   ],
   "raw_source": "Google Search Console REST API v3",
@@ -501,6 +501,6 @@
     "fresh": true,
     "reason": "Fresh",
     "age_days": 3,
-    "data_date": "2026-12-27"
+    "data_date": "2026-12-28"
   }
 }
