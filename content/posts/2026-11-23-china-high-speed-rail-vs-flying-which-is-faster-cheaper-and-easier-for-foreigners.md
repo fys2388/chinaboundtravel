@@ -156,6 +156,8 @@ If you want to learn more about China travel, check out these related articles:
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)
+
 ## Related Reading
 
 - [China Travel Insurance: Do You Really Need It and How to Choose](/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/)

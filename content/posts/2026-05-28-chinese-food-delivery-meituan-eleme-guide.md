@@ -309,6 +309,8 @@ Set up Alipay or WeChat Pay first, get a Chinese number or eSIM, and you're read
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)
+
 ## FAQ
 
 ### Is this guide up to date for 2026?

@@ -235,3 +235,5 @@ Safe travels, and may your WeChat Pay often have enough balance. 💴
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
 - [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)
+
+- [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)

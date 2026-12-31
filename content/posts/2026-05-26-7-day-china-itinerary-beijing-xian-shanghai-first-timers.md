@@ -259,6 +259,8 @@ No — China is massive and 7 days only covers three cities. But this itinerary 
 
 - [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)
 
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
 ## FAQ
 
 ### What should I know about china travel 7 day itinerary?

@@ -92,6 +92,8 @@ If you're combining Shenzhen with Hong Kong or a wider Guangdong loop, start wit
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
 
+- [China 240-Hour Visa-Free Transit: Complete Guide (2026)](/posts/144-hour-visa-free-transit-guide/)
+
 ## Related Reading
 
 - [China Airport Transfer Guide (2026)](/posts/china-airport-transfer-guide/)

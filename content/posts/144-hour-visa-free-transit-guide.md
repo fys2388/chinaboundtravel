@@ -336,6 +336,8 @@ Your passport should be valid well beyond your intended stay, with blank pages f
 
 - [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)
 
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
 ## FAQ
 
 ### Is china 240 hour transit visa still valid in 2026?
