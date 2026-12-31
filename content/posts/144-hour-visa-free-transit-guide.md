@@ -1,6 +1,6 @@
 ---
 content_id: "cbt-b4ff4381a014"
-title: "China 144 Hour Transit Visa: Complete Guide"
+title: "China 240-Hour Visa-Free Transit: Complete Guide (2026)"
 date: '2026-05-19T10:00:00+08:00'
 draft: false
 canonicalURL: "https://www.chinaboundtravel.com/posts/144-hour-visa-free-transit-guide/"
@@ -17,22 +17,26 @@ TocOpen: false
 cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/general/144-hour-visa-free-transit-guide.webp"
 categories: ["visa", "cities"]
-last_updated: "2026-11-12"
-fact_checked: "2026-09-13"
+last_updated: "2026-12-31"
+fact_checked: "2026-12-31"
 reviewed_by: "ChinaBound Travel Editorial Team"
-reviewed_at: "2026-09-13"
+reviewed_at: "2026-12-31"
 sources:
-  - title: "National Immigration Administration of China"
+  - title: "China's 240-hour visa-free transit policy (official policy page)"
     publisher: "National Immigration Administration"
-    url: "https://en.nia.gov.cn/"
-    accessed: "2026-09-13"
+    url: "https://www.nia.gov.cn/n741440/n741577/c1731205/content.html"
+    accessed: "2026-12-31"
+  - title: "China's 240-hour visa-free transit now covers 57 countries"
+    publisher: "The State Council of China / Xinhua"
+    url: "https://www.gov.cn/lianbo/202608/content_7078699.htm"
+    accessed: "2026-12-31"
+  - title: "China's 240-hour visa-free transit policy"
+    publisher: "The State Council of China"
+    url: "https://english.www.gov.cn/policies/featured/202412/20/content_WS676548cbc6d0868f4e8ee28f.html"
+    accessed: "2026-12-31"
   - title: "Ministry of Foreign Affairs of China"
     publisher: "Ministry of Foreign Affairs"
     url: "https://www.mfa.gov.cn/eng/"
-    accessed: "2026-09-13"
-  - title: "China's visa-free and transit policies"
-    publisher: "The State Council of China"
-    url: "https://english.www.gov.cn/"
     accessed: "2026-09-13"
 
 ---
@@ -78,7 +82,7 @@ Think of it as China's "we promise we're not trying to make your transit miserab
 ### Jiangsu, Zhejiang, Yunnan, Chongqing, Chengdu, Dalian, etc.
 Many more cities added in 2024-2025 expansion.
 
-**>>> [Check the full list of eligible ports on China Immigration](https://www.immd.gov.hk/eng/visa_descriptions/china-144-hour-visa-free.html) <<<**
+**>>> [Check the full list of eligible ports on China Immigration](https://www.nia.gov.cn/n741440/n741577/c1731205/content.html) <<<**
 
 If your Shanghai transit gives you time to explore, our [2-day Shanghai Bund & French Concession guide](/posts/shanghai-bund-french-concession-2-day-guide/) covers the must-see spots. And if you're planning a longer trip that goes beyond the transit window, our [7-day Beijing-Xi'an-Shanghai itinerary](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/) is the well-suited next step.
 
@@ -88,8 +92,8 @@ If your Shanghai transit gives you time to explore, our [2-day Shanghai Bund & F
 1. You hold a passport from an **eligible country** (US, UK, Canada, Australia, Japan, most EU, and many more)
 2. You have a **confirmed onward ticket** to a third country/region (e.g., US -> Shanghai -> Japan = qualifies)
 3. Your **layover is 240 hours or less**
-4. You enter and exit through an **eligible port**
-5. You **stay within the permitted zone** (e.g., Shanghai zone NOT Beijing zone)
+4. You enter and exit through one of the **65 eligible ports** in 24 provinces — cross-province travel is allowed, but the exit must still be a designated port
+5. You **stay within the permitted areas** (24 provinces in total, and you can travel between them — see below)
 
 ### NO You DON'T Qualify If:
 - You're a Chinese citizen (even with foreign passports)
@@ -114,35 +118,35 @@ When you check in for your flight to China, show your **onward ticket** to the a
 The officer will stamp your passport with a **240-hour temporary entry permit**. Done!
 
 ### Step 3: Enjoy Your City
-You're in! You now have 240 hours (from the stamp time, NOT flight time) to explore. Many transit visitors use [China's high-speed rail](/posts/china-high-speed-rail-how-to-book-tickets/) to reach nearby cities within their permitted zone, and set up [Alipay or WeChat Pay](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/) before arrival to avoid payment friction. Getting around town is easy — check our [China transportation complete guide](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/) for subway card and ride-hailing tips.
+You're in! You now have 240 hours (10 days), counted **from 00:00 the day after you enter**, not from the moment you land or the time on your entry stamp. Many transit visitors use [China's high-speed rail](/posts/china-high-speed-rail-how-to-book-tickets/) to reach nearby cities within the permitted area, and set up [Alipay or WeChat Pay](/posts/how-to-use-alipay-as-a-foreigner-complete-setup-guide-2026/) before arrival to avoid payment friction. Getting around town is easy — check our [China transportation complete guide](/posts/china-transportation-complete-guide-trains-subways-taxis-and-more/) for subway card and ride-hailing tips.
 
->  **Critical**: The clock starts when immigration stamps you, NOT when your flight lands. If you land at 11 PM but get stamped at 11:30 PM, you leave by 11:30 AM ten days later.
+>  **Critical**: The clock starts at 00:00 the day after entry, NOT when immigration stamps you. If you clear immigration at 11:30 PM on a Monday, your 10 days run from 00:00 Tuesday, so you must leave by 23:59 on the following Thursday.
 
 {{< affiliate-mid-cta partner="esim" placement="visa_cta_mid_content" text="Compare eSIM Options" >}}
 **Planning your transit stopover?** Your 240-hour window is short. Compare well-located hotel options ahead of time so you can start exploring the moment you clear immigration.
 {{< /affiliate-mid-cta >}}
 
 ### Step 4: Leave on Time
-Exit through any port in your permitted zone before the 240 hours expires.
+Exit through a designated transit port before your 10 days run out.
 
 ---
 
 ## The 3 Most Common Mistakes (Don't Be That Guy)
 
-### Mistake #1: Leaving the Zone
-**Example**: You fly into Shanghai but take a train to Hangzhou. Hangzhou is NOT in the Shanghai zone. You've violated your entry permit.
+### Mistake #1: Assuming You're Stuck in One City
+**Example**: You fly into Shanghai and worry that a train to Hangzhou breaks the rules. It doesn't — since December 2024 the 240-hour policy lets you travel **across the 24 participating provinces**, and Shanghai, Jiangsu and Zhejiang are all included.
 
-**Solution**: Stick to your zone. Shanghai = Shanghai + Suzhou + Hangzhou (some). Beijing = Beijing only. Check before you wander. If you want to see more of China, our [7-day Beijing-Xi'an-Shanghai itinerary](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/) requires a proper tourist visa but covers much more ground.
+**Solution**: Don't confine yourself to the city you landed in — but do check the **permitted area** of each province you plan to visit. Most are province-wide, yet some are limited to specific cities: Shanxi (Taiyuan, Datong only), Heilongjiang (Harbin only), Jiangxi (Nanchang, Jingdezhen only), Guangxi (12 cities), Sichuan (11 cities) and Yunnan (9 prefectures). Travelling outside those areas still counts as overstaying your permit.
 
 ### Mistake #2: Calculating Time Wrong
-**Example**: You land Monday at 10 PM, get stamped at 10:30 PM. You think you have until Monday next week. Wrong—you have until Sunday at 10:30 AM.
+**Example**: You clear immigration on Monday at 10:30 PM and assume your 240 hours end at 10:30 PM ten days later. Wrong — the clock starts at **00:00 on Tuesday**, the day after you enter, so your stay runs through the following Thursday (23:59).
 
-**Solution**: Take a screenshot of your stamp time. Set an alarm for 12 hours before your deadline.
+**Solution**: Count from 00:00 the day after entry, not from your landing time or your stamp. Set a reminder a day before the deadline, and keep your onward ticket handy for the exit check.
 
 ### Mistake #3: Wrong Exit Port
-**Example**: You enter in Shanghai but need to leave from Beijing for your flight home. Can't do that with 240-hour transit.
+**Example**: You enter through Shanghai but plan to fly home from a small airport that is **not** one of the designated transit ports. You can't exit there under the visa-free transit.
 
-**Solution**: Enter and exit through the same region.
+**Solution**: Enter and exit through ports on the designated list (65 ports across 24 provinces). You do **not** have to leave from the same province you entered — cross-province travel and exit are allowed within the 24 provinces, and a few provinces (such as Guangdong) allow exit from any of their international ports.
 
 ---
 
@@ -179,15 +183,15 @@ Citizens of 57 countries including the US, UK, Canada, Australia, Japan, and mos
 
 #### Does the 240-hour clock start when my flight lands?
 
-No. The 240 hours begins when the immigration officer stamps your passport, not when your flight lands. If you land at 11 PM but get stamped at 11:30 PM, your deadline is 11:30 AM ten days later. Take a photo of your stamp time and set a reminder.
+No. The 240 hours (10 days) are counted **from 00:00 on the day after you enter**, not from when your flight lands and not from the time on your entry stamp. If you clear immigration at 11:30 PM on Monday, your clock starts at 00:00 on Tuesday and you must leave by 23:59 on the following Thursday. Set a reminder the day before.
 
 #### Can I leave the designated transit zone to visit other cities?
 
-No. You must stay within the permitted zone associated with your entry port. For example, entering through Shanghai allows travel within Shanghai, Jiangsu, and Zhejiang provinces — but not Beijing. Leaving the zone violates your entry permit and can result in detention or deportation.
+Yes — since December 2024 you can travel **across the 24 participating provinces** during your stay. Entering via Shanghai, for example, lets you visit Jiangsu and Zhejiang as well as Beijing. What is not allowed is leaving the permitted areas: a handful of provinces only allow travel within specific cities (Shanxi, Heilongjiang, Jiangxi, parts of Guangxi, Sichuan and Yunnan). Going outside those areas still counts as overstaying your permit.
 
 #### What happens if I overstay the 240 hours?
 
-Overstaying is treated as an illegal stay. You may face fines (500 RMB per day, up to 10,000 RMB), detention, and a ban from future visa-free entry. If you anticipate a delay, contact the local Public Security Bureau (PSB) exit-entry administration before your deadline.
+Overstaying is treated as illegal residence. You may face fines, detention, and a ban on future visa-free entry. If you anticipate a delay, contact the local Public Security Bureau (PSB) exit-entry administration before your deadline to apply for an extension.
 
 #### Can I use the 240-hour transit for a round-trip (US -> China -> US)?
 
