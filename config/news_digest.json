@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-30T21:31:10.709513+00:00",
-  "last_updated_date": "2026-12-30",
+  "last_updated": "2026-12-31T03:46:56.522542+00:00",
+  "last_updated_date": "2026-12-31",
   "total_items": 39,
   "digest": {
     "visa_policy": [
@@ -9,22 +9,11 @@
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
         "_hash": "d35a146c4b77"
-      },
-      {
-        "title": "China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report",
-        "summary": "China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTS1YbS1ORHhQU3FCTUlzbkNsYWk5N0htZ3NEcXl2U3dNeWdqYkQ0MEVfYnpreHlQdExMZ3d4U294TThYMnpWVGYtbU15NTRtUnpuR3lLLXozUmdLVUdYSXhKTFNSUm42RnVsUFVHV0JuWmdNMVd4ZW8xWXY5V1dibmd3N3RNRXFCY2dlLXpxdDBZX0xTTlI2UFk4amRyeU5HQ25Hbm5uYk9VTFc5QUZUSnhXT1BiQ3JoVmV2YWJR?oc=5",
-        "date": "2026-12-22",
-        "source": "Google News RSS",
-        "source_query": "China+entry+policy+foreign+travelers",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "9ecddd58972a"
       },
       {
         "title": "China: Hainan Island expands visa-free entry to 20 more countries - VisasNews",
@@ -58,6 +47,28 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "b3c42ebf72b8"
+      },
+      {
+        "title": "China Visa-Free Transit 2026: 10 Days for US Travelers - deeparrival.com",
+        "summary": "China Visa-Free Transit 2026: 10 Days for US Travelers deeparrival.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYVc1RVhUU1lQWlV5cHk1c3k1dDVpWFVsalIxQnBkSXZNQkdsMFNFdm1MRHdHYzdlaHRib1QtdnlDbXBWZ0ZMWjhQcFJWTWhJT29KYVRNNlhqQ25aUmpxcG5QeXdUdHQwUHZqOTZBdUd0V3d6?oc=5",
+        "date": "2026-12-03",
+        "source": "Google News RSS",
+        "source_query": "China+visa+free+transit+240+hour",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "768492ef87fd"
+      },
+      {
+        "title": "China extends visa-free policy for 49 countries to the end of 2028 - 朝日新聞",
+        "summary": "China extends visa-free policy for 49 countries to the end of 2028 朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53MmV3ZVdWV2xqeHBBRlY2UUNqVm9JTi1yOTF5U1oyLVJhaGg2d3pWQ0dqSWRNRk5QRlZ4VW9yQVJNaDFmTG9oUmI3Y014czl2VFJ4djRB?oc=5",
+        "date": "2026-12-02",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "2b2db30df7c8"
       },
       {
         "title": "Foreign Ministry Spokesperson Mao Ning’s Regular Press Conference on December 1, 2026 - 中华人民共和国外交部",
@@ -102,17 +113,6 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "b3108c5c4f88"
-      },
-      {
-        "title": "China's 240-hour visa-free transit policy - English.gov.cn",
-        "summary": "China's 240-hour visa-free transit policy English.gov.cn",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVB0Yk1udXR1NU5WTGpJMVNscHlVdnpJbGJzWDQ0ZmxuZHhfRVVBcVVvVVIxakdlVmxLUUNPRjk5MWtkcmpYS3VkNjU0ZXg2cUZQLWlyZXpkWEVqbDFJbEhBNWFOVWFUdHY1RlotYU5HMnBINERocWdlZFV2aHpRX2gzbWR0OTVxRHBLOVBSSkFyN21ndTdLTm9R?oc=5",
-        "date": "2026-08-21",
-        "source": "Google News RSS",
-        "source_query": "China+visa+free+transit+240+hour",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "007efa1b5d47"
       }
     ],
     "travel_industry": [
@@ -194,6 +194,17 @@
         "_hash": "1b0f29694638"
       },
       {
+        "title": "Key tech staff face China travel curbs - Taipei Times",
+        "summary": "Key tech staff face China travel curbs Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qWlJtWDlhVG1wdm1nSWRqOEQ3d0E3cjRyaE1uZWZYNi1rZUs5N0lxcGxiS2lRUlo5T21DUjFHOVMydTg4X05XaVpDd3NOWnl1dENZMFUxLVV6TUZ4MTA2MHhSQk5wQTBtVGlETDNJOEFmYTRzR29wMw?oc=5",
+        "date": "2026-12-20",
+        "source": "Google News RSS",
+        "source_query": "China+travel+industry+2026",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "fffb0960eb86"
+      },
+      {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
         "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
@@ -214,17 +225,6 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "18966a9cd38e"
-      },
-      {
-        "title": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 - Tourism Economics",
-        "summary": "Tourism Economics Insights Featured in ITB China Travel Trends Report 2026/27 Tourism Economics",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhjMFZ6bzFFWDJ1UDhCWjA2UEhic3hPWWhYNmpHM0FoVk5iRmNBUlVTRzhENDd1dXphNkZkZ3I0d3hBS09saWNxaUNpZEZiV25TbXZnY05NMjZHanI3dUF1NkVYU1IwT0YtQjB5a2otQlZyME9OeFR1WWthZzVuZll6T05VVDd6eDkzOTV0NmUzczF5dnhBejBOWEpDcm5vaWd0VFhybENIVllFWHgyOEhvZ3JNVE9Bcm1xQQ?oc=5",
-        "date": "2026-10-02",
-        "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "f9c470f71dbe"
       }
     ],
     "destination_news": [
@@ -240,17 +240,6 @@
         "_hash": "c0c1006b8f45"
       },
       {
-        "title": "Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations",
-        "summary": "Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Creations",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KZmR1OFB4ZU1CQWh5d3NBalVRV3RaS09xQkRTMmRoMzlwRnREZzVGczBvcFlta1ZkelN0cHp1Ymd1Z1VnNGdFbFdRbmNQaVIyRE45X05iYU1qYkk0cmxoWQ?oc=5",
-        "date": "2026-12-29",
-        "source": "Google News RSS",
-        "source_query": "China+cultural+heritage+news",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "1d38e07a0f3b"
-      },
-      {
         "title": "Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times",
         "summary": "Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGgzQW5LcG51TEJnYVktdF8wWkZWekpHOTZ4eHpKc0JxTnpLSlFtbzNsN3l2cEl2Q0xYOWdOVXNJdEJTaG5wSE9lN0QwSEI3THV2bE1KcFJkdTVLQlRoZ2RER2hOa1YyNERrT3FwYk5mTWwzNElzYXB1cmJxcjZOaG5tdmFVdGdkcG1xS2lGNmtvb0YxSE1kc3VyZ3V6SFBSb3ZvQVNpVzJwWFk?oc=5",
@@ -260,6 +249,17 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "31618cad9502"
+      },
+      {
+        "title": "Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations",
+        "summary": "Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Creations",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KZmR1OFB4ZU1CQWh5d3NBalVRV3RaS09xQkRTMmRoMzlwRnREZzVGczBvcFlta1ZkelN0cHp1Ymd1Z1VnNGdFbFdRbmNQaVIyRE45X05iYU1qYkk0cmxoWQ?oc=5",
+        "date": "2026-12-29",
+        "source": "Google News RSS",
+        "source_query": "China+cultural+heritage+news",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "1d38e07a0f3b"
       },
       {
         "title": "China leads destination growth in 2026 according to Amadeus Travel Intelligence research - TravelMole",
@@ -442,9 +442,9 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-30] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews",
+    "visa_policy": "- [2026-12-31] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-17] China: Hainan Island expands visa-free entry to 20 more countries - VisasNews\n  China: Hainan Island expands visa-free entry to 20 more countries VisasNews\n- [2026-12-14] Temporary Visa-Free Entry for Chinese Nationals Forthcoming - Fragomen\n  Temporary Visa-Free Entry for Chinese Nationals Forthcoming Fragomen",
     "travel_industry": "- [2026-12-30] From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? - South China Morning Post\n  From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? South China Morning Post\n- [2026-12-30] China reviews Tourism Law to address industry challenges and boost growth - China Daily\n  China reviews Tourism Law to address industry challenges and boost growth China Daily\n- [2026-12-29] China retreat? Booking.com halts domestic hotel bookings for mainland customers - South China Morning Post\n  China retreat? Booking.com halts domestic hotel bookings for mainland customers South China Morning Post",
-    "destination_news": "- [2026-12-30] Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper - Magzter\n  Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper Magzter\n- [2026-12-29] Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations\n  Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Creations\n- [2026-12-29] Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n  Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times",
+    "destination_news": "- [2026-12-30] Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper - Magzter\n  Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper Magzter\n- [2026-12-29] Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n  Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times\n- [2026-12-29] Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations\n  Couple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Creations",
     "safety_alerts": "- [2026-12-30] Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno\n  Major winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
   },
   "sources": {
@@ -459,9 +459,8 @@
   },
   "official_facts": {
     "hours": 240,
-    "countries": 57,
-    "provinces": 24
+    "countries": 57
   },
   "policy_change": null,
-  "official_state_checked_at": "2026-12-30T21:31:10.709701+00:00"
+  "official_state_checked_at": "2026-12-31T03:46:56.522730+00:00"
 }
