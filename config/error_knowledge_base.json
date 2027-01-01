@@ -3175,6 +3175,17 @@
       "error_message": "##[error]Process completed with exit code 1.",
       "status": "pending",
       "attempts": 0
+    },
+    {
+      "id": "err_20270101_050226",
+      "timestamp": "2027-01-01T05:02:26.935410",
+      "workflow_name": "Quarterly Feishu Report",
+      "run_id": "53091770014",
+      "category": "git_push_failed",
+      "category_name": "Git推送失败",
+      "error_message": "error: failed to push some refs to 'https://github.com/fys2388/chinaboundtravel'\n##[error]Process completed with exit code 1.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

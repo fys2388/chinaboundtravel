@@ -3,12 +3,12 @@
   "agent_name": "Ops Agent (部署/配置/权限)",
   "task_id": "task_2027-01-01_ops",
   "created_at": "2027-01-01T04:41:34.874507+00:00",
-  "updated_at": "2027-01-01T04:41:35.468289",
+  "updated_at": "2027-01-01T05:02:28.793823",
   "target_date": "2027-01-01",
-  "issue_count": 2,
+  "issue_count": 3,
   "severity_summary": {
     "critical": 0,
-    "high": 2,
+    "high": 3,
     "medium": 0,
     "low": 0
   },
@@ -52,6 +52,26 @@
       "assigned": true,
       "assigned_to": "ops",
       "detected_at": "2027-01-01T04:41:34.841284"
+    },
+    {
+      "id": "workflow-53091770014-git_push_failed",
+      "type": "git_push_failed",
+      "title": "Quarterly Feishu Report 失败：Git 推送失败",
+      "description": "quarterly-report / Commit OKR progress snapshot and Agent outputs",
+      "page": "Quarterly Feishu Report",
+      "file": "Quarterly Feishu Report",
+      "evidence": "error: failed to push some refs to 'https://github.com/fys2388/chinaboundtravel'\n##[error]Process completed with exit code 1.",
+      "recommended_action": "Git 推送失败，通常是并发冲突。检查是否有其他 workflow 同时推送，添加 rebase 容错。",
+      "severity": "high",
+      "agent": "ops",
+      "action": "manual_review",
+      "source": "workflow_failure",
+      "source_file": "",
+      "task_source": "workflow_failure",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "ops",
+      "detected_at": "2027-01-01T05:02:26.938053+00:00"
     }
   ],
   "priority_issue": {
@@ -75,13 +95,14 @@
     "detected_at": "2027-01-01T04:41:34.870551"
   },
   "expected_actions": [
-    "diagnose_and_fix"
+    "diagnose_and_fix",
+    "manual_review"
   ],
   "status": "partial",
   "execution": {
     "resolved_count": 0,
     "failed_count": 0,
     "completed_at": null,
-    "note": "resolved=0, need_manual=2, failed=0"
+    "note": "resolved=0, need_manual=3, failed=0"
   }
 }
