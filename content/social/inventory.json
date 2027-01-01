@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T07:59:47",
+  "updated_at": "2027-01-01T20:45:33",
   "items": [
     {
       "id": "soc-000001",
@@ -1682,7 +1682,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "ig"
+        "platform": "ig",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "7bf98be923ef",
       "recycled_at": "2027-01-01",
@@ -2789,8 +2795,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2027-01-01",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -2801,7 +2807,8 @@
       "_sig": "278534b0e8a7",
       "recycled_at": "2027-01-01",
       "recycle_count": 15,
-      "image_generated": true
+      "image_generated": true,
+      "buffer_post_id": "6b3810537dc5efb2736f2991"
     },
     {
       "id": "soc-000103",
@@ -3850,8 +3857,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2027-01-01",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -3862,7 +3869,8 @@
       "_sig": "a3a84ca0a854",
       "recycled_at": "2027-01-01",
       "recycle_count": 12,
-      "image_generated": true
+      "image_generated": true,
+      "buffer_post_id": "6b3810575491fab35058cdd1"
     },
     {
       "id": "soc-000143",
@@ -4164,8 +4172,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2027-01-01",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -4176,7 +4184,8 @@
       "_sig": "b30c3861ef25",
       "recycled_at": "2027-01-01",
       "recycle_count": 12,
-      "image_generated": true
+      "image_generated": true,
+      "buffer_post_id": "6b38105b4ded4d9c9125829e"
     },
     {
       "id": "soc-000154",
@@ -6326,8 +6335,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260915"
       },
-      "status": "待审核",
-      "publish_date": "",
+      "status": "已发布",
+      "publish_date": "2027-01-01",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6338,7 +6347,8 @@
       "_sig": "963589de03ac",
       "recycled_at": "2027-01-01",
       "recycle_count": 13,
-      "image_generated": true
+      "image_generated": true,
+      "buffer_post_id": "6b38105f4ded4d9c91258678"
     },
     {
       "id": "soc-000233",
@@ -7000,7 +7010,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "ig"
+        "platform": "ig",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "0c4627e20be5",
       "recycled_at": "2027-01-01",

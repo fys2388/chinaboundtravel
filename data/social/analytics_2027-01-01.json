@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T07:59:44.974595+00:00",
+  "timestamp": "2027-01-01T20:45:22.567457+00:00",
   "date": "2027-01-01",
   "days_covered": 7,
   "accounts": {
@@ -10,7 +10,7 @@
           "name": "fys2388",
           "followers": 0,
           "posts": 10,
-          "impressions": 6,
+          "impressions": 1,
           "clicks": 0,
           "likes": 0,
           "comments": 0,
@@ -40,7 +40,7 @@
         }
       ],
       "posts": 30,
-      "impressions": 13,
+      "impressions": 8,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -109,7 +109,7 @@
     },
     "twitter": {
       "posts": 10,
-      "impressions": 6,
+      "impressions": 1,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -126,13 +126,79 @@
   },
   "totals": {
     "posts": 40,
-    "impressions": 13,
+    "impressions": 8,
     "clicks": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0
   },
   "posts": [
+    {
+      "id": "6b375c9885d68a419c153952",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nOn cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa\n\nOn cultural heritage, why China, Africa and the Global South must stand tog",
+      "created_at": "2027-01-01T09:58:16.076Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b375c955871fb99d54bf887",
+      "platform": "twitter",
+      "text": "🗺️ DESTINATION UPDATE\n\nTaste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The...\n\nTaste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manha",
+      "created_at": "2027-01-01T09:58:16.126Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b375c9357624d7ef79ee87b",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nTaste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit...\n\nTaste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Man",
+      "created_at": "2027-01-01T09:58:16.166Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b375c91392b2fb2d3934ad3",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\n2026 in review: Eight moments that reshaped travel - China Travel News\n\n2026 in review: Eight moments that reshaped travel China Travel News\n\nSource: Google News RSS\n\n\n\n#ChinaTravel #",
+      "created_at": "2027-01-01T09:58:16.172Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b375c8f1ce30ac4b7e77bb6",
+      "platform": "twitter",
+      "text": "📊 INDUSTRY NEWS\n\nChina Tourism United raises ~$139M in placement for acquisition - Dealroom\n\nChina Tourism United raises ~$139M in placement for acquisition Dealroom\n\nSource: Google News RSS\n\n\n\n#China",
+      "created_at": "2027-01-01T09:58:16.066Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "id": "6b375c8a85d68a419c15357b",
+      "platform": "twitter",
+      "text": "📋 VISAS UPDATE\n\nIMPORTANT: China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies - iChongqing\n\nChina Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies iChongqing\n\nSou",
+      "created_at": "2027-01-01T09:58:16.086Z",
+      "impressions": 0,
+      "clicks": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
     {
       "id": "6b3608a01ce30ac4b7594f04",
       "platform": "twitter",
@@ -178,10 +244,10 @@
       "shares": 0
     },
     {
-      "id": "6b3564c31ce30ac4b7179f16",
-      "platform": "twitter",
-      "text": "Alipay in China: Setup & Payment Tips (2026) → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261230&utm_content=x",
-      "created_at": "2026-12-30T22:08:46.227Z",
+      "id": "6b375ced5871fb99d54c1ae1",
+      "platform": "instagram",
+      "text": "Chinese Train Stations: Survival Guide for\n\n· Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_sou",
+      "created_at": "2027-01-01T09:59:57.037Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,
@@ -189,55 +255,11 @@
       "shares": 0
     },
     {
-      "id": "6b34b6d5ee76f8b08e5d2a8b",
-      "platform": "twitter",
-      "text": "China 144 Hour Transit Visa: Complete Guide → #ChinaTravel\n\nhttps://www.chinaboundtravel.com/144-hour-visa-free-transit-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261230&utm_conte",
-      "created_at": "2026-12-30T09:46:31.005Z",
-      "impressions": 1,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b34b65783506ddadd25ff93",
-      "platform": "twitter",
-      "text": "🗺️ DESTINATION UPDATE\n\nCouple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage - Shen Yun Creations\n\nCouple Inspired by Shen Yun’s Stories of China’s Rich Cultural Heritage Shen Yun Cr",
-      "created_at": "2026-12-30T09:44:31.108Z",
-      "impressions": 2,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b34b654131484acae62ea2a",
-      "platform": "twitter",
-      "text": "🗺️ DESTINATION UPDATE\n\nKazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n\nKazakhstan and China Expand Cultural Cooperation with New Center in Astana The Ast",
-      "created_at": "2026-12-30T09:44:31.209Z",
+      "id": "6b375ce24ded4d9c91d3cb95",
+      "platform": "instagram",
+      "text": "China Food Guide: Must-Try Dishes &\n\nRead the full guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=ig&utm_medium=s",
+      "created_at": "2027-01-01T09:59:54.325Z",
       "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b34b652816c717eb786f58f",
-      "platform": "twitter",
-      "text": "📊 INDUSTRY NEWS\n\nLeveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global Tourism One...\n\nLeveraging the Hainan Free Trade Port: China's Sanya Strengthens Its Role in Global",
-      "created_at": "2026-12-30T09:44:31.131Z",
-      "impressions": 1,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b34b650929979eff7a9e682",
-      "platform": "twitter",
-      "text": "📊 INDUSTRY NEWS\n\nShanghai became the first city in China to welcome more than 10 million foreign tourists in a...\n\nShanghai became the first city in China to welcome more than 10 million foreign touri",
-      "created_at": "2026-12-30T09:44:31.199Z",
-      "impressions": 1,
       "clicks": 0,
       "likes": 0,
       "comments": 0,
@@ -325,28 +347,6 @@
       "platform": "instagram",
       "text": "Top-rated China Itineraries for 10 Days: Three Routes Compared\n\nRead the full guide: https://www.chinaboundtravel.com/best-china-itineraries-for-10-days-three-routes-compared/?utm_source=ig&utm_medium",
       "created_at": "2026-12-29T22:41:56.001Z",
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b32ede57cf40506c85be3d6",
-      "platform": "instagram",
-      "text": "How to Use Alipay & WeChat Pay in China 2026\n\n· How to Use Alipay & WeChat Pay in China 2026\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=ig&ut",
-      "created_at": "2026-12-29T01:17:13.500Z",
-      "impressions": 0,
-      "clicks": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0
-    },
-    {
-      "id": "6b32ede1f01cea63a0b89aab",
-      "platform": "instagram",
-      "text": "Alipay vs WeChat Pay: Which Payment App\n\n· Alipay vs WeChat Pay: Which Payment App\n\nRead the full guide: https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/?utm",
-      "created_at": "2026-12-29T01:17:12.060Z",
       "impressions": 0,
       "clicks": 0,
       "likes": 0,
@@ -574,8 +574,8 @@
       "shares": 0
     }
   ],
-  "metrics_available_count": 40,
-  "impression_metric_count": 40,
+  "metrics_available_count": 38,
+  "impression_metric_count": 38,
   "status": "ok",
   "data_source": "buffer_api"
 }
