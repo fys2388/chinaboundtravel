@@ -3,18 +3,38 @@
   "agent_name": "SEO Intelligent Agent (SEO智能优化)",
   "task_id": "task_2027-01-01_seo",
   "created_at": "2027-01-01T04:41:34.940047+00:00",
-  "updated_at": "2027-01-01T04:41:35.245041",
+  "updated_at": "2027-01-01T19:22:31.415394",
   "target_date": "2027-01-01",
-  "issue_count": 1,
+  "issue_count": 2,
   "severity_summary": {
     "critical": 0,
     "high": 0,
-    "medium": 1,
+    "medium": 2,
     "low": 0
   },
   "issues": [
     {
-      "id": "site_health-779cebad301ecaee",
+      "id": "issue_cafeec438006",
+      "type": "internal_link_gap",
+      "title": "正文内链不足：china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners 正文仅 0 条（阈值 8），曝光 100、排名 9.1",
+      "description": "正文内链不足：china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners 正文仅 0 条（阈值 8），曝光 100、排名 9.1",
+      "page": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+      "file": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+      "evidence": "正文内链不足：china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners 正文仅 0 条（阈值 8），曝光 100、排名 9.1",
+      "recommended_action": "Review the issue and apply the documented remediation.",
+      "severity": "medium",
+      "agent": "seo",
+      "action": "fix_internal_links",
+      "source": "daily_issue_router",
+      "source_file": "reports/real_data/gsc_real_data.json",
+      "task_source": "daily_issue_router",
+      "status": "new",
+      "assigned": true,
+      "assigned_to": "seo",
+      "detected_at": "2027-01-01T19:22:31.168899"
+    },
+    {
+      "id": "site_health-2d13d164b30f721",
       "type": "meta_description_too_long",
       "title": "meta_description_too_long",
       "description": "meta_description_too_long",
@@ -31,37 +51,38 @@
       "status": "new",
       "assigned": true,
       "assigned_to": "seo",
-      "detected_at": "2027-01-01T04:41:34.938337+00:00"
+      "detected_at": "2027-01-01T19:22:31.213236+00:00"
     }
   ],
   "priority_issue": {
-    "id": "site_health-779cebad301ecaee",
-    "type": "meta_description_too_long",
-    "title": "meta_description_too_long",
-    "description": "meta_description_too_long",
-    "page": "content/posts/7-day-china-itinerary.md",
-    "file": "content/posts/7-day-china-itinerary.md",
-    "evidence": "Meta description过长(184字符)",
-    "recommended_action": "Review and remediate the reported issue.",
+    "id": "issue_cafeec438006",
+    "type": "internal_link_gap",
+    "title": "正文内链不足：china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners 正文仅 0 条（阈值 8），曝光 100、排名 9.1",
+    "description": "正文内链不足：china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners 正文仅 0 条（阈值 8），曝光 100、排名 9.1",
+    "page": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+    "file": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+    "evidence": "正文内链不足：china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners 正文仅 0 条（阈值 8），曝光 100、排名 9.1",
+    "recommended_action": "Review the issue and apply the documented remediation.",
     "severity": "medium",
     "agent": "seo",
-    "action": "manual_review",
-    "source": "site_health",
-    "source_file": "",
-    "task_source": "quality_gate",
+    "action": "fix_internal_links",
+    "source": "daily_issue_router",
+    "source_file": "reports/real_data/gsc_real_data.json",
+    "task_source": "daily_issue_router",
     "status": "new",
     "assigned": true,
     "assigned_to": "seo",
-    "detected_at": "2027-01-01T04:41:34.938337+00:00"
+    "detected_at": "2027-01-01T19:22:31.168899"
   },
   "expected_actions": [
+    "fix_internal_links",
     "manual_review"
   ],
-  "status": "completed",
+  "status": "partial",
   "execution": {
-    "resolved_count": 0,
+    "resolved_count": 1,
     "failed_count": 0,
-    "completed_at": "2027-01-01T04:41:35.245050",
-    "note": "resolved=0, need_manual=0, failed=0"
+    "completed_at": null,
+    "note": "resolved=1, need_manual=0, failed=0"
   }
 }
