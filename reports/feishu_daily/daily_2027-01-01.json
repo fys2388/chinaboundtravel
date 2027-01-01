@@ -1,0 +1,706 @@
+{
+  "date": "2027-01-01",
+  "site_up": true,
+  "response_time": 90.24300000000001,
+  "visitors": 22,
+  "sessions": 22,
+  "requests": 28,
+  "visitors_trend": "+4.8%",
+  "week_trend": "+37.5%",
+  "month_trend": "+266.7%",
+  "bounce_rate": 86.4,
+  "avg_session_duration": 2,
+  "engagement_rate": 13.6,
+  "bounce_rate_7d": 78.5,
+  "engagement_rate_7d": 21.5,
+  "avg_session_duration_7d": 12.98474890972222,
+  "sessions_7d": 144,
+  "visitors_7d": 134,
+  "top_pages": [
+    {
+      "path": "/",
+      "title": "ChinaBound Travel | China Travel Guide 2026 — Visa, Payment & Internet for Foreigners",
+      "views": 7
+    },
+    {
+      "path": "/posts/144-hour-visa-free-transit-guide/",
+      "title": "China 240-Hour Visa-Free Transit: Complete Guide (2026)",
+      "views": 6
+    },
+    {
+      "path": "/144-hour-visa-free-transit-guide/",
+      "title": "Page moved | ChinaBound Travel",
+      "views": 3
+    },
+    {
+      "path": "/categories/itinerary/",
+      "title": "Itinerary | ChinaBound Travel",
+      "views": 1
+    },
+    {
+      "path": "/categories/transport/",
+      "title": "Transport | ChinaBound Travel",
+      "views": 1
+    },
+    {
+      "path": "/categories/travel-tips/",
+      "title": "Travel-Tips | ChinaBound Travel",
+      "views": 1
+    },
+    {
+      "path": "/ebook/2026-08-03-travel-guide-2026-08/",
+      "title": "ChinaBound Travel Guide 2026.08 | ChinaBound Travel",
+      "views": 1
+    },
+    {
+      "path": "/posts/apec-2026-shenzhen-outcomes-what-it-means-for-travelers/",
+      "title": "APEC 2026 in Shenzhen: What the Summit's Outcomes Mean for T",
+      "views": 1
+    },
+    {
+      "path": "/posts/china-high-speed-rail-how-to-book-tickets/",
+      "title": "China High-Speed Rail: Complete Ticket Booking Guide for",
+      "views": 1
+    },
+    {
+      "path": "/posts/china-visa-free-entry-2026-complete-guide-countries-rules-tips/",
+      "title": "China Visa-Free Entry 2026: Complete Guide",
+      "views": 1
+    }
+  ],
+  "top_channels": [
+    {
+      "channel": "Direct",
+      "users": 19,
+      "sessions": 19,
+      "engaged": 0
+    },
+    {
+      "channel": "Organic Social",
+      "users": 3,
+      "sessions": 3,
+      "engaged": 3
+    },
+    {
+      "channel": "Unassigned",
+      "users": 3,
+      "sessions": 3,
+      "engaged": 0
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "Singapore",
+      "users": 8
+    },
+    {
+      "country": "United States",
+      "users": 6
+    },
+    {
+      "country": "Malaysia",
+      "users": 2
+    },
+    {
+      "country": "Brazil",
+      "users": 1
+    },
+    {
+      "country": "Colombia",
+      "users": 1
+    }
+  ],
+  "sitemap_count": 1,
+  "gsc_data_available": true,
+  "gsc_impressions": 1802,
+  "gsc_clicks": 4,
+  "gsc_ctr": 0.22,
+  "gsc_errors": 0,
+  "gsc_week_trend": "-23.8%",
+  "gsc_month_trend": "-15.8%",
+  "top_keywords": [
+    {
+      "keyword": "144 hours china visa free",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 68.5
+    },
+    {
+      "keyword": "144 hours visa free china",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 79.0
+    },
+    {
+      "keyword": "144-hour visa-free transit",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 79.0
+    },
+    {
+      "keyword": "240 hour visa free china",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 3.0
+    },
+    {
+      "keyword": "7 days in china itinerary",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 49.0
+    },
+    {
+      "keyword": "accept wechat pay",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 60.0
+    },
+    {
+      "keyword": "accommodation china",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0.0,
+      "position": 49.6
+    },
+    {
+      "keyword": "activate wechat pay",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 42.0
+    },
+    {
+      "keyword": "alipay for china travel",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 67.0
+    },
+    {
+      "keyword": "alipay or wechat",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 46.0
+    },
+    {
+      "keyword": "alipay or wechat pay",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 51.0
+    },
+    {
+      "keyword": "alipay vs wechat pay",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0.0,
+      "position": 56.2
+    },
+    {
+      "keyword": "any food delivery?",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 4.0
+    },
+    {
+      "keyword": "avatar mountains zhangjiajie",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 66.0
+    },
+    {
+      "keyword": "beijing itinerary 7 days",
+      "clicks": 0,
+      "impressions": 1107,
+      "ctr": 0.0,
+      "position": 3.3
+    },
+    {
+      "keyword": "beijing or shanghai",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0.0,
+      "position": 47.8
+    },
+    {
+      "keyword": "beijing or shanghai to visit",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 46.0
+    },
+    {
+      "keyword": "beijing shanghai itinerary 7 days",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 8.0
+    },
+    {
+      "keyword": "beijing vs shanghai",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0.0,
+      "position": 52.3
+    },
+    {
+      "keyword": "beijing vs shanghai travel",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 52.0
+    },
+    {
+      "keyword": "bullet train china tickets",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 48.5
+    },
+    {
+      "keyword": "can i use wechat pay",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 55.0
+    },
+    {
+      "keyword": "chengdu population 2026",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 45.0
+    },
+    {
+      "keyword": "china 144 hour visa",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 96.0
+    },
+    {
+      "keyword": "china airport to city",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 71.5
+    }
+  ],
+  "total_posts": 68,
+  "new_posts": 0,
+  "pending_posts": 6,
+  "placeholder_articles": 0,
+  "empty_links": 0,
+  "missing_alt": 0,
+  "total_content_issues": 0,
+  "tp_clicks": 0,
+  "tp_bookings": 0,
+  "tp_revenue": 0.0,
+  "tp_available": true,
+  "tp_inits": 0,
+  "tp_searches": 0,
+  "tp_inits_unreported": false,
+  "nord_available": false,
+  "nord_clicks": 0,
+  "nord_conversions": 0,
+  "nord_revenue": 0.0,
+  "top_converting_article": "N/A",
+  "affiliate_revenue": 0.0,
+  "ml_total_subscribers": 66,
+  "ml_new_subscribers": 0,
+  "ml_available": true,
+  "gh_blog_success": true,
+  "gh_report_success": true,
+  "gh_social_success": true,
+  "gh_api_ok": true,
+  "gh_api_error": null,
+  "gh_runs_total": 1000,
+  "gh_query_window_days": 8,
+  "gh_blog_paths_total": 1,
+  "gh_report_paths_total": 16,
+  "high_priority_todos": [
+    "🟠 日访问用户：当前 3人 / 目标 13人（23%），需重点推进",
+    "🟠 月搜索点击（7天窗口日均）：当前 0.6次 / 目标 4次（15%），需重点推进",
+    "🟠 自然搜索仅 0/3 有效会话（0%）：搜索基本盘未起量：已收录页排名靠后，优先补内链与内容密度、持续提交新页 sitemap，观察排名波动（不自动改标题）",
+    "🟡 平均时长（7日滚动） 13 秒：⚠️ 含机器流量（爬虫秒退压低），暂不可信、勿据此改内容——等干净数据再评估阅读深度",
+    "审核并发布 6 篇草稿文章"
+  ],
+  "data_status": [
+    "NordVPN/AffiliatesCN: 未接入自动化（Impact.com 无实时数据 API），该渠道的点击与佣金不进日报——合计佣金为已接入渠道的下限，不是全量",
+    "📧 订阅零增长：昨日新增订阅为 0（渠道已接入），需排查 Lead Magnet / 订阅 CTA 覆盖与投放"
+  ],
+  "report_date": "2026-12-31",
+  "bot_traffic_assessment": {
+    "suspect": true,
+    "low_confidence": false,
+    "reasons": [
+      "仅 3/22 个会话有互动（14%，<30% 地板，多数会话空跑）",
+      "Direct 19/22 人（86%）且整体互动率仅 13.6%（直连为主却几乎无互动，疑似抓取/预览器）"
+    ],
+    "detail": "仅 3/22 个会话有互动（14%，<30% 地板，多数会话空跑）; Direct 19/22 人（86%）且整体互动率仅 13.6%（直连为主却几乎无互动，疑似抓取/预览器）",
+    "note": "基于维度特征推断，非 IP 级确认。内部自动化源已根治（站内工具不再上报 GA4）；剩余多为外部爬虫（IP 不固定，GA4 IP 过滤治不了），无法根除，属互联网常态。"
+  },
+  "crawler_referrers": [],
+  "crawler_sessions": 0,
+  "crawler_users": 0,
+  "clean_visitors": 22,
+  "clean_sessions": 22,
+  "engaged_sessions": 3,
+  "engaged_visitors": 3,
+  "noise_ratio": 0.8636,
+  "gsc_avg_position": 16.17,
+  "gsc_window_start": "2026-12-23",
+  "gsc_window_end": "2026-12-29",
+  "gsc_window_days": 7,
+  "content_pages_scanned": 80,
+  "root_pages_scanned": 12,
+  "drafts_in_posts_dir": 0,
+  "ml_zero_growth_alert": true,
+  "gh_blog_window_days": 8,
+  "gh_blog_window_runs": 1,
+  "gh_blog_failure_count": 0,
+  "gh_blog_latest_failure_time": null,
+  "gh_blog_state": "success",
+  "gh_blog_conclusion": "success",
+  "gh_blog_run_time": "2026-12-28T04:16:44Z",
+  "gh_blog_display_title": "Joran博文生成+双AI自动审核发布",
+  "gh_report_window_days": 2,
+  "gh_report_window_runs": 4,
+  "gh_report_failure_count": 0,
+  "gh_report_latest_failure_time": null,
+  "gh_report_state": "success",
+  "gh_report_conclusion": "success",
+  "gh_report_run_time": "2026-12-31T07:01:13Z",
+  "gh_report_display_title": "Feishu Daily Report",
+  "gh_report_running": true,
+  "gh_social_window_days": 2,
+  "gh_social_paths_total": 24,
+  "gh_social_window_runs": 6,
+  "gh_social_failure_count": 0,
+  "gh_social_latest_failure_time": null,
+  "gh_social_state": "success",
+  "gh_social_conclusion": "success",
+  "gh_social_run_time": "2026-12-31T22:34:11Z",
+  "gh_social_display_title": "Social Media Distributor",
+  "agent_health": {
+    "checked_at": "2027-01-01 00:30",
+    "overall": "✅ 健康",
+    "kill_switch": "✅ 未激活",
+    "unified_report": {
+      "generated_at": "2026-12-28 05:09:55",
+      "success": 6,
+      "failed": 0,
+      "fresh": "✅"
+    },
+    "agents": [
+      {
+        "name": "SEO智能优化",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 8
+      },
+      {
+        "name": "自我学习引擎",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 8
+      },
+      {
+        "name": "收入分析引擎",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 8
+      },
+      {
+        "name": "转化优化Agent",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 8
+      },
+      {
+        "name": "内容智能优化",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 2
+      },
+      {
+        "name": "社媒智能优化",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 2
+      },
+      {
+        "name": "用户智能运营",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 8
+      },
+      {
+        "name": "网站健康巡检",
+        "status": "✅ 正常",
+        "last_run": "2027-01-01",
+        "max_age_days": 1
+      }
+    ],
+    "healthy_count": 8,
+    "stale_count": 0,
+    "cross_agent_learning": "✅ 正常"
+  },
+  "site_health": {
+    "total_issues": 6,
+    "critical": 0,
+    "high": 0,
+    "medium": 3,
+    "low": 3,
+    "auto_fixed": 8,
+    "need_manual": 6,
+    "resolved": 28,
+    "inherited_resolved": 29,
+    "in_progress": 0,
+    "last_updated": "2026-12-31T19:26:29.524423"
+  },
+  "reporting_snapshot": {
+    "as_of": "2026-12-31",
+    "generated_at": "2026-12-31",
+    "low_data_warning": true,
+    "gsc_impressions_28d": 5337,
+    "gsc_clicks_28d": 3,
+    "gsc_indexed_pages": 69,
+    "gsc_indexed_label": "CACHED",
+    "gsc_label": "LIVE",
+    "sessions_28d": 166,
+    "pageviews_28d": 374,
+    "revenue_value": null,
+    "revenue_status": "NOT_AVAILABLE",
+    "revenue_source": "NOT_AVAILABLE"
+  },
+  "okr_section": "---\n## 🟠 今日 OKR 速览（Q1 目标折算）\n| 关键结果 | 当前 | 目标 | 进度 | 状态 |\n| :--- | :--- | :--- | :--- | :--- |\n| 日访问用户 | 3人 | 13人 | 23% | 🟠 |\n| 日新增文章 | 0篇 | 1篇 | 0% | 🟡 今日无新发（距上次 4 天，周更节奏内） |\n| 月搜索点击（7天窗口日均） | 0.6次 | 4次 | 15% | 🟠 |\n| 日联盟佣金 | 0$ | 2$ | 0% | 🟡 |\n| 邮件订阅（昨日新增） | 0人 | 3人 | 0% | 🟡 |",
+  "advice_section": "---\n## 📌 运营建议（自动生成）\n- 🟡 **平均时长（7日滚动） 13 秒**：⚠️ 含机器流量（爬虫秒退压低），暂不可信、勿据此改内容——等干净数据再评估阅读深度\n- 🟠 **自然搜索仅 0/3 有效会话（0%）**：搜索基本盘未起量：已收录页排名靠后，优先补内链与内容密度、持续提交新页 sitemap，观察排名波动（不自动改标题）",
+  "social_daily": {
+    "period_start": "2026-12-31",
+    "period_end": "2026-12-31",
+    "period_days": 1,
+    "week_start": "2026-12-31",
+    "week_end": "2026-12-31",
+    "total_published": 5,
+    "total_impressions": 0,
+    "total_clicks": 0,
+    "total_likes": 0,
+    "total_comments": 0,
+    "total_shares": 0,
+    "total_engagement": 0,
+    "metrics_available": false,
+    "seed_excluded": 50,
+    "by_platform": {
+      "instagram": {
+        "published": 1,
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "uv": 0
+      },
+      "facebook": {
+        "published": 1,
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "uv": 0
+      },
+      "twitter": {
+        "published": 3,
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "uv": 0
+      }
+    },
+    "by_type": {
+      "post": {
+        "count": 5,
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "uv": 0
+      }
+    },
+    "top5": [
+      {
+        "id": "6b360909066df54c82f1faa3",
+        "source_article": "6b360909066df54c82f1faa3",
+        "platform": "instagram",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: http",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b360901066df54c82f1fa45",
+        "source_article": "6b360901066df54c82f1fa45",
+        "platform": "facebook",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "China 144 Hour Transit Visa: Complete Guide\n\nWhat's your biggest China travel qu",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b3608a01ce30ac4b7594f04",
+        "source_article": "6b3608a01ce30ac4b7594f04",
+        "platform": "twitter",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "🗺️ DESTINATION UPDATE\n\nChinese cuisine enters UNESCO intangible cultural heritag",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b36089d1ce30ac4b7594e11",
+        "source_article": "6b36089d1ce30ac4b7594e11",
+        "platform": "twitter",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "📊 INDUSTRY NEWS\n\nChina reviews Tourism Law to address industry challenges and bo",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b36089a1ce30ac4b7594c5a",
+        "source_article": "6b36089a1ce30ac4b7594c5a",
+        "platform": "twitter",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "📊 INDUSTRY NEWS\n\nFrom tourism to ‘Chinamaxxing’, is this a very Chinese time for",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      }
+    ],
+    "bottom5": [
+      {
+        "id": "6b360909066df54c82f1faa3",
+        "source_article": "6b360909066df54c82f1faa3",
+        "platform": "instagram",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026\n\nRead the full guide: http",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b360901066df54c82f1fa45",
+        "source_article": "6b360901066df54c82f1fa45",
+        "platform": "facebook",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "China 144 Hour Transit Visa: Complete Guide\n\nWhat's your biggest China travel qu",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b3608a01ce30ac4b7594f04",
+        "source_article": "6b3608a01ce30ac4b7594f04",
+        "platform": "twitter",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "🗺️ DESTINATION UPDATE\n\nChinese cuisine enters UNESCO intangible cultural heritag",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b36089d1ce30ac4b7594e11",
+        "source_article": "6b36089d1ce30ac4b7594e11",
+        "platform": "twitter",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "📊 INDUSTRY NEWS\n\nChina reviews Tourism Law to address industry challenges and bo",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      },
+      {
+        "id": "6b36089a1ce30ac4b7594c5a",
+        "source_article": "6b36089a1ce30ac4b7594c5a",
+        "platform": "twitter",
+        "type": "post",
+        "date": "2026-12-31",
+        "text": "📊 INDUSTRY NEWS\n\nFrom tourism to ‘Chinamaxxing’, is this a very Chinese time for",
+        "impressions": 0,
+        "clicks": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "score": 0
+      }
+    ],
+    "type_advice": [
+      "post: 5条, 曝光0, CTR 0.0%, 互动0"
+    ],
+    "next_week_suggestion": "本周期曝光/点击/互动全为 0：analytics 通道未回流，先修采集再谈内容优化。"
+  }
+}
