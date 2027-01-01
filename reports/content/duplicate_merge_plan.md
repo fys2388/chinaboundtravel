@@ -1,6 +1,6 @@
 # Duplicate Draft Merge Plan
 
-Generated 2026-12-31 08:42 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
+Generated 2027-01-01 08:57 UTC by `scripts/content_dedup_merge.py` (deterministic, no LLM).
 
 **Dry run — no files modified.** Re-run with `--apply` to merge.
 
@@ -11,8 +11,8 @@ Generated 2026-12-31 08:42 UTC by `scripts/content_dedup_merge.py` (deterministi
 - Mergeable paragraphs total: **0**
 
 ## `2026-12-14-china-visa-rules-for-americans-visa-free-transit-reciprocity-and-limits-attempt1.md`
-- kind: `topic_duplicate`  sim=0.361
-- target: `content/posts/china-extends-144-hour-visa-free-transit-policy-to-more-countries.md`
+- kind: `topic_duplicate`  sim=0.371
+- target: `content/posts/144-hour-visa-free-transit-guide.md`
 - ⚠️ policy-gated topic(s): target article is immigration — never merged
 - paragraphs: 2 total, 0 mergeable
 - action: skip: target is a policy-gated article; not merged
