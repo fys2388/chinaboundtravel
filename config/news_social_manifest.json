@@ -18,7 +18,7 @@
     },
     "d35a146c4b77": {
       "title": "中国240小时过境免签“朋友圈”扩展至57国",
-      "posted_at": "2026-12-31T07:47:35.266628+00:00",
+      "posted_at": "2027-01-01T07:58:01.997945+00:00",
       "platforms": [
         "x"
       ],
@@ -50,76 +50,6 @@
         "x"
       ],
       "success": false
-    },
-    "8525f2975381": {
-      "title": "China extends visa-free policy for 49 countries - DW.com",
-      "posted_at": "2026-12-01T17:10:15.638933+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": true
-    },
-    "5bcde0c806f6": {
-      "title": "China extends visa-free entry for 49 countries through Decem",
-      "posted_at": "2026-12-01T17:10:20.212202+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": true
-    },
-    "c7c4616d1f5d": {
-      "title": "China extends visa-free policy to end-2028 - A News",
-      "posted_at": "2026-12-01T17:09:58.632939+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": true
-    },
-    "82bf0e0d15cf": {
-      "title": "How 5G-A and AI are revitalising cultural tourism across Chi",
-      "posted_at": "2026-12-01T17:10:25.094601+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": true
-    },
-    "10ff4eb0ae69": {
-      "title": "As independent travel gains ground in Europe, Trenitalia set",
-      "posted_at": "2026-12-01T17:10:28.805818+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": true
-    },
-    "5a3f9d8be8a5": {
-      "title": "Preserving, revitalizing China's intangible cultural heritag",
-      "posted_at": "2026-12-01T17:10:30.596160+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": false
-    },
-    "4da79fa15260": {
-      "title": "Chinese cuisine inscribed on UNESCO intangible cultural heri",
-      "posted_at": "2026-12-01T17:10:34.154101+00:00",
-      "platforms": [
-        "x",
-        "facebook",
-        "instagram"
-      ],
-      "success": true
     },
     "1b91a3fc221c": {
       "title": "More Nationals Eligible for Visa Exemption; Expanded Rights ",
@@ -597,7 +527,7 @@
     },
     "ba7eed611570": {
       "title": "U.S. Threatens to Raise Travel Alert for China to Win Prison",
-      "posted_at": "2026-12-31T07:47:37.736643+00:00",
+      "posted_at": "2027-01-01T07:58:05.825704+00:00",
       "platforms": [
         "x"
       ],
@@ -893,7 +823,7 @@
     },
     "684c40f0a3ee": {
       "title": "China sought safe transit from Houthis for Red Sea oil shipm",
-      "posted_at": "2026-12-31T07:47:37.110188+00:00",
+      "posted_at": "2027-01-01T07:58:05.275397+00:00",
       "platforms": [
         "x"
       ],
@@ -965,11 +895,11 @@
     },
     "9ecddd58972a": {
       "title": "China introduces policy measures to improve entry and exit f",
-      "posted_at": "2026-12-23T06:58:00.804802+00:00",
+      "posted_at": "2027-01-01T07:58:04.712391+00:00",
       "platforms": [
         "x"
       ],
-      "success": true
+      "success": false
     },
     "b068bfb9c2d0": {
       "title": "Greece and China pledge to boost tourism cooperation - eKath",
@@ -1266,9 +1196,57 @@
         "x"
       ],
       "success": true
+    },
+    "8ba5cb432785": {
+      "title": "China Visa Guide: How to Enter, Extend Your Stay and Handle ",
+      "posted_at": "2027-01-01T07:58:04.098946+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "1b1f5293265e": {
+      "title": "China Tourism United raises ~$139M in placement for acquisit",
+      "posted_at": "2027-01-01T07:58:08.206534+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "708a866f9d42": {
+      "title": "2026 in review: Eight moments that reshaped travel - China T",
+      "posted_at": "2027-01-01T07:58:10.692035+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "aa355929b267": {
+      "title": "Taste China, Discover World Heritage: Mount Huangshan Takes ",
+      "posted_at": "2027-01-01T07:58:13.088292+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "6c01fd9aeea0": {
+      "title": "Taste China, Discover World Heritage: Mount Huangshan Takes ",
+      "posted_at": "2027-01-01T07:58:14.734877+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "a82e85eb8942": {
+      "title": "On cultural heritage, why China, Africa and the Global South",
+      "posted_at": "2027-01-01T07:58:17.359101+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
     }
   },
-  "last_run": "2026-12-31T07:47:45.706467+00:00",
+  "last_run": "2027-01-01T07:58:17.359125+00:00",
   "total_posts": 153,
-  "total_failures": 179
+  "total_failures": 183
 }
