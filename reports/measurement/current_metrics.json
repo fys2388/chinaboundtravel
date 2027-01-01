@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T20:28:33.983361+00:00",
-  "date": "2026-12-31",
+  "timestamp": "2027-01-01T07:59:47.351781+00:00",
+  "date": "2027-01-01",
   "traffic": {
     "activeUsers": 546,
     "sessions": 591,
@@ -20,7 +20,7 @@
   },
   "social": {
     "total_posts": 40,
-    "total_impressions": 16,
+    "total_impressions": 13,
     "total_clicks": 0,
     "total_likes": 0,
     "total_comments": 0,
@@ -36,7 +36,7 @@
       },
       "facebook": {
         "posts": 10,
-        "impressions": 10,
+        "impressions": 7,
         "clicks": 0,
         "likes": 0,
         "comments": 0,
@@ -59,7 +59,7 @@
         "shares": 0
       }
     },
-    "last_updated": "2026-12-31T20:28:33.983375+00:00",
+    "last_updated": "2027-01-01T07:59:47.351795+00:00",
     "data_source": "buffer_api",
     "status": "ok"
   },
