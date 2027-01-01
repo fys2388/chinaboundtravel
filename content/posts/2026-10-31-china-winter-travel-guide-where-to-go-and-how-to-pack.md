@@ -189,3 +189,5 @@ You might also be interested in our [Xi'an Terracotta Army: History, Discovery, 
 - [China National Parks: Zhangjiajie &](/posts/china-national-parks-zhangjiajie-jiuzhaigou-and-beyond-guide/)
 
 - [7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026](/posts/7-day-china-itinerary-beijing-xian-shanghai-first-timers/)
+
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)

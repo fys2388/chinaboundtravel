@@ -197,6 +197,8 @@ So what are you waiting for? Start planning your China remote work adventure tod
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
 ## FAQ
 
 ### What should I know about remote consultation before a chengdu visit?

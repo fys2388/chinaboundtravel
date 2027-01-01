@@ -260,6 +260,8 @@ Here are some related articles on chinaboundtravel.com that you might find inter
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
 ## FAQ
 
 ### What should I know about sichuan travel accommodation recommendations?

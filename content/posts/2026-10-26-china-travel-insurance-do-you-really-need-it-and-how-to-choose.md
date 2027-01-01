@@ -284,6 +284,8 @@ Local regulations in China can have a significant impact on
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
+
 ## FAQ
 
 ### What should I know about travel insurance for china?

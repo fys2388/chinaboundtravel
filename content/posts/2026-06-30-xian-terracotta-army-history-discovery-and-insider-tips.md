@@ -260,6 +260,8 @@ So, what are you waiting for? Book your trip to Xi'an today and experience the w
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)
+
 ## FAQ
 
 ### What should I know about xi an terracotta army?
