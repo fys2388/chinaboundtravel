@@ -3197,6 +3197,17 @@
       "error_message": "##[error]Process completed with exit code 1.",
       "status": "pending",
       "attempts": 0
+    },
+    {
+      "id": "err_20270101_151548",
+      "timestamp": "2027-01-01T15:15:48.449066",
+      "workflow_name": "Test Regression Gate (回归闸门)",
+      "run_id": "53157058332",
+      "category": "unknown",
+      "category_name": "未知错误",
+      "error_message": "##[error]Process completed with exit code 1.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }
