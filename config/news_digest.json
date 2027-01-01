@@ -1,15 +1,15 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-31T15:33:24.676576+00:00",
-  "last_updated_date": "2026-12-31",
-  "total_items": 39,
+  "last_updated": "2027-01-01T03:53:43.621485+00:00",
+  "last_updated_date": "2027-01-01",
+  "total_items": 38,
   "digest": {
     "visa_policy": [
       {
         "title": "中国240小时过境免签“朋友圈”扩展至57国",
         "summary": "From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)",
         "url": "https://www.gov.cn/lianbo/202608/content_7078699.htm",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "source": "State Council 57-country notice",
         "category": "visa_policy",
         "type": "policy_page",
@@ -117,6 +117,17 @@
     ],
     "travel_industry": [
       {
+        "title": "China Tourism United raises ~$139M in placement for acquisition - Dealroom",
+        "summary": "China Tourism United raises ~$139M in placement for acquisition Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanBXc3FjUmRDMkZOS0hMbjVwdk9fZ2FHdF8wUnJRdWZ3OG1DajhPVFNUWUluV3RqMU1qSVRveVR6dHdqNG5EUVRyWVpfazUyal9NZnhFR29JZ202Nlh5UmxoUHlsdVgtVkV6TElDZVYyOXRqQWl4dmh3YUtYM2R5ZXZmUkxqQjVHM1VHU0QzdXo0UG5vY1psV0Ezaw?oc=5",
+        "date": "2027-01-01",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "1b1f5293265e"
+      },
+      {
         "title": "2026 in review: Eight moments that reshaped travel - China Travel News",
         "summary": "2026 in review: Eight moments that reshaped travel China Travel News",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qempPZHZaYnZMcTg5X09iV2YyclBTM2Z6WmNCUExLUElFeHEwZU1jU0k2cW9NbC0yVHpLMUlUWkZMc3hGdFRKLUNGemhXdV9QZW5wbExlQnVWTnc?oc=5",
@@ -172,17 +183,6 @@
         "_hash": "d46f463667a0"
       },
       {
-        "title": "This tiny Asian country is set to be the first to fly tourists in air taxis - CNBC",
-        "summary": "This tiny Asian country is set to be the first to fly tourists in air taxis CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnlnYlNERWZXM2lzMEtEeGRwVDlYUkRqb2xjb2xpRmUyaG96OFRvUEV0YTdsYjkyRVJsbW1zb0NuMXNCWHp3MW1RS3RCOWJUcVZUWFI1VHZQUmFGcDJjOTdZcWpIREZRSE01aGxNVXp0LTR3dlFfWHF2V2JxdGVlUTZ30gGHAUFVX3lxTE5ZanNxR2pqUVE5LXVfRkRqTndXMlZlRE5YWThVaU0zdWQxUXFTVWFGMExKa3A4b0NCcmxsbHYxS0NJSDVNUHFQY0dCdHUtS3RWZ1cycm5YdWdGdXY4NUhXeUZFSmtJVE5mdjI1SnFmbmh1WU9pWFhkS0M0QndodFJad192ZU1mdw?oc=5",
-        "date": "2026-12-30",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "8cb3fc8e6892"
-      },
-      {
         "title": "China retreat? Booking.com halts domestic hotel bookings for mainland customers - South China Morning Post",
         "summary": "China retreat? Booking.com halts domestic hotel bookings for mainland customers South China Morning Post",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNGNPY1dFS2pmZ0NQWXRBNVNjVFdwUDdEbzZONXBRWi10SG9ydXhCdHBvQXZkcHdiaXhRSlFFODhCTjJjMG5TbzZWV0lub2lwamptQWRVN3VpYTV5Smp5bjVsa1A5T2E3UElFczFNWTFKREtER3F3ZHZCVURGZTkzM3EteUlzVUlBQXJrcHBRLXl2LXFsVzFRSU9ER3oyU3RnbnFTQ01UVmgycHV3cjRjNS0wcjAzbWhJVjAyc3RKQkJsYmJMRVhTUHZzeXF3VUHSAc8BQVVfeXFMTTN1cThSMUZVNGNZdVV1UTdtTTV5bF9zLW5Sa05Fb21Pd0Jsd2hYaU1EVDNoUkJHZnVjOG1zTEtpdnQ1eXMyb3hYZF9DWXJiazg5MzhfSVZNejVIZThVVnJyQlhPOEtFMmtFWi1xNm5uMEZzbWdOZ25rejBtT2lRUG1uaVQzMUNqWUpHeU43RmhqYTkyaHVzMmVoYjZYdVNaM29SWDBSNkZQZC02T0I4OFdxTE9YV2hkcU1mY0dybG9JaFJmY0pYVmU0Xzd2SFZ3?oc=5",
@@ -229,15 +229,15 @@
     ],
     "destination_news": [
       {
-        "title": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit News",
-        "summary": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Detroit News",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbmptZ0NFMmM2RTNiZ0VqMlpSNGFXZU1melRQMWxraUVYQmhUREEyUG5hVFdDdTh5aGJJcmhLWUxqaG5OcnBRZFlLd01JYzRkVk50MTNjVlVfcHNLbkhmeGRueUxYSHlJSVlUb3FzN1U3aF9nb2JnSE1Sa0tXaURINERKTXdaUFY4VkRMUWU0UGRsN3pVSGszU3hUVzVlWlNiVjVjVmRhSmVKbUVnWFVJbEZGSkZPNVVuU0R0NXVDb3p0WDZTN1hwaGZ5NDE0cmZuZHBPTEtR?oc=5",
+        "title": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Columbus Dispatch",
+        "summary": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Columbus Dispatch",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX2ZjZmlTb2ttLWRTVzBITnFCbWxnMUZma0xRMVJDMzFyNHhNYmZPNTE1R2lPYUxzV0hjVEtLMDhvU3F6R0E3WXFoaHRBOXBpdDFsVWVpRHR1VmtMb2hPR0VxWV9WeG4xUUk1TDJ1VDNSQ2tfdUlHcUMwSnZqTVlZQXlWNnZJTEdpdlp4dzRFS003ZHVMc0hvQ1QyZXhaZV9jMHEyMEFBTy1uQTlLSTlFUkhTQnRrSkNXMXVpdjJWTXprT05Ocm1LN2o4cFVTMWF6c3c?oc=5",
         "date": "2026-12-31",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "aa355929b267"
+        "_hash": "6c01fd9aeea0"
       },
       {
         "title": "On cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa",
@@ -379,7 +379,7 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAteUN4RXRMekNVaXNRUDAtMkYwYVg5OHk3b3NYaXU2eGh0dmVURTNDa1d1LVl6Slo4SEF5a2xLQks0aXFzeE1QNmJ5YjE3QThEYXFLdjhQMUE1T0hMMHRwbWVJVHJ2TmVQeHZvczZVNmQ5ejdpdk9TRkxNR1NZZw?oc=5",
         "date": "2026-12-07",
         "source": "Google News RSS",
-        "source_query": "China+transportation+update",
+        "source_query": "China+weather+warning+travel",
         "category": "safety_alerts",
         "type": "news",
         "_hash": "3a2acc63ffa7"
@@ -418,17 +418,6 @@
         "_hash": "b81f67611792"
       },
       {
-        "title": "Storm weakens, but disrupts travel in China - Taipei Times",
-        "summary": "Storm weakens, but disrupts travel in China Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qaGEyc0FLaWhlWlBsejJ1ajdRTEZBcEZaTVRESFNqTUhGeTZzcE9PbW12N3ZLd1FyRGhsY1RRbXFVR3lsczU1RXE0ejV5N21WcGJGbHY4Y3VhYmtfZ0N0ZXNhMkppaGZJRG5tMVRYSExTUGZXdUFBMw?oc=5",
-        "date": "2026-08-11",
-        "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
-        "category": "safety_alerts",
-        "type": "news",
-        "_hash": "cb324ec34cae"
-      },
-      {
         "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
         "summary": "Weather Alert: Typhoon Dolphin U.S. Embassy & Consulates in China",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yV3hGMHA1WU54b3BGVEpYeGFhMVJueXlyMHV4blV1STJBb1dVeFY2NmZJWDlrVGFwdURYQ2hTMmN4V2tyMzl4Vko2S3Rmc21mUHBVX0lMWW9kQlZ0MHZnWXh4RGctZWp6WGJmSDAzMjBUQi1jVGc?oc=5",
@@ -442,14 +431,14 @@
     ]
   },
   "llm_summary": {
-    "visa_policy": "- [2026-12-31] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-29] China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies - iChongqing\n  China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies iChongqing\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-    "travel_industry": "- [2026-12-31] 2026 in review: Eight moments that reshaped travel - China Travel News\n  2026 in review: Eight moments that reshaped travel China Travel News\n- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit News\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Detroit News\n- [2026-12-31] #ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 2026 - CGTN\n  #ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 2026 CGTN",
-    "destination_news": "- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit News\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Detroit News\n- [2026-12-31] On cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa\n  On cultural heritage, why China, Africa and the Global South must stand together Capital FM Africa\n- [2026-12-29] Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n  Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times",
+    "visa_policy": "- [2027-01-01] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-29] China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies - iChongqing\n  China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies iChongqing\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
+    "travel_industry": "- [2027-01-01] China Tourism United raises ~$139M in placement for acquisition - Dealroom\n  China Tourism United raises ~$139M in placement for acquisition Dealroom\n- [2026-12-31] 2026 in review: Eight moments that reshaped travel - China Travel News\n  2026 in review: Eight moments that reshaped travel China Travel News\n- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit News\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Detroit News",
+    "destination_news": "- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Columbus Dispatch\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Columbus Dispatch\n- [2026-12-31] On cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa\n  On cultural heritage, why China, Africa and the Global South must stand together Capital FM Africa\n- [2026-12-29] Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n  Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times",
     "safety_alerts": "- [2026-12-30] Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno\n  Major winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 38
+    "Google News RSS": 37
   },
   "source_config": {
     "google_news_queries": 15,
@@ -462,14 +451,6 @@
     "countries": 57,
     "provinces": 24
   },
-  "policy_change": {
-    "changed_fields": {
-      "provinces": {
-        "old": null,
-        "new": 24
-      }
-    },
-    "detected_at": "2026-12-31T15:33:24.676755+00:00"
-  },
-  "official_state_checked_at": "2026-12-31T15:33:24.676759+00:00"
+  "policy_change": null,
+  "official_state_checked_at": "2027-01-01T03:53:43.621673+00:00"
 }
