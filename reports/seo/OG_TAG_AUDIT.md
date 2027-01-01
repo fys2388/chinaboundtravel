@@ -1,7 +1,7 @@
 # P1-GROWTH-28A — 全站 OG / Twitter Card 标签巡检
 
-- Generated: 2026-12-25
-- Pages audited: 301
+- Generated: 2027-01-01
+- Pages audited: 302
 - Pages with missing/invalid tags: 0
 
 全部页面 PASS：og:title/description/image/url/type + twitter:card/title/description/image + 1200×630 尺寸声明完整。
