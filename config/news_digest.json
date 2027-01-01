@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "last_updated": "2027-01-01T03:53:43.621485+00:00",
+  "last_updated": "2027-01-01T15:57:06.218495+00:00",
   "last_updated_date": "2027-01-01",
-  "total_items": 38,
+  "total_items": 39,
   "digest": {
     "visa_policy": [
       {
@@ -82,6 +82,17 @@
         "_hash": "677076adf481"
       },
       {
+        "title": "China extends visa-free entry policy for 49 countries until 2028 - Nikkei Asia",
+        "summary": "China extends visa-free entry policy for 49 countries until 2028 Nikkei Asia",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWk2Nm5sUVFtT0hidHJYRmpWOVZHeXRoZVcwMktvR1UtVEdzOHB0ZXpKNzNKZGFTSDJxXzJhU002QmtwbXczYVJMQlBIanNTWTdEMXV6RGxuQTlIQVFZNEtmazZMRzF4X2luT2dtdVhORnJ0ams4N2U4Qm1XN1F0V0xYY1d1MGY2LUVWMkdzaTM0MEtqbFNWbFpBdTVON3R1Q1NJMFJJOVNhVGhsYVdfMkJHR1dEd2hZY0tCbl9B?oc=5",
+        "date": "2026-12-01",
+        "source": "Google News RSS",
+        "source_query": "China+entry+policy+foreign+travelers",
+        "category": "visa_policy",
+        "type": "news",
+        "_hash": "81b1713aa20a"
+      },
+      {
         "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
         "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
@@ -102,30 +113,19 @@
         "category": "visa_policy",
         "type": "news",
         "_hash": "15a9882d3119"
-      },
-      {
-        "title": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why - IMI Daily",
-        "summary": "China Can Now Ban Its Citizens From Leaving for Three Years, and Never Tell Them Why IMI Daily",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjNVNnpuRFZ1NmtKMGRyeUw3cENEUWdweTFGVmVTRUJUc1U0VWgtUjFGV3pIbVpicFJUODNxV0J4UlZ5T0p3WEZsZ3lveDBkTHhSQ0NySU5aZmYtYUMxODBRUk16Y2MtbnNfb2hOTVFLdGRxTW9LS0JwdlAzSHNXSGtaYWRzNHBKY2lnSlNoLVpYdERNQWVHQm1Ub1VncEVnZ0VGOHEta1BpRTVmUkJueVdLcjA4VjhJNHdOeUN6ZkY3QXc?oc=5",
-        "date": "2026-09-16",
-        "source": "Google News RSS",
-        "source_query": "China+passport+policy+update",
-        "category": "visa_policy",
-        "type": "news",
-        "_hash": "b3108c5c4f88"
       }
     ],
     "travel_industry": [
       {
-        "title": "China Tourism United raises ~$139M in placement for acquisition - Dealroom",
-        "summary": "China Tourism United raises ~$139M in placement for acquisition Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanBXc3FjUmRDMkZOS0hMbjVwdk9fZ2FHdF8wUnJRdWZ3OG1DajhPVFNUWUluV3RqMU1qSVRveVR6dHdqNG5EUVRyWVpfazUyal9NZnhFR29JZ202Nlh5UmxoUHlsdVgtVkV6TElDZVYyOXRqQWl4dmh3YUtYM2R5ZXZmUkxqQjVHM1VHU0QzdXo0UG5vY1psV0Ezaw?oc=5",
+        "title": "Shanghai Disney teams up with another tourism college on talent training - South China Morning Post",
+        "summary": "Shanghai Disney teams up with another tourism college on talent training South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTXFXVmdWb2tjem5yaFQ0VGhNSjRKbERUdFJHcllxbWhPOTRkdDRnU2FHMG5YTHRMYkhQejlpZ29pMDhrdmNaeWdCaEh3NmdLanM4aG5PZ0ladE1vcTFPSHoxWlBVWWpJYVMxNkRrYTI2aEI3WVgwNUZYNWhlRFM5VXMxRUY4VUNmdzUyQUdPcGg3X1ExbHZYZUh4TXFHc3pIUml1alE2UGdJaVFsanNiVEJsRU8xRW9QYWpZaW1teUdSNXI3WnQ1S29uc9IBywFBVV95cUxNdzNvbTN2QWNNUkJ0MmQ1RzlDX3V5VjhqanE0NE00Z3NOdzV0LWdsaUpDeGMxUW1BNXRJQ2hyWC1xRzNLNmVRWHdUOHB1bVJzMTVzejIySkU5bk5kaWpfQWpZbXl1WnY0TExoVjF1TFFpOW10eHJTMGhLVURTSkRsWUhvcC1wQVFNOWJaZUdJZ1BWZ3N5dUw3cWZITHFCUVM4TmdhR3RTR21hWFFRRkdIWXI5UFRYMGJJUmpNUU56RTJDZXgwMlM0RTN1WQ?oc=5",
         "date": "2027-01-01",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "1b1f5293265e"
+        "_hash": "fdfb73ba6a92"
       },
       {
         "title": "2026 in review: Eight moments that reshaped travel - China Travel News",
@@ -139,17 +139,6 @@
         "_hash": "708a866f9d42"
       },
       {
-        "title": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit News",
-        "summary": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Detroit News",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbmptZ0NFMmM2RTNiZ0VqMlpSNGFXZU1melRQMWxraUVYQmhUREEyUG5hVFdDdTh5aGJJcmhLWUxqaG5OcnBRZFlLd01JYzRkVk50MTNjVlVfcHNLbkhmeGRueUxYSHlJSVlUb3FzN1U3aF9nb2JnSE1Sa0tXaURINERKTXdaUFY4VkRMUWU0UGRsN3pVSGszU3hUVzVlWlNiVjVjVmRhSmVKbUVnWFVJbEZGSkZPNVVuU0R0NXVDb3p0WDZTN1hwaGZ5NDE0cmZuZHBPTEtR?oc=5",
-        "date": "2026-12-31",
-        "source": "Google News RSS",
-        "source_query": "China+tourism+news",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "aa355929b267"
-      },
-      {
         "title": "#ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 2026 - CGTN",
         "summary": "#ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 2026 CGTN",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGZoR1FtcUxCeXB2RHpZSHl1dHVtdEJJYjcxWUVJeHJ1Wk9VOGFlaFdzQkN1cmhHaldjNzg5eUdiMnFJak1scTRWUWp4R1U3MmV6VUZkTDh2ckM4UHdmMENWS05Xc1R3cVZ4YTl4OWtqZVBrNTlzRmxzUl96QkwtZEt3bEJSMlMtaFV3azVtLUs0OFltVkQ0Ri1jV3k2ZFp2ZEd4LXRMVWZXd0RvZHNCUUxDMDQ5NUo2?oc=5",
@@ -161,26 +150,15 @@
         "_hash": "ddb2ac5bff6d"
       },
       {
-        "title": "Chongqing's Inbound Tourist Arrivals Top 3 Million in 2026 - iChongqing",
-        "summary": "Chongqing's Inbound Tourist Arrivals Top 3 Million in 2026 iChongqing",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmFFUnpHVG9sVW9USVVEVUg4VWhVeFZPaGU1RHNhWEpaQk1fdl9KVEtVOHBUYTQzVnR3SU9kRGFVZ21xelJYLXM5QnVQbzl5cWNmbEM5TmRmU2J1VGh3MTlyQ19Hak9FdlhFUU4zcE80LTl4UmxhQTlRMXZOZ1BvZnRvcFhRWThjb0p0SzBRcEstNXhuWDh0Q1FHd2locHZ5ek000gGjAUFVX3lxTE1yYUVSekdUb2xVb1RJVURVSDhVaFV4Vk9oZTVEc2FYSlpCTV92X0pUS1U4cFRhNDNWdHdJT2REYVVnbXF6UlgtczlCdVBvOXlxY2ZsQzlOZGZTYnVUaHcxOXJDX0dqT0V2WEVRTjNwTzQtOXhSbGFBOVExdk5nUG9mdG9wWFFZOGNvSnRLMFFwSy01eG5YOHRDUUd3aWhwdnl6TTQ?oc=5",
-        "date": "2026-12-31",
-        "source": "Google News RSS",
-        "source_query": "China+inbound+tourism",
-        "category": "travel_industry",
-        "type": "news",
-        "_hash": "69aaa3c3543c"
-      },
-      {
-        "title": "From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? - South China Morning Post",
-        "summary": "From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power? South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQm43RE81bE1kQ3A0bENUcHpuRHJlYVJBbzNSR05rYndnblUyTUNsT3dlZlhPQ1FIa1NEbUlxTENFNlc5UzB1bE5KYzlPcnM4UnFlVWs0SFNpVTc0WWQzelc0TU9PZkxldkx5RklONFB5N1Y2akFOeDdtdi1aQkhvYzNpZXhsRkhjS3hfU2FzQU5DRHJkaTNDMnl6aDFUTk5WcC1Pako1N21Jd9IBqgFBVV95cUxOaGVIQkFJQUNNR09jdV9Da01mRXhTS2Z5VlZGUHhDQXpZMW5zdVJiakctcTNoR1lWRDlHamhaSzFUNXF6emt0WmZSU0lBb1VRQndTaXJlZXZlbnFiUUtXbWZwZXJrdnJJTW16MldZUzNPZHZpOFZ5ZVZPeElocDhTQjVRME42NUpzME41SHV4ZmFTRzh4X21rbUc1UkdYR3U0el9pdWFiNGFCUQ?oc=5",
+        "title": "This tiny Asian country is set to be the first to fly tourists in air taxis - CNBC",
+        "summary": "This tiny Asian country is set to be the first to fly tourists in air taxis CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnlnYlNERWZXM2lzMEtEeGRwVDlYUkRqb2xjb2xpRmUyaG96OFRvUEV0YTdsYjkyRVJsbW1zb0NuMXNCWHp3MW1RS3RCOWJUcVZUWFI1VHZQUmFGcDJjOTdZcWpIREZRSE01aGxNVXp0LTR3dlFfWHF2V2JxdGVlUTZ30gGHAUFVX3lxTE5ZanNxR2pqUVE5LXVfRkRqTndXMlZlRE5YWThVaU0zdWQxUXFTVWFGMExKa3A4b0NCcmxsbHYxS0NJSDVNUHFQY0dCdHUtS3RWZ1cycm5YdWdGdXY4NUhXeUZFSmtJVE5mdjI1SnFmbmh1WU9pWFhkS0M0QndodFJad192ZU1mdw?oc=5",
         "date": "2026-12-30",
         "source": "Google News RSS",
         "source_query": "China+tourism+news",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "d46f463667a0"
+        "_hash": "8cb3fc8e6892"
       },
       {
         "title": "China retreat? Booking.com halts domestic hotel bookings for mainland customers - South China Morning Post",
@@ -205,15 +183,26 @@
         "_hash": "11593ae5ddc5"
       },
       {
-        "title": "Business ties between Brazil and China strengthen, driving international travel in 2026 - International Business Times",
-        "summary": "Business ties between Brazil and China strengthen, driving international travel in 2026 International Business Times",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5WXJ3TXE1dFBiV3o3eldfaWRCbDRjaFdZOTBwRGNKYktIYldaRU1VR3ZrTGdEaWJ3UGkwTDZIZ09RaGdoNENFdnljU0l1QnEyZC1pdDlJVVp2RjN6Y2tGanhxMnNIQXBlUy1lUlFR?oc=5",
-        "date": "2026-12-22",
+        "title": "Shanghai's weekend getaway appeal drives record tourism - Reuters",
+        "summary": "Shanghai's weekend getaway appeal drives record tourism Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW9FQVpfNDdpeGVaeGh6S2VXTkR4UXdoN2pGdWFqbThwSk14b2JpdGdoN2ZYeXdhUTVEdXNZS2xyUzFUS2tXZDA2QmwwSUJmMHZMazkyaUxrbXlOUk5xcEhra2plQ1lCMkY5UDdFeGl3dHpBNUlNb2pyOUJ2OEtqTnpBYmdtZWNDQlBFcURvZThpUE5LeHlLMV9xUFhnT1V4dHVyNkh2M0MyeUx0SWc?oc=5",
+        "date": "2026-12-29",
         "source": "Google News RSS",
-        "source_query": "China+travel+industry+2026",
+        "source_query": "China+inbound+tourism",
         "category": "travel_industry",
         "type": "news",
-        "_hash": "1b0f29694638"
+        "_hash": "2ef0f7139eae"
+      },
+      {
+        "title": "FEATURE: China's Hainan rides wave of Russian tourism as ties deepen - Japan Wire by Kyodo News",
+        "summary": "FEATURE: China's Hainan rides wave of Russian tourism as ties deepen Japan Wire by Kyodo News",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wVWFmNjlyM3FTb3dRTTVtYUVqblBpVHNhV21CdFBBMENOT3J2cDF5OFFqOVZKQ0tyV19oTldmQmZsZ0VNUVpuNmFNOXM0U3ktT1VNd2hsTjdqZw?oc=5",
+        "date": "2026-12-28",
+        "source": "Google News RSS",
+        "source_query": "China+tourism+news",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "ba4ac52ce4f8"
       },
       {
         "title": "U.S. CDC ISSUES LEVEL 3 TRAVEL ADVISORY - Global Guardian",
@@ -225,19 +214,30 @@
         "category": "travel_industry",
         "type": "news",
         "_hash": "808aeb375cc8"
+      },
+      {
+        "title": "China Visa-Free Travel - A Complete Guide - China Briefing",
+        "summary": "China Visa-Free Travel - A Complete Guide China Briefing",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjZxM21tQ2ZnT055eHRGN04wTC1nUkJxRDVkUnFNXzdiYWZ6bk9KV3VnSnAxNFhRWWVmNF8weURrZHdqWC0ta1hkWmhINlFCYXJtN3lNMjhxRWpoMkdZMVl2dmR5WjhTMy12UDNKVV9WRUN5aC1RT0N1N0J5eWpHb2otb0tXZXI0Q2Rr?oc=5",
+        "date": "2026-12-01",
+        "source": "Google News RSS",
+        "source_query": "China+travel+restrictions+update",
+        "category": "travel_industry",
+        "type": "news",
+        "_hash": "98bb2ff433bf"
       }
     ],
     "destination_news": [
       {
-        "title": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Columbus Dispatch",
-        "summary": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Columbus Dispatch",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX2ZjZmlTb2ttLWRTVzBITnFCbWxnMUZma0xRMVJDMzFyNHhNYmZPNTE1R2lPYUxzV0hjVEtLMDhvU3F6R0E3WXFoaHRBOXBpdDFsVWVpRHR1VmtMb2hPR0VxWV9WeG4xUUk1TDJ1VDNSQ2tfdUlHcUMwSnZqTVlZQXlWNnZJTEdpdlp4dzRFS003ZHVMc0hvQ1QyZXhaZV9jMHEyMEFBTy1uQTlLSTlFUkhTQnRrSkNXMXVpdjJWTXprT05Ocm1LN2o4cFVTMWF6c3c?oc=5",
+        "title": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Post-Crescent",
+        "summary": "Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Post-Crescent",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZEZ6Tl9PYWlDQy1iaVMxcHA0S3B0aUUyOVFsaGhvRlhGdUU2ZWlRYWxtS05WMWc5WHEtakI2elBIYmxtTFpRbWZJS0FzcjlCMWdHbUZYT0Z6aGxTdlhSVFduQ3F0TVVzM09OdlhQZmh4dXN1S1k5UmpDVFE2cmJUWGc3a2NhYlROUHVlb2tiaVI3NjlnbnI1bWZTbmkxVGZndUt6eUM5TE1qbEJCSmM3aUI1SHRGbm1jSnlUengtcEMzXzdwb1FtWUNtZ0tPVXdTZTVUY1FqZw?oc=5",
         "date": "2026-12-31",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "6c01fd9aeea0"
+        "_hash": "03ae88e536e7"
       },
       {
         "title": "On cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa",
@@ -251,15 +251,15 @@
         "_hash": "a82e85eb8942"
       },
       {
-        "title": "Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times",
-        "summary": "Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGgzQW5LcG51TEJnYVktdF8wWkZWekpHOTZ4eHpKc0JxTnpLSlFtbzNsN3l2cEl2Q0xYOWdOVXNJdEJTaG5wSE9lN0QwSEI3THV2bE1KcFJkdTVLQlRoZ2RER2hOa1YyNERrT3FwYk5mTWwzNElzYXB1cmJxcjZOaG5tdmFVdGdkcG1xS2lGNmtvb0YxSE1kc3VyZ3V6SFBSb3ZvQVNpVzJwWFk?oc=5",
-        "date": "2026-12-29",
+        "title": "Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper - Magzter",
+        "summary": "Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper Magzter",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1RyM0Fxd2ctYkI1Sno1T3ZQdFpub1dpR1lyLXNCLTZaV2plOFhCTU1NeWRfVnZIVWRtTGhhRnhuVVB0VmRBdVFlWFlpWV81SThrallKLVlDN2JROU9sN3U4TlJkRXVFOTl3aXJ4MWx3UnN2V3ZDR2M1bUJndXVjZGlzZWtXdW51dkpob1ZNOXliWk94QVluckRVdHBlTTF3N2xFYUtnVFV6bGU4SG14RHdHSXdCSUFkV0JJV19WRWU?oc=5",
+        "date": "2026-12-30",
         "source": "Google News RSS",
         "source_query": "China+cultural+heritage+news",
         "category": "destination_news",
         "type": "news",
-        "_hash": "31618cad9502"
+        "_hash": "c0c1006b8f45"
       },
       {
         "title": "China leads destination growth in 2026 according to Amadeus Travel Intelligence research - TravelMole",
@@ -273,17 +273,6 @@
         "_hash": "5e5f46b235ca"
       },
       {
-        "title": "Chinese New Year Activities & Events In Singapore 2027: Lion Dances, Lanterns, CNY Fireworks & More - Sassy Mama Singapore",
-        "summary": "Chinese New Year Activities & Events In Singapore 2027: Lion Dances, Lanterns, CNY Fireworks & More Sassy Mama Singapore",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGpWeWFWRzM5RktETm1aNVp6dWMycXpJTHhLb1B4bUVjM1NtYTFURXY3cHBvUU8xeHNSM3pneHJBUk9kRWFHNE0yRTZKRXhQX0FxcUwwck9BYVdSY3JEZHhTOEJXWEhaT2Mydm9DSHMtV3lfeWd6UEpsOC11U1R0WA?oc=5",
-        "date": "2026-12-10",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "850af5beba77"
-      },
-      {
         "title": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 - Hospitality Net",
         "summary": "Amadeus Travel Intelligence reveals top destinations over the December holiday season and travel patterns in 2026 Hospitality Net",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSUk3bmtkVld0dGZhWjNmbFhzTVc3M2VtcHIxYnpZU3hjZTUwNklDLW5CdHZjTDJHTnhaYy1LaFZhV0dtYVJxT2lfVGpwY1dRQXllNXVwS1FZWEh1WmVydFMzeEJ0emtqRFczXzNpQU92MnI2cks4azhzdjR0UVBHWWI5cjlQZXhNOW50SkRsalFVYTg5all6YjczUFpiWEQ4RGJVbzJnUzR0VjRzT19Bem5QZ1V6bHhaTWZGb2lONXNnUHlZSXJiR3BFVjNscmk5ZGdva2JYX3JPdEMzYlY1b3NoZjRvYTE3NFhDMDR3?oc=5",
@@ -293,17 +282,6 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "dac51ae7284f"
-      },
-      {
-        "title": "Hongkongers hail faster rides as last section of Central Kowloon Bypass opens - South China Morning Post",
-        "summary": "Hongkongers hail faster rides as last section of Central Kowloon Bypass opens South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORXdiQUNyUWlNSjJZT3dfWnlSUlRMczZ0VmFJQW1DblRmRDVadXQ1VlFsbEJVcnF1bnJReEdUSkNLUGM5dmRtQnl6SmgyOEVTWmVHWjlCYWxqYjJrVF9pblNYN25NY0NRY2lLdkNRNU40SEFlXzRyd2FVcHcxOC1sOVUyX2kyRVhzS0NEYmZCLTRSMnFfNW91NUdKamtoRGl4Skp3X1hSNzUwT2djVS1hQXlqcHhfRzNOVHBvVVZkUjFyR3k4aVNydEV6TUJfUdIBzgFBVV95cUxNTmdXZnVWbTdOU2hNQnppbndWSVktbWNkblZGWFVpV2NmMWt6bDJqTmlGNUJDYmlUOTMxaG9sUzNVVVZYRkRTLWNfOG44b3NzS2pDUlVqN0tKSWU2RjRhS3pJSWxvbDdjS0g4bHpSWXlWeXJFSEcyMVl6V3dKRnVIYVpNZnhVQ2tDbnJHamZ5akpMVjQ1SVA4VTBtVVJqZjl2NkZaWTVjS2EwTmhiaFE3aFVHcEMwQVN0Nk9MWWVHMTRTR01lRkcyekFBR0s2QQ?oc=5",
-        "date": "2026-12-06",
-        "source": "Google News RSS",
-        "source_query": "China+new+attractions+open",
-        "category": "destination_news",
-        "type": "news",
-        "_hash": "8e4b0116b682"
       },
       {
         "title": "15 of the best China tours - The Times",
@@ -337,6 +315,28 @@
         "category": "destination_news",
         "type": "news",
         "_hash": "5889336961d7"
+      },
+      {
+        "title": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape - Australasian Leisure Management Magazine",
+        "summary": "Beijing Haichang Ocean Park targets 2027 opening as major aquarium project takes shape Australasian Leisure Management Magazine",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVYyOFJ1Mkl5QjlqclNwN3Q3U2lHSzFPYk9EWkVjZ2N0OV8wM3RVeXpRR0pHV1ExVnpmSHQ0RDN1N1VsUXZ4MUNzazVOeXZCRnRKbmVmN0s0b2dXbW5WalZIQjhvSjV6dmlWQVFZOUVNX0xUdVFhd2NSbl9iQmVJNE5FQnpyYkVlb0Z2UDhueTU0ejM1NEk5MG1CaS11SGVJSWVpZXk0NU1SMzI0amVkVVRIcGRWU0J5T1ByT3VR?oc=5",
+        "date": "2026-09-04",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "a4a3bb151462"
+      },
+      {
+        "title": "China's factory tours are becoming the newest tourist attractions - Travel Weekly Asia",
+        "summary": "China's factory tours are becoming the newest tourist attractions Travel Weekly Asia",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUVEaUkxM2M5Mzh6bnUxM2hHLXloTGJzcXB1S01FRGo0eGR0eVpvTVNvRmxsam0xTjNVRFJZVVBzSjdmSUNINksyUkFiemg3dUpDRXpJalVyM2drdDJ0UE5ZNkNsSFdjSTNwcHB1ZUpWWVhkeXRwakViN1hab1VORXJUcEhsVHdrVjVBSEM0Q3h6R1gzNlhKemhBOWVWczRLQ21ucXV0VVptVWgzWDl3MFJzR3N6QnEzUXBuNjBMRkM?oc=5",
+        "date": "2026-07-23",
+        "source": "Google News RSS",
+        "source_query": "China+new+attractions+open",
+        "category": "destination_news",
+        "type": "news",
+        "_hash": "50db6fcb2739"
       }
     ],
     "safety_alerts": [
@@ -379,7 +379,7 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAteUN4RXRMekNVaXNRUDAtMkYwYVg5OHk3b3NYaXU2eGh0dmVURTNDa1d1LVl6Slo4SEF5a2xLQks0aXFzeE1QNmJ5YjE3QThEYXFLdjhQMUE1T0hMMHRwbWVJVHJ2TmVQeHZvczZVNmQ5ejdpdk9TRkxNR1NZZw?oc=5",
         "date": "2026-12-07",
         "source": "Google News RSS",
-        "source_query": "China+weather+warning+travel",
+        "source_query": "China+transportation+update",
         "category": "safety_alerts",
         "type": "news",
         "_hash": "3a2acc63ffa7"
@@ -418,6 +418,17 @@
         "_hash": "b81f67611792"
       },
       {
+        "title": "Storm weakens, but disrupts travel in China - Taipei Times",
+        "summary": "Storm weakens, but disrupts travel in China Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qaGEyc0FLaWhlWlBsejJ1ajdRTEZBcEZaTVRESFNqTUhGeTZzcE9PbW12N3ZLd1FyRGhsY1RRbXFVR3lsczU1RXE0ejV5N21WcGJGbHY4Y3VhYmtfZ0N0ZXNhMkppaGZJRG5tMVRYSExTUGZXdUFBMw?oc=5",
+        "date": "2026-08-11",
+        "source": "Google News RSS",
+        "source_query": "China+weather+warning+travel",
+        "category": "safety_alerts",
+        "type": "news",
+        "_hash": "cb324ec34cae"
+      },
+      {
         "title": "Weather Alert: Typhoon Dolphin - U.S. Embassy & Consulates in China",
         "summary": "Weather Alert: Typhoon Dolphin U.S. Embassy & Consulates in China",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yV3hGMHA1WU54b3BGVEpYeGFhMVJueXlyMHV4blV1STJBb1dVeFY2NmZJWDlrVGFwdURYQ2hTMmN4V2tyMzl4Vko2S3Rmc21mUHBVX0lMWW9kQlZ0MHZnWXh4RGctZWp6WGJmSDAzMjBUQi1jVGc?oc=5",
@@ -432,13 +443,13 @@
   },
   "llm_summary": {
     "visa_policy": "- [2027-01-01] 中国240小时过境免签“朋友圈”扩展至57国\n  From State Council 57-country notice: China extends 240-hour visa-free transit to 57 countries (State Council, 2026-08-20)\n- [2026-12-29] China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies - iChongqing\n  China Visa Guide: How to Enter, Extend Your Stay and Handle Emergencies iChongqing\n- [2026-12-22] China introduces policy measures to improve entry and exit for foreign visitors to Hainan - Moodie Davitt Report\n  China introduces policy measures to improve entry and exit for foreign visitors to Hainan Moodie Davitt Report",
-    "travel_industry": "- [2027-01-01] China Tourism United raises ~$139M in placement for acquisition - Dealroom\n  China Tourism United raises ~$139M in placement for acquisition Dealroom\n- [2026-12-31] 2026 in review: Eight moments that reshaped travel - China Travel News\n  2026 in review: Eight moments that reshaped travel China Travel News\n- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Detroit News\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Detroit News",
-    "destination_news": "- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Columbus Dispatch\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Columbus Dispatch\n- [2026-12-31] On cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa\n  On cultural heritage, why China, Africa and the Global South must stand together Capital FM Africa\n- [2026-12-29] Kazakhstan and China Expand Cultural Cooperation with New Center in Astana - The Astana Times\n  Kazakhstan and China Expand Cultural Cooperation with New Center in Astana The Astana Times",
+    "travel_industry": "- [2027-01-01] Shanghai Disney teams up with another tourism college on talent training - South China Morning Post\n  Shanghai Disney teams up with another tourism college on talent training South China Morning Post\n- [2026-12-31] 2026 in review: Eight moments that reshaped travel - China Travel News\n  2026 in review: Eight moments that reshaped travel China Travel News\n- [2026-12-31] #ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 2026 - CGTN\n  #ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 2026 CGTN",
+    "destination_news": "- [2026-12-31] Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan - The Post-Crescent\n  Taste China, Discover World Heritage: Mount Huangshan Takes Center Stage in Manhattan The Post-Crescent\n- [2026-12-31] On cultural heritage, why China, Africa and the Global South must stand together - Capital FM Africa\n  On cultural heritage, why China, Africa and the Global South must stand together Capital FM Africa\n- [2026-12-30] Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper - Magzter\n  Chinese cuisine enters UNESCO intangible cultural heritage list | Los Angeles Times - newspaper Magzter",
     "safety_alerts": "- [2026-12-30] Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno\n  Major winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno\n- [2026-12-17] China sought safe transit from Houthis for Red Sea oil shipments: Report - Middle East Eye\n  China sought safe transit from Houthis for Red Sea oil shipments: Report Middle East Eye\n- [2026-12-13] U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ\n  U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases WSJ"
   },
   "sources": {
     "State Council 57-country notice": 1,
-    "Google News RSS": 37
+    "Google News RSS": 38
   },
   "source_config": {
     "google_news_queries": 15,
@@ -452,5 +463,5 @@
     "provinces": 24
   },
   "policy_change": null,
-  "official_state_checked_at": "2027-01-01T03:53:43.621673+00:00"
+  "official_state_checked_at": "2027-01-01T15:57:06.218660+00:00"
 }
