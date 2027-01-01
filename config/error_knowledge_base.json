@@ -3186,6 +3186,17 @@
       "error_message": "error: failed to push some refs to 'https://github.com/fys2388/chinaboundtravel'\n##[error]Process completed with exit code 1.",
       "status": "pending",
       "attempts": 0
+    },
+    {
+      "id": "err_20270101_140215",
+      "timestamp": "2027-01-01T14:02:15.285602",
+      "workflow_name": "Monthly Ebook Guide Update",
+      "run_id": "53148755130",
+      "category": "unknown",
+      "category_name": "未知错误",
+      "error_message": "##[error]Process completed with exit code 1.",
+      "status": "pending",
+      "attempts": 0
     }
   ]
 }

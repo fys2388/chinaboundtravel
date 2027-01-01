@@ -1259,6 +1259,13 @@
       "fixed_by": "auto_error_router:ops",
       "fix_note": "已发送飞书告警(category=git_push_failed)",
       "fixed_at": "2027-01-01T05:02:28.490225"
+    },
+    {
+      "workflow": "Monthly Ebook Guide Update",
+      "status": "needs_manual",
+      "fixed_by": "auto_error_router:orchestrator",
+      "fix_note": "已创建Issue: https://github.com/fys2388/chinaboundtravel/issues/107",
+      "fixed_at": "2027-01-01T14:02:17.130425"
     }
   ]
 }
