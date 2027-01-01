@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01 06:02:59",
+  "generated_at": "2027-01-01 09:00:29",
   "site": {
     "url": "chinaboundtravel.com",
     "status": 200,
     "up": true,
-    "response_ms": 182,
+    "response_ms": 199,
     "server": "cloudflare"
   },
   "workflows": [
@@ -131,7 +131,7 @@
       "id": "deploy-cloudflare-pages",
       "frequency": "手动",
       "last_status": "success",
-      "last_run": "2026-12-31T18:00:47Z",
+      "last_run": "2026-12-31T22:03:17Z",
       "last_event": "workflow_dispatch"
     },
     {
@@ -167,7 +167,7 @@
       "id": "error-alert",
       "frequency": "手动",
       "last_status": "skipped",
-      "last_run": "2026-12-31T20:44:55Z",
+      "last_run": "2027-01-01T00:30:56Z",
       "last_event": "workflow_run"
     },
     {
@@ -176,8 +176,8 @@
       "id": "feishu-daily-report",
       "frequency": "每日",
       "last_status": "success",
-      "last_run": "2026-12-31T07:01:13Z",
-      "last_event": "schedule"
+      "last_run": "2027-01-01T00:30:03Z",
+      "last_event": "workflow_dispatch"
     },
     {
       "file": "geo-check.yml",
@@ -257,8 +257,8 @@
       "id": "ops-dashboard-hourly",
       "frequency": "每日",
       "last_status": "",
-      "last_run": "2026-12-31T22:02:29Z",
-      "last_event": "schedule"
+      "last_run": "2027-01-01T01:00:03Z",
+      "last_event": "workflow_dispatch"
     },
     {
       "file": "purge-cache.yml",
@@ -293,7 +293,7 @@
       "id": "retry-failed",
       "frequency": "手动",
       "last_status": "skipped",
-      "last_run": "2026-12-31T20:44:58Z",
+      "last_run": "2027-01-01T00:30:59Z",
       "last_event": "workflow_run"
     },
     {
@@ -374,7 +374,7 @@
       "id": "social_distributor",
       "frequency": "每周",
       "last_status": "success",
-      "last_run": "2026-12-30T22:42:46Z",
+      "last_run": "2026-12-31T22:34:11Z",
       "last_event": "schedule"
     },
     {
@@ -442,7 +442,7 @@
     }
   ],
   "agents": {
-    "checked_at": "2026-12-31 22:03",
+    "checked_at": "2027-01-01 01:00",
     "overall": "✅ 健康",
     "kill_switch": "✅ 未激活",
     "unified_report": {
@@ -455,49 +455,49 @@
       {
         "name": "SEO智能优化",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 8
       },
       {
         "name": "自我学习引擎",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 8
       },
       {
         "name": "收入分析引擎",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 8
       },
       {
         "name": "转化优化Agent",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 8
       },
       {
         "name": "内容智能优化",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 2
       },
       {
         "name": "社媒智能优化",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 2
       },
       {
         "name": "用户智能运营",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 8
       },
       {
         "name": "网站健康巡检",
         "status": "✅ 正常",
-        "last_run": "2026-12-31",
+        "last_run": "2027-01-01",
         "max_age_days": 1
       }
     ],
@@ -610,22 +610,16 @@
       "date": "2026-12-31"
     },
     "ga4_daily": {
-      "visitors": 22,
-      "sessions": 22,
-      "pageviews": 28,
+      "visitors": 3,
+      "sessions": 3,
+      "pageviews": 3,
       "new_users": null,
       "bounce_rate": null,
-      "new_users_period": 1197,
-      "bounce_rate_period": 70.3,
-      "date": "2026-12-31",
+      "new_users_period": 1208,
+      "bounce_rate_period": 70.9,
+      "date": "2027-01-01",
       "status": "OK",
       "daily": [
-        {
-          "date": "2026-10-03",
-          "sessions": 2,
-          "activeUsers": 2,
-          "pageviews": 2
-        },
         {
           "date": "2026-10-04",
           "sessions": 2,
@@ -1147,56 +1141,62 @@
           "sessions": 22,
           "activeUsers": 22,
           "pageviews": 28
+        },
+        {
+          "date": "2027-01-01",
+          "sessions": 3,
+          "activeUsers": 3,
+          "pageviews": 3
         }
       ],
       "ranges": {
         "today": {
+          "visitors": 3,
+          "sessions": 3,
+          "pageviews": 3,
+          "date_range": "2027-01-01 ~ 2027-01-01",
+          "days": 1
+        },
+        "yesterday": {
           "visitors": 22,
           "sessions": 22,
           "pageviews": 28,
           "date_range": "2026-12-31 ~ 2026-12-31",
           "days": 1
         },
-        "yesterday": {
-          "visitors": 21,
-          "sessions": 23,
-          "pageviews": 31,
-          "date_range": "2026-12-30 ~ 2026-12-30",
-          "days": 1
-        },
         "7d": {
-          "visitors": 136,
-          "sessions": 144,
-          "pageviews": 194,
-          "date_range": "2026-12-25 ~ 2026-12-31",
+          "visitors": 130,
+          "sessions": 136,
+          "pageviews": 183,
+          "date_range": "2026-12-26 ~ 2027-01-01",
           "days": 7
         },
         "30d": {
-          "visitors": 639,
-          "sessions": 674,
-          "pageviews": 807,
-          "date_range": "2026-12-02 ~ 2026-12-31",
+          "visitors": 632,
+          "sessions": 667,
+          "pageviews": 799,
+          "date_range": "2026-12-03 ~ 2027-01-01",
           "days": 30
         },
         "90d": {
-          "visitors": 1240,
-          "sessions": 1297,
-          "pageviews": 1462,
-          "date_range": "2026-10-03 ~ 2026-12-31",
+          "visitors": 1241,
+          "sessions": 1298,
+          "pageviews": 1463,
+          "date_range": "2026-10-04 ~ 2027-01-01",
           "days": 88
         },
         "last_month": {
-          "visitors": 414,
-          "sessions": 427,
-          "pageviews": 442,
-          "date_range": "2026-11-01 ~ 2026-11-30",
-          "days": 29
+          "visitors": 645,
+          "sessions": 680,
+          "pageviews": 813,
+          "date_range": "2026-12-01 ~ 2026-12-31",
+          "days": 31
         }
       },
       "is_real_data": true,
       "freshness": {
         "name": "ga4_daily",
-        "updated_at": "2026-12-31",
+        "updated_at": "2027-01-01",
         "age_days": 0,
         "threshold_days": 2,
         "status": "fresh",
@@ -1204,20 +1204,13 @@
       }
     },
     "gsc_daily": {
-      "impressions": 249,
-      "clicks": 1,
-      "ctr": 0.0,
-      "avg_position": 12.3,
-      "date": "2026-12-28",
+      "impressions": 246,
+      "clicks": 0,
+      "ctr": 0,
+      "avg_position": 14.8,
+      "date": "2026-12-29",
       "status": "OK",
       "daily": [
-        {
-          "date": "2026-09-30",
-          "impressions": 20,
-          "clicks": 1,
-          "ctr": 0.05,
-          "position": 21.9
-        },
         {
           "date": "2026-10-01",
           "impressions": 14,
@@ -1840,50 +1833,57 @@
           "clicks": 1,
           "ctr": 0.0,
           "position": 12.3
+        },
+        {
+          "date": "2026-12-29",
+          "impressions": 246,
+          "clicks": 0,
+          "ctr": 0,
+          "position": 14.8
         }
       ],
       "ranges": {
         "today": {
+          "impressions": 246,
+          "clicks": 0,
+          "date_range": "2026-12-29 ~ 2026-12-29",
+          "days": 1
+        },
+        "yesterday": {
           "impressions": 249,
           "clicks": 1,
           "date_range": "2026-12-28 ~ 2026-12-28",
           "days": 1
         },
-        "yesterday": {
-          "impressions": 228,
-          "clicks": 1,
-          "date_range": "2026-12-27 ~ 2026-12-27",
-          "days": 1
-        },
         "7d": {
-          "impressions": 1944,
-          "clicks": 5,
-          "date_range": "2026-12-22 ~ 2026-12-28",
+          "impressions": 1802,
+          "clicks": 4,
+          "date_range": "2026-12-23 ~ 2026-12-29",
           "days": 7
         },
         "30d": {
-          "impressions": 9010,
-          "clicks": 32,
-          "date_range": "2026-11-29 ~ 2026-12-28",
+          "impressions": 9006,
+          "clicks": 31,
+          "date_range": "2026-11-30 ~ 2026-12-29",
           "days": 30
         },
         "90d": {
-          "impressions": 14705,
-          "clicks": 60,
-          "date_range": "2026-09-30 ~ 2026-12-28",
+          "impressions": 14931,
+          "clicks": 59,
+          "date_range": "2026-10-01 ~ 2026-12-29",
           "days": 90
         },
         "last_month": {
-          "impressions": 4614,
-          "clicks": 26,
-          "date_range": "2026-11-01 ~ 2026-11-30",
-          "days": 30
+          "impressions": 8668,
+          "clicks": 31,
+          "date_range": "2026-12-01 ~ 2026-12-31",
+          "days": 29
         }
       },
       "is_real_data": true,
       "freshness": {
         "name": "gsc_daily",
-        "updated_at": "2026-12-28",
+        "updated_at": "2026-12-29",
         "age_days": 3,
         "threshold_days": 5,
         "status": "fresh",
@@ -1896,7 +1896,7 @@
       "name": "GA4",
       "configured": true,
       "status": "ok",
-      "updated_at": "2026-12-31",
+      "updated_at": "2027-01-01",
       "age_days": 0,
       "threshold_days": 2,
       "freshness_status": "fresh",
@@ -1906,7 +1906,7 @@
       "name": "GSC",
       "configured": true,
       "status": "ok",
-      "updated_at": "2026-12-28",
+      "updated_at": "2026-12-29",
       "age_days": 3,
       "threshold_days": 5,
       "freshness_status": "fresh",
@@ -1977,7 +1977,7 @@
   },
   "quality": {
     "available": true,
-    "generated_at": "2026-12-31T22:02:58.571101+00:00",
+    "generated_at": "2027-01-01T01:00:28.735612+00:00",
     "total": 18,
     "P0": 0,
     "P1": 6,
@@ -2054,7 +2054,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-media-2026-10-26-how-to-choose-your-first-city-in-china-a-decision-guide.md",
@@ -2068,7 +2068,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-media-2026-10-31-china-winter-travel-guide-where-to-go-and-how-to-pack.md",
@@ -2082,10 +2082,10 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-01T08:36:03.065906+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
-        "id": "site_health-44d04445b38f5f66",
+        "id": "site_health-41aa9ff420e6fe3b",
         "severity": "P1",
         "source": "site_health",
         "type": "draft_leak",
@@ -2095,11 +2095,11 @@
         "recommended_action": "[WL-002] content/7-day-china-itinerary.md 的 draft:true 是设计意图。这是订阅 lead-magnet 邮件模板，非公开落地页。公开 URL /7-day-china-itinerary/ 由 content/free-itinerary.md 通过 aliases=['/7-day-china-itinerary/'] 接管（GSC real_data 30 天实证：free-itinerary 23 imp / 2 clicks / pos 17.6，说明 URL 正常返回非断链）。",
         "owner": "content",
         "status": "accepted_risk",
-        "first_seen": "2026-12-31T22:02:58.571101+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "first_seen": "2027-01-01T01:00:28.735612+00:00",
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
-        "id": "site_health-7d832d63c3beb670",
+        "id": "site_health-68018d6359ef66bf",
         "severity": "P1",
         "source": "site_health",
         "type": "garbled_text",
@@ -2109,8 +2109,8 @@
         "recommended_action": "[WL-006] content/_archived/ 目录存放已归档的历史文章，保留原始编码状态是设计意图（不修改历史内容）。这些文件不影响生产站点（已发布文章在 content/posts/ 有对应副本）。",
         "owner": "content",
         "status": "accepted_risk",
-        "first_seen": "2026-12-31T22:02:58.571101+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "first_seen": "2027-01-01T01:00:28.735612+00:00",
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "eda93581fbec80e3",
@@ -2124,7 +2124,7 @@
         "owner": "engineering",
         "status": "open",
         "first_seen": "2026-10-01T23:25:56.543892+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-05-20-dude-wheres-my-panda-a-beijing-guys-guide-to-the-c.md",
@@ -2138,7 +2138,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-09-14T07:48:21.009166+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-07-05-yunnan-adventure-rice-terraces-ancient-towns-and-ethnic-minorities-guide.md",
@@ -2152,7 +2152,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-10-25T07:12:22.874361+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-08-01-china-photography-guide-capturing-the-wonders-of-the-middle-kingdom.md",
@@ -2166,7 +2166,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-10-25T07:12:22.874361+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-10-26-china-travel-insurance-do-you-really-need-it-and-how-to-choose.md",
@@ -2180,7 +2180,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-29T11:44:36.458964+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-11-02-china-winter-travel-guide-where-to-go-and-how-to-pack-au.md",
@@ -2194,7 +2194,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-11-23-china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners.md",
@@ -2208,7 +2208,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-25T08:03:21.559048+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-2026-12-07-getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide.md",
@@ -2222,7 +2222,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-12-13T15:23:35.621257+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-7-day-china-itinerary.md",
@@ -2236,7 +2236,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-23T01:45:05.132843+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-apec-2026-shenzhen-outcomes-what-it-means-for-travelers.md",
@@ -2250,7 +2250,7 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-22T09:13:59.515733+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
         "id": "content-seo-china-extends-144-hour-visa-free-transit-policy-to-more-countries.md",
@@ -2264,10 +2264,10 @@
         "owner": "content",
         "status": "open",
         "first_seen": "2026-11-08T08:28:33.676717+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
-        "id": "site_health-582ce59efd05c85a",
+        "id": "site_health-315b65b912b9d700",
         "severity": "P2",
         "source": "site_health",
         "type": "ai_forbidden_word",
@@ -2277,11 +2277,11 @@
         "recommended_action": "无替换表: ai_forbidden_word",
         "owner": "content",
         "status": "need_manual",
-        "first_seen": "2026-12-31T22:02:58.571101+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "first_seen": "2027-01-01T01:00:28.735612+00:00",
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       },
       {
-        "id": "site_health-44758e9d5d9667f6",
+        "id": "site_health-6c8479f7b60b284b",
         "severity": "P2",
         "source": "site_health",
         "type": "meta_description_too_long",
@@ -2291,35 +2291,27 @@
         "recommended_action": "Review and remediate the reported issue.",
         "owner": "seo",
         "status": "open",
-        "first_seen": "2026-12-31T22:02:58.571101+00:00",
-        "last_seen": "2026-12-31T22:02:58.571101+00:00"
+        "first_seen": "2027-01-01T01:00:28.735612+00:00",
+        "last_seen": "2027-01-01T01:00:28.735612+00:00"
       }
     ]
   },
   "agent_execution": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "is_today": true,
     "total_fixed": 0,
-    "total_issues": 5,
-    "manual_review": 3,
+    "total_issues": 3,
+    "manual_review": 2,
     "failed": 0,
     "in_progress": 0,
     "agents": {
-      "content": {
-        "total": 1,
-        "fixed": 0,
-        "failed": 0,
-        "manual_review": 1,
-        "in_progress": 0,
-        "last_run": "2026-12-31T22:02:59.015840"
-      },
       "frontend": {
         "total": 1,
         "fixed": 0,
         "failed": 0,
         "manual_review": 1,
         "in_progress": 0,
-        "last_run": "2026-12-31T04:23:37.616915"
+        "last_run": "2027-01-01T01:00:29.049875"
       },
       "seo": {
         "total": 1,
@@ -2327,23 +2319,15 @@
         "failed": 0,
         "manual_review": 0,
         "in_progress": 0,
-        "last_run": "2026-12-31T22:02:59.242622"
+        "last_run": "2027-01-01T01:00:29.253302"
       },
-      "revenue": {
-        "total": 1,
-        "fixed": 0,
-        "failed": 0,
-        "manual_review": 0,
-        "in_progress": 0,
-        "last_run": "2026-12-31T04:23:37.878709"
-      },
-      "ops": {
+      "content": {
         "total": 1,
         "fixed": 0,
         "failed": 0,
         "manual_review": 1,
         "in_progress": 0,
-        "last_run": "2026-12-31T14:50:04.071127"
+        "last_run": "2027-01-01T01:00:29.448830"
       }
     }
   },
@@ -2352,7 +2336,7 @@
     "reason": "OK"
   },
   "data_freshness": {
-    "generated_at": "2027-01-01 06:02:59",
+    "generated_at": "2027-01-01 09:00:29",
     "thresholds": {
       "ga4_daily": 2,
       "gsc_daily": 5,
@@ -2371,7 +2355,7 @@
     "sources": {
       "ga4_daily": {
         "name": "ga4_daily",
-        "updated_at": "2026-12-31",
+        "updated_at": "2027-01-01",
         "age_days": 0,
         "threshold_days": 2,
         "status": "fresh",
@@ -2379,7 +2363,7 @@
       },
       "gsc_daily": {
         "name": "gsc_daily",
-        "updated_at": "2026-12-28",
+        "updated_at": "2026-12-29",
         "age_days": 3,
         "threshold_days": 5,
         "status": "fresh",
@@ -2388,54 +2372,54 @@
       "ga4_28d": {
         "name": "ga4_28d",
         "updated_at": "2026-12-30",
-        "age_days": 1,
+        "age_days": 2,
         "threshold_days": 4,
         "status": "fresh",
-        "label": "1 天前"
+        "label": "2 天前"
       },
       "gsc_28d": {
         "name": "gsc_28d",
         "updated_at": "2026-12-28",
-        "age_days": 3,
+        "age_days": 4,
         "threshold_days": 4,
         "status": "fresh",
-        "label": "3 天前"
+        "label": "4 天前"
       },
       "content": {
         "name": "content",
         "updated_at": "2026-12-31",
-        "age_days": 0,
+        "age_days": 1,
         "threshold_days": 3,
         "status": "fresh",
-        "label": "实时"
+        "label": "1 天前"
       },
       "agent_kpi": {
         "name": "agent_kpi",
         "updated_at": "2026-12-01T18:35:04.683745",
-        "age_days": 30,
+        "age_days": 31,
         "threshold_days": 35,
         "status": "fresh",
-        "label": "30 天前"
+        "label": "31 天前"
       },
       "agent_growth": {
         "name": "agent_growth",
         "updated_at": "2026-12-01T18:35:04.790372",
-        "age_days": 30,
+        "age_days": 31,
         "threshold_days": 35,
         "status": "fresh",
-        "label": "30 天前"
+        "label": "31 天前"
       },
       "site_health": {
         "name": "site_health",
         "updated_at": "2026-12-31T19:26:26.653688+00:00",
-        "age_days": 0,
+        "age_days": 1,
         "threshold_days": 2,
         "status": "fresh",
-        "label": "实时"
+        "label": "1 天前"
       },
       "quality": {
         "name": "quality",
-        "updated_at": "2026-12-31T22:02:58.571101+00:00",
+        "updated_at": "2027-01-01T01:00:28.735612+00:00",
         "age_days": 0,
         "threshold_days": 2,
         "status": "fresh",
@@ -2443,7 +2427,7 @@
       },
       "agent_execution": {
         "name": "agent_execution",
-        "updated_at": "2026-12-31",
+        "updated_at": "2027-01-01",
         "age_days": 0,
         "threshold_days": 2,
         "status": "fresh",
@@ -2451,13 +2435,13 @@
       }
     },
     "publish_path_gap": {
-      "dashboard_generated_at": "2027-01-01 06:02:59",
+      "dashboard_generated_at": "2027-01-01 09:00:29",
       "agent_kpi_updated_at": "2026-12-01T18:35:04.683745",
-      "agent_kpi_age_days": 30,
+      "agent_kpi_age_days": 31,
       "agent_kpi_threshold_days": 35,
       "agent_kpi_status": "fresh",
       "agent_growth_updated_at": "2026-12-01T18:35:04.790372",
-      "agent_growth_age_days": 30,
+      "agent_growth_age_days": 31,
       "agent_growth_threshold_days": 35,
       "agent_growth_status": "fresh",
       "note": "agent_kpi_data.json 与 agent_growth_data.json 由 agent-kpi-monthly.yml 每月 1 日 10:00 北京时间生成；dashboard_data.json 由 ops-dashboard-hourly.yml 每 30 分钟刷新。月度产物天然与小时级看板存在时间差，本字段用于让看板自身承认这个差值，而不是让读者误以为看板刷新了考核数据也刷新了。"
