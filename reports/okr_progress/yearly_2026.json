@@ -1,0 +1,42 @@
+{
+  "report_type": "yearly",
+  "period": "2026",
+  "generated_at": "2027-01-01 04:17:39",
+  "plan": [
+    {
+      "task": "达成「年度访问用户」年度目标（当前580/2000人）",
+      "priority": "high",
+      "period": "下一年",
+      "kr_id": "traffic",
+      "target": 2000.0
+    },
+    {
+      "task": "达成「月搜索点击」年度目标（当前3/1440次）",
+      "priority": "high",
+      "period": "下一年",
+      "kr_id": "gsc",
+      "target": 1440.0
+    },
+    {
+      "task": "达成「年度联盟佣金」年度目标（当前0/300$）",
+      "priority": "high",
+      "period": "下一年",
+      "kr_id": "revenue",
+      "target": 300.0
+    },
+    {
+      "task": "达成「邮件订阅」年度目标（当前66/100人）",
+      "priority": "high",
+      "period": "下一年",
+      "kr_id": "email",
+      "target": 100.0
+    }
+  ],
+  "krs": {
+    "traffic": 580.0,
+    "content": 65.0,
+    "gsc": 3.0,
+    "revenue": 0.0,
+    "email": 66.0
+  }
+}
