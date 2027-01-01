@@ -44,6 +44,11 @@
         "month": "2026-12",
         "grade": "B",
         "score": 74.5
+      },
+      {
+        "month": "2027-01",
+        "grade": "C",
+        "score": 62.5
       }
     ],
     "tasks_completed": 5,
@@ -173,6 +178,11 @@
         "month": "2026-12",
         "grade": "B",
         "score": 77.8
+      },
+      {
+        "month": "2027-01",
+        "grade": "D",
+        "score": 54.0
       }
     ],
     "tasks_completed": 0,
@@ -223,6 +233,11 @@
         "month": "2026-12",
         "grade": "B",
         "score": 79.9
+      },
+      {
+        "month": "2027-01",
+        "grade": "A",
+        "score": 80.7
       }
     ],
     "tasks_completed": 0,
@@ -271,6 +286,11 @@
       },
       {
         "month": "2026-12",
+        "grade": "D",
+        "score": 58.5
+      },
+      {
+        "month": "2027-01",
         "grade": "D",
         "score": 58.5
       }
@@ -323,6 +343,11 @@
         "month": "2026-12",
         "grade": "B",
         "score": 78.5
+      },
+      {
+        "month": "2027-01",
+        "grade": "B",
+        "score": 78.5
       }
     ],
     "tasks_completed": 0,
@@ -373,6 +398,11 @@
         "month": "2026-12",
         "grade": "B",
         "score": 73.0
+      },
+      {
+        "month": "2027-01",
+        "grade": "B",
+        "score": 73.0
       }
     ],
     "tasks_completed": 0,
@@ -421,6 +451,11 @@
       },
       {
         "month": "2026-12",
+        "grade": "C",
+        "score": 66.6
+      },
+      {
+        "month": "2027-01",
         "grade": "C",
         "score": 66.6
       }
