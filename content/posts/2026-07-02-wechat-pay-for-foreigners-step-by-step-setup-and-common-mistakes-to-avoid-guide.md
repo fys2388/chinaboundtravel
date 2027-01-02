@@ -296,3 +296,5 @@ WeChat Pay transforms your travel experience in China from a constant scramble f
 - [Getting A Chinese Sim Card And Esim As A Foreigner: Compare Options And Prices Guide](/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/)
 
 - [Alipay vs WeChat Pay: Which Payment App](/posts/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/)
+
+- [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)

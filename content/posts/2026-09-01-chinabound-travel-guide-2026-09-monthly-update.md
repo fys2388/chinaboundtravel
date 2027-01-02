@@ -135,3 +135,5 @@ The current edition (2026.09) is included with every plan on [chinaboundtravel.c
 - [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
+
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)

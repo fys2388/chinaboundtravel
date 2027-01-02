@@ -170,3 +170,5 @@ Visit [chinaboundtravel.com/pricing](/pricing) to get the latest guide.
 - [Internet in China: eSIM vs SIM vs VPN (2026)](/posts/internet-connection-china-esim-vpn-guide/)
 
 - [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
+- [China High-Speed Rail vs Flying: Which Is Faster, Cheaper, and Easier for Foreigners](/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/)

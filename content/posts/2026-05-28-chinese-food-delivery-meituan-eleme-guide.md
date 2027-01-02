@@ -1,6 +1,6 @@
 ---
 content_id: "cbt-e464169c4991"
-title: "How to Order Food Delivery in China: Meituan & Ele.me"
+title: "How Can You Be Sure: Meituan & Ele.me"
 slug: "chinese-food-delivery-meituan-eleme-guide"
 date: 2026-05-23T09:00:00+08:00
 draft: false
@@ -26,7 +26,7 @@ params:
 cover:
   image: "https://www.chinaboundtravel.com/img/china-dest/general/2026-05-28-chinese-food-delivery-meituan-eleme-guide.webp"
 categories: ["cities", "food"]
-last_updated: "2026-09-16"
+last_updated: "2027-01-02"
 
 ---
 ## The Foreigner's Guide to Chinese Food Delivery (Meituan & Ele.me)

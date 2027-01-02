@@ -231,6 +231,8 @@ If you have topics you'd like to see covered in a future update, reply to any of
 
 - [Kung Fu And Martial Arts In China: Where To See And Train](/posts/kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide/)
 
+- [How To Get Around China Tariffs 2026: How to Haggle & Shop](/posts/china-bargaining-and-shopping-guide/)
+
 ## FAQ
 
 ### Do I need a visa for China?

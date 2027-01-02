@@ -19829,6 +19829,168 @@
       "target": "https://www.chinaboundtravel.com/posts/accommodation-tips-guide/",
       "detail": "OK: Indexing API notified: ok",
       "timestamp": "2027-01-01T10:50:24.632633"
+    },
+    {
+      "type": "title_optimization",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-food-delivery-meituan-eleme-guide/",
+      "detail": "'How to Order Food Delivery in China: Meituan & Ele.me' -> 'How Can You Be Sure: Meituan & Ele.me' (keyword: how can you be sure)",
+      "timestamp": "2027-01-02T10:01:07.937889"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:09.868311"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-extends-144-hour-visa-free-transit-policy-to-more-countries -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:11.387528"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-solo-travel-guide-safety-hostels-and-making-friends -> kung-fu-and-martial-arts-in-china-where-to-see-and-train-guide",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:13.222370"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says -> china-remote-work-guide-a-californians-5-year-chengdu-experience",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:14.914781"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-winter-travel-guide-where-to-go-and-how-to-pack-au -> internet-connection-china-esim-vpn-guide",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:16.626018"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners -> internet-connection-china-esim-vpn-guide",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:18.106110"
+    },
+    {
+      "type": "internal_link",
+      "target": "getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide -> internet-connection-china-esim-vpn-guide",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:19.557584"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-07-monthly-update -> china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:21.032899"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls -> china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:22.534992"
+    },
+    {
+      "type": "internal_link",
+      "target": "wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide -> china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:24.015947"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-08-monthly-update -> china-bargaining-and-shopping-guide",
+      "detail": "score=2",
+      "timestamp": "2027-01-02T10:01:25.510113"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-business-travel-guide-meetings-dining-and-networking -> china-bargaining-and-shopping-guide",
+      "detail": "score=2",
+      "timestamp": "2027-01-02T10:01:27.010888"
+    },
+    {
+      "type": "internal_link",
+      "target": "chinabound-travel-guide-2026-09-monthly-update -> china-bargaining-and-shopping-guide",
+      "detail": "score=2",
+      "timestamp": "2027-01-02T10:01:28.545223"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-travel-insurance-do-you-really-need-it-and-how-to-choose -> how-to-use-wechat-pay-as-a-foreigner",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:30.055271"
+    },
+    {
+      "type": "internal_link",
+      "target": "how-to-choose-your-first-city-in-china-a-decision-guide -> how-to-use-wechat-pay-as-a-foreigner",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:31.540230"
+    },
+    {
+      "type": "internal_link",
+      "target": "china-winter-travel-guide-where-to-go-and-how-to-pack -> how-to-use-wechat-pay-as-a-foreigner",
+      "detail": "score=1",
+      "timestamp": "2027-01-02T10:01:33.050011"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinabound-travel-guide-2026-07-monthly-update/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:33.787034"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/getting-a-chinese-sim-card-and-esim-as-a-foreigner-compare-options-and-prices-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:34.113872"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/wechat-pay-for-foreigners-step-by-step-setup-and-common-mistakes-to-avoid-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:34.447874"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-travel-insurance-do-you-really-need-it-and-how-to-choose/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:34.768368"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinas-inbound-tourism-has-room-to-grow-tripcom-ceo-says/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:35.095854"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/how-to-choose-your-first-city-in-china-a-decision-guide/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:35.432947"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/chinese-street-food-a-first-timers-guide-to-night-markets-and-street-stalls/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:35.768898"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-high-speed-rail-vs-flying-which-is-faster-cheaper-and-easier-for-foreigners/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:36.105330"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-business-travel-guide-meetings-dining-and-networking/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:36.428135"
+    },
+    {
+      "type": "reindex",
+      "target": "https://www.chinaboundtravel.com/posts/china-winter-travel-guide-where-to-go-and-how-to-pack-au/",
+      "detail": "OK: Indexing API notified: ok",
+      "timestamp": "2027-01-02T10:01:36.756662"
     }
   ]
 }
