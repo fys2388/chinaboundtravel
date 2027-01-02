@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:45:33",
+  "updated_at": "2027-01-02T07:38:50",
   "items": [
     {
       "id": "soc-000001",
@@ -1678,7 +1678,7 @@
       "status": "已发布",
       "publish_date": "2027-01-01",
       "metrics": {
-        "impressions": 0,
+        "impressions": 1,
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
@@ -1703,7 +1703,7 @@
       "source_title": "China Food Guide: Must-Try Dishes &",
       "platform": "pinterest",
       "type": "tip",
-      "caption": "China Food Guide: Must-Try Dishes &\n\nChina Food Guide: Must-Try Dishes & | Keywords: food\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=pinterest&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=pinterest_v1\n\n📌 Save for later",
+      "caption": "China Food Guide: Must-Try Dishes &\n\nChina Food Guide: Must-Try Dishes & | Keywords: food\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/a-gastronomic-adventure-in-china-food-recommendations-for-international-travelers/?utm_source=pinterest&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=pinterest_v1\n\n📌 Save for later",
       "image_prompt": "Chinese street food: dumplings, noodles, night market. vertical 2:3 frame, wide establishing shot, late afternoon sun, warm long shadows. Showing: China Food Guide: Must-Try Dishes & | Essential Food tips most first-time visitors miss.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/a-gastronomic-adventure-in-china-food-re-pinterest-tip-00b0f238.jpg",
       "utm_params": {
@@ -1712,7 +1712,7 @@
         "utm_campaign": "cbt_social_20260910"
       },
       "status": "已发布",
-      "publish_date": "2026-12-26",
+      "publish_date": "2027-01-02",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -1721,10 +1721,11 @@
         "platform": "pinterest"
       },
       "_sig": "0c8c02d75c3c",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 15,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 16,
       "image_generated": true,
-      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
+      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定",
+      "buffer_post_id": "6b38a97685d68a419ca6b0db"
     },
     {
       "id": "soc-000063",
@@ -2816,7 +2817,7 @@
       "source_title": "Where to Stay in China: Complete 2026 Guide",
       "platform": "x",
       "type": "story",
-      "caption": "Where to Stay in China: Complete 2026 Guide → https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=x_v1 #ChinaTravel",
+      "caption": "Where to Stay in China: Complete 2026 Guide → https://www.chinaboundtravel.com/accommodation-tips-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "iconic China travel scene, landmarks and culture. wide 16:9 frame, candid off-centre framing, overcast diffused light, muted natural colors. Showing: Based on extensive research and aggregated traveler feedback, this guide shares practical tips to…. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/accommodation-tips-guide-x-story-4d9af636.jpg",
       "utm_params": {
@@ -2824,8 +2825,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20261223"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-26",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -2834,8 +2835,8 @@
         "platform": "x"
       },
       "_sig": "631d90a71ef1",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 14,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 15,
       "image_generated": true
     },
     {
@@ -3878,7 +3879,7 @@
       "source_title": "Alipay vs WeChat Pay: Which Payment App",
       "platform": "x",
       "type": "story",
-      "caption": "Alipay vs WeChat Pay: Which Payment App → https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=x_v1 #ChinaTravel",
+      "caption": "Alipay vs WeChat Pay: Which Payment App → https://www.chinaboundtravel.com/alipay-vs-wechat-pay-which-tourists-should-use-china-2026/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "smartphone showing mobile payment at a shop. wide 16:9 frame, layered depth with foreground interest, blue hour, cool ambient light. Showing: You pull out your credit card.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/alipay-vs-wechat-pay-which-tourists-shou-x-story-cf830471.jpg",
       "utm_params": {
@@ -3886,8 +3887,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20261223"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-26",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -3896,8 +3897,8 @@
         "platform": "x"
       },
       "_sig": "51922e4194ba",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 11,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 12,
       "image_generated": true,
       "note": "caption 内容不完整（生成时被截断成残句），已补引流链接；发布前建议重新生成正文"
     },
@@ -4179,7 +4180,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "ig"
+        "platform": "ig",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "b30c3861ef25",
       "recycled_at": "2027-01-01",
@@ -4193,7 +4200,7 @@
       "source_title": "Alipay in China: Setup & Payment Tips (2026)",
       "platform": "pinterest",
       "type": "visual",
-      "caption": "Alipay in China: Setup & Payment Tips (2026)\n\nAlipay in China: Setup & Payment Tips (2026) | Keywords: payment\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=pinterest&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=pinterest_v1\n\n📌 Save for later",
+      "caption": "Alipay in China: Setup & Payment Tips (2026)\n\nAlipay in China: Setup & Payment Tips (2026) | Keywords: payment\n\n📌 Save this for your China trip planning.\n\nFull guide: https://www.chinaboundtravel.com/alipay-for-foreigners-guide/?utm_source=pinterest&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=pinterest_v1\n\n📌 Save for later",
       "image_prompt": "smartphone showing mobile payment at a shop. vertical 2:3 frame, layered depth with foreground interest, overcast diffused light, muted natural colors. Showing: Alipay in China: Setup & Payment Tips (2026) — Keeping your phone connected in China is easier with an eSIM, which avoid. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/alipay-for-foreigners-guide-pinterest-visual-d44e8b95.jpg",
       "utm_params": {
@@ -4201,8 +4208,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20260910"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-26",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -4211,8 +4218,8 @@
         "platform": "pinterest"
       },
       "_sig": "c98641104952",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 11,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 12,
       "image_generated": true
     },
     {
@@ -6356,7 +6363,7 @@
       "source_title": "How to Use Alipay & WeChat Pay in China 2026",
       "platform": "x",
       "type": "story",
-      "caption": "How to Use Alipay & WeChat Pay in China 2026 → https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=x_v1 #ChinaTravel",
+      "caption": "How to Use Alipay & WeChat Pay in China 2026 → https://www.chinaboundtravel.com/alipay-wechat-pay-foreigners-guide/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "smartphone showing mobile payment at a shop. wide 16:9 frame, low angle looking up, blue hour, cool ambient light. Showing: They've been living in their home country their whole life, and suddenly they're standing in a…. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/alipay-wechat-pay-foreigners-guide-x-story-4012d0ce.jpg",
       "utm_params": {
@@ -6364,8 +6371,8 @@
         "utm_medium": "social",
         "utm_campaign": "cbt_social_20261223"
       },
-      "status": "已发布",
-      "publish_date": "2026-12-26",
+      "status": "待审核",
+      "publish_date": "",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6374,8 +6381,8 @@
         "platform": "x"
       },
       "_sig": "e3fd2f93bd51",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 12,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 13,
       "image_generated": true
     },
     {
@@ -6490,7 +6497,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "pinterest"
+        "platform": "pinterest",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "5edeb5895480",
       "recycled_at": "2027-01-01",
@@ -6504,7 +6517,7 @@
       "source_title": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026",
       "platform": "x",
       "type": "story",
-      "caption": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026 → https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=x_v1 #ChinaTravel",
+      "caption": "7-Day China Itinerary: Beijing, Xi'an & Shanghai 2026 → https://www.chinaboundtravel.com/7-day-china-itinerary-beijing-xian-shanghai-first-timers/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "iconic China travel scene, landmarks and culture. wide 16:9 frame, candid off-centre framing, harsh midday sun, strong contrast. Showing: What travelers discover about Itinerary — lessons from the ground. → https://www.chinaboundtravel.com/7-day-china-itiner. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/7-day-china-itinerary-beijing-xian-shang-x-story-347e3156.jpg",
       "utm_params": {
@@ -6513,7 +6526,7 @@
         "utm_campaign": "cbt_social_20260916"
       },
       "status": "已发布",
-      "publish_date": "2026-12-26",
+      "publish_date": "2027-01-02",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6522,9 +6535,10 @@
         "platform": "x"
       },
       "_sig": "db00d17a2c9f",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 14,
-      "image_generated": true
+      "recycled_at": "2027-01-02",
+      "recycle_count": 15,
+      "image_generated": true,
+      "buffer_post_id": "6b38a97b392b2fb2d324a3e0"
     },
     {
       "id": "soc-000239",
@@ -6741,7 +6755,13 @@
         "clicks": 0,
         "engagements": 0,
         "uv": 0,
-        "platform": "pinterest"
+        "platform": "pinterest",
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement_rate": 0,
+        "source": "buffer_api",
+        "analytics_verified": true
       },
       "_sig": "517de33728f3",
       "recycled_at": "2027-01-01",
@@ -6756,7 +6776,7 @@
       "source_title": "Is China Safe for Tourists in 2026? Honest",
       "platform": "x",
       "type": "tip",
-      "caption": "Is China Safe for Tourists in 2026? Honest → https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=x_v1 #ChinaTravel",
+      "caption": "Is China Safe for Tourists in 2026? Honest → https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tourists-2026-honest-assessment/?utm_source=x&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=x_v1 #ChinaTravel",
       "image_prompt": "iconic China travel scene, landmarks and culture. wide 16:9 frame, candid off-centre framing, blue hour, cool ambient light. Showing: Essential China travel tips most first-timers miss. → https://www.chinaboundtravel.com/2026-05-26-is-china-safe-for-tour. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/2026-05-26-is-china-safe-for-tourists-20-x-tip-a3e49d95.jpg",
       "utm_params": {
@@ -6765,7 +6785,7 @@
         "utm_campaign": "cbt_social_20260917"
       },
       "status": "已发布",
-      "publish_date": "2026-12-26",
+      "publish_date": "2027-01-02",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6774,10 +6794,11 @@
         "platform": "x"
       },
       "_sig": "58bf9a0aa39a",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 14,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 15,
       "image_generated": true,
-      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
+      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定",
+      "buffer_post_id": "6b38a97f57624d7ef7321878"
     },
     {
       "id": "soc-000248",
@@ -6879,7 +6900,7 @@
       "source_title": "Chinese Train Stations: Survival Guide for",
       "platform": "ig",
       "type": "knowledge",
-      "caption": "Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20261226&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
+      "caption": "Chinese Train Stations: Survival Guide for\n\nRead the full guide: https://www.chinaboundtravel.com/2026-05-27-how-to-survive-chinese-train-station/?utm_source=ig&utm_medium=social&utm_campaign=cbt_social_20270102&utm_content=ig_v1\n\n#ChinaTravel #VisitChina #ChinaTrip\n\n👉 link in bio",
       "image_prompt": "iconic China travel scene, landmarks and culture. vertical 4:5 frame, layered depth with foreground interest, window light falling across the subject. Showing: Research-backed facts about Train every traveler should know.. Documentary travel photography, natural colour, real texture, unposed. No text, no watermark, no people, no faces.",
       "image_url": "https://www.chinaboundtravel.com/img/china-dest/social/2026-05-27-how-to-survive-chinese-train--ig-knowledge-1f738ad2.jpg",
       "utm_params": {
@@ -6888,7 +6909,7 @@
         "utm_campaign": "cbt_social_20260918"
       },
       "status": "已发布",
-      "publish_date": "2026-12-26",
+      "publish_date": "2027-01-02",
       "metrics": {
         "impressions": 0,
         "clicks": 0,
@@ -6897,10 +6918,11 @@
         "platform": "ig"
       },
       "_sig": "98f28b9cca66",
-      "recycled_at": "2026-12-26",
-      "recycle_count": 14,
+      "recycled_at": "2027-01-02",
+      "recycle_count": 15,
       "image_generated": true,
-      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定"
+      "note": "source_article 已失效；已发布内容无法回溯修改，后续同类素材请重新绑定",
+      "buffer_post_id": "6b38a98385d68a419ca6b5f9"
     },
     {
       "id": "soc-000252",
