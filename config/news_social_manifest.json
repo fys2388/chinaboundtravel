@@ -51,70 +51,6 @@
       ],
       "success": false
     },
-    "1b91a3fc221c": {
-      "title": "More Nationals Eligible for Visa Exemption; Expanded Rights ",
-      "posted_at": "2026-12-02T22:32:16.855469+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "e3952d2646dd": {
-      "title": "[Policy Spotlight] China Extends Visa-Free Entry for 49 Coun",
-      "posted_at": "2026-12-02T22:32:20.005266+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "7b88f48906d0": {
-      "title": "Brazil extends visa-free travel for Chinese citizens through",
-      "posted_at": "2026-12-02T22:32:24.014658+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "555ab9017935": {
-      "title": "China extends visa-free travel for UK travellers until end o",
-      "posted_at": "2026-12-02T22:32:26.649573+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "805d7b884872": {
-      "title": "Shanghai welcomes 10 millionth inbound tourist - China Daily",
-      "posted_at": "2026-12-02T22:32:29.226274+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "a06b5251f62b": {
-      "title": "Chinese cuisine joins Unesco’s top table on intangible cultu",
-      "posted_at": "2026-12-02T22:32:31.957432+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "15af4aec81c1": {
-      "title": "Chinese food granted cultural heritage status by Unesco - Th",
-      "posted_at": "2026-12-02T22:32:34.896944+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
-    "6a5d360a32ed": {
-      "title": "Chinese cuisine added to UNESCO's Intangible Cultural Herita",
-      "posted_at": "2026-12-02T22:32:38.410872+00:00",
-      "platforms": [
-        "x"
-      ],
-      "success": true
-    },
     "4d309977dd08": {
       "title": "China extends 30-day visa-free entry for 49 countries throug",
       "posted_at": "2026-12-14T15:24:49.907840+00:00",
@@ -1244,9 +1180,25 @@
         "x"
       ],
       "success": true
+    },
+    "ddb2ac5bff6d": {
+      "title": "#ChinaTravel to #Chinamaxxing: China's Inbound Tourism in 20",
+      "posted_at": "2027-01-02T07:37:25.062428+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": true
+    },
+    "03ae88e536e7": {
+      "title": "Taste China, Discover World Heritage: Mount Huangshan Takes ",
+      "posted_at": "2027-01-02T07:37:25.223405+00:00",
+      "platforms": [
+        "x"
+      ],
+      "success": false
     }
   },
-  "last_run": "2027-01-01T07:58:17.359125+00:00",
-  "total_posts": 153,
-  "total_failures": 183
+  "last_run": "2027-01-02T07:37:25.223421+00:00",
+  "total_posts": 146,
+  "total_failures": 184
 }
