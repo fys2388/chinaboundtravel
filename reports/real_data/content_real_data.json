@@ -1,13 +1,13 @@
 {
   "source": "content_analytics",
-  "pull_time": "2027-01-01T14:06:50.079195",
-  "data_date": "2027-01-01",
+  "pull_time": "2027-01-02T12:46:02.537722",
+  "data_date": "2027-01-02",
   "is_real_data": true,
   "is_fresh": true,
   "metrics": {
     "total_articles": 68,
     "articles_this_week": 0,
-    "avg_word_count": 2351,
+    "avg_word_count": 2353,
     "articles_with_affiliate_links": 35,
     "articles_with_internal_links": 68
   },
@@ -56,7 +56,7 @@
     },
     {
       "slug": "2026-05-28-chinese-food-delivery-meituan-eleme-guide",
-      "word_count": 2090,
+      "word_count": 2088,
       "has_affiliate_links": true,
       "has_internal_links": true
     },
